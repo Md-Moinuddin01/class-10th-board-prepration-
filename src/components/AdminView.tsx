@@ -1,9 +1,28 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Check, Plus, Sparkles, Trash2, Upload, ShieldAlert, CheckCheck } from "lucide-react";
+import { Bell, Check, Clock, Plus, Send, Sparkles, Trash2, Upload, ShieldAlert, CheckCheck, Users } from "lucide-react";
 import { Lang } from "@/lib/i18n";
 import { ChapterItem, SubjectItem } from "./SubjectsView";
+
+interface AdminUserRow {
+  userId: string;
+  name: string;
+  email: string;
+  role: "student" | "admin";
+  createdAt: string;
+  lastSeenAt: string;
+  activeMinutes: number;
+  loginCount: number;
+  totalChapters: number;
+  completedChapters: number;
+  syllabusPct: number;
+  totalAnswered: number;
+  totalCorrect: number;
+  accuracyPct: number;
+  studyDaysCount: number;
+  pushDevices: number;
+}
 
 interface BatchItem {
   id: string;
@@ -36,9 +55,20 @@ export function AdminView({
   chapters: ChapterItem[];
   onDataChanged: () => void;
 }) {
-  const [tab, setTab] = useState<"mcq" | "pdf">("mcq");
+  const [tab, setTab] = useState<"users" | "mcq" | "pdf">("users");
   const [selectedSubject, setSelectedSubject] = useState("math");
   const [selectedChapter, setSelectedChapter] = useState("math-core-ch-1");
+
+  // Users & Push Notification analytics
+  const [userStats, setUserStats] = useState<{
+    totalUsers: number;
+    studentCount: number;
+    activeSubscribers: number;
+    users: AdminUserRow[];
+  } | null>(null);
+  const [notifyTarget, setNotifyTarget] = useState("all");
+  const [notifyTitle, setNotifyTitle] = useState("Jauhar Exam Prep • Study Reminder");
+  const [notifyBody, setNotifyBody] = useState("");
 
   const [counts, setCounts] = useState<{
     total: number;
@@ -95,6 +125,48 @@ export function AdminView({
     loadAdminQuestions();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selectedChapter]);
+
+  async function loadUsersAnalytics() {
+    const res = await fetch("/api/admin/users");
+    if (!res.ok) return;
+    setUserStats(await res.json());
+  }
+
+  useEffect(() => {
+    if (tab === "users") {
+      loadUsersAnalytics();
+    }
+  }, [tab]);
+
+  async function handleSendNotification(e: React.FormEvent) {
+    e.preventDefault();
+    setBusy(true);
+    setMessage(null);
+    try {
+      const res = await fetch("/api/admin/notify", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          targetUserId: notifyTarget,
+          title: notifyTitle,
+          message: notifyBody,
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setMessage(data.error || "Failed to send notification.");
+      } else {
+        setMessage(
+          `Push sent to ${data.sent} device(s) across ${data.targetedUsers} targeted user(s)` +
+            (data.failed ? ` (${data.failed} failed)` : "") +
+            "."
+        );
+        setNotifyBody("");
+      }
+    } finally {
+      setBusy(false);
+    }
+  }
 
   async function handleAddSingle(e: React.FormEvent) {
     e.preventDefault();
@@ -282,24 +354,32 @@ export function AdminView({
     <div style={{ display: "flex", flexDirection: "column", gap: 12 }} className="animate-enter">
       <div className="glass-card" style={{ padding: 14 }}>
         <h1 style={{ margin: "0 0 8px", fontSize: 19, fontWeight: 800 }}>
-          {lang === "hi" ? "एडमिन पैनल (MCQ व PDF)" : "Admin Panel (MCQs & PYQ PDFs)"}
+          {lang === "hi" ? "एडमिन पैनल (उपयोगकर्ता, MCQ व PDF)" : "Admin Panel (Users, MCQs & PDFs)"}
         </h1>
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8 }}>
+        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 6 }}>
+          <button
+            type="button"
+            onClick={() => setTab("users")}
+            className={tab === "users" ? "btn-primary" : "btn-secondary"}
+            style={{ minHeight: 42, fontSize: 12, padding: "6px 8px" }}
+          >
+            Users &amp; Push
+          </button>
           <button
             type="button"
             onClick={() => setTab("mcq")}
             className={tab === "mcq" ? "btn-primary" : "btn-secondary"}
-            style={{ minHeight: 42, fontSize: 13 }}
+            style={{ minHeight: 42, fontSize: 12, padding: "6px 8px" }}
           >
-            MCQ Manager (20-Batch)
+            MCQs
           </button>
           <button
             type="button"
             onClick={() => setTab("pdf")}
             className={tab === "pdf" ? "btn-primary" : "btn-secondary"}
-            style={{ minHeight: 42, fontSize: 13 }}
+            style={{ minHeight: 42, fontSize: 12, padding: "6px 8px" }}
           >
-            Upload PYQ PDFs
+            PYQ PDFs
           </button>
         </div>
       </div>
@@ -319,7 +399,180 @@ export function AdminView({
         </div>
       ) : null}
 
-      {tab === "mcq" ? (
+      {tab === "users" ? (
+        <>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 8 }}>
+            <div className="glass-card" style={{ padding: 12 }}>
+              <div style={{ fontSize: 11, color: "var(--text-muted)" }}>Total Users</div>
+              <div style={{ fontSize: 22, fontWeight: 800, marginTop: 2 }}>
+                {userStats?.totalUsers ?? "—"}
+              </div>
+            </div>
+            <div className="glass-card" style={{ padding: 12 }}>
+              <div style={{ fontSize: 11, color: "var(--text-muted)" }}>Students</div>
+              <div style={{ fontSize: 22, fontWeight: 800, marginTop: 2, color: "#10b981" }}>
+                {userStats?.studentCount ?? "—"}
+              </div>
+            </div>
+            <div className="glass-card" style={{ padding: 12 }}>
+              <div style={{ fontSize: 11, color: "var(--text-muted)" }}>Push Active</div>
+              <div style={{ fontSize: 22, fontWeight: 800, marginTop: 2, color: "#fcd34d" }}>
+                {userStats?.activeSubscribers ?? "—"}
+              </div>
+            </div>
+          </div>
+
+          <form onSubmit={handleSendNotification} className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 10 }}>
+            <h2 style={{ margin: 0, fontSize: 15, fontWeight: 700, display: "flex", alignItems: "center", gap: 6 }}>
+              <Bell size={16} color="#ff5a1f" />
+              <span>Send Push Notification to Student(s)</span>
+            </h2>
+            <div className="field-group">
+              <label htmlFor="notify-target" className="field-label">Recipient</label>
+              <select
+                id="notify-target"
+                className="field-select"
+                value={notifyTarget}
+                onChange={(e) => setNotifyTarget(e.target.value)}
+              >
+                <option value="all">
+                  All subscribed users ({userStats?.activeSubscribers ?? 0} with push)
+                </option>
+                {(userStats?.users || []).map((u) => (
+                  <option key={u.userId} value={u.userId}>
+                    {u.name} ({u.email}) — {u.pushDevices} device(s)
+                  </option>
+                ))}
+              </select>
+            </div>
+            <div className="field-group">
+              <label htmlFor="notify-title" className="field-label">Notification Title</label>
+              <input
+                id="notify-title"
+                className="field-input"
+                required
+                value={notifyTitle}
+                onChange={(e) => setNotifyTitle(e.target.value)}
+              />
+            </div>
+            <div className="field-group">
+              <label htmlFor="notify-msg" className="field-label">Message</label>
+              <textarea
+                id="notify-msg"
+                className="field-input"
+                rows={3}
+                required
+                placeholder="Write a reminder or announcement for students..."
+                value={notifyBody}
+                onChange={(e) => setNotifyBody(e.target.value)}
+              />
+            </div>
+            <button type="submit" disabled={busy} className="btn-primary">
+              <Send size={15} /> Send Notification
+            </button>
+          </form>
+
+          <div className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 10 }}>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+              <h2 style={{ margin: 0, fontSize: 15, fontWeight: 700, display: "flex", alignItems: "center", gap: 6 }}>
+                <Users size={16} color="#ff5a1f" />
+                <span>Registered Users &amp; Study Progress</span>
+              </h2>
+              <button
+                type="button"
+                onClick={loadUsersAnalytics}
+                className="btn-secondary"
+                style={{ minHeight: 34, padding: "4px 10px", fontSize: 12 }}
+              >
+                Refresh
+              </button>
+            </div>
+
+            {!userStats ? (
+              <p style={{ margin: 0, fontSize: 13, color: "var(--text-muted)" }}>Loading users...</p>
+            ) : userStats.users.length === 0 ? (
+              <p style={{ margin: 0, fontSize: 13, color: "var(--text-muted)" }}>No signed-in users yet.</p>
+            ) : (
+              userStats.users.map((u) => {
+                const hrs = Math.floor(u.activeMinutes / 60);
+                const mins = u.activeMinutes % 60;
+                const timeStr = hrs > 0 ? `${hrs}h ${mins}m` : `${mins}m`;
+                return (
+                  <div
+                    key={u.userId}
+                    style={{
+                      padding: 12,
+                      borderRadius: 12,
+                      background: "rgba(255,255,255,0.03)",
+                      border: "1px solid var(--border-subtle)",
+                    }}
+                  >
+                    <div style={{ display: "flex", justifyContent: "space-between", gap: 8, alignItems: "flex-start" }}>
+                      <div style={{ minWidth: 0 }}>
+                        <div style={{ fontSize: 14, fontWeight: 700, color: "#f8fafc" }}>
+                          {u.name}{" "}
+                          <span
+                            style={{
+                              fontSize: 10,
+                              padding: "2px 6px",
+                              borderRadius: 999,
+                              background: u.role === "admin" ? "var(--accent-amber-soft)" : "rgba(255,255,255,0.08)",
+                              color: u.role === "admin" ? "#fcd34d" : "#94a3b8",
+                              marginLeft: 4,
+                            }}
+                          >
+                            {u.role}
+                          </span>
+                        </div>
+                        <div style={{ fontSize: 12, color: "var(--text-muted)", wordBreak: "break-all" }}>
+                          {u.email}
+                        </div>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => setNotifyTarget(u.userId)}
+                        className="btn-ghost"
+                        style={{ minHeight: 32, padding: "4px 8px", fontSize: 11, flexShrink: 0 }}
+                      >
+                        <Bell size={12} /> Select
+                      </button>
+                    </div>
+
+                    <div
+                      style={{
+                        display: "grid",
+                        gridTemplateColumns: "1fr 1fr",
+                        gap: 8,
+                        marginTop: 10,
+                        fontSize: 12,
+                        color: "var(--text-secondary)",
+                      }}
+                    >
+                      <div>
+                        Work: <strong>{u.completedChapters}/{u.totalChapters}</strong> ch ({u.syllabusPct}%)
+                      </div>
+                      <div>
+                        MCQs: <strong>{u.totalAnswered}</strong> solved ({u.accuracyPct}% acc)
+                      </div>
+                      <div style={{ display: "flex", alignItems: "center", gap: 4 }}>
+                        <Clock size={12} color="#10b981" />
+                        <span>Time in app: <strong>{timeStr}</strong> ({u.studyDaysCount}d)</span>
+                      </div>
+                      <div>
+                        Push devices: <strong>{u.pushDevices}</strong> • Logins: {u.loginCount}
+                      </div>
+                    </div>
+
+                    <div style={{ fontSize: 11, color: "var(--text-muted)", marginTop: 6 }}>
+                      Last active: {new Date(u.lastSeenAt).toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })} IST
+                    </div>
+                  </div>
+                );
+              })
+            )}
+          </div>
+        </>
+      ) : tab === "mcq" ? (
         <>
           <div className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 10 }}>
             <div className="field-group">

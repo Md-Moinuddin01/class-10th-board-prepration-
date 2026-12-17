@@ -15,8 +15,8 @@ function paperExistsOnDisk(filePath: string | null): boolean {
   const baseName = path.basename(filePath);
   if (!baseName || baseName !== filePath) return false;
   if (fs.existsSync(/*turbopackIgnore: true*/ path.join(STORAGE_DIR, baseName))) return true;
-  // Also recognize bundled 2026 PDFs traced in file route without pulling all PDFs into list route
-  return baseName.startsWith("bseb-2026-") && baseName.endsWith(".pdf");
+  // Also recognize bundled 2018-2026 PDFs traced in file route without pulling all PDFs into list route
+  return /^bseb-20\d{2}-.*\.pdf$/.test(baseName);
 }
 
 export async function GET(req: Request) {

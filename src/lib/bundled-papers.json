@@ -1,194 +1,1018 @@
 [
   {
     "file": "bseb-2026-english-113-set-a-2026.pdf",
-    "size": 431441
+    "size": 431441,
+    "year": 2026,
+    "subjectId": "english",
+    "shiftCol": "1st Shift • Code 113 Set-A",
+    "title": "BSEB Class 10 English 113 Set-A (2026)"
   },
   {
     "file": "bseb-2026-english-113-set-d-2026.pdf",
-    "size": 855235
+    "size": 855235,
+    "year": 2026,
+    "subjectId": "english",
+    "shiftCol": "1st Shift • Code 113 Set-D",
+    "title": "BSEB Class 10 English 113 Set-D (2026)"
   },
   {
     "file": "bseb-2026-english-113-set-e-2026.pdf",
-    "size": 827580
+    "size": 827580,
+    "year": 2026,
+    "subjectId": "english",
+    "shiftCol": "1st Shift • Code 113 Set-E",
+    "title": "BSEB Class 10 English 113 Set-E (2026)"
   },
   {
     "file": "bseb-2026-english-113-set-j-2026.pdf",
-    "size": 756873
+    "size": 756873,
+    "year": 2026,
+    "subjectId": "english",
+    "shiftCol": "1st Shift • Code 113 Set-J",
+    "title": "BSEB Class 10 English 113 Set-J (2026)"
   },
   {
     "file": "bseb-2026-english-213-set-d-2026.pdf",
-    "size": 790113
+    "size": 790113,
+    "year": 2026,
+    "subjectId": "english",
+    "shiftCol": "2nd Shift • Code 213 Set-D",
+    "title": "BSEB Class 10 English 213 Set-D (2026)"
   },
   {
     "file": "bseb-2026-english-213-set-g-2026.pdf",
-    "size": 810267
+    "size": 810267,
+    "year": 2026,
+    "subjectId": "english",
+    "shiftCol": "2nd Shift • Code 213 Set-G",
+    "title": "BSEB Class 10 English 213 Set-G (2026)"
   },
   {
     "file": "bseb-2026-hindi-mt-101-set-a-2026.pdf",
-    "size": 410738
+    "size": 410738,
+    "year": 2026,
+    "subjectId": "hindi",
+    "shiftCol": "1st Shift (MT) • Code 101 Set-A",
+    "title": "BSEB Class 10 Hindi (MT) 101 Set-A (2026)"
   },
   {
     "file": "bseb-2026-hindi-mt-101-set-d-2026.pdf",
-    "size": 791245
+    "size": 791245,
+    "year": 2026,
+    "subjectId": "hindi",
+    "shiftCol": "1st Shift (MT) • Code 101 Set-D",
+    "title": "BSEB Class 10 Hindi (MT) 101 Set-D (2026)"
   },
   {
     "file": "bseb-2026-hindi-mt-201-set-d-2026.pdf",
-    "size": 667792
+    "size": 667792,
+    "year": 2026,
+    "subjectId": "hindi",
+    "shiftCol": "2nd Shift (MT) • Code 201 Set-D",
+    "title": "BSEB Class 10 Hindi (MT) 201 Set-D (2026)"
   },
   {
     "file": "bseb-2026-hindi-mt-201-set-h-2026.pdf",
-    "size": 737887
+    "size": 737887,
+    "year": 2026,
+    "subjectId": "hindi",
+    "shiftCol": "2nd Shift (MT) • Code 201 Set-H",
+    "title": "BSEB Class 10 Hindi (MT) 201 Set-H (2026)"
   },
   {
     "file": "bseb-2026-hindi-sil-nlh-106-set-f-2026.pdf",
-    "size": 768395
+    "size": 768395,
+    "year": 2026,
+    "subjectId": "hindi",
+    "shiftCol": "1st Shift (Non-Hindi SIL) • Code 106 Set-F",
+    "title": "BSEB Class 10 Hindi (Non-Hindi SIL) 106 Set-F (2026)"
   },
   {
     "file": "bseb-2026-hindi-sil-nlh-206-set-c-2026.pdf",
-    "size": 831349
+    "size": 831349,
+    "year": 2026,
+    "subjectId": "hindi",
+    "shiftCol": "2nd Shift (Non-Hindi SIL) • Code 206 Set-C",
+    "title": "BSEB Class 10 Hindi (Non-Hindi SIL) 206 Set-C (2026)"
   },
   {
     "file": "bseb-2026-hindi-sil-nlh-206-set-d-2026.pdf",
-    "size": 720178
+    "size": 720178,
+    "year": 2026,
+    "subjectId": "hindi",
+    "shiftCol": "2nd Shift (Non-Hindi SIL) • Code 206 Set-D",
+    "title": "BSEB Class 10 Hindi (Non-Hindi SIL) 206 Set-D (2026)"
   },
   {
     "file": "bseb-2026-hindi-sil-nlh-206-set-e-2026.pdf",
-    "size": 799675
+    "size": 799675,
+    "year": 2026,
+    "subjectId": "hindi",
+    "shiftCol": "2nd Shift (Non-Hindi SIL) • Code 206 Set-E",
+    "title": "BSEB Class 10 Hindi (Non-Hindi SIL) 206 Set-E (2026)"
   },
   {
     "file": "bseb-2026-hindi-sil-nlh-206-set-h-2026.pdf",
-    "size": 713313
+    "size": 713313,
+    "year": 2026,
+    "subjectId": "hindi",
+    "shiftCol": "2nd Shift (Non-Hindi SIL) • Code 206 Set-H",
+    "title": "BSEB Class 10 Hindi (Non-Hindi SIL) 206 Set-H (2026)"
   },
   {
     "file": "bseb-2026-hindi-sil-nlh-206-set-i-2026.pdf",
-    "size": 748634
+    "size": 748634,
+    "year": 2026,
+    "subjectId": "hindi",
+    "shiftCol": "2nd Shift (Non-Hindi SIL) • Code 206 Set-I",
+    "title": "BSEB Class 10 Hindi (Non-Hindi SIL) 206 Set-I (2026)"
   },
   {
     "file": "bseb-2026-mathematics-110-set-d-2026.pdf",
-    "size": 1434766
+    "size": 1434766,
+    "year": 2026,
+    "subjectId": "math",
+    "shiftCol": "1st Shift • Code 110 Set-D",
+    "title": "BSEB Class 10 Mathematics 110 Set-D (2026)"
   },
   {
     "file": "bseb-2026-mathematics-110-set-e-2026.pdf",
-    "size": 1364637
+    "size": 1364637,
+    "year": 2026,
+    "subjectId": "math",
+    "shiftCol": "1st Shift • Code 110 Set-E",
+    "title": "BSEB Class 10 Mathematics 110 Set-E (2026)"
   },
   {
     "file": "bseb-2026-mathematics-110-set-i-2026.pdf",
-    "size": 1304572
+    "size": 1304572,
+    "year": 2026,
+    "subjectId": "math",
+    "shiftCol": "1st Shift • Code 110 Set-I",
+    "title": "BSEB Class 10 Mathematics 110 Set-I (2026)"
   },
   {
     "file": "bseb-2026-mathematics-210-set-f-2026.pdf",
-    "size": 1265636
+    "size": 1265636,
+    "year": 2026,
+    "subjectId": "math",
+    "shiftCol": "2nd Shift • Code 210 Set-F",
+    "title": "BSEB Class 10 Mathematics 210 Set-F (2026)"
   },
   {
     "file": "bseb-2026-mathematics-210-set-h-2026.pdf",
-    "size": 1197532
+    "size": 1197532,
+    "year": 2026,
+    "subjectId": "math",
+    "shiftCol": "2nd Shift • Code 210 Set-H",
+    "title": "BSEB Class 10 Mathematics 210 Set-H (2026)"
   },
   {
     "file": "bseb-2026-mathematics-210-set-i-2026.pdf",
-    "size": 1226888
+    "size": 1226888,
+    "year": 2026,
+    "subjectId": "math",
+    "shiftCol": "2nd Shift • Code 210 Set-I",
+    "title": "BSEB Class 10 Mathematics 210 Set-I (2026)"
   },
   {
     "file": "bseb-2026-sanskrit-sil-105-set-a-2026.pdf",
-    "size": 374995
+    "size": 374995,
+    "year": 2026,
+    "subjectId": "sanskrit",
+    "shiftCol": "1st Shift (SIL) • Code 105 Set-A",
+    "title": "BSEB Class 10 Sanskrit (SIL) 105 Set-A (2026)"
   },
   {
     "file": "bseb-2026-sanskrit-sil-105-set-d-2026.pdf",
-    "size": 725305
+    "size": 725305,
+    "year": 2026,
+    "subjectId": "sanskrit",
+    "shiftCol": "1st Shift (SIL) • Code 105 Set-D",
+    "title": "BSEB Class 10 Sanskrit (SIL) 105 Set-D (2026)"
   },
   {
     "file": "bseb-2026-sanskrit-sil-105-set-e-2026.pdf",
-    "size": 688016
+    "size": 688016,
+    "year": 2026,
+    "subjectId": "sanskrit",
+    "shiftCol": "1st Shift (SIL) • Code 105 Set-E",
+    "title": "BSEB Class 10 Sanskrit (SIL) 105 Set-E (2026)"
   },
   {
     "file": "bseb-2026-sanskrit-sil-205-set-h-2026.pdf",
-    "size": 589433
+    "size": 589433,
+    "year": 2026,
+    "subjectId": "sanskrit",
+    "shiftCol": "2nd Shift (SIL) • Code 205 Set-H",
+    "title": "BSEB Class 10 Sanskrit (SIL) 205 Set-H (2026)"
   },
   {
     "file": "bseb-2026-science-112-set-a-2026.pdf",
-    "size": 549819
+    "size": 549819,
+    "year": 2026,
+    "subjectId": "science",
+    "shiftCol": "1st Shift • Code 112 Set-A",
+    "title": "BSEB Class 10 Science 112 Set-A (2026)"
   },
   {
     "file": "bseb-2026-science-112-set-d-2026.pdf",
-    "size": 1039095
+    "size": 1039095,
+    "year": 2026,
+    "subjectId": "science",
+    "shiftCol": "1st Shift • Code 112 Set-D",
+    "title": "BSEB Class 10 Science 112 Set-D (2026)"
   },
   {
     "file": "bseb-2026-science-112-set-e-2026.pdf",
-    "size": 932245
+    "size": 932245,
+    "year": 2026,
+    "subjectId": "science",
+    "shiftCol": "1st Shift • Code 112 Set-E",
+    "title": "BSEB Class 10 Science 112 Set-E (2026)"
   },
   {
     "file": "bseb-2026-science-212-set-a-2026.pdf",
-    "size": 1079023
+    "size": 1079023,
+    "year": 2026,
+    "subjectId": "science",
+    "shiftCol": "2nd Shift • Code 212 Set-A",
+    "title": "BSEB Class 10 Science 212 Set-A (2026)"
   },
   {
     "file": "bseb-2026-science-212-set-c-2026.pdf",
-    "size": 937824
+    "size": 937824,
+    "year": 2026,
+    "subjectId": "science",
+    "shiftCol": "2nd Shift • Code 212 Set-C",
+    "title": "BSEB Class 10 Science 212 Set-C (2026)"
   },
   {
     "file": "bseb-2026-science-212-set-d-2026.pdf",
-    "size": 1026676
+    "size": 1026676,
+    "year": 2026,
+    "subjectId": "science",
+    "shiftCol": "2nd Shift • Code 212 Set-D",
+    "title": "BSEB Class 10 Science 212 Set-D (2026)"
   },
   {
     "file": "bseb-2026-science-212-set-e-2026.pdf",
-    "size": 1092653
+    "size": 1092653,
+    "year": 2026,
+    "subjectId": "science",
+    "shiftCol": "2nd Shift • Code 212 Set-E",
+    "title": "BSEB Class 10 Science 212 Set-E (2026)"
   },
   {
     "file": "bseb-2026-science-212-set-g-2026.pdf",
-    "size": 972053
+    "size": 972053,
+    "year": 2026,
+    "subjectId": "science",
+    "shiftCol": "2nd Shift • Code 212 Set-G",
+    "title": "BSEB Class 10 Science 212 Set-G (2026)"
   },
   {
     "file": "bseb-2026-science-212-set-h-2026.pdf",
-    "size": 1021747
+    "size": 1021747,
+    "year": 2026,
+    "subjectId": "science",
+    "shiftCol": "2nd Shift • Code 212 Set-H",
+    "title": "BSEB Class 10 Science 212 Set-H (2026)"
   },
   {
     "file": "bseb-2026-social-science-111-set-a-2026.pdf",
-    "size": 639571
+    "size": 639571,
+    "year": 2026,
+    "subjectId": "social-science",
+    "shiftCol": "1st Shift • Code 111 Set-A",
+    "title": "BSEB Class 10 Social Science 111 Set-A (2026)"
   },
   {
     "file": "bseb-2026-social-science-111-set-d-2026.pdf",
-    "size": 1203249
+    "size": 1203249,
+    "year": 2026,
+    "subjectId": "social-science",
+    "shiftCol": "1st Shift • Code 111 Set-D",
+    "title": "BSEB Class 10 Social Science 111 Set-D (2026)"
   },
   {
     "file": "bseb-2026-social-science-111-set-e-2026.pdf",
-    "size": 1108230
+    "size": 1108230,
+    "year": 2026,
+    "subjectId": "social-science",
+    "shiftCol": "1st Shift • Code 111 Set-E",
+    "title": "BSEB Class 10 Social Science 111 Set-E (2026)"
   },
   {
     "file": "bseb-2026-social-science-211-set-a-2026.pdf",
-    "size": 1231009
+    "size": 1231009,
+    "year": 2026,
+    "subjectId": "social-science",
+    "shiftCol": "2nd Shift • Code 211 Set-A",
+    "title": "BSEB Class 10 Social Science 211 Set-A (2026)"
   },
   {
     "file": "bseb-2026-social-science-211-set-d-2026.pdf",
-    "size": 1116502
+    "size": 1116502,
+    "year": 2026,
+    "subjectId": "social-science",
+    "shiftCol": "2nd Shift • Code 211 Set-D",
+    "title": "BSEB Class 10 Social Science 211 Set-D (2026)"
   },
   {
     "file": "bseb-2026-social-science-211-set-e-2026.pdf",
-    "size": 1077696
+    "size": 1077696,
+    "year": 2026,
+    "subjectId": "social-science",
+    "shiftCol": "2nd Shift • Code 211 Set-E",
+    "title": "BSEB Class 10 Social Science 211 Set-E (2026)"
   },
   {
     "file": "bseb-2026-social-science-211-set-g-2026.pdf",
-    "size": 1119034
+    "size": 1119034,
+    "year": 2026,
+    "subjectId": "social-science",
+    "shiftCol": "2nd Shift • Code 211 Set-G",
+    "title": "BSEB Class 10 Social Science 211 Set-G (2026)"
   },
   {
     "file": "bseb-2026-social-science-211-set-h-2026.pdf",
-    "size": 1100934
+    "size": 1100934,
+    "year": 2026,
+    "subjectId": "social-science",
+    "shiftCol": "2nd Shift • Code 211 Set-H",
+    "title": "BSEB Class 10 Social Science 211 Set-H (2026)"
   },
   {
     "file": "bseb-2026-urdu-mt-103-set-f-2026.pdf",
-    "size": 637073
+    "size": 637073,
+    "year": 2026,
+    "subjectId": "urdu",
+    "shiftCol": "1st Shift (MT) • Code 103 Set-F",
+    "title": "BSEB Class 10 Urdu (MT) 103 Set-F (2026)"
   },
   {
     "file": "bseb-2026-urdu-mt-203-set-d-2026.pdf",
-    "size": 572063
+    "size": 572063,
+    "year": 2026,
+    "subjectId": "urdu",
+    "shiftCol": "2nd Shift (MT) • Code 203 Set-D",
+    "title": "BSEB Class 10 Urdu (MT) 203 Set-D (2026)"
   },
   {
     "file": "bseb-2026-urdu-mt-203-set-e-2026.pdf",
-    "size": 577221
+    "size": 577221,
+    "year": 2026,
+    "subjectId": "urdu",
+    "shiftCol": "2nd Shift (MT) • Code 203 Set-E",
+    "title": "BSEB Class 10 Urdu (MT) 203 Set-E (2026)"
   },
   {
     "file": "bseb-2026-urdu-mt-203-set-h-2026.pdf",
-    "size": 597036
+    "size": 597036,
+    "year": 2026,
+    "subjectId": "urdu",
+    "shiftCol": "2nd Shift (MT) • Code 203 Set-H",
+    "title": "BSEB Class 10 Urdu (MT) 203 Set-H (2026)"
   },
   {
     "file": "bseb-2026-urdu-mt-203-set-j-2026.pdf",
-    "size": 644950
+    "size": 644950,
+    "year": 2026,
+    "subjectId": "urdu",
+    "shiftCol": "2nd Shift (MT) • Code 203 Set-J",
+    "title": "BSEB Class 10 Urdu (MT) 203 Set-J (2026)"
+  },
+  {
+    "file": "bseb-2025-mathematics-110-set-b-2025-1175838.pdf",
+    "size": 1259051,
+    "year": 2025,
+    "subjectId": "math",
+    "shiftCol": "1st Shift • Code 110 • Set-B [5838]",
+    "title": "BSEB Class 10 Mathematics 110 Set-B (2025)"
+  },
+  {
+    "file": "bseb-2025-mathematics-110-set-f-2025-1175837.pdf",
+    "size": 1452097,
+    "year": 2025,
+    "subjectId": "math",
+    "shiftCol": "1st Shift • Code 110 • Set-F [5837]",
+    "title": "BSEB Class 10 Mathematics 110 Set-F (2025)"
+  },
+  {
+    "file": "bseb-2025-mathematics-110-set-h-2025-1175836.pdf",
+    "size": 1354595,
+    "year": 2025,
+    "subjectId": "math",
+    "shiftCol": "1st Shift • Code 110 • Set-H [5836]",
+    "title": "BSEB Class 10 Mathematics 110 Set-H (2025)"
+  },
+  {
+    "file": "bseb-2025-mathematics-110-set-i-2025-1175835.pdf",
+    "size": 1287659,
+    "year": 2025,
+    "subjectId": "math",
+    "shiftCol": "1st Shift • Code 110 • Set-I [5835]",
+    "title": "BSEB Class 10 Mathematics 110 Set-I (2025)"
+  },
+  {
+    "file": "bseb-2025-mathematics-110-set-j-2025-1175834.pdf",
+    "size": 1306803,
+    "year": 2025,
+    "subjectId": "math",
+    "shiftCol": "1st Shift • Code 110 • Set-J [5834]",
+    "title": "BSEB Class 10 Mathematics 110 Set-J (2025)"
+  },
+  {
+    "file": "bseb-2025-science-112-set-d-2025-1175832.pdf",
+    "size": 1021429,
+    "year": 2025,
+    "subjectId": "science",
+    "shiftCol": "1st Shift • Code 112 • Set-D [5832]",
+    "title": "BSEB Class 10 Science 112 Set-D (2025)"
+  },
+  {
+    "file": "bseb-2025-science-112-set-e-2025-1175831.pdf",
+    "size": 1007888,
+    "year": 2025,
+    "subjectId": "science",
+    "shiftCol": "1st Shift • Code 112 • Set-E [5831]",
+    "title": "BSEB Class 10 Science 112 Set-E (2025)"
+  },
+  {
+    "file": "bseb-2025-science-112-set-g-2025-1175830.pdf",
+    "size": 1052373,
+    "year": 2025,
+    "subjectId": "science",
+    "shiftCol": "1st Shift • Code 112 • Set-G [5830]",
+    "title": "BSEB Class 10 Science 112 Set-G (2025)"
+  },
+  {
+    "file": "bseb-2025-science-112-set-j-2025-1175829.pdf",
+    "size": 1057320,
+    "year": 2025,
+    "subjectId": "science",
+    "shiftCol": "1st Shift • Code 112 • Set-J [5829]",
+    "title": "BSEB Class 10 Science 112 Set-J (2025)"
+  },
+  {
+    "file": "bseb-2025-science-212-set-f-2025-1175828.pdf",
+    "size": 914229,
+    "year": 2025,
+    "subjectId": "science",
+    "shiftCol": "2nd Shift • Code 212 • Set-F [5828]",
+    "title": "BSEB Class 10 Science 212 Set-F (2025)"
+  },
+  {
+    "file": "bseb-2025-social-science-111-set-b-2025-1175827.pdf",
+    "size": 1079965,
+    "year": 2025,
+    "subjectId": "social-science",
+    "shiftCol": "1st Shift • Code 111 • Set-B [5827]",
+    "title": "BSEB Class 10 Social Science 111 Set-B (2025)"
+  },
+  {
+    "file": "bseb-2025-social-science-111-set-e-2025-1175826.pdf",
+    "size": 1003099,
+    "year": 2025,
+    "subjectId": "social-science",
+    "shiftCol": "1st Shift • Code 111 • Set-E [5826]",
+    "title": "BSEB Class 10 Social Science 111 Set-E (2025)"
+  },
+  {
+    "file": "bseb-2025-social-science-111-set-f-2025-1175825.pdf",
+    "size": 1178230,
+    "year": 2025,
+    "subjectId": "social-science",
+    "shiftCol": "1st Shift • Code 111 • Set-F [5825]",
+    "title": "BSEB Class 10 Social Science 111 Set-F (2025)"
+  },
+  {
+    "file": "bseb-2025-social-science-111-set-g-2025-1175824.pdf",
+    "size": 1074581,
+    "year": 2025,
+    "subjectId": "social-science",
+    "shiftCol": "1st Shift • Code 111 • Set-G [5824]",
+    "title": "BSEB Class 10 Social Science 111 Set-G (2025)"
+  },
+  {
+    "file": "bseb-2025-social-science-111-set-i-2025-1175823.pdf",
+    "size": 1206930,
+    "year": 2025,
+    "subjectId": "social-science",
+    "shiftCol": "1st Shift • Code 111 • Set-I [5823]",
+    "title": "BSEB Class 10 Social Science 111 Set-I (2025)"
+  },
+  {
+    "file": "bseb-2025-social-science-111-set-j-2025-1175822.pdf",
+    "size": 1063811,
+    "year": 2025,
+    "subjectId": "social-science",
+    "shiftCol": "1st Shift • Code 111 • Set-J [5822]",
+    "title": "BSEB Class 10 Social Science 111 Set-J (2025)"
+  },
+  {
+    "file": "bseb-2025-social-science-211-set-g-2025-1175821.pdf",
+    "size": 1077556,
+    "year": 2025,
+    "subjectId": "social-science",
+    "shiftCol": "2nd Shift • Code 211 • Set-G [5821]",
+    "title": "BSEB Class 10 Social Science 211 Set-G (2025)"
+  },
+  {
+    "file": "bseb-2025-english-113-set-e-2025-1175820.pdf",
+    "size": 826835,
+    "year": 2025,
+    "subjectId": "english",
+    "shiftCol": "1st Shift • Code 113 • Set-E [5820]",
+    "title": "BSEB Class 10 English 113 Set-E (2025)"
+  },
+  {
+    "file": "bseb-2025-english-113-set-g-2025-1175819.pdf",
+    "size": 669376,
+    "year": 2025,
+    "subjectId": "english",
+    "shiftCol": "1st Shift • Code 113 • Set-G [5819]",
+    "title": "BSEB Class 10 English 113 Set-G (2025)"
+  },
+  {
+    "file": "bseb-2025-english-113-set-j-2025-1175818.pdf",
+    "size": 832256,
+    "year": 2025,
+    "subjectId": "english",
+    "shiftCol": "1st Shift • Code 113 • Set-J [5818]",
+    "title": "BSEB Class 10 English 113 Set-J (2025)"
+  },
+  {
+    "file": "bseb-2025-english-213-set-a-2025-1175817.pdf",
+    "size": 713458,
+    "year": 2025,
+    "subjectId": "english",
+    "shiftCol": "2nd Shift • Code 213 • Set-A [5817]",
+    "title": "BSEB Class 10 English 213 Set-A (2025)"
+  },
+  {
+    "file": "bseb-2025-hindi-mt-101-set-c-2025-1175816.pdf",
+    "size": 614338,
+    "year": 2025,
+    "subjectId": "hindi",
+    "shiftCol": "1st Shift (MT) • Code 101 • Set-C [5816]",
+    "title": "BSEB Class 10 Hindi (MT) 101 Set-C (2025)"
+  },
+  {
+    "file": "bseb-2025-hindi-mt-101-set-h-2025-1175815.pdf",
+    "size": 859106,
+    "year": 2025,
+    "subjectId": "hindi",
+    "shiftCol": "1st Shift (MT) • Code 101 • Set-H [5815]",
+    "title": "BSEB Class 10 Hindi (MT) 101 Set-H (2025)"
+  },
+  {
+    "file": "bseb-2025-hindi-mt-101-set-i-2025-1175814.pdf",
+    "size": 2423334,
+    "year": 2025,
+    "subjectId": "hindi",
+    "shiftCol": "1st Shift (MT) • Code 101 • Set-I [5814]",
+    "title": "BSEB Class 10 Hindi (MT) 101 Set-I (2025)"
+  },
+  {
+    "file": "bseb-2025-hindi-mt-201-set-c-2025-1175813.pdf",
+    "size": 748048,
+    "year": 2025,
+    "subjectId": "hindi",
+    "shiftCol": "2nd Shift (MT) • Code 201 • Set-C [5813]",
+    "title": "BSEB Class 10 Hindi (MT) 201 Set-C (2025)"
+  },
+  {
+    "file": "bseb-2025-hindi-mt-201-set-f-2025-1175812.pdf",
+    "size": 707182,
+    "year": 2025,
+    "subjectId": "hindi",
+    "shiftCol": "2nd Shift (MT) • Code 201 • Set-F [5812]",
+    "title": "BSEB Class 10 Hindi (MT) 201 Set-F (2025)"
+  },
+  {
+    "file": "bseb-2025-hindi-sil-nlh-106-set-g-2025-1175811.pdf",
+    "size": 814152,
+    "year": 2025,
+    "subjectId": "hindi",
+    "shiftCol": "1st Shift (Non-Hindi SIL) • Code 106 • Set-G [5811]",
+    "title": "BSEB Class 10 Hindi (Non-Hindi SIL) 106 Set-G (2025)"
+  },
+  {
+    "file": "bseb-2025-sanskrit-sil-105-set-b-2025-1175810.pdf",
+    "size": 652451,
+    "year": 2025,
+    "subjectId": "sanskrit",
+    "shiftCol": "1st Shift (SIL) • Code 105 • Set-B [5810]",
+    "title": "BSEB Class 10 Sanskrit (SIL) 105 Set-B (2025)"
+  },
+  {
+    "file": "bseb-2025-sanskrit-sil-105-set-e-2025-1175809.pdf",
+    "size": 655291,
+    "year": 2025,
+    "subjectId": "sanskrit",
+    "shiftCol": "1st Shift (SIL) • Code 105 • Set-E [5809]",
+    "title": "BSEB Class 10 Sanskrit (SIL) 105 Set-E (2025)"
+  },
+  {
+    "file": "bseb-2025-sanskrit-sil-105-set-h-2025-1175808.pdf",
+    "size": 663386,
+    "year": 2025,
+    "subjectId": "sanskrit",
+    "shiftCol": "1st Shift (SIL) • Code 105 • Set-H [5808]",
+    "title": "BSEB Class 10 Sanskrit (SIL) 105 Set-H (2025)"
+  },
+  {
+    "file": "bseb-2024-mathematics-110-set-j-2024-1103023.pdf",
+    "size": 1307720,
+    "year": 2024,
+    "subjectId": "math",
+    "shiftCol": "1st Shift • Code 110 • Set-J [3023]",
+    "title": "BSEB Class 10 Mathematics 110 Set-J (2024)"
+  },
+  {
+    "file": "bseb-2024-science-212-set-g-2024-1103022.pdf",
+    "size": 1043596,
+    "year": 2024,
+    "subjectId": "science",
+    "shiftCol": "2nd Shift • Code 212 • Set-G [3022]",
+    "title": "BSEB Class 10 Science 212 Set-G (2024)"
+  },
+  {
+    "file": "bseb-2024-science-112-set-i-2024-1103021.pdf",
+    "size": 1062449,
+    "year": 2024,
+    "subjectId": "science",
+    "shiftCol": "1st Shift • Code 112 • Set-I [3021]",
+    "title": "BSEB Class 10 Science 112 Set-I (2024)"
+  },
+  {
+    "file": "bseb-2024-social-science-111-set-a-2024-1103020.pdf",
+    "size": 1170863,
+    "year": 2024,
+    "subjectId": "social-science",
+    "shiftCol": "1st Shift • Code 111 • Set-A [3020]",
+    "title": "BSEB Class 10 Social Science 111 Set-A (2024)"
+  },
+  {
+    "file": "bseb-2024-social-science-211-set-g-2024-1103019.pdf",
+    "size": 1085525,
+    "year": 2024,
+    "subjectId": "social-science",
+    "shiftCol": "2nd Shift • Code 211 • Set-G [3019]",
+    "title": "BSEB Class 10 Social Science 211 Set-G (2024)"
+  },
+  {
+    "file": "bseb-2024-english-113-set-b-2024-1103018.pdf",
+    "size": 837789,
+    "year": 2024,
+    "subjectId": "english",
+    "shiftCol": "1st Shift • Code 113 • Set-B [3018]",
+    "title": "BSEB Class 10 English 113 Set-B (2024)"
+  },
+  {
+    "file": "bseb-2024-english-213-set-e-2024-1103017.pdf",
+    "size": 894719,
+    "year": 2024,
+    "subjectId": "english",
+    "shiftCol": "2nd Shift • Code 213 • Set-E [3017]",
+    "title": "BSEB Class 10 English 213 Set-E (2024)"
+  },
+  {
+    "file": "bseb-2024-hindi-mt-101-set-e-2024-1103016.pdf",
+    "size": 787108,
+    "year": 2024,
+    "subjectId": "hindi",
+    "shiftCol": "1st Shift (MT) • Code 101 • Set-E [3016]",
+    "title": "BSEB Class 10 Hindi (MT) 101 Set-E (2024)"
+  },
+  {
+    "file": "bseb-2024-sanskrit-sil-205-set-e-2024-1103014.pdf",
+    "size": 826867,
+    "year": 2024,
+    "subjectId": "sanskrit",
+    "shiftCol": "2nd Shift (SIL) • Code 205 • Set-E [3014]",
+    "title": "BSEB Class 10 Sanskrit (SIL) 205 Set-E (2024)"
+  },
+  {
+    "file": "bseb-2023-mathematics-110-set-c-2023-1103233.pdf",
+    "size": 881912,
+    "year": 2023,
+    "subjectId": "math",
+    "shiftCol": "1st Shift • Code 110 • Set-C [3233]",
+    "title": "BSEB Class 10 Mathematics 110 Set-C (2023)"
+  },
+  {
+    "file": "bseb-2023-science-112-set-j-2023-1103232.pdf",
+    "size": 508890,
+    "year": 2023,
+    "subjectId": "science",
+    "shiftCol": "1st Shift • Code 112 • Set-J [3232]",
+    "title": "BSEB Class 10 Science 112 Set-J (2023)"
+  },
+  {
+    "file": "bseb-2023-social-science-111-set-f-2023-1103231.pdf",
+    "size": 410182,
+    "year": 2023,
+    "subjectId": "social-science",
+    "shiftCol": "1st Shift • Code 111 • Set-F [3231]",
+    "title": "BSEB Class 10 Social Science 111 Set-F (2023)"
+  },
+  {
+    "file": "bseb-2023-english-113-set-h-2023-1103230.pdf",
+    "size": 185028,
+    "year": 2023,
+    "subjectId": "english",
+    "shiftCol": "1st Shift • Code 113 • Set-H [3230]",
+    "title": "BSEB Class 10 English 113 Set-H (2023)"
+  },
+  {
+    "file": "bseb-2022-hindi-mt-201-c-2022-965154.pdf",
+    "size": 765967,
+    "year": 2022,
+    "subjectId": "hindi",
+    "shiftCol": "2nd Shift (MT) • Code 201 • Set-C [5154]",
+    "title": "BSEB Class 10 Hindi (MT) 201 Set-C (2022)"
+  },
+  {
+    "file": "bseb-2022-english-213-c-2022-965153.pdf",
+    "size": 778738,
+    "year": 2022,
+    "subjectId": "english",
+    "shiftCol": "2nd Shift • Code 213 • Set-C [5153]",
+    "title": "BSEB Class 10 English 213 Set-C (2022)"
+  },
+  {
+    "file": "bseb-2022-sanskrit-sil-205-j-2022-965152.pdf",
+    "size": 696458,
+    "year": 2022,
+    "subjectId": "sanskrit",
+    "shiftCol": "2nd Shift (SIL) • Code 205 • Set-J [5152]",
+    "title": "BSEB Class 10 Sanskrit (SIL) 205 Set-J (2022)"
+  },
+  {
+    "file": "bseb-2020-mathematics-110-g-2020-433746.pdf",
+    "size": 790700,
+    "year": 2020,
+    "subjectId": "math",
+    "shiftCol": "1st Shift • Code 110 • Set-G [3746]",
+    "title": "BSEB Class 10 Mathematics 110 Set-G (2020)"
+  },
+  {
+    "file": "bseb-2020-mathematics-210-c-2019-433745.pdf",
+    "size": 190497,
+    "year": 2020,
+    "subjectId": "math",
+    "shiftCol": "2nd Shift • Code 210 • Set-C [3745]",
+    "title": "BSEB Class 10 Mathematics 210 Set-C (2020)"
+  },
+  {
+    "file": "bseb-2020-mathematics-210-g-2020-433744.pdf",
+    "size": 791378,
+    "year": 2020,
+    "subjectId": "math",
+    "shiftCol": "2nd Shift • Code 210 • Set-G [3744]",
+    "title": "BSEB Class 10 Mathematics 210 Set-G (2020)"
+  },
+  {
+    "file": "bseb-2020-science-112-c-2020-433743.pdf",
+    "size": 669516,
+    "year": 2020,
+    "subjectId": "science",
+    "shiftCol": "1st Shift • Code 112 • Set-C [3743]",
+    "title": "BSEB Class 10 Science 112 Set-C (2020)"
+  },
+  {
+    "file": "bseb-2020-science-112-j-2020-433741.pdf",
+    "size": 706077,
+    "year": 2020,
+    "subjectId": "science",
+    "shiftCol": "1st Shift • Code 112 • Set-J [3741]",
+    "title": "BSEB Class 10 Science 112 Set-J (2020)"
+  },
+  {
+    "file": "bseb-2020-social-science-111-h-2020-433739.pdf",
+    "size": 765339,
+    "year": 2020,
+    "subjectId": "social-science",
+    "shiftCol": "1st Shift • Code 111 • Set-H [3739]",
+    "title": "BSEB Class 10 Social Science 111 Set-H (2020)"
+  },
+  {
+    "file": "bseb-2020-social-science-211-c-2020-433737.pdf",
+    "size": 701154,
+    "year": 2020,
+    "subjectId": "social-science",
+    "shiftCol": "2nd Shift • Code 211 • Set-C [3737]",
+    "title": "BSEB Class 10 Social Science 211 Set-C (2020)"
+  },
+  {
+    "file": "bseb-2020-sanskrit-105-i-2020-433736.pdf",
+    "size": 454616,
+    "year": 2020,
+    "subjectId": "sanskrit",
+    "shiftCol": "1st Shift • Code 105 • Set-I [3736]",
+    "title": "BSEB Class 10 Sanskrit 105 Set-I (2020)"
+  },
+  {
+    "file": "bseb-2020-sanskrit-205-b-2020-433735.pdf",
+    "size": 446804,
+    "year": 2020,
+    "subjectId": "sanskrit",
+    "shiftCol": "2nd Shift • Code 205 • Set-B [3735]",
+    "title": "BSEB Class 10 Sanskrit 205 Set-B (2020)"
+  },
+  {
+    "file": "bseb-2020-english-213-d-2020-433734.pdf",
+    "size": 491923,
+    "year": 2020,
+    "subjectId": "english",
+    "shiftCol": "2nd Shift • Code 213 • Set-D [3734]",
+    "title": "BSEB Class 10 English 213 Set-D (2020)"
+  },
+  {
+    "file": "bseb-2020-hindi-101-f-2020-433733.pdf",
+    "size": 545456,
+    "year": 2020,
+    "subjectId": "hindi",
+    "shiftCol": "1st Shift • Code 101 • Set-F [3733]",
+    "title": "BSEB Class 10 Hindi 101 Set-F (2020)"
+  },
+  {
+    "file": "bseb-2020-hindi-201-d-2020-433732.pdf",
+    "size": 505915,
+    "year": 2020,
+    "subjectId": "hindi",
+    "shiftCol": "2nd Shift • Code 201 • Set-D [3732]",
+    "title": "BSEB Class 10 Hindi 201 Set-D (2020)"
+  },
+  {
+    "file": "bseb-2019-mathematics-110-b-2019-433759.pdf",
+    "size": 552212,
+    "year": 2019,
+    "subjectId": "math",
+    "shiftCol": "1st Shift • Code 110 • Set-B [3759]",
+    "title": "BSEB Class 10 Mathematics 110 Set-B (2019)"
+  },
+  {
+    "file": "bseb-2019-mathematics-2010-c-2019-433758.pdf",
+    "size": 190497,
+    "year": 2019,
+    "subjectId": "math",
+    "shiftCol": "2nd Shift • Code 2010 • Set-C [3758]",
+    "title": "BSEB Class 10 Mathematics 2010 Set-C (2019)"
+  },
+  {
+    "file": "bseb-2019-science-112-2019-433757.pdf",
+    "size": 339888,
+    "year": 2019,
+    "subjectId": "science",
+    "shiftCol": "1st Shift • Code 112 [3757]",
+    "title": "BSEB Class 10 Science 112 (2019)"
+  },
+  {
+    "file": "bseb-2019-science-212-d-2019-433756.pdf",
+    "size": 524559,
+    "year": 2019,
+    "subjectId": "science",
+    "shiftCol": "2nd Shift • Code 212 • Set-D [3756]",
+    "title": "BSEB Class 10 Science 212 Set-D (2019)"
+  },
+  {
+    "file": "bseb-2019-social-science-111-e-2019-433755.pdf",
+    "size": 553431,
+    "year": 2019,
+    "subjectId": "social-science",
+    "shiftCol": "1st Shift • Code 111 • Set-E [3755]",
+    "title": "BSEB Class 10 Social Science 111 Set-E (2019)"
+  },
+  {
+    "file": "bseb-2019-social-science-211-a-2019-433754.pdf",
+    "size": 548684,
+    "year": 2019,
+    "subjectId": "social-science",
+    "shiftCol": "2nd Shift • Code 211 • Set-A [3754]",
+    "title": "BSEB Class 10 Social Science 211 Set-A (2019)"
+  },
+  {
+    "file": "bseb-2019-social-science-211-f-2019-433752.pdf",
+    "size": 531214,
+    "year": 2019,
+    "subjectId": "social-science",
+    "shiftCol": "2nd Shift • Code 211 • Set-F [3752]",
+    "title": "BSEB Class 10 Social Science 211 Set-F (2019)"
+  },
+  {
+    "file": "bseb-2019-sanskrit-sil-105-c-2019-433750.pdf",
+    "size": 350312,
+    "year": 2019,
+    "subjectId": "sanskrit",
+    "shiftCol": "1st Shift (SIL) • Code 105 • Set-C [3750]",
+    "title": "BSEB Class 10 Sanskrit (SIL) 105 Set-C (2019)"
+  },
+  {
+    "file": "bseb-2019-english-213-f-2019-433749.pdf",
+    "size": 410418,
+    "year": 2019,
+    "subjectId": "english",
+    "shiftCol": "2nd Shift • Code 213 • Set-F [3749]",
+    "title": "BSEB Class 10 English 213 Set-F (2019)"
+  },
+  {
+    "file": "bseb-2019-english-213-g-2019-433748.pdf",
+    "size": 450735,
+    "year": 2019,
+    "subjectId": "english",
+    "shiftCol": "2nd Shift • Code 213 • Set-G [3748]",
+    "title": "BSEB Class 10 English 213 Set-G (2019)"
+  },
+  {
+    "file": "bseb-2019-hindi-101-b-2019-433747.pdf",
+    "size": 363910,
+    "year": 2019,
+    "subjectId": "hindi",
+    "shiftCol": "1st Shift • Code 101 • Set-B [3747]",
+    "title": "BSEB Class 10 Hindi 101 Set-B (2019)"
+  },
+  {
+    "file": "bseb-2018-mathematics-210-2018-433770.pdf",
+    "size": 1337323,
+    "year": 2018,
+    "subjectId": "math",
+    "shiftCol": "2nd Shift • Code 210 [3770]",
+    "title": "BSEB Class 10 Mathematics 210 (2018)"
+  },
+  {
+    "file": "bseb-2018-mathematics-2018-433769.pdf",
+    "size": 2249383,
+    "year": 2018,
+    "subjectId": "math",
+    "shiftCol": "Annual [3769]",
+    "title": "BSEB Class 10 Mathematics (2018)"
+  },
+  {
+    "file": "bseb-2018-science-212-2018-433768.pdf",
+    "size": 1283862,
+    "year": 2018,
+    "subjectId": "science",
+    "shiftCol": "2nd Shift • Code 212 [3768]",
+    "title": "BSEB Class 10 Science 212 (2018)"
+  },
+  {
+    "file": "bseb-2018-science-2018-433767.pdf",
+    "size": 2312155,
+    "year": 2018,
+    "subjectId": "science",
+    "shiftCol": "Annual • Set-E [3767]",
+    "title": "BSEB Class 10 Science Set-E (2018)"
+  },
+  {
+    "file": "bseb-2018-social-science-211-2018-433766.pdf",
+    "size": 1333139,
+    "year": 2018,
+    "subjectId": "social-science",
+    "shiftCol": "2nd Shift • Code 211 [3766]",
+    "title": "BSEB Class 10 Social Science 211 (2018)"
+  },
+  {
+    "file": "bseb-2018-social-science-2018-433765.pdf",
+    "size": 1988491,
+    "year": 2018,
+    "subjectId": "social-science",
+    "shiftCol": "Annual • Set-E [3765]",
+    "title": "BSEB Class 10 Social Science Set-E (2018)"
+  },
+  {
+    "file": "bseb-2018-english-213-2018-433764.pdf",
+    "size": 885321,
+    "year": 2018,
+    "subjectId": "english",
+    "shiftCol": "2nd Shift • Code 213 [3764]",
+    "title": "BSEB Class 10 English 213 (2018)"
+  },
+  {
+    "file": "bseb-2018-english-2018-433763.pdf",
+    "size": 2209499,
+    "year": 2018,
+    "subjectId": "english",
+    "shiftCol": "Annual • Set-H [3763]",
+    "title": "BSEB Class 10 English Set-H (2018)"
+  },
+  {
+    "file": "bseb-2018-hindi-sil-206-2018-433762.pdf",
+    "size": 675325,
+    "year": 2018,
+    "subjectId": "hindi",
+    "shiftCol": "2nd Shift (SIL) • Code 206 [3762]",
+    "title": "BSEB Class 10 Hindi (SIL) 206 (2018)"
+  },
+  {
+    "file": "bseb-2018-urdu-203-2018-433761.pdf",
+    "size": 3167989,
+    "year": 2018,
+    "subjectId": "urdu",
+    "shiftCol": "2nd Shift • Code 203 [3761]",
+    "title": "BSEB Class 10 Urdu 203 (2018)"
   }
 ]

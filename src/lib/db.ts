@@ -29,6 +29,9 @@ function initSchema(db: DatabaseSync) {
       preferred_lang TEXT NOT NULL DEFAULT 'en',
       second_language TEXT NOT NULL DEFAULT 'sanskrit',
       wallpaper_choice INTEGER NOT NULL DEFAULT 1,
+      last_seen_at TEXT,
+      active_minutes INTEGER NOT NULL DEFAULT 0,
+      login_count INTEGER NOT NULL DEFAULT 1,
       created_at TEXT NOT NULL
     );
 
@@ -185,6 +188,19 @@ function initSchema(db: DatabaseSync) {
       created_at TEXT NOT NULL
     );
   `);
+
+  const alterColumns = [
+    "ALTER TABLE users ADD COLUMN last_seen_at TEXT",
+    "ALTER TABLE users ADD COLUMN active_minutes INTEGER NOT NULL DEFAULT 0",
+    "ALTER TABLE users ADD COLUMN login_count INTEGER NOT NULL DEFAULT 1",
+  ];
+  for (const sql of alterColumns) {
+    try {
+      db.exec(sql);
+    } catch {
+      // Column already exists on existing DB
+    }
+  }
 }
 
 export function getDb(): DatabaseSync {

@@ -1,30 +1,43 @@
+import crypto from "node:crypto";
 import { NextResponse } from "next/server";
 import { getDb } from "@/lib/db";
 import { ensureSeeded, seedUserDefaults } from "@/lib/seed";
-import { createSession, SESSION_COOKIE_NAME, verifyPassword } from "@/lib/auth";
+import {
+  ADMIN_COOKIE_NAME,
+  createAdminUnlockToken,
+  createSession,
+  SESSION_COOKIE_NAME,
+  verifyAdminPassword,
+} from "@/lib/auth";
+import { syncUserActivitySnapshot } from "@/lib/activity-store";
 
 export async function POST(req: Request) {
   try {
     ensureSeeded();
-    const body = await req.json();
+    const body = await req.json().catch(() => ({}));
     const email = String(body.email ?? "").trim().toLowerCase();
     const password = String(body.password ?? "");
+
+    const expectedAdminEmail = (process.env.ADMIN_EMAIL || "").trim().toLowerCase();
 
     if (!email || !password) {
       return NextResponse.json({ error: "Email and password are required." }, { status: 400 });
     }
 
+    if (!expectedAdminEmail || email !== expectedAdminEmail || !verifyAdminPassword(password)) {
+      return NextResponse.json({ error: "Invalid admin email or password." }, { status: 401 });
+    }
+
     const db = getDb();
-    const user = db
+    let userRow = db
       .prepare(
-        "SELECT id, name, email, password_hash, role, preferred_lang, second_language, wallpaper_choice FROM users WHERE email = ?"
+        "SELECT id, name, email, role, preferred_lang, second_language, wallpaper_choice FROM users WHERE LOWER(email) = ?"
       )
-      .get(email) as
+      .get(expectedAdminEmail) as
       | {
           id: string;
           name: string;
           email: string;
-          password_hash: string | null;
           role: "student" | "admin";
           preferred_lang: "en" | "hi";
           second_language: "sanskrit" | "urdu";
@@ -32,24 +45,35 @@ export async function POST(req: Request) {
         }
       | undefined;
 
-    if (!user || !user.password_hash || !verifyPassword(password, user.password_hash)) {
-      return NextResponse.json({ error: "Invalid email or password." }, { status: 401 });
+    if (!userRow) {
+      const adminId = crypto.randomUUID();
+      const now = new Date().toISOString();
+      db.prepare(
+        `INSERT INTO users (id, name, email, role, preferred_lang, second_language, wallpaper_choice, last_seen_at, active_minutes, login_count, created_at)
+         VALUES (?, 'Admin', ?, 'admin', 'en', 'sanskrit', 1, ?, 0, 1, ?)`
+      ).run(adminId, expectedAdminEmail, now, now);
+
+      userRow = {
+        id: adminId,
+        name: "Admin",
+        email: expectedAdminEmail,
+        role: "admin",
+        preferred_lang: "en",
+        second_language: "sanskrit",
+        wallpaper_choice: 1,
+      };
+    } else if (userRow.role !== "admin") {
+      db.prepare("UPDATE users SET role = 'admin' WHERE id = ?").run(userRow.id);
+      userRow = { ...userRow, role: "admin" };
     }
 
-    seedUserDefaults(user.id);
-    const { token, expiresAt } = createSession(user.id);
+    seedUserDefaults(userRow.id);
+    await syncUserActivitySnapshot(userRow.id, { incrementLogin: true }).catch(() => {});
 
-    const res = NextResponse.json({
-      user: {
-        id: user.id,
-        name: user.name,
-        email: user.email,
-        role: user.role,
-        preferred_lang: user.preferred_lang,
-        second_language: user.second_language,
-        wallpaper_choice: user.wallpaper_choice ?? 1,
-      },
-    });
+    const { token, expiresAt } = createSession(userRow.id);
+    const adminToken = createAdminUnlockToken(userRow.id);
+
+    const res = NextResponse.json({ user: userRow, isAdmin: true });
     res.cookies.set(SESSION_COOKIE_NAME, token, {
       httpOnly: true,
       sameSite: "lax",
@@ -57,9 +81,16 @@ export async function POST(req: Request) {
       path: "/",
       expires: expiresAt,
     });
+    res.cookies.set(ADMIN_COOKIE_NAME, adminToken.token, {
+      httpOnly: true,
+      sameSite: "lax",
+      secure: process.env.NODE_ENV === "production",
+      path: "/",
+      expires: adminToken.expiresAt,
+    });
     return res;
   } catch (err) {
-    console.error("Login error:", err);
-    return NextResponse.json({ error: "Login failed." }, { status: 500 });
+    console.error("Admin login error:", err);
+    return NextResponse.json({ error: "Login failed" }, { status: 500 });
   }
 }

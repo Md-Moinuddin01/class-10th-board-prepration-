@@ -4,49 +4,14 @@ import { BSEB_CHAPTERS, BSEB_SUBJECTS, OFFICIAL_BSEB_2027_SCHEDULE } from "./syl
 import mathCh1Questions from "./seed-math-ch1.json";
 import bundledPapers from "./bundled-papers.json";
 
-function mapBundledPdfSubject(slug: string): string | null {
-  if (slug.startsWith("mathematics-")) return "math";
-  if (slug.startsWith("science-")) return "science";
-  if (slug.startsWith("social-science-")) return "social-science";
-  if (slug.startsWith("english-")) return "english";
-  if (slug.startsWith("hindi-")) return "hindi";
-  if (slug.startsWith("sanskrit-")) return "sanskrit";
-  if (slug.startsWith("urdu-")) return "urdu";
-  return null;
-}
-
-function formatBundledPdfMeta(filename: string) {
-  const slug = filename.replace(/^bseb-2026-/, "").replace(/\.pdf$/, "");
-  const subjectId = mapBundledPdfSubject(slug);
-  if (!subjectId) return null;
-  const clean = slug.replace(/-2026$/, "");
-  const codeMatch = clean.match(/-(\d{3})-set-([a-z0-9]+)/i);
-  const code = codeMatch ? codeMatch[1] : "";
-  const setLetter = codeMatch ? codeMatch[2].toUpperCase() : "";
-  const shiftLabel = code.startsWith("2") ? "2nd Shift" : "1st Shift";
-  const extra = clean.includes("sil-nlh")
-    ? " (Non-Hindi SIL)"
-    : clean.includes("-mt-")
-    ? " (MT)"
-    : clean.includes("-sil-")
-    ? " (SIL)"
-    : "";
-  const shiftCol = `${shiftLabel}${extra} • Code ${code} Set-${setLetter}`;
-  const subjNames: Record<string, string> = {
-    math: "Mathematics",
-    science: "Science",
-    "social-science": "Social Science",
-    english: "English",
-    hindi: "Hindi",
-    sanskrit: "Sanskrit",
-    urdu: "Urdu",
-  };
-  return {
-    subjectId,
-    shiftCol,
-    title: `BSEB Class 10 ${subjNames[subjectId]}${extra} ${code} Set-${setLetter} (2026)`,
-  };
-}
+type BundledPaperEntry = {
+  file: string;
+  size: number;
+  year: number;
+  subjectId: string;
+  shiftCol: string;
+  title: string;
+};
 
 export function normalizeQuestionHash(text: string): string {
   const normalized = text.trim().toLowerCase().replace(/\s+/g, " ");
@@ -163,23 +128,27 @@ export function ensureSeeded(): void {
       db.exec("ROLLBACK");
       throw err;
     }
+  }
 
-    // Index bundled 2026 PDFs from static manifest
-    if (bundledPapers.length > 0) {
-      const upsertBundled = db.prepare(`
-        INSERT INTO papers (id, subject_id, year, shift, title, file_path, file_size, original_filename, is_official, uploaded_by, uploaded_at)
-        VALUES (?, ?, 2026, ?, ?, ?, ?, ?, 1, 'bundled', ?)
-        ON CONFLICT(subject_id, year, shift) DO NOTHING
-      `);
-      const now = new Date().toISOString();
-      for (const entry of bundledPapers) {
-        const meta = formatBundledPdfMeta(entry.file);
-        if (!meta) continue;
+  // Index all bundled 2018-2026 PDFs from static manifest idempotently
+  const entries = bundledPapers as BundledPaperEntry[];
+  if (entries.length > 0) {
+    const upsertBundled = db.prepare(`
+      INSERT INTO papers (id, subject_id, year, shift, title, file_path, file_size, original_filename, is_official, uploaded_by, uploaded_at)
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1, 'bundled', ?)
+      ON CONFLICT(subject_id, year, shift) DO NOTHING
+    `);
+    const now = new Date().toISOString();
+    db.exec("BEGIN");
+    try {
+      for (const entry of entries) {
+        if (!entry.subjectId || !entry.year || !entry.file) continue;
         upsertBundled.run(
           `paper-bundled-${entry.file.replace(/\.pdf$/, "")}`,
-          meta.subjectId,
-          meta.shiftCol,
-          meta.title,
+          entry.subjectId,
+          entry.year,
+          entry.shiftCol,
+          entry.title,
           entry.file,
           entry.size,
           entry.file,
@@ -188,9 +157,18 @@ export function ensureSeeded(): void {
       }
       db.prepare(`
         DELETE FROM papers
-        WHERE year = 2026 AND shift = 'Annual' AND file_path IS NULL
-          AND subject_id IN (SELECT DISTINCT subject_id FROM papers WHERE year = 2026 AND file_path IS NOT NULL)
+        WHERE shift = 'Annual' AND file_path IS NULL
+          AND EXISTS (
+            SELECT 1 FROM papers p2
+            WHERE p2.subject_id = papers.subject_id
+              AND p2.year = papers.year
+              AND p2.file_path IS NOT NULL
+          )
       `).run();
+      db.exec("COMMIT");
+    } catch (err) {
+      db.exec("ROLLBACK");
+      throw err;
     }
   }
 

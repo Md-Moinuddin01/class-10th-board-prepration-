@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import {
   BookOpen,
   Flame,
@@ -18,6 +19,7 @@ import {
   ArrowUpRight,
   Bell,
   GraduationCap,
+  ShieldCheck,
 } from "lucide-react";
 import { Lang, UI_TEXT } from "@/lib/i18n";
 import { AuthUser } from "@/lib/auth";
@@ -184,6 +186,28 @@ export function AppShell({
       }
     }
   }, [user]);
+
+  // Track active time spent inside the app (1-minute heartbeat while visible)
+  useEffect(() => {
+    if (!user?.id) return;
+    fetch("/api/activity/ping", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ addMinutes: 0 }),
+    }).catch(() => {});
+
+    const timer = setInterval(() => {
+      if (typeof document !== "undefined" && document.visibilityState === "visible") {
+        fetch("/api/activity/ping", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ addMinutes: 1 }),
+        }).catch(() => {});
+      }
+    }, 60_000);
+
+    return () => clearInterval(timer);
+  }, [user?.id]);
 
   async function toggleLanguage() {
     const nextLang: Lang = lang === "en" ? "hi" : "en";
@@ -951,6 +975,18 @@ export function AppShell({
             ))}
           </div>
         </div>
+
+        {user.role === "admin" ? (
+          <Link
+            href="/admin"
+            onClick={() => settingsDialogRef.current?.close()}
+            className="btn-primary"
+            style={{ width: "100%", marginBottom: 10, textDecoration: "none" }}
+          >
+            <ShieldCheck size={16} />
+            <span>{lang === "hi" ? "एडमिन डैशबोर्ड खोलें" : "Open Admin Dashboard"}</span>
+          </Link>
+        ) : null}
 
         <button
           type="button"

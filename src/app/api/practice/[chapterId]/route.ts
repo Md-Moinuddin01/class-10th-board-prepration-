@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { getCurrentUser } from "@/lib/auth";
 import { getDb, getIstDateString } from "@/lib/db";
 import { ensureSeeded } from "@/lib/seed";
+import { syncUserActivitySnapshot } from "@/lib/activity-store";
 
 export async function GET(
   req: Request,
@@ -290,6 +291,8 @@ export async function POST(
     ON CONFLICT(user_id, study_date) DO UPDATE SET
       questions_answered = study_activity_days.questions_answered + 1
   `).run(user.id, todayIst);
+
+  await syncUserActivitySnapshot(user.id).catch(() => {});
 
   return NextResponse.json({
     is_correct: isCorrect === 1,

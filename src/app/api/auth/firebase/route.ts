@@ -4,6 +4,7 @@ import { getDb } from "@/lib/db";
 import { ensureSeeded, seedUserDefaults } from "@/lib/seed";
 import { createSession, SESSION_COOKIE_NAME } from "@/lib/auth";
 import { firebaseConfig } from "@/lib/firebase";
+import { syncUserActivitySnapshot } from "@/lib/activity-store";
 
 export async function POST(req: Request) {
   try {
@@ -67,9 +68,11 @@ export async function POST(req: Request) {
         }
       | undefined;
 
+    const adminEmail = (process.env.ADMIN_EMAIL || "").trim().toLowerCase();
+    const isAdminEmail = Boolean(adminEmail && email === adminEmail);
+
     if (!user) {
-      const adminEmail = (process.env.ADMIN_EMAIL || "").trim().toLowerCase();
-      const role = adminEmail && email === adminEmail ? "admin" : "student";
+      const role = isAdminEmail ? "admin" : "student";
       const userId = crypto.randomUUID();
       db.prepare(`
         INSERT INTO users (id, name, email, google_id, role, preferred_lang, second_language, wallpaper_choice, created_at)
@@ -86,13 +89,17 @@ export async function POST(req: Request) {
         wallpaper_choice: 1,
       };
     } else {
-      db.prepare("UPDATE users SET google_id = COALESCE(google_id, ?) WHERE id = ?").run(
+      const nextRole = isAdminEmail ? "admin" : user.role;
+      db.prepare("UPDATE users SET google_id = COALESCE(google_id, ?), role = ? WHERE id = ?").run(
         fbUser.localId,
+        nextRole,
         user.id
       );
+      user = { ...user, role: nextRole };
     }
 
     seedUserDefaults(user.id);
+    await syncUserActivitySnapshot(user.id, { incrementLogin: true }).catch(() => {});
     const { token, expiresAt } = createSession(user.id);
 
     const res = NextResponse.json({ user });
