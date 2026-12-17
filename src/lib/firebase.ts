@@ -3,8 +3,11 @@ import { Analytics, getAnalytics, isSupported } from "firebase/analytics";
 import {
   Auth,
   GoogleAuthProvider,
+  browserLocalPersistence,
   getAuth,
   getRedirectResult,
+  onAuthStateChanged,
+  setPersistence,
   signInWithPopup,
   signInWithRedirect,
   signOut,
@@ -36,7 +39,35 @@ export function getFirebaseClientApp(): FirebaseApp | null {
 export function getFirebaseAuth(): Auth | null {
   const app = getFirebaseClientApp();
   if (!app) return null;
-  return getAuth(app);
+  const auth = getAuth(app);
+  setPersistence(auth, browserLocalPersistence).catch(() => {});
+  return auth;
+}
+
+export async function getExistingFirebaseIdToken(): Promise<string | null> {
+  const auth = getFirebaseAuth();
+  if (!auth) return null;
+  return new Promise((resolve) => {
+    const unsub = onAuthStateChanged(
+      auth,
+      async (user) => {
+        unsub();
+        if (!user) {
+          resolve(null);
+          return;
+        }
+        try {
+          resolve(await user.getIdToken());
+        } catch {
+          resolve(null);
+        }
+      },
+      () => {
+        unsub();
+        resolve(null);
+      }
+    );
+  });
 }
 
 export function createGoogleProvider(): GoogleAuthProvider {

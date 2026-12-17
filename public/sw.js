@@ -1,7 +1,6 @@
-const CACHE_NAME = "jauhar-bseb-v1";
+const CACHE_NAME = "jauhar-bseb-v2";
 const SHELL_ASSETS = [
   "/",
-  "/login",
   "/manifest.webmanifest",
   "/icons/icon-192.png",
   "/icons/icon-512.png",
@@ -12,7 +11,12 @@ self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => cache.addAll(SHELL_ASSETS)).catch(() => {})
   );
-  self.skipWaiting();
+});
+
+self.addEventListener("message", (event) => {
+  if (event.data && event.data.type === "SKIP_WAITING") {
+    self.skipWaiting();
+  }
 });
 
 self.addEventListener("activate", (event) => {
@@ -29,8 +33,8 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
 
   const url = new URL(req.url);
-  // Never cache API calls or auth endpoints
-  if (url.pathname.startsWith("/api/")) return;
+  // Never cache API calls or auth handler endpoints
+  if (url.pathname.startsWith("/api/") || url.pathname.startsWith("/__/")) return;
 
   // Static assets (wallpapers, icons, _next/static): Cache First
   if (
@@ -53,7 +57,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Pages / navigations: Network First with cache fallback
+  // Pages / navigations: Network First with cache fallback (no forced reloads)
   if (req.mode === "navigate") {
     event.respondWith(
       fetch(req)

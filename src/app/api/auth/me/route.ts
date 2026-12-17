@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getCurrentUser } from "@/lib/auth";
+import { encodeSignedSession, getCurrentUser, SESSION_COOKIE_NAME } from "@/lib/auth";
 import { getDb } from "@/lib/db";
 
 export async function GET() {
@@ -41,13 +41,22 @@ export async function PATCH(req: Request) {
     WHERE id = ?
   `).run(name, preferred_lang, second_language, wallpaper_choice, user.id);
 
-  return NextResponse.json({
-    user: {
-      ...user,
-      name,
-      preferred_lang,
-      second_language,
-      wallpaper_choice,
-    },
+  const updatedUser = {
+    ...user,
+    name,
+    preferred_lang,
+    second_language,
+    wallpaper_choice,
+  };
+  const { token, expiresAt } = encodeSignedSession(updatedUser);
+
+  const res = NextResponse.json({ user: updatedUser });
+  res.cookies.set(SESSION_COOKIE_NAME, token, {
+    httpOnly: true,
+    sameSite: "lax",
+    secure: process.env.NODE_ENV === "production",
+    path: "/",
+    expires: expiresAt,
   });
+  return res;
 }

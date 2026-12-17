@@ -39,6 +39,11 @@ function initSchema(db: DatabaseSync) {
       created_at TEXT NOT NULL
     );
 
+    CREATE TABLE IF NOT EXISTS revoked_sessions (
+      sid TEXT PRIMARY KEY,
+      revoked_at TEXT NOT NULL
+    );
+
     CREATE TABLE IF NOT EXISTS subjects (
       id TEXT PRIMARY KEY,
       name_en TEXT NOT NULL,

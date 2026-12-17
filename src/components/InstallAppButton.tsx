@@ -16,8 +16,34 @@ export function InstallAppButton({ lang }: { lang: Lang }) {
   const dialogRef = useRef<HTMLDialogElement | null>(null);
 
   useEffect(() => {
+    let refreshing = false;
+    const onControllerChange = () => {
+      if (refreshing) return;
+      refreshing = true;
+      window.location.reload();
+    };
+
     if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.register("/sw.js").catch(() => {});
+      const hadController = Boolean(navigator.serviceWorker.controller);
+      navigator.serviceWorker
+        .register("/sw.js", { updateViaCache: "none" })
+        .then((reg) => {
+          reg.addEventListener("updatefound", () => {
+            const newWorker = reg.installing;
+            if (!newWorker) return;
+            newWorker.addEventListener("statechange", () => {
+              if (newWorker.state === "installed" && navigator.serviceWorker.controller && hadController) {
+                newWorker.postMessage({ type: "SKIP_WAITING" });
+              }
+            });
+          });
+        })
+        .catch(() => {});
+
+      // Reload ONLY when an updated Service Worker replaces an existing controller
+      if (hadController) {
+        navigator.serviceWorker.addEventListener("controllerchange", onControllerChange);
+      }
     }
     const standalone =
       window.matchMedia("(display-mode: standalone)").matches ||
@@ -36,6 +62,9 @@ export function InstallAppButton({ lang }: { lang: Lang }) {
     window.addEventListener("beforeinstallprompt", onBeforeInstall);
     window.addEventListener("appinstalled", onAppInstalled);
     return () => {
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.removeEventListener("controllerchange", onControllerChange);
+      }
       window.removeEventListener("beforeinstallprompt", onBeforeInstall);
       window.removeEventListener("appinstalled", onAppInstalled);
     };

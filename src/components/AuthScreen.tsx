@@ -6,6 +6,7 @@ import { Lang, UI_TEXT } from "@/lib/i18n";
 import { InstallAppButton } from "./InstallAppButton";
 import {
   checkGoogleRedirectResult,
+  getExistingFirebaseIdToken,
   startGooglePopupSignIn,
   startGoogleRedirectSignIn,
 } from "@/lib/firebase";
@@ -52,12 +53,13 @@ export function AuthScreen({
     onAuthenticated();
   }
 
-  // Handle return from Firebase Auth Google Sign-In redirect
+  // Handle return from Firebase Auth redirect OR restore persisted device sign-in without re-prompting
   useEffect(() => {
     let cancelled = false;
     (async () => {
       try {
-        const idToken = await checkGoogleRedirectResult();
+        const redirectToken = await checkGoogleRedirectResult();
+        const idToken = redirectToken || (await getExistingFirebaseIdToken());
         if (idToken && !cancelled) {
           setGoogleBusy(true);
           await exchangeFirebaseToken(idToken);
