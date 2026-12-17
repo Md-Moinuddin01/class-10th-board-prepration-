@@ -1,0 +1,16 @@
+{
+  "auth": {
+    "providers": {
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Jauhar Exam Preparation",
+        "supportEmail": "moin26795@gmail.com",
+        "authorizedRedirectUris": [
+          "https://jauhar-xm-pre.firebaseapp.com/__/auth/handler",
+          "https://jauhar-xm-pre.web.app/__/auth/handler",
+          "http://localhost"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,306 @@
+import { NextResponse } from "next/server";
+import { getCurrentUser } from "@/lib/auth";
+import { getDb, getIstDateString } from "@/lib/db";
+import { ensureSeeded } from "@/lib/seed";
+
+export async function GET(
+  req: Request,
+  context: { params: Promise<{ chapterId: string }> }
+) {
+  const user = await getCurrentUser();
+  if (!user) {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
+
+  ensureSeeded();
+  const { chapterId } = await context.params;
+  const url = new URL(req.url);
+  const mode = url.searchParams.get("mode") || "next10"; // next10 | retry | all
+  const setParam = Number(url.searchParams.get("set") || "0");
+
+  const db = getDb();
+  const chapter = db
+    .prepare(
+      `SELECT c.*, s.name_en as subject_name_en, s.name_hi as subject_name_hi
+       FROM chapters c
+       JOIN subjects s ON s.id = c.subject_id
+       WHERE c.id = ?`
+    )
+    .get(chapterId) as
+    | {
+        id: string;
+        subject_id: string;
+        section_en: string;
+        section_hi: string;
+        chapter_number: number;
+        title_en: string;
+        title_hi: string;
+        target_mcq_count: number;
+        subject_name_en: string;
+        subject_name_hi: string;
+      }
+    | undefined;
+
+  if (!chapter) {
+    return NextResponse.json({ error: "Chapter not found" }, { status: 404 });
+  }
+
+  const totalPublished = (
+    db
+      .prepare("SELECT COUNT(*) as c FROM questions WHERE chapter_id = ? AND status = 'published'")
+      .get(chapterId) as { c: number }
+  ).c;
+
+  const statsRow = db
+    .prepare(
+      `SELECT
+         COUNT(*) as answered_count,
+         COALESCE(SUM(CASE WHEN is_correct = 1 THEN 1 ELSE 0 END), 0) as correct_count,
+         COALESCE(SUM(CASE WHEN needs_retry = 1 THEN 1 ELSE 0 END), 0) as retry_count
+       FROM user_question_attempts
+       WHERE user_id = ? AND chapter_id = ?`
+    )
+    .get(user.id, chapterId) as {
+    answered_count: number;
+    correct_count: number;
+    retry_count: number;
+  };
+
+  const chapterProgress = db
+    .prepare("SELECT is_completed FROM user_chapter_progress WHERE user_id = ? AND chapter_id = ?")
+    .get(user.id, chapterId) as { is_completed: number } | undefined;
+
+  let rows: Array<{
+    id: string;
+    question_en: string;
+    question_hi: string;
+    options_en_json: string;
+    options_hi_json: string;
+    correct_index: number;
+    explanation_en: string;
+    explanation_hi: string;
+    batch_id: string | null;
+    selected_index: number | null;
+    is_correct: number | null;
+    needs_retry: number | null;
+  }> = [];
+
+  if (mode === "retry") {
+    rows = db
+      .prepare(
+        `SELECT q.id, q.question_en, q.question_hi, q.options_en_json, q.options_hi_json,
+                q.correct_index, q.explanation_en, q.explanation_hi, q.batch_id,
+                a.selected_index, a.is_correct, a.needs_retry
+         FROM questions q
+         JOIN user_question_attempts a ON a.question_id = q.id AND a.user_id = ?
+         WHERE q.chapter_id = ? AND q.status = 'published' AND a.needs_retry = 1
+         ORDER BY a.updated_at ASC
+         LIMIT 10`
+      )
+      .all(user.id, chapterId) as typeof rows;
+  } else if (setParam > 0) {
+    const offset = (setParam - 1) * 10;
+    rows = db
+      .prepare(
+        `SELECT q.id, q.question_en, q.question_hi, q.options_en_json, q.options_hi_json,
+                q.correct_index, q.explanation_en, q.explanation_hi, q.batch_id,
+                a.selected_index, a.is_correct, a.needs_retry
+         FROM questions q
+         LEFT JOIN user_question_attempts a ON a.question_id = q.id AND a.user_id = ?
+         WHERE q.chapter_id = ? AND q.status = 'published'
+         ORDER BY q.id ASC
+         LIMIT 10 OFFSET ?`
+      )
+      .all(user.id, chapterId, offset) as typeof rows;
+  } else {
+    // next10: prefer unattempted published questions first, otherwise wrap cleanly
+    rows = db
+      .prepare(
+        `SELECT q.id, q.question_en, q.question_hi, q.options_en_json, q.options_hi_json,
+                q.correct_index, q.explanation_en, q.explanation_hi, q.batch_id,
+                a.selected_index, a.is_correct, a.needs_retry
+         FROM questions q
+         LEFT JOIN user_question_attempts a ON a.question_id = q.id AND a.user_id = ?
+         WHERE q.chapter_id = ? AND q.status = 'published' AND a.question_id IS NULL
+         ORDER BY q.id ASC
+         LIMIT 10`
+      )
+      .all(user.id, chapterId) as typeof rows;
+
+    if (rows.length === 0 && totalPublished > 0) {
+      rows = db
+        .prepare(
+          `SELECT q.id, q.question_en, q.question_hi, q.options_en_json, q.options_hi_json,
+                  q.correct_index, q.explanation_en, q.explanation_hi, q.batch_id,
+                  a.selected_index, a.is_correct, a.needs_retry
+           FROM questions q
+           LEFT JOIN user_question_attempts a ON a.question_id = q.id AND a.user_id = ?
+           WHERE q.chapter_id = ? AND q.status = 'published'
+           ORDER BY a.updated_at ASC
+           LIMIT 10`
+        )
+        .all(user.id, chapterId) as typeof rows;
+    }
+  }
+
+  const questions = rows.map((r) => ({
+    id: r.id,
+    question_en: r.question_en,
+    question_hi: r.question_hi,
+    options_en: JSON.parse(r.options_en_json) as string[],
+    options_hi: JSON.parse(r.options_hi_json) as string[],
+    correct_index: r.correct_index,
+    explanation_en: r.explanation_en,
+    explanation_hi: r.explanation_hi,
+    previous_selected: r.selected_index,
+    previous_is_correct: r.is_correct,
+    needs_retry: r.needs_retry === 1,
+  }));
+
+  return NextResponse.json({
+    chapter,
+    stats: {
+      total_published: totalPublished,
+      target_mcq_count: chapter.target_mcq_count,
+      answered_count: statsRow.answered_count,
+      correct_count: statsRow.correct_count,
+      retry_count: statsRow.retry_count,
+      is_completed: chapterProgress?.is_completed === 1,
+    },
+    questions,
+  });
+}
+
+export async function POST(
+  req: Request,
+  context: { params: Promise<{ chapterId: string }> }
+) {
+  const user = await getCurrentUser();
+  if (!user) {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
+
+  ensureSeeded();
+  const { chapterId } = await context.params;
+  const body = await req.json();
+  const db = getDb();
+
+  if (body.action === "toggle_complete") {
+    const isCompleted = body.is_completed ? 1 : 0;
+    const now = new Date().toISOString();
+    const existing = db
+      .prepare("SELECT answered_count, correct_count FROM user_chapter_progress WHERE user_id = ? AND chapter_id = ?")
+      .get(user.id, chapterId) as { answered_count: number; correct_count: number } | undefined;
+
+    if (existing) {
+      db.prepare(
+        "UPDATE user_chapter_progress SET is_completed = ?, last_practiced_at = ? WHERE user_id = ? AND chapter_id = ?"
+      ).run(isCompleted, now, user.id, chapterId);
+    } else {
+      db.prepare(
+        "INSERT INTO user_chapter_progress (user_id, chapter_id, is_completed, answered_count, correct_count, last_practiced_at) VALUES (?, ?, ?, 0, 0, ?)"
+      ).run(user.id, chapterId, isCompleted, now);
+    }
+    return NextResponse.json({ ok: true, is_completed: isCompleted === 1 });
+  }
+
+  if (body.action === "reset_progress") {
+    db.prepare("DELETE FROM user_question_attempts WHERE user_id = ? AND chapter_id = ?").run(
+      user.id,
+      chapterId
+    );
+    db.prepare("DELETE FROM user_chapter_progress WHERE user_id = ? AND chapter_id = ?").run(
+      user.id,
+      chapterId
+    );
+    return NextResponse.json({ ok: true });
+  }
+
+  const questionId = String(body.questionId ?? "");
+  const selectedIndex = Number(body.selectedIndex);
+  if (!questionId || Number.isNaN(selectedIndex) || selectedIndex < 0 || selectedIndex > 3) {
+    return NextResponse.json({ error: "Invalid answer payload" }, { status: 400 });
+  }
+
+  const q = db
+    .prepare(
+      "SELECT id, correct_index, explanation_en, explanation_hi FROM questions WHERE id = ? AND chapter_id = ? AND status = 'published'"
+    )
+    .get(questionId, chapterId) as
+    | { id: string; correct_index: number; explanation_en: string; explanation_hi: string }
+    | undefined;
+
+  if (!q) {
+    return NextResponse.json({ error: "Question not found" }, { status: 404 });
+  }
+
+  const isCorrect = selectedIndex === q.correct_index ? 1 : 0;
+  const needsRetry = isCorrect ? 0 : 1;
+  const now = new Date().toISOString();
+  const todayIst = getIstDateString();
+
+  db.prepare(`
+    INSERT INTO user_question_attempts (user_id, question_id, chapter_id, selected_index, is_correct, attempts_count, needs_retry, updated_at)
+    VALUES (?, ?, ?, ?, ?, 1, ?, ?)
+    ON CONFLICT(user_id, question_id) DO UPDATE SET
+      selected_index = excluded.selected_index,
+      is_correct = excluded.is_correct,
+      attempts_count = user_question_attempts.attempts_count + 1,
+      needs_retry = excluded.needs_retry,
+      updated_at = excluded.updated_at
+  `).run(user.id, questionId, chapterId, selectedIndex, isCorrect, needsRetry, now);
+
+  const agg = db
+    .prepare(
+      `SELECT
+         COUNT(*) as answered_count,
+         COALESCE(SUM(CASE WHEN is_correct = 1 THEN 1 ELSE 0 END), 0) as correct_count,
+         COALESCE(SUM(CASE WHEN needs_retry = 1 THEN 1 ELSE 0 END), 0) as retry_count
+       FROM user_question_attempts
+       WHERE user_id = ? AND chapter_id = ?`
+    )
+    .get(user.id, chapterId) as {
+    answered_count: number;
+    correct_count: number;
+    retry_count: number;
+  };
+
+  const totalPublished = (
+    db
+      .prepare("SELECT COUNT(*) as c FROM questions WHERE chapter_id = ? AND status = 'published'")
+      .get(chapterId) as { c: number }
+  ).c;
+
+  const autoComplete =
+    totalPublished > 0 && agg.answered_count >= totalPublished && agg.retry_count === 0 ? 1 : 0;
+
+  db.prepare(`
+    INSERT INTO user_chapter_progress (user_id, chapter_id, is_completed, answered_count, correct_count, last_practiced_at)
+    VALUES (?, ?, ?, ?, ?, ?)
+    ON CONFLICT(user_id, chapter_id) DO UPDATE SET
+      answered_count = excluded.answered_count,
+      correct_count = excluded.correct_count,
+      last_practiced_at = excluded.last_practiced_at,
+      is_completed = MAX(user_chapter_progress.is_completed, excluded.is_completed)
+  `).run(user.id, chapterId, autoComplete, agg.answered_count, agg.correct_count, now);
+
+  db.prepare(`
+    INSERT INTO study_activity_days (user_id, study_date, questions_answered)
+    VALUES (?, ?, 1)
+    ON CONFLICT(user_id, study_date) DO UPDATE SET
+      questions_answered = study_activity_days.questions_answered + 1
+  `).run(user.id, todayIst);
+
+  return NextResponse.json({
+    is_correct: isCorrect === 1,
+    correct_index: q.correct_index,
+    explanation_en: q.explanation_en,
+    explanation_hi: q.explanation_hi,
+    stats: {
+      total_published: totalPublished,
+      answered_count: agg.answered_count,
+      correct_count: agg.correct_count,
+      retry_count: agg.retry_count,
+    },
+  });
+}

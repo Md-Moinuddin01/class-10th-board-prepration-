@@ -1,0 +1,30 @@
+{
+  "name": "Jauhar Exam Preparation — BSEB Class 10 (2027)",
+  "short_name": "Jauhar BSEB 10",
+  "description": "Bihar Board (BSEB) Class 10 Matric 2027 Exam Preparation: Bilingual MCQs, PYQs, Exam Countdown, Reminders & AI Doubt Helper.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070b14",
+  "theme_color": "#0b1120",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

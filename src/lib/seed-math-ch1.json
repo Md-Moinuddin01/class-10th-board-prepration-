@@ -1,0 +1,4002 @@
+[
+  {
+    "question_en": "Euclid's division lemma states that for any two positive integers a and b, there exist unique integers q and r such that a = bq + r, where:",
+    "question_hi": "यूक्लिड विभाजन प्रमेयिका के अनुसार दो धनात्मक पूर्णांक a और b के लिए अद्वितीय पूर्णांक q और r इस प्रकार विद्यमान हैं कि a = bq + r, जहाँ:",
+    "options_en": [
+      "0 <= r < b",
+      "0 < r < b",
+      "0 <= r <= b",
+      "r > b"
+    ],
+    "options_hi": [
+      "0 <= r < b",
+      "0 < r < b",
+      "0 <= r <= b",
+      "r > b"
+    ],
+    "correct_index": 0,
+    "explanation_en": "By Euclid's division lemma, remainder r satisfies 0 <= r < b.",
+    "explanation_hi": "यूक्लिड विभाजन प्रमेयिका के अनुसार शेषफल r हमेशा 0 <= r < b को संतुष्ट करता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is an irrational number?",
+    "question_hi": "निम्नलिखित में से कौन-सी संख्या अपरिमेय है?",
+    "options_en": [
+      "sqrt(4)",
+      "sqrt(3)",
+      "sqrt(9)",
+      "sqrt(16/25)"
+    ],
+    "options_hi": [
+      "sqrt(4)",
+      "sqrt(3)",
+      "sqrt(9)",
+      "sqrt(16/25)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "3 is not a perfect square, so sqrt(3) is irrational, while sqrt(4)=2, sqrt(9)=3, sqrt(16/25)=4/5 are rational.",
+    "explanation_hi": "3 पूर्ण वर्ग नहीं है इसलिए sqrt(3) अपरिमेय है, जबकि बाकी सभी परिमेय हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 510 and 92?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 510 और 92 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "1",
+      "4",
+      "2",
+      "6"
+    ],
+    "options_hi": [
+      "1",
+      "4",
+      "2",
+      "6"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Both 510 and 92 are divisible by 2, and 255 and 46 are co-prime, so HCF = 2.",
+    "explanation_hi": "510 और 92 दोनों 2 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 2।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 60 and 84?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 60 और 84 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "14",
+      "24",
+      "6",
+      "12"
+    ],
+    "options_hi": [
+      "14",
+      "24",
+      "6",
+      "12"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both 60 and 84 are divisible by 12, and 5 and 7 are co-prime, so HCF = 12.",
+    "explanation_hi": "60 और 84 दोनों 12 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 12।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the LCM of 10 and 15?",
+    "question_hi": "10 और 15 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "60",
+      "15",
+      "30",
+      "150"
+    ],
+    "options_hi": [
+      "60",
+      "15",
+      "30",
+      "150"
+    ],
+    "correct_index": 2,
+    "explanation_en": "LCM(10, 15) = (10 x 15) / HCF(10, 15) = 150 / 5 = 30.",
+    "explanation_hi": "LCM(10, 15) = (10 x 15) / 5 = 30।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Given that HCF(65, 117) = 13, find LCM(65, 117).",
+    "question_hi": "यदि HCF(65, 117) = 13 दिया गया है, तो LCM(65, 117) ज्ञात कीजिए।",
+    "options_en": [
+      "1170",
+      "585",
+      "292",
+      "598"
+    ],
+    "options_hi": [
+      "1170",
+      "585",
+      "292",
+      "598"
+    ],
+    "correct_index": 1,
+    "explanation_en": "LCM = (65 x 117) / 13 = 585.",
+    "explanation_hi": "LCM = (65 x 117) / 13 = 585।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "The HCF of two numbers is 16 and their LCM is 192. If one number is 48, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 16 और LCM 192 है। यदि एक संख्या 48 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "32",
+      "69",
+      "80",
+      "64"
+    ],
+    "options_hi": [
+      "32",
+      "69",
+      "80",
+      "64"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (16 x 192) / 48 = 64.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (16 x 192) / 48 = 64।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 13/3125 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 13/3125 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Terminating",
+      "Non-terminating repeating",
+      "Non-terminating non-repeating",
+      "Undefined"
+    ],
+    "options_hi": [
+      "सांत (Terminating)",
+      "असांत आवर्ती",
+      "असांत अनावर्ती",
+      "अपरिभाषित"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In lowest form, 3125 = 5^5 (only factor 5), so the decimal expansion is terminating.",
+    "explanation_hi": "सरलतम रूप में 3125 = 5^5 (only factor 5), अतः दशमलव प्रसार सांत है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In the prime factorization of 140, what is the sum of the exponents of all prime factors?",
+    "question_hi": "140 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "options_hi": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "correct_index": 1,
+    "explanation_en": "140 = 2^2 x 5 x 7. Sum of exponents = 2 + 1 + 1 = 4.",
+    "explanation_hi": "140 = 2^2 x 5 x 7। घातांकों का योग = 4।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "After how many decimal places will the decimal expansion of 13 / (2^3 x 5^2) terminate?",
+    "question_hi": "13 / (2^3 x 5^2) का दशमलव प्रसार कितने दशमलव स्थानों के बाद सांत हो जाएगा?",
+    "options_en": [
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "options_hi": [
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A fraction p/(2^n x 5^m) terminates after max(n, m) decimal places, which here is 3.",
+    "explanation_hi": "p/(2^n x 5^m) का दशमलव प्रसार max(n, m) = 3 स्थानों के बाद सांत होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Euclid's division algorithm is a technique used to compute the:",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म का प्रयोग किसे ज्ञात करने के लिए किया जाता है?",
+    "options_en": [
+      "Cube of an integer",
+      "LCM of two positive integers",
+      "Square root of a number",
+      "HCF of two positive integers"
+    ],
+    "options_hi": [
+      "किसी पूर्णांक का घन",
+      "दो धनात्मक पूर्णांकों का ल.स. (LCM)",
+      "किसी संख्या का वर्गमूल",
+      "दो धनात्मक पूर्णांकों का म.स. (HCF)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Euclid's division algorithm finds the Highest Common Factor (HCF) of two positive integers.",
+    "explanation_hi": "यूक्लिड विभाजन एल्गोरिथ्म से दो धनात्मक पूर्णांकों का महत्तम समापवर्तक (HCF) निकाला जाता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is a rational number?",
+    "question_hi": "निम्नलिखित में से कौन-सी संख्या परिमेय है?",
+    "options_en": [
+      "sqrt(2)",
+      "sqrt(3)",
+      "sqrt(64/81)",
+      "2 + sqrt(5)"
+    ],
+    "options_hi": [
+      "sqrt(2)",
+      "sqrt(3)",
+      "sqrt(64/81)",
+      "2 + sqrt(5)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "sqrt(64/81) = 8/9, which is a ratio of two integers (rational).",
+    "explanation_hi": "sqrt(64/81) = 8/9 है, जो एक परिमेय संख्या है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 336 and 54?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 336 और 54 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "3",
+      "6",
+      "8",
+      "12"
+    ],
+    "options_hi": [
+      "3",
+      "6",
+      "8",
+      "12"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Both 336 and 54 are divisible by 6, and 56 and 9 are co-prime, so HCF = 6.",
+    "explanation_hi": "336 और 54 दोनों 6 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 6।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 105 and 175?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 105 और 175 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "37",
+      "17",
+      "70",
+      "35"
+    ],
+    "options_hi": [
+      "37",
+      "17",
+      "70",
+      "35"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both 105 and 175 are divisible by 35, and 3 and 5 are co-prime, so HCF = 35.",
+    "explanation_hi": "105 और 175 दोनों 35 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 35।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the LCM of 9 and 12?",
+    "question_hi": "9 और 12 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "36",
+      "72",
+      "18",
+      "108"
+    ],
+    "options_hi": [
+      "36",
+      "72",
+      "18",
+      "108"
+    ],
+    "correct_index": 0,
+    "explanation_en": "LCM(9, 12) = (9 x 12) / HCF(9, 12) = 108 / 3 = 36.",
+    "explanation_hi": "LCM(9, 12) = (9 x 12) / 3 = 36।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Given that HCF(126, 156) = 6, find LCM(126, 156).",
+    "question_hi": "यदि HCF(126, 156) = 6 दिया गया है, तो LCM(126, 156) ज्ञात कीजिए।",
+    "options_en": [
+      "3282",
+      "3276",
+      "6552",
+      "1638"
+    ],
+    "options_hi": [
+      "3282",
+      "3276",
+      "6552",
+      "1638"
+    ],
+    "correct_index": 1,
+    "explanation_en": "LCM = (126 x 156) / 6 = 3276.",
+    "explanation_hi": "LCM = (126 x 156) / 6 = 3276।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "The HCF of two numbers is 9 and their LCM is 270. If one number is 45, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 9 और LCM 270 है। यदि एक संख्या 45 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "59",
+      "63",
+      "54",
+      "27"
+    ],
+    "options_hi": [
+      "59",
+      "63",
+      "54",
+      "27"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (9 x 270) / 45 = 54.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (9 x 270) / 45 = 54।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 17/8 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 17/8 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Undefined",
+      "Non-terminating repeating",
+      "Non-terminating non-repeating",
+      "Terminating"
+    ],
+    "options_hi": [
+      "अपरिभाषित",
+      "असांत आवर्ती",
+      "असांत अनावर्ती",
+      "सांत (Terminating)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In lowest form, 8 = 2^3 (only factor 2), so the decimal expansion is terminating.",
+    "explanation_hi": "सरलतम रूप में 8 = 2^3 (only factor 2), अतः दशमलव प्रसार सांत है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In the prime factorization of 156, what is the sum of the exponents of all prime factors?",
+    "question_hi": "156 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "options_hi": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "156 = 2^2 x 3 x 13. Sum of exponents = 2 + 1 + 1 = 4.",
+    "explanation_hi": "156 = 2^2 x 3 x 13। घातांकों का योग = 4।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "After how many decimal places will the decimal expansion of 7 / (2^4 x 5^1) terminate?",
+    "question_hi": "7 / (2^4 x 5^1) का दशमलव प्रसार कितने दशमलव स्थानों के बाद सांत हो जाएगा?",
+    "options_en": [
+      "6",
+      "4",
+      "3",
+      "5"
+    ],
+    "options_hi": [
+      "6",
+      "4",
+      "3",
+      "5"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A fraction p/(2^n x 5^m) terminates after max(n, m) decimal places, which here is 4.",
+    "explanation_hi": "p/(2^n x 5^m) का दशमलव प्रसार max(n, m) = 4 स्थानों के बाद सांत होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "For any two positive integers a and b, the relation between HCF and LCM is:",
+    "question_hi": "किन्हीं दो धनात्मक पूर्णांकों a और b के लिए HCF और LCM के बीच संबंध है:",
+    "options_en": [
+      "HCF(a, b) - LCM(a, b) = a - b",
+      "HCF(a, b) / LCM(a, b) = a / b",
+      "HCF(a, b) + LCM(a, b) = a + b",
+      "HCF(a, b) x LCM(a, b) = a x b"
+    ],
+    "options_hi": [
+      "HCF(a, b) - LCM(a, b) = a - b",
+      "HCF(a, b) / LCM(a, b) = a / b",
+      "HCF(a, b) + LCM(a, b) = a + b",
+      "HCF(a, b) x LCM(a, b) = a x b"
+    ],
+    "correct_index": 3,
+    "explanation_en": "For two positive integers, the product of HCF and LCM equals the product of the two numbers.",
+    "explanation_hi": "दो धनात्मक पूर्णांकों का गुणनफल उनके HCF और LCM के गुणनफल के बराबर होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the decimal representation of 0.3333... (0.3 bar) in p/q form?",
+    "question_hi": "0.3333... (0.3 बार) का p/q रूप क्या होगा?",
+    "options_en": [
+      "1/3",
+      "3/10",
+      "1/9",
+      "3/99"
+    ],
+    "options_hi": [
+      "1/3",
+      "3/10",
+      "1/9",
+      "3/99"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Let x = 0.333... -> 10x = 3.333... -> 9x = 3 -> x = 3/9 = 1/3.",
+    "explanation_hi": "माना x = 0.333..., तो 10x - x = 3, अतः 9x = 3 => x = 1/3।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 12 and 15?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 12 और 15 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "6",
+      "3",
+      "1",
+      "5"
+    ],
+    "options_hi": [
+      "6",
+      "3",
+      "1",
+      "5"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Both 12 and 15 are divisible by 3, and 4 and 5 are co-prime, so HCF = 3.",
+    "explanation_hi": "12 और 15 दोनों 3 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 3।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 112 and 168?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 112 और 168 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "28",
+      "112",
+      "56",
+      "58"
+    ],
+    "options_hi": [
+      "28",
+      "112",
+      "56",
+      "58"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Both 112 and 168 are divisible by 56, and 2 and 3 are co-prime, so HCF = 56.",
+    "explanation_hi": "112 और 168 दोनों 56 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 56।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the LCM of 21 and 28?",
+    "question_hi": "21 और 28 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "588",
+      "168",
+      "42",
+      "84"
+    ],
+    "options_hi": [
+      "588",
+      "168",
+      "42",
+      "84"
+    ],
+    "correct_index": 3,
+    "explanation_en": "LCM(21, 28) = (21 x 28) / HCF(21, 28) = 588 / 7 = 84.",
+    "explanation_hi": "LCM(21, 28) = (21 x 28) / 7 = 84।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Given that HCF(90, 144) = 18, find LCM(90, 144).",
+    "question_hi": "यदि HCF(90, 144) = 18 दिया गया है, तो LCM(90, 144) ज्ञात कीजिए।",
+    "options_en": [
+      "738",
+      "1440",
+      "720",
+      "360"
+    ],
+    "options_hi": [
+      "738",
+      "1440",
+      "720",
+      "360"
+    ],
+    "correct_index": 2,
+    "explanation_en": "LCM = (90 x 144) / 18 = 720.",
+    "explanation_hi": "LCM = (90 x 144) / 18 = 720।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "The HCF of two numbers is 11 and their LCM is 143. If one number is 13, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 11 और LCM 143 है। यदि एक संख्या 13 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "126",
+      "121",
+      "60",
+      "132"
+    ],
+    "options_hi": [
+      "126",
+      "121",
+      "60",
+      "132"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (11 x 143) / 13 = 121.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (11 x 143) / 13 = 121।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 64/455 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 64/455 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Integer",
+      "Non-terminating non-repeating",
+      "Terminating",
+      "Non-terminating repeating"
+    ],
+    "options_hi": [
+      "पूर्णांक",
+      "असांत अनावर्ती",
+      "सांत",
+      "असांत आवर्ती (Non-terminating repeating)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In lowest form, 455 = 5 x 7 x 13 (contains 7 and 13), so the decimal expansion is non-terminating repeating.",
+    "explanation_hi": "सरलतम रूप में 455 = 5 x 7 x 13 (contains 7 and 13), अतः दशमलव प्रसार असांत आवर्ती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In the prime factorization of 3825, what is the sum of the exponents of all prime factors?",
+    "question_hi": "3825 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "options_hi": [
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "correct_index": 0,
+    "explanation_en": "3825 = 3^2 x 5^2 x 17. Sum of exponents = 2 + 2 + 1 = 5.",
+    "explanation_hi": "3825 = 3^2 x 5^2 x 17। घातांकों का योग = 5।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "After how many decimal places will the decimal expansion of 23 / (2^2 x 5^5) terminate?",
+    "question_hi": "23 / (2^2 x 5^5) का दशमलव प्रसार कितने दशमलव स्थानों के बाद सांत हो जाएगा?",
+    "options_en": [
+      "6",
+      "5",
+      "7",
+      "4"
+    ],
+    "options_hi": [
+      "6",
+      "5",
+      "7",
+      "4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A fraction p/(2^n x 5^m) terminates after max(n, m) decimal places, which here is 5.",
+    "explanation_hi": "p/(2^n x 5^m) का दशमलव प्रसार max(n, m) = 5 स्थानों के बाद सांत होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the HCF of two consecutive positive integers?",
+    "question_hi": "दो क्रमागत (लगातार) धनात्मक पूर्णांकों का HCF (म.स.) क्या होता है?",
+    "options_en": [
+      "0",
+      "2",
+      "1",
+      "Product of the two numbers"
+    ],
+    "options_hi": [
+      "0",
+      "2",
+      "1",
+      "दोनों संख्याओं का गुणनफल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Any two consecutive integers share no common prime factor other than 1, so their HCF is 1.",
+    "explanation_hi": "दो लगातार पूर्णांकों में 1 के अतिरिक्त कोई उभयनिष्ठ गुणनखंड नहीं होता, अतः HCF = 1।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "A number that has a non-terminating and repeating decimal expansion is always:",
+    "question_hi": "जिस संख्या का दशमलव प्रसार असांत और आवर्ती (repeating) होता है, वह हमेशा होती है:",
+    "options_en": [
+      "An imaginary number",
+      "An irrational number",
+      "A prime number",
+      "A rational number"
+    ],
+    "options_hi": [
+      "एक काल्पनिक संख्या",
+      "एक अपरिमेय संख्या",
+      "एक अभाज्य संख्या",
+      "एक परिमेय संख्या"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Non-terminating repeating decimals can always be written as p/q, so they are rational.",
+    "explanation_hi": "असांत आवर्ती दशमलव को p/q के रूप में लिखा जा सकता है, अतः यह परिमेय संख्या है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 17 and 23?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 17 और 23 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "2",
+      "3",
+      "1",
+      "5"
+    ],
+    "options_hi": [
+      "2",
+      "3",
+      "1",
+      "5"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Both 17 and 23 are divisible by 1, and 17 and 23 are co-prime, so HCF = 1.",
+    "explanation_hi": "17 और 23 दोनों 1 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 1।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 150 and 225?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 150 और 225 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "37",
+      "75",
+      "77",
+      "150"
+    ],
+    "options_hi": [
+      "37",
+      "75",
+      "77",
+      "150"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Both 150 and 225 are divisible by 75, and 2 and 3 are co-prime, so HCF = 75.",
+    "explanation_hi": "150 और 225 दोनों 75 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 75।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the LCM of 30 and 45?",
+    "question_hi": "30 और 45 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "1350",
+      "45",
+      "180",
+      "90"
+    ],
+    "options_hi": [
+      "1350",
+      "45",
+      "180",
+      "90"
+    ],
+    "correct_index": 3,
+    "explanation_en": "LCM(30, 45) = (30 x 45) / HCF(30, 45) = 1350 / 15 = 90.",
+    "explanation_hi": "LCM(30, 45) = (30 x 45) / 15 = 90।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Given that HCF(48, 72) = 24, find LCM(48, 72).",
+    "question_hi": "यदि HCF(48, 72) = 24 दिया गया है, तो LCM(48, 72) ज्ञात कीजिए।",
+    "options_en": [
+      "144",
+      "168",
+      "288",
+      "72"
+    ],
+    "options_hi": [
+      "144",
+      "168",
+      "288",
+      "72"
+    ],
+    "correct_index": 0,
+    "explanation_en": "LCM = (48 x 72) / 24 = 144.",
+    "explanation_hi": "LCM = (48 x 72) / 24 = 144।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "The HCF of two numbers is 7 and their LCM is 140. If one number is 28, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 7 और LCM 140 है। यदि एक संख्या 28 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "42",
+      "35",
+      "40",
+      "17"
+    ],
+    "options_hi": [
+      "42",
+      "35",
+      "40",
+      "17"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (7 x 140) / 28 = 35.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (7 x 140) / 28 = 35।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 15/1600 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 15/1600 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Non-terminating non-repeating",
+      "Non-terminating repeating",
+      "Terminating",
+      "Undefined"
+    ],
+    "options_hi": [
+      "असांत अनावर्ती",
+      "असांत आवर्ती",
+      "सांत (Terminating)",
+      "अपरिभाषित"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In lowest form, 1600 = 2^6 x 5^2 (only 2 and 5), so the decimal expansion is terminating.",
+    "explanation_hi": "सरलतम रूप में 1600 = 2^6 x 5^2 (only 2 and 5), अतः दशमलव प्रसार सांत है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In the prime factorization of 5005, what is the sum of the exponents of all prime factors?",
+    "question_hi": "5005 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "3",
+      "5",
+      "6",
+      "4"
+    ],
+    "options_hi": [
+      "3",
+      "5",
+      "6",
+      "4"
+    ],
+    "correct_index": 3,
+    "explanation_en": "5005 = 5 x 7 x 11 x 13. Sum of exponents = 1 + 1 + 1 + 1 = 4.",
+    "explanation_hi": "5005 = 5 x 7 x 11 x 13। घातांकों का योग = 4।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "After how many decimal places will the decimal expansion of 11 / (2^1 x 5^3) terminate?",
+    "question_hi": "11 / (2^1 x 5^3) का दशमलव प्रसार कितने दशमलव स्थानों के बाद सांत हो जाएगा?",
+    "options_en": [
+      "4",
+      "5",
+      "3",
+      "2"
+    ],
+    "options_hi": [
+      "4",
+      "5",
+      "3",
+      "2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A fraction p/(2^n x 5^m) terminates after max(n, m) decimal places, which here is 3.",
+    "explanation_hi": "p/(2^n x 5^m) का दशमलव प्रसार max(n, m) = 3 स्थानों के बाद सांत होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the HCF of two consecutive even numbers?",
+    "question_hi": "दो क्रमिक सम संख्याओं का HCF (म.स.) क्या होगा?",
+    "options_en": [
+      "4",
+      "2",
+      "0",
+      "1"
+    ],
+    "options_hi": [
+      "4",
+      "2",
+      "0",
+      "1"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Two consecutive even numbers (2n and 2n+2) have 2 as their greatest common divisor.",
+    "explanation_hi": "दो क्रमिक सम संख्याओं (2n और 2n+2) का महत्तम समापवर्तक हमेशा 2 होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Every even integer is of the form (where q is an integer):",
+    "question_hi": "प्रत्येक सम पूर्णांक किस रूप का होता है (जहाँ q एक पूर्णांक है)?",
+    "options_en": [
+      "2q + 3",
+      "4q + 1",
+      "2q + 1",
+      "2q"
+    ],
+    "options_hi": [
+      "2q + 3",
+      "4q + 1",
+      "2q + 1",
+      "2q"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Every even integer is divisible by 2, so it has the form 2q.",
+    "explanation_hi": "प्रत्येक सम पूर्णांक 2 से विभाज्य होता है, अतः वह 2q के रूप का होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 8 and 9?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 8 और 9 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Both 8 and 9 are divisible by 1, and 8 and 9 are co-prime, so HCF = 1.",
+    "explanation_hi": "8 और 9 दोनों 1 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 1।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 210 and 315?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 210 और 315 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "210",
+      "105",
+      "52",
+      "107"
+    ],
+    "options_hi": [
+      "210",
+      "105",
+      "52",
+      "107"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Both 210 and 315 are divisible by 105, and 2 and 3 are co-prime, so HCF = 105.",
+    "explanation_hi": "210 और 315 दोनों 105 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 105।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the LCM of 48 and 64?",
+    "question_hi": "48 और 64 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "96",
+      "384",
+      "192",
+      "3072"
+    ],
+    "options_hi": [
+      "96",
+      "384",
+      "192",
+      "3072"
+    ],
+    "correct_index": 2,
+    "explanation_en": "LCM(48, 64) = (48 x 64) / HCF(48, 64) = 3072 / 16 = 192.",
+    "explanation_hi": "LCM(48, 64) = (48 x 64) / 16 = 192।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Given that HCF(60, 84) = 12, find LCM(60, 84).",
+    "question_hi": "यदि HCF(60, 84) = 12 दिया गया है, तो LCM(60, 84) ज्ञात कीजिए।",
+    "options_en": [
+      "210",
+      "432",
+      "840",
+      "420"
+    ],
+    "options_hi": [
+      "210",
+      "432",
+      "840",
+      "420"
+    ],
+    "correct_index": 3,
+    "explanation_en": "LCM = (60 x 84) / 12 = 420.",
+    "explanation_hi": "LCM = (60 x 84) / 12 = 420।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "The HCF of two numbers is 8 and their LCM is 120. If one number is 24, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 8 और LCM 120 है। यदि एक संख्या 24 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "48",
+      "45",
+      "40",
+      "20"
+    ],
+    "options_hi": [
+      "48",
+      "45",
+      "40",
+      "20"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (8 x 120) / 24 = 40.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (8 x 120) / 24 = 40।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 29/343 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 29/343 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Non-terminating non-repeating",
+      "Non-terminating repeating",
+      "Integer",
+      "Terminating"
+    ],
+    "options_hi": [
+      "असांत अनावर्ती",
+      "असांत आवर्ती (Non-terminating repeating)",
+      "पूर्णांक",
+      "सांत"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In lowest form, 343 = 7^3 (contains 7), so the decimal expansion is non-terminating repeating.",
+    "explanation_hi": "सरलतम रूप में 343 = 7^3 (contains 7), अतः दशमलव प्रसार असांत आवर्ती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In the prime factorization of 7429, what is the sum of the exponents of all prime factors?",
+    "question_hi": "7429 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "2",
+      "5",
+      "4",
+      "3"
+    ],
+    "options_hi": [
+      "2",
+      "5",
+      "4",
+      "3"
+    ],
+    "correct_index": 3,
+    "explanation_en": "7429 = 17 x 19 x 23. Sum of exponents = 1 + 1 + 1 = 3.",
+    "explanation_hi": "7429 = 17 x 19 x 23। घातांकों का योग = 3।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "After how many decimal places will the decimal expansion of 3 / (2^5 x 5^2) terminate?",
+    "question_hi": "3 / (2^5 x 5^2) का दशमलव प्रसार कितने दशमलव स्थानों के बाद सांत हो जाएगा?",
+    "options_en": [
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "options_hi": [
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A fraction p/(2^n x 5^m) terminates after max(n, m) decimal places, which here is 5.",
+    "explanation_hi": "p/(2^n x 5^m) का दशमलव प्रसार max(n, m) = 5 स्थानों के बाद सांत होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the HCF of two co-prime numbers?",
+    "question_hi": "दो सह-अभाज्य (co-prime) संख्याओं का म.स. (HCF) कितना होता है?",
+    "options_en": [
+      "2",
+      "1",
+      "0",
+      "Their product"
+    ],
+    "options_hi": [
+      "2",
+      "1",
+      "0",
+      "उनका गुणनफल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Co-prime numbers are defined as integers whose HCF is 1.",
+    "explanation_hi": "सह-अभाज्य संख्याएँ वे होती हैं जिनका म.स. (HCF) 1 होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Every odd integer is of the form (where q is an integer):",
+    "question_hi": "प्रत्येक विषम पूर्णांक किस रूप का होता है (जहाँ q एक पूर्णांक है)?",
+    "options_en": [
+      "4q",
+      "2q",
+      "2q + 1",
+      "6q"
+    ],
+    "options_hi": [
+      "4q",
+      "2q",
+      "2q + 1",
+      "6q"
+    ],
+    "correct_index": 2,
+    "explanation_en": "An odd integer leaves remainder 1 when divided by 2, so it is of the form 2q + 1.",
+    "explanation_hi": "किसी विषम पूर्णांक को 2 से भाग देने पर शेषफल 1 आता है, अतः यह 2q + 1 रूप का होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 6 and 20?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 6 और 20 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "6",
+      "4",
+      "1",
+      "2"
+    ],
+    "options_hi": [
+      "6",
+      "4",
+      "1",
+      "2"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both 6 and 20 are divisible by 2, and 3 and 10 are co-prime, so HCF = 2.",
+    "explanation_hi": "6 और 20 दोनों 2 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 2।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the LCM of 12 and 18?",
+    "question_hi": "12 और 18 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "72",
+      "18",
+      "36",
+      "216"
+    ],
+    "options_hi": [
+      "72",
+      "18",
+      "36",
+      "216"
+    ],
+    "correct_index": 2,
+    "explanation_en": "LCM(12, 18) = (12 x 18) / HCF(12, 18) = 216 / 6 = 36.",
+    "explanation_hi": "LCM(12, 18) = (12 x 18) / 6 = 36।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the LCM of 50 and 75?",
+    "question_hi": "50 और 75 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "75",
+      "150",
+      "3750",
+      "300"
+    ],
+    "options_hi": [
+      "75",
+      "150",
+      "3750",
+      "300"
+    ],
+    "correct_index": 1,
+    "explanation_en": "LCM(50, 75) = (50 x 75) / HCF(50, 75) = 3750 / 25 = 150.",
+    "explanation_hi": "LCM(50, 75) = (50 x 75) / 25 = 150।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Given that HCF(105, 175) = 35, find LCM(105, 175).",
+    "question_hi": "यदि HCF(105, 175) = 35 दिया गया है, तो LCM(105, 175) ज्ञात कीजिए।",
+    "options_en": [
+      "262",
+      "1050",
+      "560",
+      "525"
+    ],
+    "options_hi": [
+      "262",
+      "1050",
+      "560",
+      "525"
+    ],
+    "correct_index": 3,
+    "explanation_en": "LCM = (105 x 175) / 35 = 525.",
+    "explanation_hi": "LCM = (105 x 175) / 35 = 525।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "The HCF of two numbers is 6 and their LCM is 180. If one number is 30, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 6 और LCM 180 है। यदि एक संख्या 30 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "36",
+      "42",
+      "41",
+      "18"
+    ],
+    "options_hi": [
+      "36",
+      "42",
+      "41",
+      "18"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (6 x 180) / 30 = 36.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (6 x 180) / 30 = 36।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 23/(2^3 x 5^2) is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 23/(2^3 x 5^2) का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Non-terminating repeating",
+      "Terminating",
+      "Non-terminating non-repeating",
+      "Undefined"
+    ],
+    "options_hi": [
+      "असांत आवर्ती",
+      "सांत (Terminating)",
+      "असांत अनावर्ती",
+      "अपरिभाषित"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In lowest form, Denominator is 2^3 x 5^2, so the decimal expansion is terminating.",
+    "explanation_hi": "सरलतम रूप में Denominator is 2^3 x 5^2, अतः दशमलव प्रसार सांत है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In the prime factorization of 96, what is the sum of the exponents of all prime factors?",
+    "question_hi": "96 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "options_hi": [
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "correct_index": 2,
+    "explanation_en": "96 = 2^5 x 3. Sum of exponents = 5 + 1 = 6.",
+    "explanation_hi": "96 = 2^5 x 3। घातांकों का योग = 6।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "After how many decimal places will the decimal expansion of 9 / (2^6 x 5^3) terminate?",
+    "question_hi": "9 / (2^6 x 5^3) का दशमलव प्रसार कितने दशमलव स्थानों के बाद सांत हो जाएगा?",
+    "options_en": [
+      "5",
+      "7",
+      "8",
+      "6"
+    ],
+    "options_hi": [
+      "5",
+      "7",
+      "8",
+      "6"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A fraction p/(2^n x 5^m) terminates after max(n, m) decimal places, which here is 6.",
+    "explanation_hi": "p/(2^n x 5^m) का दशमलव प्रसार max(n, m) = 6 स्थानों के बाद सांत होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which of the following is the smallest composite number?",
+    "question_hi": "निम्नलिखित में से सबसे छोटी भाज्य (composite) संख्या कौन-सी है?",
+    "options_en": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "1 is neither prime nor composite; 2 and 3 are prime; 4 is the smallest composite number.",
+    "explanation_hi": "1 न अभाज्य है न भाज्य; 2 और 3 अभाज्य हैं; अतः 4 सबसे छोटी भाज्य संख्या है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "For some integer m, every positive odd integer square is of the form:",
+    "question_hi": "किसी धनात्मक विषम पूर्णांक का वर्ग किस रूप का होता है (जहाँ k कोई पूर्णांक है)?",
+    "options_en": [
+      "8k + 3",
+      "8k + 1",
+      "8k + 5",
+      "8k + 2"
+    ],
+    "options_hi": [
+      "8k + 3",
+      "8k + 1",
+      "8k + 5",
+      "8k + 2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "For any odd integer 2n+1, (2n+1)^2 = 4n(n+1) + 1. Since n(n+1) is even, it equals 8k + 1.",
+    "explanation_hi": "विषम पूर्णांक (2n+1) का वर्ग 4n(n+1) + 1 = 8k + 1 के रूप का होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 144 and 198?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 144 और 198 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "20",
+      "9",
+      "36",
+      "18"
+    ],
+    "options_hi": [
+      "20",
+      "9",
+      "36",
+      "18"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both 144 and 198 are divisible by 18, and 8 and 11 are co-prime, so HCF = 18.",
+    "explanation_hi": "144 और 198 दोनों 18 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 18।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the LCM of 15 and 20?",
+    "question_hi": "15 और 20 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "60",
+      "120",
+      "30",
+      "300"
+    ],
+    "options_hi": [
+      "60",
+      "120",
+      "30",
+      "300"
+    ],
+    "correct_index": 0,
+    "explanation_en": "LCM(15, 20) = (15 x 20) / HCF(15, 20) = 300 / 5 = 60.",
+    "explanation_hi": "LCM(15, 20) = (15 x 20) / 5 = 60।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the LCM of 11 and 13?",
+    "question_hi": "11 और 13 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "286",
+      "143",
+      "71",
+      "154"
+    ],
+    "options_hi": [
+      "286",
+      "143",
+      "71",
+      "154"
+    ],
+    "correct_index": 1,
+    "explanation_en": "LCM(11, 13) = (11 x 13) / HCF(11, 13) = 143 / 1 = 143.",
+    "explanation_hi": "LCM(11, 13) = (11 x 13) / 1 = 143।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Given that HCF(112, 168) = 56, find LCM(112, 168).",
+    "question_hi": "यदि HCF(112, 168) = 56 दिया गया है, तो LCM(112, 168) ज्ञात कीजिए।",
+    "options_en": [
+      "672",
+      "392",
+      "336",
+      "168"
+    ],
+    "options_hi": [
+      "672",
+      "392",
+      "336",
+      "168"
+    ],
+    "correct_index": 2,
+    "explanation_en": "LCM = (112 x 168) / 56 = 336.",
+    "explanation_hi": "LCM = (112 x 168) / 56 = 336।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "The HCF of two numbers is 5 and their LCM is 150. If one number is 25, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 5 और LCM 150 है। यदि एक संख्या 25 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "60",
+      "35",
+      "15",
+      "30"
+    ],
+    "options_hi": [
+      "60",
+      "35",
+      "15",
+      "30"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (5 x 150) / 25 = 30.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (5 x 150) / 25 = 30।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 129/(2^2 x 5^7 x 7^5) is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 129/(2^2 x 5^7 x 7^5) का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Terminating",
+      "Non-terminating non-repeating",
+      "Non-terminating repeating",
+      "Integer"
+    ],
+    "options_hi": [
+      "सांत",
+      "असांत अनावर्ती",
+      "असांत आवर्ती (Non-terminating repeating)",
+      "पूर्णांक"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In lowest form, Denominator has factor 7^5, so the decimal expansion is non-terminating repeating.",
+    "explanation_hi": "सरलतम रूप में Denominator has factor 7^5, अतः दशमलव प्रसार असांत आवर्ती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In the prime factorization of 144, what is the sum of the exponents of all prime factors?",
+    "question_hi": "144 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "8",
+      "6",
+      "5",
+      "7"
+    ],
+    "options_hi": [
+      "8",
+      "6",
+      "5",
+      "7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "144 = 2^4 x 3^2. Sum of exponents = 4 + 2 = 6.",
+    "explanation_hi": "144 = 2^4 x 3^2। घातांकों का योग = 6।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "After how many decimal places will the decimal expansion of 17 / (2^2 x 5^4) terminate?",
+    "question_hi": "17 / (2^2 x 5^4) का दशमलव प्रसार कितने दशमलव स्थानों के बाद सांत हो जाएगा?",
+    "options_en": [
+      "3",
+      "6",
+      "5",
+      "4"
+    ],
+    "options_hi": [
+      "3",
+      "6",
+      "5",
+      "4"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A fraction p/(2^n x 5^m) terminates after max(n, m) decimal places, which here is 4.",
+    "explanation_hi": "p/(2^n x 5^m) का दशमलव प्रसार max(n, m) = 4 स्थानों के बाद सांत होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which of the following is the smallest prime number?",
+    "question_hi": "सबसे छोटी अभाज्य संख्या कौन-सी है?",
+    "options_en": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "options_hi": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "correct_index": 0,
+    "explanation_en": "2 is the smallest prime number and the only even prime number.",
+    "explanation_hi": "2 सबसे छोटी अभाज्य संख्या है और एकमात्र सम अभाज्य संख्या भी है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If a and b are two positive integers such that a = bq + r, then HCF(a, b) is equal to:",
+    "question_hi": "यदि दो धनात्मक पूर्णांक a और b के लिए a = bq + r हो, तो HCF(a, b) किसके बराबर होगा?",
+    "options_en": [
+      "HCF(a, r)",
+      "HCF(b, r)",
+      "HCF(q, r)",
+      "HCF(a, q)"
+    ],
+    "options_hi": [
+      "HCF(a, r)",
+      "HCF(b, r)",
+      "HCF(q, r)",
+      "HCF(a, q)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "This property forms the core step of Euclid's division algorithm: HCF(a, b) = HCF(b, r).",
+    "explanation_hi": "यूक्लिड विभाजन एल्गोरिथ्म के मुख्य गुण के अनुसार HCF(a, b) = HCF(b, r) होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 72 and 120?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 72 और 120 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "12",
+      "48",
+      "24",
+      "26"
+    ],
+    "options_hi": [
+      "12",
+      "48",
+      "24",
+      "26"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Both 72 and 120 are divisible by 24, and 3 and 5 are co-prime, so HCF = 24.",
+    "explanation_hi": "72 और 120 दोनों 24 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 24।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the LCM of 24 and 36?",
+    "question_hi": "24 और 36 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "864",
+      "144",
+      "36",
+      "72"
+    ],
+    "options_hi": [
+      "864",
+      "144",
+      "36",
+      "72"
+    ],
+    "correct_index": 3,
+    "explanation_en": "LCM(24, 36) = (24 x 36) / HCF(24, 36) = 864 / 12 = 72.",
+    "explanation_hi": "LCM(24, 36) = (24 x 36) / 12 = 72।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the LCM of 7 and 19?",
+    "question_hi": "7 और 19 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "266",
+      "66",
+      "133",
+      "140"
+    ],
+    "options_hi": [
+      "266",
+      "66",
+      "133",
+      "140"
+    ],
+    "correct_index": 2,
+    "explanation_en": "LCM(7, 19) = (7 x 19) / HCF(7, 19) = 133 / 1 = 133.",
+    "explanation_hi": "LCM(7, 19) = (7 x 19) / 1 = 133।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Given that HCF(150, 225) = 75, find LCM(150, 225).",
+    "question_hi": "यदि HCF(150, 225) = 75 दिया गया है, तो LCM(150, 225) ज्ञात कीजिए।",
+    "options_en": [
+      "900",
+      "450",
+      "225",
+      "525"
+    ],
+    "options_hi": [
+      "900",
+      "450",
+      "225",
+      "525"
+    ],
+    "correct_index": 1,
+    "explanation_en": "LCM = (150 x 225) / 75 = 450.",
+    "explanation_hi": "LCM = (150 x 225) / 75 = 450।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "The HCF of two numbers is 10 and their LCM is 200. If one number is 40, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 10 और LCM 200 है। यदि एक संख्या 40 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "25",
+      "55",
+      "60",
+      "50"
+    ],
+    "options_hi": [
+      "25",
+      "55",
+      "60",
+      "50"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (10 x 200) / 40 = 50.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (10 x 200) / 40 = 50।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 6/15 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 6/15 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Terminating",
+      "Non-terminating repeating",
+      "Non-terminating non-repeating",
+      "Undefined"
+    ],
+    "options_hi": [
+      "सांत (Terminating)",
+      "असांत आवर्ती",
+      "असांत अनावर्ती",
+      "अपरिभाषित"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In lowest form, 6/15 simplifies to 2/5 (denominator 5), so the decimal expansion is terminating.",
+    "explanation_hi": "सरलतम रूप में 6/15 simplifies to 2/5 (denominator 5), अतः दशमलव प्रसार सांत है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In the prime factorization of 180, what is the sum of the exponents of all prime factors?",
+    "question_hi": "180 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "6",
+      "5",
+      "7",
+      "4"
+    ],
+    "options_hi": [
+      "6",
+      "5",
+      "7",
+      "4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "180 = 2^2 x 3^2 x 5. Sum of exponents = 2 + 2 + 1 = 5.",
+    "explanation_hi": "180 = 2^2 x 3^2 x 5। घातांकों का योग = 5।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "After how many decimal places will the decimal expansion of 21 / (2^7 x 5^3) terminate?",
+    "question_hi": "21 / (2^7 x 5^3) का दशमलव प्रसार कितने दशमलव स्थानों के बाद सांत हो जाएगा?",
+    "options_en": [
+      "9",
+      "8",
+      "7",
+      "6"
+    ],
+    "options_hi": [
+      "9",
+      "8",
+      "7",
+      "6"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A fraction p/(2^n x 5^m) terminates after max(n, m) decimal places, which here is 7.",
+    "explanation_hi": "p/(2^n x 5^m) का दशमलव प्रसार max(n, m) = 7 स्थानों के बाद सांत होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the HCF of the smallest prime number and the smallest composite number?",
+    "question_hi": "सबसे छोटी अभाज्य संख्या और सबसे छोटी भाज्य संख्या का HCF क्या है?",
+    "options_en": [
+      "8",
+      "1",
+      "4",
+      "2"
+    ],
+    "options_hi": [
+      "8",
+      "1",
+      "4",
+      "2"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Smallest prime = 2 and smallest composite = 4. HCF(2, 4) = 2.",
+    "explanation_hi": "सबसे छोटी अभाज्य = 2 और सबसे छोटी भाज्य = 4। अतः HCF(2, 4) = 2।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which of the following numbers is composite?",
+    "question_hi": "निम्नलिखित में से कौन-सी संख्या भाज्य (composite) है?",
+    "options_en": [
+      "17",
+      "23",
+      "7 x 11 x 13 + 13",
+      "31"
+    ],
+    "options_hi": [
+      "17",
+      "23",
+      "7 x 11 x 13 + 13",
+      "31"
+    ],
+    "correct_index": 2,
+    "explanation_en": "7 x 11 x 13 + 13 = 13(7 x 11 + 1) = 13 x 78, which has factors other than 1 and itself.",
+    "explanation_hi": "7 x 11 x 13 + 13 = 13 x 78, जिसके 1 और स्वयं के अलावा गुणनखंड हैं, अतः यह भाज्य है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 45 and 75?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 45 और 75 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "7",
+      "15",
+      "17",
+      "30"
+    ],
+    "options_hi": [
+      "7",
+      "15",
+      "17",
+      "30"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Both 45 and 75 are divisible by 15, and 3 and 5 are co-prime, so HCF = 15.",
+    "explanation_hi": "45 और 75 दोनों 15 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 15।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the LCM of 6 and 20?",
+    "question_hi": "6 और 20 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "80",
+      "30",
+      "120",
+      "60"
+    ],
+    "options_hi": [
+      "80",
+      "30",
+      "120",
+      "60"
+    ],
+    "correct_index": 3,
+    "explanation_en": "LCM(6, 20) = (6 x 20) / HCF(6, 20) = 120 / 2 = 60.",
+    "explanation_hi": "LCM(6, 20) = (6 x 20) / 2 = 60।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the LCM of 8 and 12?",
+    "question_hi": "8 और 12 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "24",
+      "48",
+      "12",
+      "96"
+    ],
+    "options_hi": [
+      "24",
+      "48",
+      "12",
+      "96"
+    ],
+    "correct_index": 0,
+    "explanation_en": "LCM(8, 12) = (8 x 12) / HCF(8, 12) = 96 / 4 = 24.",
+    "explanation_hi": "LCM(8, 12) = (8 x 12) / 4 = 24।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Given that HCF(210, 315) = 105, find LCM(210, 315).",
+    "question_hi": "यदि HCF(210, 315) = 105 दिया गया है, तो LCM(210, 315) ज्ञात कीजिए।",
+    "options_en": [
+      "735",
+      "630",
+      "1260",
+      "315"
+    ],
+    "options_hi": [
+      "735",
+      "630",
+      "1260",
+      "315"
+    ],
+    "correct_index": 1,
+    "explanation_en": "LCM = (210 x 315) / 105 = 630.",
+    "explanation_hi": "LCM = (210 x 315) / 105 = 630।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "The HCF of two numbers is 20 and their LCM is 240. If one number is 60, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 20 और LCM 240 है। यदि एक संख्या 60 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "85",
+      "100",
+      "80",
+      "40"
+    ],
+    "options_hi": [
+      "85",
+      "100",
+      "80",
+      "40"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (20 x 240) / 60 = 80.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (20 x 240) / 60 = 80।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 35/50 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 35/50 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Undefined",
+      "Non-terminating repeating",
+      "Non-terminating non-repeating",
+      "Terminating"
+    ],
+    "options_hi": [
+      "अपरिभाषित",
+      "असांत आवर्ती",
+      "असांत अनावर्ती",
+      "सांत (Terminating)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In lowest form, 35/50 simplifies to 7/10 = 7/(2 x 5), so the decimal expansion is terminating.",
+    "explanation_hi": "सरलतम रूप में 35/50 simplifies to 7/10 = 7/(2 x 5), अतः दशमलव प्रसार सांत है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In the prime factorization of 210, what is the sum of the exponents of all prime factors?",
+    "question_hi": "210 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "options_hi": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "210 = 2 x 3 x 5 x 7. Sum of exponents = 1 + 1 + 1 + 1 = 4.",
+    "explanation_hi": "210 = 2 x 3 x 5 x 7। घातांकों का योग = 4।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "After how many decimal places will the decimal expansion of 31 / (2^3 x 5^4) terminate?",
+    "question_hi": "31 / (2^3 x 5^4) का दशमलव प्रसार कितने दशमलव स्थानों के बाद सांत हो जाएगा?",
+    "options_en": [
+      "6",
+      "4",
+      "3",
+      "5"
+    ],
+    "options_hi": [
+      "6",
+      "4",
+      "3",
+      "5"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A fraction p/(2^n x 5^m) terminates after max(n, m) decimal places, which here is 4.",
+    "explanation_hi": "p/(2^n x 5^m) का दशमलव प्रसार max(n, m) = 4 स्थानों के बाद सांत होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the LCM of the smallest prime number and the smallest composite number?",
+    "question_hi": "सबसे छोटी अभाज्य संख्या और सबसे छोटी भाज्य संख्या का LCM क्या है?",
+    "options_en": [
+      "8",
+      "6",
+      "2",
+      "4"
+    ],
+    "options_hi": [
+      "8",
+      "6",
+      "2",
+      "4"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Smallest prime = 2 and smallest composite = 4. LCM(2, 4) = 4.",
+    "explanation_hi": "सबसे छोटी अभाज्य = 2 और सबसे छोटी भाज्य = 4। अतः LCM(2, 4) = 4।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the value of (3 + sqrt(3))(3 - sqrt(3))?",
+    "question_hi": "(3 + sqrt(3))(3 - sqrt(3)) का मान क्या है?",
+    "options_en": [
+      "6 (Rational)",
+      "6*sqrt(3) (Irrational)",
+      "12 (Rational)",
+      "3 (Rational)"
+    ],
+    "options_hi": [
+      "6 (परिमेय)",
+      "6*sqrt(3) (अपरिमेय)",
+      "12 (परिमेय)",
+      "3 (परिमेय)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Using (a+b)(a-b) = a^2 - b^2: 3^2 - (sqrt(3))^2 = 9 - 3 = 6, which is rational.",
+    "explanation_hi": "(a+b)(a-b) = a^2 - b^2 से 9 - 3 = 6, जो एक परिमेय संख्या है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 84 and 108?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 84 और 108 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "24",
+      "12",
+      "6",
+      "14"
+    ],
+    "options_hi": [
+      "24",
+      "12",
+      "6",
+      "14"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Both 84 and 108 are divisible by 12, and 7 and 9 are co-prime, so HCF = 12.",
+    "explanation_hi": "84 और 108 दोनों 12 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 12।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the LCM of 26 and 91?",
+    "question_hi": "26 और 91 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "91",
+      "364",
+      "182",
+      "2366"
+    ],
+    "options_hi": [
+      "91",
+      "364",
+      "182",
+      "2366"
+    ],
+    "correct_index": 2,
+    "explanation_en": "LCM(26, 91) = (26 x 91) / HCF(26, 91) = 2366 / 13 = 182.",
+    "explanation_hi": "LCM(26, 91) = (26 x 91) / 13 = 182।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the LCM of 16 and 20?",
+    "question_hi": "16 और 20 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "320",
+      "160",
+      "40",
+      "80"
+    ],
+    "options_hi": [
+      "320",
+      "160",
+      "40",
+      "80"
+    ],
+    "correct_index": 3,
+    "explanation_en": "LCM(16, 20) = (16 x 20) / HCF(16, 20) = 320 / 4 = 80.",
+    "explanation_hi": "LCM(16, 20) = (16 x 20) / 4 = 80।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Given that HCF(42, 70) = 14, find LCM(42, 70).",
+    "question_hi": "यदि HCF(42, 70) = 14 दिया गया है, तो LCM(42, 70) ज्ञात कीजिए।",
+    "options_en": [
+      "224",
+      "420",
+      "210",
+      "105"
+    ],
+    "options_hi": [
+      "224",
+      "420",
+      "210",
+      "105"
+    ],
+    "correct_index": 2,
+    "explanation_en": "LCM = (42 x 70) / 14 = 210.",
+    "explanation_hi": "LCM = (42 x 70) / 14 = 210।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "The HCF of two numbers is 25 and their LCM is 300. If one number is 75, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 25 और LCM 300 है। यदि एक संख्या 75 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "105",
+      "100",
+      "50",
+      "125"
+    ],
+    "options_hi": [
+      "105",
+      "100",
+      "50",
+      "125"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (25 x 300) / 75 = 100.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (25 x 300) / 75 = 100।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 77/210 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 77/210 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Integer",
+      "Non-terminating non-repeating",
+      "Terminating",
+      "Non-terminating repeating"
+    ],
+    "options_hi": [
+      "पूर्णांक",
+      "असांत अनावर्ती",
+      "सांत",
+      "असांत आवर्ती (Non-terminating repeating)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In lowest form, 77/210 simplifies to 11/30 = 11/(2 x 3 x 5), so the decimal expansion is non-terminating repeating.",
+    "explanation_hi": "सरलतम रूप में 77/210 simplifies to 11/30 = 11/(2 x 3 x 5), अतः दशमलव प्रसार असांत आवर्ती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In the prime factorization of 240, what is the sum of the exponents of all prime factors?",
+    "question_hi": "240 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "6",
+      "7",
+      "8",
+      "5"
+    ],
+    "options_hi": [
+      "6",
+      "7",
+      "8",
+      "5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "240 = 2^4 x 3 x 5. Sum of exponents = 4 + 1 + 1 = 6.",
+    "explanation_hi": "240 = 2^4 x 3 x 5। घातांकों का योग = 6।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "After how many decimal places will the decimal expansion of 1 / (2^2 x 5^2) terminate?",
+    "question_hi": "1 / (2^2 x 5^2) का दशमलव प्रसार कितने दशमलव स्थानों के बाद सांत हो जाएगा?",
+    "options_en": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "options_hi": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A fraction p/(2^n x 5^m) terminates after max(n, m) decimal places, which here is 2.",
+    "explanation_hi": "p/(2^n x 5^m) का दशमलव प्रसार max(n, m) = 2 स्थानों के बाद सांत होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Pi (π) is which type of number?",
+    "question_hi": "पाई (π) किस प्रकार की संख्या है?",
+    "options_en": [
+      "Integer",
+      "Rational number",
+      "Irrational number",
+      "Natural number"
+    ],
+    "options_hi": [
+      "पूर्णांक",
+      "परिमेय संख्या",
+      "अपरिमेय संख्या",
+      "प्राकृत संख्या"
+    ],
+    "correct_index": 2,
+    "explanation_en": "π is an irrational number because its decimal expansion is non-terminating and non-repeating.",
+    "explanation_hi": "π एक अपरिमेय संख्या है क्योंकि इसका दशमलव प्रसार असांत और अनावर्ती होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If two numbers have HCF = 1, they are called:",
+    "question_hi": "यदि दो संख्याओं का म.स. (HCF) 1 हो, तो वे क्या कहलाती हैं?",
+    "options_en": [
+      "Perfect squares",
+      "Twin primes",
+      "Composite numbers",
+      "Co-prime numbers"
+    ],
+    "options_hi": [
+      "पूर्ण वर्ग",
+      "युग्म अभाज्य",
+      "भाज्य संख्याएँ",
+      "सह-अभाज्य संख्याएँ"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Pairs of integers with HCF = 1 are called co-prime (relatively prime) numbers.",
+    "explanation_hi": "जिन दो संख्याओं का HCF 1 होता है उन्हें सह-अभाज्य संख्याएँ कहते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 56 and 88?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 56 और 88 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "16",
+      "4",
+      "8",
+      "10"
+    ],
+    "options_hi": [
+      "16",
+      "4",
+      "8",
+      "10"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Both 56 and 88 are divisible by 8, and 7 and 11 are co-prime, so HCF = 8.",
+    "explanation_hi": "56 और 88 दोनों 8 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 8।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the LCM of 18 and 24?",
+    "question_hi": "18 और 24 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "36",
+      "72",
+      "432",
+      "144"
+    ],
+    "options_hi": [
+      "36",
+      "72",
+      "432",
+      "144"
+    ],
+    "correct_index": 1,
+    "explanation_en": "LCM(18, 24) = (18 x 24) / HCF(18, 24) = 432 / 6 = 72.",
+    "explanation_hi": "LCM(18, 24) = (18 x 24) / 6 = 72।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Given that HCF(306, 657) = 9, find LCM(306, 657).",
+    "question_hi": "यदि HCF(306, 657) = 9 दिया गया है, तो LCM(306, 657) ज्ञात कीजिए।",
+    "options_en": [
+      "11169",
+      "44676",
+      "22347",
+      "22338"
+    ],
+    "options_hi": [
+      "11169",
+      "44676",
+      "22347",
+      "22338"
+    ],
+    "correct_index": 3,
+    "explanation_en": "LCM = (306 x 657) / 9 = 22338.",
+    "explanation_hi": "LCM = (306 x 657) / 9 = 22338।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Given that HCF(36, 60) = 12, find LCM(36, 60).",
+    "question_hi": "यदि HCF(36, 60) = 12 दिया गया है, तो LCM(36, 60) ज्ञात कीजिए।",
+    "options_en": [
+      "180",
+      "192",
+      "360",
+      "90"
+    ],
+    "options_hi": [
+      "180",
+      "192",
+      "360",
+      "90"
+    ],
+    "correct_index": 0,
+    "explanation_en": "LCM = (36 x 60) / 12 = 180.",
+    "explanation_hi": "LCM = (36 x 60) / 12 = 180।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The HCF of two numbers is 13 and their LCM is 195. If one number is 39, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 13 और LCM 195 है। यदि एक संख्या 39 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "78",
+      "65",
+      "70",
+      "32"
+    ],
+    "options_hi": [
+      "78",
+      "65",
+      "70",
+      "32"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (13 x 195) / 39 = 65.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (13 x 195) / 39 = 65।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 11/80 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 11/80 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Non-terminating non-repeating",
+      "Non-terminating repeating",
+      "Terminating",
+      "Undefined"
+    ],
+    "options_hi": [
+      "असांत अनावर्ती",
+      "असांत आवर्ती",
+      "सांत (Terminating)",
+      "अपरिभाषित"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In lowest form, 80 = 2^4 x 5, so the decimal expansion is terminating.",
+    "explanation_hi": "सरलतम रूप में 80 = 2^4 x 5, अतः दशमलव प्रसार सांत है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In the prime factorization of 360, what is the sum of the exponents of all prime factors?",
+    "question_hi": "360 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "5",
+      "7",
+      "8",
+      "6"
+    ],
+    "options_hi": [
+      "5",
+      "7",
+      "8",
+      "6"
+    ],
+    "correct_index": 3,
+    "explanation_en": "360 = 2^3 x 3^2 x 5. Sum of exponents = 3 + 2 + 1 = 6.",
+    "explanation_hi": "360 = 2^3 x 3^2 x 5। घातांकों का योग = 6।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In Euclid's division lemma a = bq + r, if a = 73 and b = 9, what is the remainder r?",
+    "question_hi": "यूक्लिड विभाजन प्रमेयिका a = bq + r में यदि a = 73 और b = 9 है, तो शेषफल r क्या होगा?",
+    "options_en": [
+      "2",
+      "0",
+      "1",
+      "8"
+    ],
+    "options_hi": [
+      "2",
+      "0",
+      "1",
+      "8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "73 = 9 x 8 + 1, so the quotient q = 8 and remainder r = 1.",
+    "explanation_hi": "73 = 9 x 8 + 1, अतः भागफल q = 8 और शेषफल r = 1।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "22/7 is which type of number?",
+    "question_hi": "22/7 किस प्रकार की संख्या है?",
+    "options_en": [
+      "Whole number",
+      "Rational number",
+      "Prime number",
+      "Irrational number"
+    ],
+    "options_hi": [
+      "पूर्ण संख्या",
+      "परिमेय संख्या",
+      "अभाज्य संख्या",
+      "अपरिमेय संख्या"
+    ],
+    "correct_index": 1,
+    "explanation_en": "22/7 is in p/q form where p=22, q=7 != 0 are integers, so it is a rational number.",
+    "explanation_hi": "22/7, p/q के रूप में है जहाँ p और q पूर्णांक हैं तथा q != 0, इसलिए यह परिमेय संख्या है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which of the following fractions has a non-terminating repeating decimal expansion?",
+    "question_hi": "निम्नलिखित में से किस भिन्न का दशमलव प्रसार असांत आवर्ती है?",
+    "options_en": [
+      "7/80",
+      "13/125",
+      "3/8",
+      "7/210"
+    ],
+    "options_hi": [
+      "7/80",
+      "13/125",
+      "3/8",
+      "7/210"
+    ],
+    "correct_index": 3,
+    "explanation_en": "7/210 = 1/30 = 1/(2 x 3 x 5). Because of factor 3 in denominator, it is non-terminating repeating.",
+    "explanation_hi": "7/210 = 1/30 के हर में 3 गुणनखंड है, इसलिए इसका दशमलव प्रसार असांत आवर्ती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 65 and 117?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 65 और 117 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "13",
+      "26",
+      "6",
+      "15"
+    ],
+    "options_hi": [
+      "13",
+      "26",
+      "6",
+      "15"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Both 65 and 117 are divisible by 13, and 5 and 9 are co-prime, so HCF = 13.",
+    "explanation_hi": "65 और 117 दोनों 13 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 13।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the LCM of 14 and 21?",
+    "question_hi": "14 और 21 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "84",
+      "42",
+      "21",
+      "294"
+    ],
+    "options_hi": [
+      "84",
+      "42",
+      "21",
+      "294"
+    ],
+    "correct_index": 1,
+    "explanation_en": "LCM(14, 21) = (14 x 21) / HCF(14, 21) = 294 / 7 = 42.",
+    "explanation_hi": "LCM(14, 21) = (14 x 21) / 7 = 42।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Given that HCF(96, 404) = 4, find LCM(96, 404).",
+    "question_hi": "यदि HCF(96, 404) = 4 दिया गया है, तो LCM(96, 404) ज्ञात कीजिए।",
+    "options_en": [
+      "19392",
+      "9700",
+      "9696",
+      "4848"
+    ],
+    "options_hi": [
+      "19392",
+      "9700",
+      "9696",
+      "4848"
+    ],
+    "correct_index": 2,
+    "explanation_en": "LCM = (96 x 404) / 4 = 9696.",
+    "explanation_hi": "LCM = (96 x 404) / 4 = 9696।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Given that HCF(24, 40) = 8, find LCM(24, 40).",
+    "question_hi": "यदि HCF(24, 40) = 8 दिया गया है, तो LCM(24, 40) ज्ञात कीजिए।",
+    "options_en": [
+      "60",
+      "128",
+      "240",
+      "120"
+    ],
+    "options_hi": [
+      "60",
+      "128",
+      "240",
+      "120"
+    ],
+    "correct_index": 3,
+    "explanation_en": "LCM = (24 x 40) / 8 = 120.",
+    "explanation_hi": "LCM = (24 x 40) / 8 = 120।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The HCF of two numbers is 17 and their LCM is 255. If one number is 51, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 17 और LCM 255 है। यदि एक संख्या 51 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "102",
+      "90",
+      "85",
+      "42"
+    ],
+    "options_hi": [
+      "102",
+      "90",
+      "85",
+      "42"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (17 x 255) / 51 = 85.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (17 x 255) / 51 = 85।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 19/30 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 19/30 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Non-terminating non-repeating",
+      "Non-terminating repeating",
+      "Integer",
+      "Terminating"
+    ],
+    "options_hi": [
+      "असांत अनावर्ती",
+      "असांत आवर्ती (Non-terminating repeating)",
+      "पूर्णांक",
+      "सांत"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In lowest form, 30 = 2 x 3 x 5 (has factor 3), so the decimal expansion is non-terminating repeating.",
+    "explanation_hi": "सरलतम रूप में 30 = 2 x 3 x 5 (has factor 3), अतः दशमलव प्रसार असांत आवर्ती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In the prime factorization of 420, what is the sum of the exponents of all prime factors?",
+    "question_hi": "420 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "4",
+      "7",
+      "6",
+      "5"
+    ],
+    "options_hi": [
+      "4",
+      "7",
+      "6",
+      "5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "420 = 2^2 x 3 x 5 x 7. Sum of exponents = 2 + 1 + 1 + 1 = 5.",
+    "explanation_hi": "420 = 2^2 x 3 x 5 x 7। घातांकों का योग = 5।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In Euclid's division lemma a = bq + r, if a = 100 and b = 11, what is the remainder r?",
+    "question_hi": "यूक्लिड विभाजन प्रमेयिका a = bq + r में यदि a = 100 और b = 11 है, तो शेषफल r क्या होगा?",
+    "options_en": [
+      "1",
+      "2",
+      "0",
+      "9"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "0",
+      "9"
+    ],
+    "correct_index": 0,
+    "explanation_en": "100 = 11 x 9 + 1, so the quotient q = 9 and remainder r = 1.",
+    "explanation_hi": "100 = 11 x 9 + 1, अतः भागफल q = 9 और शेषफल r = 1।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The decimal expansion of a rational number p/q (in lowest form) is terminating if the prime factorization of q is of the form:",
+    "question_hi": "एक परिमेय संख्या p/q (सरलतम रूप) का दशमलव प्रसार सांत (terminating) होता है यदि q का अभाज्य गुणनखंड निम्न रूप का हो:",
+    "options_en": [
+      "2^n x 3^m",
+      "2^n x 5^m",
+      "3^n x 5^m",
+      "7^n x 2^m"
+    ],
+    "options_hi": [
+      "2^n x 3^m",
+      "2^n x 5^m",
+      "3^n x 5^m",
+      "7^n x 2^m"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Only prime factors 2 and 5 in the denominator q produce a terminating decimal.",
+    "explanation_hi": "हर q के अभाज्य गुणनखंड में केवल 2 और 5 होने पर ही दशमलव प्रसार सांत होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For positive integers a = x^3 y^2 and b = x y^3 (x, y are primes), what is HCF(a, b)?",
+    "question_hi": "यदि दो धनात्मक पूर्णांक a = x^3 y^2 और b = x y^3 हैं (x, y अभाज्य), तो HCF(a, b) क्या होगा?",
+    "options_en": [
+      "x^2 y^2",
+      "x^3 y^3",
+      "x y^2",
+      "x y"
+    ],
+    "options_hi": [
+      "x^2 y^2",
+      "x^3 y^3",
+      "x y^2",
+      "x y"
+    ],
+    "correct_index": 2,
+    "explanation_en": "HCF takes the smallest power of each common prime factor: x^1 * y^2.",
+    "explanation_hi": "HCF में उभयनिष्ठ अभाज्य गुणनखंडों की सबसे छोटी घात ली जाती है: x y^2।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 126 and 156?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 126 और 156 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "8",
+      "12",
+      "3",
+      "6"
+    ],
+    "options_hi": [
+      "8",
+      "12",
+      "3",
+      "6"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both 126 and 156 are divisible by 6, and 21 and 26 are co-prime, so HCF = 6.",
+    "explanation_hi": "126 और 156 दोनों 6 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 6।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the LCM of 16 and 24?",
+    "question_hi": "16 और 24 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "96",
+      "24",
+      "48",
+      "384"
+    ],
+    "options_hi": [
+      "96",
+      "24",
+      "48",
+      "384"
+    ],
+    "correct_index": 2,
+    "explanation_en": "LCM(16, 24) = (16 x 24) / HCF(16, 24) = 384 / 8 = 48.",
+    "explanation_hi": "LCM(16, 24) = (16 x 24) / 8 = 48।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Given that HCF(26, 91) = 13, find LCM(26, 91).",
+    "question_hi": "यदि HCF(26, 91) = 13 दिया गया है, तो LCM(26, 91) ज्ञात कीजिए।",
+    "options_en": [
+      "364",
+      "182",
+      "91",
+      "195"
+    ],
+    "options_hi": [
+      "364",
+      "182",
+      "91",
+      "195"
+    ],
+    "correct_index": 1,
+    "explanation_en": "LCM = (26 x 91) / 13 = 182.",
+    "explanation_hi": "LCM = (26 x 91) / 13 = 182।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Given that HCF(54, 90) = 18, find LCM(54, 90).",
+    "question_hi": "यदि HCF(54, 90) = 18 दिया गया है, तो LCM(54, 90) ज्ञात कीजिए।",
+    "options_en": [
+      "135",
+      "540",
+      "288",
+      "270"
+    ],
+    "options_hi": [
+      "135",
+      "540",
+      "288",
+      "270"
+    ],
+    "correct_index": 3,
+    "explanation_en": "LCM = (54 x 90) / 18 = 270.",
+    "explanation_hi": "LCM = (54 x 90) / 18 = 270।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "The HCF of two numbers is 19 and their LCM is 285. If one number is 57, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 19 और LCM 285 है। यदि एक संख्या 57 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "95",
+      "114",
+      "100",
+      "47"
+    ],
+    "options_hi": [
+      "95",
+      "114",
+      "100",
+      "47"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (19 x 285) / 57 = 95.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (19 x 285) / 57 = 95।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 7/40 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 7/40 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Non-terminating repeating",
+      "Terminating",
+      "Non-terminating non-repeating",
+      "Undefined"
+    ],
+    "options_hi": [
+      "असांत आवर्ती",
+      "सांत (Terminating)",
+      "असांत अनावर्ती",
+      "अपरिभाषित"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In lowest form, 40 = 2^3 x 5, so the decimal expansion is terminating.",
+    "explanation_hi": "सरलतम रूप में 40 = 2^3 x 5, अतः दशमलव प्रसार सांत है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In the prime factorization of 500, what is the sum of the exponents of all prime factors?",
+    "question_hi": "500 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "7",
+      "6",
+      "5",
+      "4"
+    ],
+    "options_hi": [
+      "7",
+      "6",
+      "5",
+      "4"
+    ],
+    "correct_index": 2,
+    "explanation_en": "500 = 2^2 x 5^3. Sum of exponents = 2 + 3 = 5.",
+    "explanation_hi": "500 = 2^2 x 5^3। घातांकों का योग = 5।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In Euclid's division lemma a = bq + r, if a = 85 and b = 12, what is the remainder r?",
+    "question_hi": "यूक्लिड विभाजन प्रमेयिका a = bq + r में यदि a = 85 और b = 12 है, तो शेषफल r क्या होगा?",
+    "options_en": [
+      "7",
+      "2",
+      "0",
+      "1"
+    ],
+    "options_hi": [
+      "7",
+      "2",
+      "0",
+      "1"
+    ],
+    "correct_index": 3,
+    "explanation_en": "85 = 12 x 7 + 1, so the quotient q = 7 and remainder r = 1.",
+    "explanation_hi": "85 = 12 x 7 + 1, अतः भागफल q = 7 और शेषफल r = 1।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "The product of a non-zero rational number and an irrational number is always:",
+    "question_hi": "एक शून्येतर परिमेय संख्या और एक अपरिमेय संख्या का गुणनफल हमेशा होता है:",
+    "options_en": [
+      "Rational",
+      "An integer",
+      "Irrational",
+      "Zero"
+    ],
+    "options_hi": [
+      "परिमेय",
+      "पूर्णांक",
+      "अपरिमेय",
+      "शून्य"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A non-zero rational multiplied by an irrational number is always irrational.",
+    "explanation_hi": "शून्येतर परिमेय और अपरिमेय संख्या का गुणनफल सदैव अपरिमेय होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For positive integers a = x^3 y^2 and b = x y^3 (x, y are primes), what is LCM(a, b)?",
+    "question_hi": "यदि दो धनात्मक पूर्णांक a = x^3 y^2 और b = x y^3 हैं (x, y अभाज्य), तो LCM(a, b) क्या होगा?",
+    "options_en": [
+      "x^2 y^3",
+      "x^3 y^3",
+      "x^4 y^5",
+      "x y^2"
+    ],
+    "options_hi": [
+      "x^2 y^3",
+      "x^3 y^3",
+      "x^4 y^5",
+      "x y^2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "LCM takes the highest power of each prime factor present: x^3 * y^3.",
+    "explanation_hi": "LCM में प्रत्येक अभाज्य गुणनखंड की सबसे बड़ी घात ली जाती है: x^3 y^3।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 252 and 594?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 252 और 594 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "20",
+      "9",
+      "36",
+      "18"
+    ],
+    "options_hi": [
+      "20",
+      "9",
+      "36",
+      "18"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both 252 and 594 are divisible by 18, and 14 and 33 are co-prime, so HCF = 18.",
+    "explanation_hi": "252 और 594 दोनों 18 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 18।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the LCM of 20 and 30?",
+    "question_hi": "20 और 30 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "60",
+      "120",
+      "30",
+      "600"
+    ],
+    "options_hi": [
+      "60",
+      "120",
+      "30",
+      "600"
+    ],
+    "correct_index": 0,
+    "explanation_en": "LCM(20, 30) = (20 x 30) / HCF(20, 30) = 600 / 10 = 60.",
+    "explanation_hi": "LCM(20, 30) = (20 x 30) / 10 = 60।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Given that HCF(510, 92) = 2, find LCM(510, 92).",
+    "question_hi": "यदि HCF(510, 92) = 2 दिया गया है, तो LCM(510, 92) ज्ञात कीजिए।",
+    "options_en": [
+      "23462",
+      "23460",
+      "46920",
+      "11730"
+    ],
+    "options_hi": [
+      "23462",
+      "23460",
+      "46920",
+      "11730"
+    ],
+    "correct_index": 1,
+    "explanation_en": "LCM = (510 x 92) / 2 = 23460.",
+    "explanation_hi": "LCM = (510 x 92) / 2 = 23460।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Given that HCF(64, 96) = 32, find LCM(64, 96).",
+    "question_hi": "यदि HCF(64, 96) = 32 दिया गया है, तो LCM(64, 96) ज्ञात कीजिए।",
+    "options_en": [
+      "384",
+      "224",
+      "192",
+      "96"
+    ],
+    "options_hi": [
+      "384",
+      "224",
+      "192",
+      "96"
+    ],
+    "correct_index": 2,
+    "explanation_en": "LCM = (64 x 96) / 32 = 192.",
+    "explanation_hi": "LCM = (64 x 96) / 32 = 192।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "The HCF of two numbers is 21 and their LCM is 210. If one number is 42, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 21 और LCM 210 है। यदि एक संख्या 42 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "52",
+      "126",
+      "110",
+      "105"
+    ],
+    "options_hi": [
+      "52",
+      "126",
+      "110",
+      "105"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (21 x 210) / 42 = 105.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (21 x 210) / 42 = 105।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 17/90 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 17/90 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Terminating",
+      "Non-terminating non-repeating",
+      "Non-terminating repeating",
+      "Integer"
+    ],
+    "options_hi": [
+      "सांत",
+      "असांत अनावर्ती",
+      "असांत आवर्ती (Non-terminating repeating)",
+      "पूर्णांक"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In lowest form, 90 = 2 x 3^2 x 5 (has factor 3), so the decimal expansion is non-terminating repeating.",
+    "explanation_hi": "सरलतम रूप में 90 = 2 x 3^2 x 5 (has factor 3), अतः दशमलव प्रसार असांत आवर्ती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In the prime factorization of 625, what is the sum of the exponents of all prime factors?",
+    "question_hi": "625 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "6",
+      "4",
+      "3",
+      "5"
+    ],
+    "options_hi": [
+      "6",
+      "4",
+      "3",
+      "5"
+    ],
+    "correct_index": 1,
+    "explanation_en": "625 = 5^4. Sum of exponents = 4 = 4.",
+    "explanation_hi": "625 = 5^4। घातांकों का योग = 4।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In Euclid's division lemma a = bq + r, if a = 61 and b = 7, what is the remainder r?",
+    "question_hi": "यूक्लिड विभाजन प्रमेयिका a = bq + r में यदि a = 61 और b = 7 है, तो शेषफल r क्या होगा?",
+    "options_en": [
+      "8",
+      "4",
+      "6",
+      "5"
+    ],
+    "options_hi": [
+      "8",
+      "4",
+      "6",
+      "5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "61 = 7 x 8 + 5, so the quotient q = 8 and remainder r = 5.",
+    "explanation_hi": "61 = 7 x 8 + 5, अतः भागफल q = 8 और शेषफल r = 5।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "The sum of a rational number and an irrational number is always:",
+    "question_hi": "एक परिमेय और एक अपरिमेय संख्या का योगफल हमेशा होता है:",
+    "options_en": [
+      "Irrational",
+      "Rational",
+      "Natural",
+      "Even"
+    ],
+    "options_hi": [
+      "अपरिमेय",
+      "परिमेय",
+      "प्राकृत",
+      "सम"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Adding a rational number to an irrational number always yields an irrational number.",
+    "explanation_hi": "परिमेय और अपरिमेय संख्या का योग सदैव अपरिमेय संख्या होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If p and q are two distinct prime numbers, then their HCF is:",
+    "question_hi": "यदि p और q दो अलग-अलग अभाज्य संख्याएँ हैं, तो उनका HCF कितना होगा?",
+    "options_en": [
+      "p",
+      "1",
+      "q",
+      "pq"
+    ],
+    "options_hi": [
+      "p",
+      "1",
+      "q",
+      "pq"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Distinct prime numbers share no common factor except 1, so HCF(p, q) = 1.",
+    "explanation_hi": "दो भिन्न अभाज्य संख्याओं में 1 के अतिरिक्त कोई उभयनिष्ठ गुणनखंड नहीं होता, अतः HCF = 1।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 306 and 657?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 306 और 657 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "4",
+      "18",
+      "9",
+      "11"
+    ],
+    "options_hi": [
+      "4",
+      "18",
+      "9",
+      "11"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Both 306 and 657 are divisible by 9, and 34 and 73 are co-prime, so HCF = 9.",
+    "explanation_hi": "306 और 657 दोनों 9 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 9।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the LCM of 25 and 35?",
+    "question_hi": "25 और 35 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "875",
+      "350",
+      "87",
+      "175"
+    ],
+    "options_hi": [
+      "875",
+      "350",
+      "87",
+      "175"
+    ],
+    "correct_index": 3,
+    "explanation_en": "LCM(25, 35) = (25 x 35) / HCF(25, 35) = 875 / 5 = 175.",
+    "explanation_hi": "LCM(25, 35) = (25 x 35) / 5 = 175।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Given that HCF(336, 54) = 6, find LCM(336, 54).",
+    "question_hi": "यदि HCF(336, 54) = 6 दिया गया है, तो LCM(336, 54) ज्ञात कीजिए।",
+    "options_en": [
+      "3030",
+      "6048",
+      "3024",
+      "1512"
+    ],
+    "options_hi": [
+      "3030",
+      "6048",
+      "3024",
+      "1512"
+    ],
+    "correct_index": 2,
+    "explanation_en": "LCM = (336 x 54) / 6 = 3024.",
+    "explanation_hi": "LCM = (336 x 54) / 6 = 3024।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Given that HCF(80, 120) = 40, find LCM(80, 120).",
+    "question_hi": "यदि HCF(80, 120) = 40 दिया गया है, तो LCM(80, 120) ज्ञात कीजिए।",
+    "options_en": [
+      "480",
+      "240",
+      "120",
+      "280"
+    ],
+    "options_hi": [
+      "480",
+      "240",
+      "120",
+      "280"
+    ],
+    "correct_index": 1,
+    "explanation_en": "LCM = (80 x 120) / 40 = 240.",
+    "explanation_hi": "LCM = (80 x 120) / 40 = 240।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "The HCF of two numbers is 22 and their LCM is 220. If one number is 44, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 22 और LCM 220 है। यदि एक संख्या 44 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "55",
+      "115",
+      "132",
+      "110"
+    ],
+    "options_hi": [
+      "55",
+      "115",
+      "132",
+      "110"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (22 x 220) / 44 = 110.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (22 x 220) / 44 = 110।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 21/250 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 21/250 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Terminating",
+      "Non-terminating repeating",
+      "Non-terminating non-repeating",
+      "Undefined"
+    ],
+    "options_hi": [
+      "सांत (Terminating)",
+      "असांत आवर्ती",
+      "असांत अनावर्ती",
+      "अपरिभाषित"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In lowest form, 250 = 2 x 5^3, so the decimal expansion is terminating.",
+    "explanation_hi": "सरलतम रूप में 250 = 2 x 5^3, अतः दशमलव प्रसार सांत है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In the prime factorization of 720, what is the sum of the exponents of all prime factors?",
+    "question_hi": "720 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "8",
+      "7",
+      "9",
+      "6"
+    ],
+    "options_hi": [
+      "8",
+      "7",
+      "9",
+      "6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "720 = 2^4 x 3^2 x 5. Sum of exponents = 4 + 2 + 1 = 7.",
+    "explanation_hi": "720 = 2^4 x 3^2 x 5। घातांकों का योग = 7।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In Euclid's division lemma a = bq + r, if a = 125 and b = 15, what is the remainder r?",
+    "question_hi": "यूक्लिड विभाजन प्रमेयिका a = bq + r में यदि a = 125 और b = 15 है, तो शेषफल r क्या होगा?",
+    "options_en": [
+      "4",
+      "6",
+      "5",
+      "8"
+    ],
+    "options_hi": [
+      "4",
+      "6",
+      "5",
+      "8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "125 = 15 x 8 + 5, so the quotient q = 8 and remainder r = 5.",
+    "explanation_hi": "125 = 15 x 8 + 5, अतः भागफल q = 8 और शेषफल r = 5।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which statement correctly describes the Fundamental Theorem of Arithmetic?",
+    "question_hi": "अंकगणित की आधारभूत प्रमेय (Fundamental Theorem of Arithmetic) क्या कहती है?",
+    "options_en": [
+      "Every rational number has a terminating decimal",
+      "Every prime number is odd",
+      "Sum of two primes is always prime",
+      "Every composite number can be expressed uniquely as a product of primes (apart from order)"
+    ],
+    "options_hi": [
+      "प्रत्येक परिमेय संख्या का दशमलव प्रसार सांत होता है",
+      "प्रत्येक अभाज्य संख्या विषम होती है",
+      "दो अभाज्य संख्याओं का योग हमेशा अभाज्य होता है",
+      "प्रत्येक भाज्य संख्या को अभाज्य संख्याओं के गुणनफल के रूप में अद्वितीय ढंग से व्यक्त किया जा सकता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The Fundamental Theorem of Arithmetic guarantees unique prime factorization up to ordering.",
+    "explanation_hi": "अंकगणित की आधारभूत प्रमेय के अनुसार प्रत्येक भाज्य संख्या का अभाज्य गुणनखंड क्रम को छोड़कर अद्वितीय होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 135 and 225?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 135 और 225 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "90",
+      "22",
+      "45",
+      "47"
+    ],
+    "options_hi": [
+      "90",
+      "22",
+      "45",
+      "47"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Both 135 and 225 are divisible by 45, and 3 and 5 are co-prime, so HCF = 45.",
+    "explanation_hi": "135 और 225 दोनों 45 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 45।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 420 and 130?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 420 और 130 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "5",
+      "10",
+      "12",
+      "20"
+    ],
+    "options_hi": [
+      "5",
+      "10",
+      "12",
+      "20"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Both 420 and 130 are divisible by 10, and 42 and 13 are co-prime, so HCF = 10.",
+    "explanation_hi": "420 और 130 दोनों 10 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 10।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the LCM of 28 and 42?",
+    "question_hi": "28 और 42 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "1176",
+      "42",
+      "168",
+      "84"
+    ],
+    "options_hi": [
+      "1176",
+      "42",
+      "168",
+      "84"
+    ],
+    "correct_index": 3,
+    "explanation_en": "LCM(28, 42) = (28 x 42) / HCF(28, 42) = 1176 / 14 = 84.",
+    "explanation_hi": "LCM(28, 42) = (28 x 42) / 14 = 84।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Given that HCF(144, 198) = 18, find LCM(144, 198).",
+    "question_hi": "यदि HCF(144, 198) = 18 दिया गया है, तो LCM(144, 198) ज्ञात कीजिए।",
+    "options_en": [
+      "1584",
+      "1602",
+      "3168",
+      "792"
+    ],
+    "options_hi": [
+      "1584",
+      "1602",
+      "3168",
+      "792"
+    ],
+    "correct_index": 0,
+    "explanation_en": "LCM = (144 x 198) / 18 = 1584.",
+    "explanation_hi": "LCM = (144 x 198) / 18 = 1584।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "The HCF of two numbers is 12 and their LCM is 360. If one number is 60, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 12 और LCM 360 है। यदि एक संख्या 60 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "84",
+      "72",
+      "77",
+      "36"
+    ],
+    "options_hi": [
+      "84",
+      "72",
+      "77",
+      "36"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (12 x 360) / 60 = 72.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (12 x 360) / 60 = 72।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "The HCF of two numbers is 27 and their LCM is 270. If one number is 54, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 27 और LCM 270 है। यदि एक संख्या 54 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "140",
+      "162",
+      "135",
+      "67"
+    ],
+    "options_hi": [
+      "140",
+      "162",
+      "135",
+      "67"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (27 x 270) / 54 = 135.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (27 x 270) / 54 = 135।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 31/75 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 31/75 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Integer",
+      "Terminating",
+      "Non-terminating non-repeating",
+      "Non-terminating repeating"
+    ],
+    "options_hi": [
+      "पूर्णांक",
+      "सांत",
+      "असांत अनावर्ती",
+      "असांत आवर्ती (Non-terminating repeating)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In lowest form, 75 = 3 x 5^2 (has factor 3), so the decimal expansion is non-terminating repeating.",
+    "explanation_hi": "सरलतम रूप में 75 = 3 x 5^2 (has factor 3), अतः दशमलव प्रसार असांत आवर्ती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In the prime factorization of 840, what is the sum of the exponents of all prime factors?",
+    "question_hi": "840 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "7",
+      "8",
+      "6",
+      "5"
+    ],
+    "options_hi": [
+      "7",
+      "8",
+      "6",
+      "5"
+    ],
+    "correct_index": 2,
+    "explanation_en": "840 = 2^3 x 3 x 5 x 7. Sum of exponents = 3 + 1 + 1 + 1 = 6.",
+    "explanation_hi": "840 = 2^3 x 3 x 5 x 7। घातांकों का योग = 6।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In Euclid's division lemma a = bq + r, if a = 95 and b = 8, what is the remainder r?",
+    "question_hi": "यूक्लिड विभाजन प्रमेयिका a = bq + r में यदि a = 95 और b = 8 है, तो शेषफल r क्या होगा?",
+    "options_en": [
+      "6",
+      "7",
+      "11",
+      "8"
+    ],
+    "options_hi": [
+      "6",
+      "7",
+      "11",
+      "8"
+    ],
+    "correct_index": 1,
+    "explanation_en": "95 = 8 x 11 + 7, so the quotient q = 11 and remainder r = 7.",
+    "explanation_hi": "95 = 8 x 11 + 7, अतः भागफल q = 11 और शेषफल r = 7।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If n is any natural number, then 6^n - 5^n always ends with the digit:",
+    "question_hi": "यदि n कोई प्राकृत संख्या है, तो 6^n - 5^n हमेशा किस अंक पर समाप्त होगा?",
+    "options_en": [
+      "0",
+      "6",
+      "5",
+      "1"
+    ],
+    "options_hi": [
+      "0",
+      "6",
+      "5",
+      "1"
+    ],
+    "correct_index": 3,
+    "explanation_en": "For every natural number n, 6^n ends in 6 and 5^n ends in 5, so 6^n - 5^n ends in 6 - 5 = 1.",
+    "explanation_hi": "प्रत्येक प्राकृत संख्या n के लिए 6^n का इकाई अंक 6 और 5^n का 5 होता है, अतः अंतर 6 - 5 = 1 पर समाप्त होगा।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 196 and 38220?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 196 और 38220 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "196",
+      "392",
+      "98",
+      "198"
+    ],
+    "options_hi": [
+      "196",
+      "392",
+      "98",
+      "198"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Both 196 and 38220 are divisible by 196, and 1 and 195 are co-prime, so HCF = 196.",
+    "explanation_hi": "196 और 38220 दोनों 196 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 196।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 165 and 255?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 165 और 255 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "30",
+      "15",
+      "7",
+      "17"
+    ],
+    "options_hi": [
+      "30",
+      "15",
+      "7",
+      "17"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Both 165 and 255 are divisible by 15, and 11 and 17 are co-prime, so HCF = 15.",
+    "explanation_hi": "165 और 255 दोनों 15 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 15।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the LCM of 32 and 48?",
+    "question_hi": "32 और 48 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "48",
+      "192",
+      "96",
+      "1536"
+    ],
+    "options_hi": [
+      "48",
+      "192",
+      "96",
+      "1536"
+    ],
+    "correct_index": 2,
+    "explanation_en": "LCM(32, 48) = (32 x 48) / HCF(32, 48) = 1536 / 16 = 96.",
+    "explanation_hi": "LCM(32, 48) = (32 x 48) / 16 = 96।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Given that HCF(72, 120) = 24, find LCM(72, 120).",
+    "question_hi": "यदि HCF(72, 120) = 24 दिया गया है, तो LCM(72, 120) ज्ञात कीजिए।",
+    "options_en": [
+      "180",
+      "384",
+      "720",
+      "360"
+    ],
+    "options_hi": [
+      "180",
+      "384",
+      "720",
+      "360"
+    ],
+    "correct_index": 3,
+    "explanation_en": "LCM = (72 x 120) / 24 = 360.",
+    "explanation_hi": "LCM = (72 x 120) / 24 = 360।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "The HCF of two numbers is 15 and their LCM is 450. If one number is 75, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 15 और LCM 450 है। यदि एक संख्या 75 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "105",
+      "95",
+      "90",
+      "45"
+    ],
+    "options_hi": [
+      "105",
+      "95",
+      "90",
+      "45"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (15 x 450) / 75 = 90.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (15 x 450) / 75 = 90।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "The HCF of two numbers is 28 and their LCM is 280. If one number is 56, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 28 और LCM 280 है। यदि एक संख्या 56 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "145",
+      "140",
+      "70",
+      "168"
+    ],
+    "options_hi": [
+      "145",
+      "140",
+      "70",
+      "168"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (28 x 280) / 56 = 140.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (28 x 280) / 56 = 140।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 9/125 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 9/125 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Undefined",
+      "Non-terminating non-repeating",
+      "Non-terminating repeating",
+      "Terminating"
+    ],
+    "options_hi": [
+      "अपरिभाषित",
+      "असांत अनावर्ती",
+      "असांत आवर्ती",
+      "सांत (Terminating)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In lowest form, 125 = 5^3, so the decimal expansion is terminating.",
+    "explanation_hi": "सरलतम रूप में 125 = 5^3, अतः दशमलव प्रसार सांत है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In the prime factorization of 900, what is the sum of the exponents of all prime factors?",
+    "question_hi": "900 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "6",
+      "7",
+      "8",
+      "5"
+    ],
+    "options_hi": [
+      "6",
+      "7",
+      "8",
+      "5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "900 = 2^2 x 3^2 x 5^2. Sum of exponents = 2 + 2 + 2 = 6.",
+    "explanation_hi": "900 = 2^2 x 3^2 x 5^2। घातांकों का योग = 6।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In Euclid's division lemma a = bq + r, if a = 147 and b = 13, what is the remainder r?",
+    "question_hi": "यूक्लिड विभाजन प्रमेयिका a = bq + r में यदि a = 147 और b = 13 है, तो शेषफल r क्या होगा?",
+    "options_en": [
+      "5",
+      "4",
+      "3",
+      "11"
+    ],
+    "options_hi": [
+      "5",
+      "4",
+      "3",
+      "11"
+    ],
+    "correct_index": 1,
+    "explanation_en": "147 = 13 x 11 + 4, so the quotient q = 11 and remainder r = 4.",
+    "explanation_hi": "147 = 13 x 11 + 4, अतः भागफल q = 11 और शेषफल r = 4।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Can 4^n end with the digit 0 for any natural number n?",
+    "question_hi": "क्या किसी प्राकृत संख्या n के लिए 4^n अंक 0 पर समाप्त हो सकता है?",
+    "options_en": [
+      "Yes, for n = 10",
+      "Yes, for n = 5",
+      "No, because 5 is not a prime factor of 4",
+      "Yes, for all even n"
+    ],
+    "options_hi": [
+      "हाँ, n = 10 के लिए",
+      "हाँ, n = 5 के लिए",
+      "नहीं, क्योंकि 4 के अभाज्य गुणनखंड में 5 नहीं है",
+      "हाँ, सभी सम n के लिए"
+    ],
+    "correct_index": 2,
+    "explanation_en": "To end in 0, a number must be divisible by 2 and 5. 4^n = 2^(2n) has no factor of 5.",
+    "explanation_hi": "0 पर समाप्त होने के लिए 2 और 5 दोनों गुणनखंड होने चाहिए। 4^n = 2^(2n) में 5 नहीं है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 867 and 255?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 867 और 255 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "53",
+      "102",
+      "25",
+      "51"
+    ],
+    "options_hi": [
+      "53",
+      "102",
+      "25",
+      "51"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both 867 and 255 are divisible by 51, and 17 and 5 are co-prime, so HCF = 51.",
+    "explanation_hi": "867 और 255 दोनों 51 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 51।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 90 and 144?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 90 और 144 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "36",
+      "9",
+      "18",
+      "20"
+    ],
+    "options_hi": [
+      "36",
+      "9",
+      "18",
+      "20"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Both 90 and 144 are divisible by 18, and 5 and 8 are co-prime, so HCF = 18.",
+    "explanation_hi": "90 और 144 दोनों 18 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 18।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the LCM of 36 and 45?",
+    "question_hi": "36 और 45 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "90",
+      "180",
+      "1620",
+      "360"
+    ],
+    "options_hi": [
+      "90",
+      "180",
+      "1620",
+      "360"
+    ],
+    "correct_index": 1,
+    "explanation_en": "LCM(36, 45) = (36 x 45) / HCF(36, 45) = 1620 / 9 = 180.",
+    "explanation_hi": "LCM(36, 45) = (36 x 45) / 9 = 180।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Given that HCF(45, 75) = 15, find LCM(45, 75).",
+    "question_hi": "यदि HCF(45, 75) = 15 दिया गया है, तो LCM(45, 75) ज्ञात कीजिए।",
+    "options_en": [
+      "112",
+      "450",
+      "240",
+      "225"
+    ],
+    "options_hi": [
+      "112",
+      "450",
+      "240",
+      "225"
+    ],
+    "correct_index": 3,
+    "explanation_en": "LCM = (45 x 75) / 15 = 225.",
+    "explanation_hi": "LCM = (45 x 75) / 15 = 225।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "The HCF of two numbers is 18 and their LCM is 360. If one number is 90, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 18 और LCM 360 है। यदि एक संख्या 90 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "72",
+      "90",
+      "77",
+      "36"
+    ],
+    "options_hi": [
+      "72",
+      "90",
+      "77",
+      "36"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (18 x 360) / 90 = 72.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (18 x 360) / 90 = 72।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "The HCF of two numbers is 30 and their LCM is 300. If one number is 60, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 30 और LCM 300 है। यदि एक संख्या 60 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "180",
+      "150",
+      "155",
+      "75"
+    ],
+    "options_hi": [
+      "180",
+      "150",
+      "155",
+      "75"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (30 x 300) / 60 = 150.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (30 x 300) / 60 = 150।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 13/21 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 13/21 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Non-terminating non-repeating",
+      "Terminating",
+      "Non-terminating repeating",
+      "Integer"
+    ],
+    "options_hi": [
+      "असांत अनावर्ती",
+      "सांत",
+      "असांत आवर्ती (Non-terminating repeating)",
+      "पूर्णांक"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In lowest form, 21 = 3 x 7 (has factors 3 and 7), so the decimal expansion is non-terminating repeating.",
+    "explanation_hi": "सरलतम रूप में 21 = 3 x 7 (has factors 3 and 7), अतः दशमलव प्रसार असांत आवर्ती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In the prime factorization of 1080, what is the sum of the exponents of all prime factors?",
+    "question_hi": "1080 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "6",
+      "8",
+      "9",
+      "7"
+    ],
+    "options_hi": [
+      "6",
+      "8",
+      "9",
+      "7"
+    ],
+    "correct_index": 3,
+    "explanation_en": "1080 = 2^3 x 3^3 x 5. Sum of exponents = 3 + 3 + 1 = 7.",
+    "explanation_hi": "1080 = 2^3 x 3^3 x 5। घातांकों का योग = 7।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In Euclid's division lemma a = bq + r, if a = 214 and b = 17, what is the remainder r?",
+    "question_hi": "यूक्लिड विभाजन प्रमेयिका a = bq + r में यदि a = 214 और b = 17 है, तो शेषफल r क्या होगा?",
+    "options_en": [
+      "11",
+      "9",
+      "10",
+      "12"
+    ],
+    "options_hi": [
+      "11",
+      "9",
+      "10",
+      "12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "214 = 17 x 12 + 10, so the quotient q = 12 and remainder r = 10.",
+    "explanation_hi": "214 = 17 x 12 + 10, अतः भागफल q = 12 और शेषफल r = 10।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Between any two distinct rational numbers, how many rational numbers exist?",
+    "question_hi": "किन्हीं दो भिन्न परिमेय संख्याओं के बीच कितनी परिमेय संख्याएँ होती हैं?",
+    "options_en": [
+      "Ten",
+      "Infinitely many",
+      "None",
+      "Only one"
+    ],
+    "options_hi": [
+      "दस",
+      "अनंत (Infinitely many)",
+      "कोई नहीं",
+      "केवल एक"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Rational numbers are dense: there are infinitely many rationals between any two distinct rationals.",
+    "explanation_hi": "दो भिन्न परिमेय संख्याओं के बीच अनंत परिमेय संख्याएँ स्थित होती हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 96 and 404?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 96 और 404 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "6",
+      "2",
+      "8",
+      "4"
+    ],
+    "options_hi": [
+      "6",
+      "2",
+      "8",
+      "4"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both 96 and 404 are divisible by 4, and 24 and 101 are co-prime, so HCF = 4.",
+    "explanation_hi": "96 और 404 दोनों 4 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 4।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 180 and 252?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 180 और 252 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "36",
+      "72",
+      "18",
+      "38"
+    ],
+    "options_hi": [
+      "36",
+      "72",
+      "18",
+      "38"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Both 180 and 252 are divisible by 36, and 5 and 7 are co-prime, so HCF = 36.",
+    "explanation_hi": "180 और 252 दोनों 36 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 36।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the LCM of 40 and 60?",
+    "question_hi": "40 और 60 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "240",
+      "120",
+      "60",
+      "2400"
+    ],
+    "options_hi": [
+      "240",
+      "120",
+      "60",
+      "2400"
+    ],
+    "correct_index": 1,
+    "explanation_en": "LCM(40, 60) = (40 x 60) / HCF(40, 60) = 2400 / 20 = 120.",
+    "explanation_hi": "LCM(40, 60) = (40 x 60) / 20 = 120।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Given that HCF(84, 108) = 12, find LCM(84, 108).",
+    "question_hi": "यदि HCF(84, 108) = 12 दिया गया है, तो LCM(84, 108) ज्ञात कीजिए।",
+    "options_en": [
+      "1512",
+      "768",
+      "756",
+      "378"
+    ],
+    "options_hi": [
+      "1512",
+      "768",
+      "756",
+      "378"
+    ],
+    "correct_index": 2,
+    "explanation_en": "LCM = (84 x 108) / 12 = 756.",
+    "explanation_hi": "LCM = (84 x 108) / 12 = 756।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The HCF of two numbers is 24 and their LCM is 240. If one number is 48, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 24 और LCM 240 है। यदि एक संख्या 48 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "60",
+      "144",
+      "125",
+      "120"
+    ],
+    "options_hi": [
+      "60",
+      "144",
+      "125",
+      "120"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (24 x 240) / 48 = 120.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (24 x 240) / 48 = 120।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The HCF of two numbers is 35 and their LCM is 350. If one number is 70, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 35 और LCM 350 है। यदि एक संख्या 70 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "210",
+      "180",
+      "175",
+      "87"
+    ],
+    "options_hi": [
+      "210",
+      "180",
+      "175",
+      "87"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (35 x 350) / 70 = 175.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (35 x 350) / 70 = 175।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 27/200 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 27/200 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Non-terminating non-repeating",
+      "Terminating",
+      "Undefined",
+      "Non-terminating repeating"
+    ],
+    "options_hi": [
+      "असांत अनावर्ती",
+      "सांत (Terminating)",
+      "अपरिभाषित",
+      "असांत आवर्ती"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In lowest form, 200 = 2^3 x 5^2, so the decimal expansion is terminating.",
+    "explanation_hi": "सरलतम रूप में 200 = 2^3 x 5^2, अतः दशमलव प्रसार सांत है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In the prime factorization of 1260, what is the sum of the exponents of all prime factors?",
+    "question_hi": "1260 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "5",
+      "8",
+      "7",
+      "6"
+    ],
+    "options_hi": [
+      "5",
+      "8",
+      "7",
+      "6"
+    ],
+    "correct_index": 3,
+    "explanation_en": "1260 = 2^2 x 3^2 x 5 x 7. Sum of exponents = 2 + 2 + 1 + 1 = 6.",
+    "explanation_hi": "1260 = 2^2 x 3^2 x 5 x 7। घातांकों का योग = 6।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In Euclid's division lemma a = bq + r, if a = 305 and b = 19, what is the remainder r?",
+    "question_hi": "यूक्लिड विभाजन प्रमेयिका a = bq + r में यदि a = 305 और b = 19 है, तो शेषफल r क्या होगा?",
+    "options_en": [
+      "1",
+      "2",
+      "0",
+      "16"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "0",
+      "16"
+    ],
+    "correct_index": 0,
+    "explanation_en": "305 = 19 x 16 + 1, so the quotient q = 16 and remainder r = 1.",
+    "explanation_hi": "305 = 19 x 16 + 1, अतः भागफल q = 16 और शेषफल r = 1।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If p is a prime number and p divides a^2 (where a is a positive integer), then:",
+    "question_hi": "यदि p एक अभाज्य संख्या है और p, a^2 को विभाजित करती है (जहाँ a धनात्मक पूर्णांक है), तो:",
+    "options_en": [
+      "p divides a + 1",
+      "p divides a",
+      "a divides p",
+      "p = a"
+    ],
+    "options_hi": [
+      "p, a + 1 को विभाजित करती है",
+      "p, a को विभाजित करती है",
+      "a, p को विभाजित करती है",
+      "p = a"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Euclid's prime theorem, if prime p divides a^2, then p must divide a.",
+    "explanation_hi": "प्रमेय के अनुसार यदि अभाज्य संख्या p, a^2 को विभाजित करती है तो p, a को भी विभाजित करेगी।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 26 and 91?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 26 और 91 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "6",
+      "26",
+      "13",
+      "15"
+    ],
+    "options_hi": [
+      "6",
+      "26",
+      "13",
+      "15"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Both 26 and 91 are divisible by 13, and 2 and 7 are co-prime, so HCF = 13.",
+    "explanation_hi": "26 और 91 दोनों 13 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 13।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Using Euclid's division algorithm or prime factorization, what is the HCF of 48 and 72?",
+    "question_hi": "यूक्लिड विभाजन एल्गोरिथ्म या अभाज्य गुणनखंडन से 48 और 72 का म.स. (HCF) क्या होगा?",
+    "options_en": [
+      "26",
+      "48",
+      "12",
+      "24"
+    ],
+    "options_hi": [
+      "26",
+      "48",
+      "12",
+      "24"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both 48 and 72 are divisible by 24, and 2 and 3 are co-prime, so HCF = 24.",
+    "explanation_hi": "48 और 72 दोनों 24 से विभाज्य हैं और शेष भाग सह-अभाज्य हैं, अतः HCF = 24।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the LCM of 45 and 60?",
+    "question_hi": "45 और 60 का ल.स. (LCM) कितना होगा?",
+    "options_en": [
+      "360",
+      "90",
+      "180",
+      "2700"
+    ],
+    "options_hi": [
+      "360",
+      "90",
+      "180",
+      "2700"
+    ],
+    "correct_index": 2,
+    "explanation_en": "LCM(45, 60) = (45 x 60) / HCF(45, 60) = 2700 / 15 = 180.",
+    "explanation_hi": "LCM(45, 60) = (45 x 60) / 15 = 180।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Given that HCF(56, 88) = 8, find LCM(56, 88).",
+    "question_hi": "यदि HCF(56, 88) = 8 दिया गया है, तो LCM(56, 88) ज्ञात कीजिए।",
+    "options_en": [
+      "1232",
+      "616",
+      "308",
+      "624"
+    ],
+    "options_hi": [
+      "1232",
+      "616",
+      "308",
+      "624"
+    ],
+    "correct_index": 1,
+    "explanation_en": "LCM = (56 x 88) / 8 = 616.",
+    "explanation_hi": "LCM = (56 x 88) / 8 = 616।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The HCF of two numbers is 14 and their LCM is 210. If one number is 42, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 14 और LCM 210 है। यदि एक संख्या 42 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "35",
+      "75",
+      "84",
+      "70"
+    ],
+    "options_hi": [
+      "35",
+      "75",
+      "84",
+      "70"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (14 x 210) / 42 = 70.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (14 x 210) / 42 = 70।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The HCF of two numbers is 36 and their LCM is 360. If one number is 72, find the other number.",
+    "question_hi": "दो संख्याओं का HCF 36 और LCM 360 है। यदि एक संख्या 72 है, तो दूसरी संख्या क्या होगी?",
+    "options_en": [
+      "180",
+      "216",
+      "185",
+      "90"
+    ],
+    "options_hi": [
+      "180",
+      "216",
+      "185",
+      "90"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Other number = (HCF x LCM) / First number = (36 x 360) / 72 = 180.",
+    "explanation_hi": "दूसरी संख्या = (HCF x LCM) / पहली संख्या = (36 x 360) / 72 = 180।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Without long division, state whether the decimal expansion of 41/140 is:",
+    "question_hi": "बिना लंबी विभाजन प्रक्रिया के बताइए कि 41/140 का दशमलव प्रसार कैसा होगा:",
+    "options_en": [
+      "Terminating",
+      "Non-terminating repeating",
+      "Non-terminating non-repeating",
+      "Integer"
+    ],
+    "options_hi": [
+      "सांत",
+      "असांत आवर्ती (Non-terminating repeating)",
+      "असांत अनावर्ती",
+      "पूर्णांक"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In lowest form, 140 = 2^2 x 5 x 7 (has factor 7), so the decimal expansion is non-terminating repeating.",
+    "explanation_hi": "सरलतम रूप में 140 = 2^2 x 5 x 7 (has factor 7), अतः दशमलव प्रसार असांत आवर्ती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In the prime factorization of 1960, what is the sum of the exponents of all prime factors?",
+    "question_hi": "1960 के अभाज्य गुणनखंडन में सभी अभाज्य गुणनखंडों के घातांकों (exponents) का योगफल कितना है?",
+    "options_en": [
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "options_hi": [
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "correct_index": 2,
+    "explanation_en": "1960 = 2^3 x 5 x 7^2. Sum of exponents = 3 + 1 + 2 = 6.",
+    "explanation_hi": "1960 = 2^3 x 5 x 7^2। घातांकों का योग = 6।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In Euclid's division lemma a = bq + r, if a = 412 and b = 23, what is the remainder r?",
+    "question_hi": "यूक्लिड विभाजन प्रमेयिका a = bq + r में यदि a = 412 और b = 23 है, तो शेषफल r क्या होगा?",
+    "options_en": [
+      "17",
+      "22",
+      "20",
+      "21"
+    ],
+    "options_hi": [
+      "17",
+      "22",
+      "20",
+      "21"
+    ],
+    "correct_index": 3,
+    "explanation_en": "412 = 23 x 17 + 21, so the quotient q = 17 and remainder r = 21.",
+    "explanation_hi": "412 = 23 x 17 + 21, अतः भागफल q = 17 और शेषफल r = 21।",
+    "batch_number": 10
+  }
+]
