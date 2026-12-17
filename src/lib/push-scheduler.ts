@@ -1,5 +1,11 @@
 import { sendNotification, setVapidDetails } from "web-push";
 import { getDb } from "./db";
+import {
+  getUserPushRecord,
+  listAllPushRecords,
+  PersistentPushUserRecord,
+  saveUserPushRecord,
+} from "./push-store";
 
 let vapidConfigured = false;
 
@@ -14,23 +20,19 @@ function ensureVapid(): boolean {
   return true;
 }
 
-export async function sendPushToUser(
-  userId: string,
+async function sendToRecord(
+  record: PersistentPushUserRecord,
   payload: { title: string; body: string; url?: string }
-): Promise<{ sent: number; failed: number }> {
+): Promise<{ sent: number; failed: number; expiredEndpoints: string[] }> {
   if (!ensureVapid()) {
     throw new Error("VAPID keys are not configured on the server.");
   }
 
-  const db = getDb();
-  const subs = db
-    .prepare("SELECT id, endpoint, p256dh, auth FROM push_subscriptions WHERE user_id = ?")
-    .all(userId) as Array<{ id: string; endpoint: string; p256dh: string; auth: string }>;
-
   let sent = 0;
   let failed = 0;
+  const expiredEndpoints: string[] = [];
 
-  for (const sub of subs) {
+  for (const sub of record.subscriptions) {
     try {
       await sendNotification(
         {
@@ -44,12 +46,35 @@ export async function sendPushToUser(
       failed++;
       const statusCode = (err as { statusCode?: number }).statusCode;
       if (statusCode === 404 || statusCode === 410) {
-        db.prepare("DELETE FROM push_subscriptions WHERE id = ?").run(sub.id);
+        expiredEndpoints.push(sub.endpoint);
       }
     }
   }
 
-  return { sent, failed };
+  if (expiredEndpoints.length > 0) {
+    const db = getDb();
+    for (const ep of expiredEndpoints) {
+      db.prepare("DELETE FROM push_subscriptions WHERE endpoint = ?").run(ep);
+    }
+    record.subscriptions = record.subscriptions.filter(
+      (s) => !expiredEndpoints.includes(s.endpoint)
+    );
+    await saveUserPushRecord(record);
+  }
+
+  return { sent, failed, expiredEndpoints };
+}
+
+export async function sendPushToUser(
+  userId: string,
+  payload: { title: string; body: string; url?: string }
+): Promise<{ sent: number; failed: number }> {
+  const record = await getUserPushRecord(userId);
+  if (!record || record.subscriptions.length === 0) {
+    return { sent: 0, failed: 0 };
+  }
+  const res = await sendToRecord(record, payload);
+  return { sent: res.sent, failed: res.failed };
 }
 
 function getZonedParts(date: Date, timeZone: string) {
@@ -76,67 +101,55 @@ export async function runReminderCycle(now = new Date()): Promise<{
 }> {
   if (!ensureVapid()) return { checked: 0, dispatched: 0 };
 
+  const records = await listAllPushRecords();
   const db = getDb();
-  const users = db
-    .prepare(
-      `SELECT u.id, u.name, rs.enabled, rs.paused_until, rs.start_hour, rs.end_hour,
-              rs.interval_minutes, rs.timezone, rs.last_sent_slot
-       FROM reminder_settings rs
-       JOIN users u ON u.id = rs.user_id
-       WHERE rs.enabled = 1
-         AND EXISTS (SELECT 1 FROM push_subscriptions ps WHERE ps.user_id = u.id)`
-    )
-    .all() as Array<{
-    id: string;
-    name: string;
-    enabled: number;
-    paused_until: string | null;
-    start_hour: number;
-    end_hour: number;
-    interval_minutes: number;
-    timezone: string;
-    last_sent_slot: string | null;
-  }>;
-
   let dispatched = 0;
 
-  for (const row of users) {
-    if (row.paused_until && new Date(row.paused_until).getTime() > now.getTime()) {
+  for (const rec of records) {
+    if (rec.subscriptions.length === 0 || rec.settings.enabled !== 1) {
+      continue;
+    }
+    if (
+      rec.settings.paused_until &&
+      new Date(rec.settings.paused_until).getTime() > now.getTime()
+    ) {
       continue;
     }
 
-    const tz = row.timezone || "Asia/Kolkata";
+    const tz = rec.settings.timezone || "Asia/Kolkata";
     const { dateStr, hour, minute } = getZonedParts(now, tz);
 
-    if (hour < row.start_hour || hour > row.end_hour) {
+    if (hour < rec.settings.start_hour || hour > rec.settings.end_hour) {
       continue;
     }
 
-    const interval = Math.max(15, row.interval_minutes || 60);
-    const minutesSinceStart = (hour - row.start_hour) * 60 + minute;
+    const interval = Math.max(15, rec.settings.interval_minutes || 60);
+    const minutesSinceStart = (hour - rec.settings.start_hour) * 60 + minute;
     const slotIndex = Math.floor(minutesSinceStart / interval);
     const slotKey = `${dateStr}-slot-${slotIndex}`;
 
-    if (row.last_sent_slot === slotKey) {
+    if (rec.settings.last_sent_slot === slotKey) {
       continue;
     }
 
-    const result = await sendPushToUser(row.id, {
+    const result = await sendToRecord(rec, {
       title: "Jauhar Exam Preparation",
-      body: `Time is running out. Complete your syllabus, ${row.name}!`,
+      body: `Time is running out. Complete your syllabus, ${rec.userName}!`,
       url: "/",
     });
 
     if (result.sent > 0) {
+      rec.settings.last_sent_slot = slotKey;
+      await saveUserPushRecord(rec);
       db.prepare("UPDATE reminder_settings SET last_sent_slot = ? WHERE user_id = ?").run(
         slotKey,
-        row.id
+        rec.userId
       );
       dispatched += result.sent;
     }
   }
 
-  return { checked: users.length, dispatched };
+  return { checked: records.length, dispatched };
 }
 
 declare global {

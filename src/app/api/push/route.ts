@@ -3,6 +3,66 @@ import { NextResponse } from "next/server";
 import { getCurrentUser } from "@/lib/auth";
 import { getDb } from "@/lib/db";
 import { ensureInProcessScheduler, sendPushToUser } from "@/lib/push-scheduler";
+import { getUserPushRecord, saveUserPushRecord } from "@/lib/push-store";
+
+function upsertLocalSub(
+  userId: string,
+  sub: { endpoint: string; keys: { p256dh: string; auth: string } },
+  userAgent: string
+) {
+  const db = getDb();
+  db.prepare(`
+    INSERT INTO push_subscriptions (id, user_id, endpoint, p256dh, auth, user_agent, created_at)
+    VALUES (?, ?, ?, ?, ?, ?, ?)
+    ON CONFLICT(endpoint) DO UPDATE SET
+      user_id = excluded.user_id,
+      p256dh = excluded.p256dh,
+      auth = excluded.auth
+  `).run(
+    crypto.randomUUID(),
+    userId,
+    String(sub.endpoint),
+    String(sub.keys.p256dh),
+    String(sub.keys.auth),
+    userAgent,
+    new Date().toISOString()
+  );
+}
+
+async function syncPersistentSubscription(
+  userId: string,
+  userName: string,
+  sub: { endpoint: string; keys: { p256dh: string; auth: string } },
+  userAgent: string
+) {
+  upsertLocalSub(userId, sub, userAgent);
+  const record = (await getUserPushRecord(userId, userName)) || {
+    userId,
+    userName,
+    settings: {
+      enabled: 1,
+      paused_until: null,
+      start_hour: 6,
+      end_hour: 22,
+      interval_minutes: 60,
+      timezone: "Asia/Kolkata",
+      last_sent_slot: null,
+    },
+    subscriptions: [],
+  };
+  const now = new Date().toISOString();
+  const filtered = record.subscriptions.filter((s) => s.endpoint !== sub.endpoint);
+  filtered.push({
+    endpoint: String(sub.endpoint),
+    p256dh: String(sub.keys.p256dh),
+    auth: String(sub.keys.auth),
+    userAgent,
+    updatedAt: now,
+  });
+  record.userName = userName;
+  record.subscriptions = filtered;
+  await saveUserPushRecord(record);
+}
 
 export async function GET() {
   const user = await getCurrentUser();
@@ -11,29 +71,10 @@ export async function GET() {
   }
 
   ensureInProcessScheduler();
-  const db = getDb();
-
-  const settings = db
-    .prepare("SELECT * FROM reminder_settings WHERE user_id = ?")
-    .get(user.id) as
-    | {
-        enabled: number;
-        paused_until: string | null;
-        start_hour: number;
-        end_hour: number;
-        interval_minutes: number;
-        timezone: string;
-      }
-    | undefined;
-
-  const subCount = (
-    db.prepare("SELECT COUNT(*) as c FROM push_subscriptions WHERE user_id = ?").get(user.id) as {
-      c: number;
-    }
-  ).c;
+  const record = await getUserPushRecord(user.id, user.name);
 
   return NextResponse.json({
-    settings: settings || {
+    settings: record?.settings || {
       enabled: 1,
       paused_until: null,
       start_hour: 6,
@@ -41,7 +82,7 @@ export async function GET() {
       interval_minutes: 60,
       timezone: "Asia/Kolkata",
     },
-    subscriptionCount: subCount,
+    subscriptionCount: record?.subscriptions.length ?? 0,
     vapidPublicKey: process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY?.trim() || null,
     vapidConfigured: Boolean(
       process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY?.trim() && process.env.VAPID_PRIVATE_KEY?.trim()
@@ -57,28 +98,12 @@ export async function POST(req: Request) {
 
   ensureInProcessScheduler();
   const body = await req.json();
-  const db = getDb();
+  const ua = req.headers.get("user-agent") || "";
 
   if (body.action === "send_test") {
-    // Re-sync provided subscription before sending (survives serverless /tmp cold starts)
     const sub = body.subscription;
     if (sub?.endpoint && sub?.keys?.p256dh && sub?.keys?.auth) {
-      db.prepare(`
-        INSERT INTO push_subscriptions (id, user_id, endpoint, p256dh, auth, user_agent, created_at)
-        VALUES (?, ?, ?, ?, ?, ?, ?)
-        ON CONFLICT(endpoint) DO UPDATE SET
-          user_id = excluded.user_id,
-          p256dh = excluded.p256dh,
-          auth = excluded.auth
-      `).run(
-        crypto.randomUUID(),
-        user.id,
-        String(sub.endpoint),
-        String(sub.keys.p256dh),
-        String(sub.keys.auth),
-        req.headers.get("user-agent") || "",
-        new Date().toISOString()
-      );
+      await syncPersistentSubscription(user.id, user.name, sub, ua);
     }
 
     try {
@@ -107,23 +132,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Invalid push subscription object." }, { status: 400 });
   }
 
-  db.prepare(`
-    INSERT INTO push_subscriptions (id, user_id, endpoint, p256dh, auth, user_agent, created_at)
-    VALUES (?, ?, ?, ?, ?, ?, ?)
-    ON CONFLICT(endpoint) DO UPDATE SET
-      user_id = excluded.user_id,
-      p256dh = excluded.p256dh,
-      auth = excluded.auth
-  `).run(
-    crypto.randomUUID(),
-    user.id,
-    String(sub.endpoint),
-    String(sub.keys.p256dh),
-    String(sub.keys.auth),
-    req.headers.get("user-agent") || "",
-    new Date().toISOString()
-  );
-
+  await syncPersistentSubscription(user.id, user.name, sub, ua);
   return NextResponse.json({ ok: true });
 }
 
@@ -161,6 +170,21 @@ export async function PATCH(req: Request) {
       interval_minutes = excluded.interval_minutes
   `).run(user.id, enabled, pausedUntil, startHour, endHour, intervalMinutes);
 
+  const record = await getUserPushRecord(user.id, user.name);
+  if (record) {
+    record.userName = user.name;
+    record.settings = {
+      ...record.settings,
+      enabled,
+      paused_until: pausedUntil,
+      start_hour: startHour,
+      end_hour: endHour,
+      interval_minutes: intervalMinutes,
+      timezone: "Asia/Kolkata",
+    };
+    await saveUserPushRecord(record);
+  }
+
   return NextResponse.json({ ok: true, paused_until: pausedUntil });
 }
 
@@ -179,5 +203,14 @@ export async function DELETE(req: Request) {
   } else {
     db.prepare("DELETE FROM push_subscriptions WHERE user_id = ?").run(user.id);
   }
+
+  const record = await getUserPushRecord(user.id, user.name);
+  if (record) {
+    record.subscriptions = body.endpoint
+      ? record.subscriptions.filter((s) => s.endpoint !== String(body.endpoint))
+      : [];
+    await saveUserPushRecord(record);
+  }
+
   return NextResponse.json({ ok: true });
 }
