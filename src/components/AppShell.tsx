@@ -161,6 +161,27 @@ export function AppShell({
         .then((d) => {
           if (d) setDashboard(d);
         });
+
+      // Silently re-sync existing phone push subscription when app opens
+      if (
+        typeof window !== "undefined" &&
+        "Notification" in window &&
+        Notification.permission === "granted" &&
+        "serviceWorker" in navigator
+      ) {
+        navigator.serviceWorker.ready
+          .then((reg) => reg.pushManager.getSubscription())
+          .then((sub) => {
+            if (sub) {
+              return fetch("/api/push", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ subscription: sub.toJSON() }),
+              });
+            }
+          })
+          .catch(() => {});
+      }
     }
   }, [user]);
 

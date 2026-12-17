@@ -83,6 +83,7 @@ export function CalendarPlanView({
   const [pushSettings, setPushSettings] = useState<ReminderSettings | null>(null);
   const [subCount, setSubCount] = useState(0);
   const [vapidKey, setVapidKey] = useState<string | null>(null);
+  const [vapidReady, setVapidReady] = useState<boolean>(false);
   const [notifPerm, setNotifPerm] = useState<string>("default");
   const [pushStatusMsg, setPushStatusMsg] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -102,6 +103,7 @@ export function CalendarPlanView({
       setPushSettings(p.settings);
       setSubCount(p.subscriptionCount || 0);
       setVapidKey(p.vapidPublicKey || null);
+      setVapidReady(Boolean(p.vapidConfigured));
     }
     if (typeof window !== "undefined" && "Notification" in window) {
       setNotifPerm(Notification.permission);
@@ -151,11 +153,11 @@ export function CalendarPlanView({
   async function subscribeWebPush() {
     setPushStatusMsg(null);
     if (!("Notification" in window) || !("serviceWorker" in navigator) || !("PushManager" in window)) {
-      setPushStatusMsg("Web Push is not supported in this browser. Install as PWA on Chrome/Android.");
+      setPushStatusMsg("Web Push is not supported in this browser. On iPhone, add the app to Home Screen first (iOS 16.4+), or use Chrome on Android.");
       return;
     }
-    if (!vapidKey) {
-      setPushStatusMsg("VAPID public key missing on server.");
+    if (!vapidKey || !vapidReady) {
+      setPushStatusMsg("Server VAPID keys are not set yet. Add NEXT_PUBLIC_VAPID_PUBLIC_KEY and VAPID_PRIVATE_KEY in Vercel Environment Variables.");
       return;
     }
     setBusy(true);
@@ -163,23 +165,39 @@ export function CalendarPlanView({
       const perm = await Notification.requestPermission();
       setNotifPerm(perm);
       if (perm !== "granted") {
-        setPushStatusMsg("Notification permission was denied. Allow notifications in browser settings.");
+        setPushStatusMsg("Notification permission was denied. Allow notifications in browser/site settings.");
         return;
       }
       const reg = await navigator.serviceWorker.register("/sw.js");
       await navigator.serviceWorker.ready;
-      const sub = await reg.pushManager.subscribe({
-        userVisibleOnly: true,
-        applicationServerKey: urlBase64ToUint8Array(vapidKey),
-      });
+      // Reuse existing subscription if keys match, otherwise resubscribe cleanly
+      let sub = await reg.pushManager.getSubscription();
+      if (!sub) {
+        sub = await reg.pushManager.subscribe({
+          userVisibleOnly: true,
+          applicationServerKey: urlBase64ToUint8Array(vapidKey),
+        });
+      }
       const res = await fetch("/api/push", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ subscription: sub.toJSON() }),
       });
       if (res.ok) {
-        setPushStatusMsg("Push notifications enabled! Reminders will arrive even when the app is closed.");
+        setPushStatusMsg("Phone push notifications enabled! Sending a test reminder now...");
         await loadAll();
+        // Immediately test delivery so user sees the notification on their phone right away
+        const testRes = await fetch("/api/push", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ action: "send_test", subscription: sub.toJSON() }),
+        });
+        const testData = await testRes.json();
+        if (testRes.ok) {
+          setPushStatusMsg(`Push active! Study reminder delivered to ${testData.sent} device(s).`);
+        } else {
+          setPushStatusMsg(testData.error || "Subscribed, but test delivery failed.");
+        }
       }
     } catch (err) {
       setPushStatusMsg(err instanceof Error ? err.message : "Failed to subscribe to Web Push.");
@@ -192,14 +210,23 @@ export function CalendarPlanView({
     setBusy(true);
     setPushStatusMsg(null);
     try {
+      let currentSubJson: PushSubscriptionJSON | undefined;
+      if ("serviceWorker" in navigator) {
+        const reg = await navigator.serviceWorker.ready;
+        const existingSub = await reg.pushManager.getSubscription();
+        if (existingSub) currentSubJson = existingSub.toJSON();
+      }
       const res = await fetch("/api/push", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "send_test" }),
+        body: JSON.stringify({ action: "send_test", subscription: currentSubJson }),
       });
       const data = await res.json();
       if (!res.ok) setPushStatusMsg(data.error);
-      else setPushStatusMsg(`Test reminder dispatched to ${data.sent} subscribed device(s)!`);
+      else {
+        setPushStatusMsg(`Reminder notification sent to your phone (${data.sent} device)!`);
+        await loadAll();
+      }
     } finally {
       setBusy(false);
     }
@@ -330,12 +357,30 @@ export function CalendarPlanView({
           </div>
         ) : null}
 
+        {!vapidReady ? (
+          <div
+            role="alert"
+            style={{
+              padding: 10,
+              borderRadius: 10,
+              background: "rgba(255, 90, 31, 0.14)",
+              border: "1px solid rgba(255, 90, 31, 0.4)",
+              fontSize: 12,
+              color: "#fed7aa",
+              marginBottom: 10,
+            }}
+          >
+            Server VAPID keys are not configured on this host yet. Add{" "}
+            <code>NEXT_PUBLIC_VAPID_PUBLIC_KEY</code> and <code>VAPID_PRIVATE_KEY</code> in Vercel Environment Variables.
+          </div>
+        ) : null}
+
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, marginBottom: 10 }}>
-          <button type="button" disabled={busy} onClick={subscribeWebPush} className="btn-primary" style={{ minHeight: 42, fontSize: 13 }}>
+          <button type="button" disabled={busy || !vapidReady} onClick={subscribeWebPush} className="btn-primary" style={{ minHeight: 42, fontSize: 13 }}>
             <Bell size={15} />
             {subCount > 0 ? "Re-sync Push" : "Enable Web Push"}
           </button>
-          <button type="button" disabled={busy || subCount === 0} onClick={sendTestPush} className="btn-secondary" style={{ minHeight: 42, fontSize: 13 }}>
+          <button type="button" disabled={busy || !vapidReady} onClick={sendTestPush} className="btn-secondary" style={{ minHeight: 42, fontSize: 13 }}>
             <Send size={15} /> Test Now
           </button>
         </div>

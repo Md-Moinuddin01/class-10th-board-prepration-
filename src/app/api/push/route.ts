@@ -42,7 +42,10 @@ export async function GET() {
       timezone: "Asia/Kolkata",
     },
     subscriptionCount: subCount,
-    vapidPublicKey: process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY || null,
+    vapidPublicKey: process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY?.trim() || null,
+    vapidConfigured: Boolean(
+      process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY?.trim() && process.env.VAPID_PRIVATE_KEY?.trim()
+    ),
   });
 }
 
@@ -57,6 +60,27 @@ export async function POST(req: Request) {
   const db = getDb();
 
   if (body.action === "send_test") {
+    // Re-sync provided subscription before sending (survives serverless /tmp cold starts)
+    const sub = body.subscription;
+    if (sub?.endpoint && sub?.keys?.p256dh && sub?.keys?.auth) {
+      db.prepare(`
+        INSERT INTO push_subscriptions (id, user_id, endpoint, p256dh, auth, user_agent, created_at)
+        VALUES (?, ?, ?, ?, ?, ?, ?)
+        ON CONFLICT(endpoint) DO UPDATE SET
+          user_id = excluded.user_id,
+          p256dh = excluded.p256dh,
+          auth = excluded.auth
+      `).run(
+        crypto.randomUUID(),
+        user.id,
+        String(sub.endpoint),
+        String(sub.keys.p256dh),
+        String(sub.keys.auth),
+        req.headers.get("user-agent") || "",
+        new Date().toISOString()
+      );
+    }
+
     try {
       const result = await sendPushToUser(user.id, {
         title: "Jauhar Exam Preparation",
@@ -65,7 +89,7 @@ export async function POST(req: Request) {
       });
       if (result.sent === 0) {
         return NextResponse.json(
-          { error: "No active push subscription found on this browser. Enable Push Notifications first." },
+          { error: "No active push subscription found on this browser. Tap 'Enable Web Push' first." },
           { status: 400 }
         );
       }

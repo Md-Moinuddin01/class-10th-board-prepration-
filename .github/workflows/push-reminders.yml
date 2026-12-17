@@ -1,0 +1,19 @@
+name: Hourly Study Reminders (6 AM - 10 PM IST)
+
+on:
+  schedule:
+    # 00:30 UTC to 16:30 UTC = 6:00 AM to 10:00 PM IST
+    - cron: "30 0-16 * * *"
+  workflow_dispatch:
+
+jobs:
+  trigger-reminders:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger study reminder push scheduler
+        run: |
+          if [ -n "${{ secrets.CRON_SECRET }}" ]; then
+            curl -fsSL -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" "https://class-10th-board-prepration.vercel.app/api/cron/reminders"
+          else
+            curl -fsSL "https://class-10th-board-prepration.vercel.app/api/cron/reminders"
+          fi

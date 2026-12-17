@@ -1,4 +1,4 @@
-const CACHE_NAME = "jauhar-bseb-v2";
+const CACHE_NAME = "jauhar-bseb-v3";
 const SHELL_ASSETS = [
   "/",
   "/manifest.webmanifest",
@@ -33,10 +33,8 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
 
   const url = new URL(req.url);
-  // Never cache API calls or auth handler endpoints
   if (url.pathname.startsWith("/api/") || url.pathname.startsWith("/__/")) return;
 
-  // Static assets (wallpapers, icons, _next/static): Cache First
   if (
     url.pathname.startsWith("/_next/static/") ||
     url.pathname.startsWith("/wallpapers/") ||
@@ -57,7 +55,6 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Pages / navigations: Network First with cache fallback (no forced reloads)
   if (req.mode === "navigate") {
     event.respondWith(
       fetch(req)
@@ -73,7 +70,7 @@ self.addEventListener("fetch", (event) => {
   }
 });
 
-// Web Push Notification handler (arrives even when app is closed)
+// Web Push Notification handler (arrives on phone even when app is closed)
 self.addEventListener("push", (event) => {
   let payload = {
     title: "Jauhar Exam Preparation",
@@ -95,8 +92,10 @@ self.addEventListener("push", (event) => {
       body: payload.body,
       icon: "/icons/icon-192.png",
       badge: "/icons/icon-192.png",
+      vibrate: [200, 100, 200],
       tag: "jauhar-study-reminder",
       renotify: true,
+      actions: [{ action: "study", title: "Open Study Plan" }],
       data: { url: payload.url || "/" },
     })
   );
@@ -117,5 +116,25 @@ self.addEventListener("notificationclick", (event) => {
         return clients.openWindow(targetUrl);
       }
     })
+  );
+});
+
+// Re-sync rotated push subscriptions automatically
+self.addEventListener("pushsubscriptionchange", (event) => {
+  event.waitUntil(
+    (async () => {
+      try {
+        const sub =
+          event.newSubscription ||
+          (await self.registration.pushManager.subscribe(event.oldSubscription.options));
+        await fetch("/api/push", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ subscription: sub.toJSON() }),
+        });
+      } catch {
+        // Ignore if user is logged out
+      }
+    })()
   );
 });

@@ -5,9 +5,9 @@ let vapidConfigured = false;
 
 function ensureVapid(): boolean {
   if (vapidConfigured) return true;
-  const pub = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY;
-  const priv = process.env.VAPID_PRIVATE_KEY;
-  const subject = process.env.VAPID_SUBJECT || "mailto:admin@jauharexam.local";
+  const pub = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY?.trim();
+  const priv = process.env.VAPID_PRIVATE_KEY?.trim();
+  const subject = (process.env.VAPID_SUBJECT || "mailto:moin26795@gmail.com").trim();
   if (!pub || !priv) return false;
   setVapidDetails(subject, pub, priv);
   vapidConfigured = true;
