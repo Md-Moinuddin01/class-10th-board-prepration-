@@ -367,6 +367,26 @@ export function AppShell({
           </div>
 
           <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
+            {user.role === "admin" ? (
+              <Link
+                href="/admin"
+                className="icon-circle-btn"
+                style={{
+                  width: "auto",
+                  padding: "0 11px",
+                  fontSize: 11,
+                  fontWeight: 800,
+                  gap: 5,
+                  textDecoration: "none",
+                  borderColor: "rgba(255, 90, 31, 0.5)",
+                  color: "#fcd34d",
+                }}
+                aria-label="Open Admin Dashboard"
+              >
+                <ShieldCheck size={14} color="#ff5a1f" />
+                <span>Admin</span>
+              </Link>
+            ) : null}
             <InstallAppButton lang={lang} />
             <button
               type="button"

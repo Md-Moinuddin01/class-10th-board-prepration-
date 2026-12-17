@@ -5,6 +5,13 @@ import { NextResponse } from "next/server";
 import { getCurrentUser, isAdminAuthorized } from "@/lib/auth";
 import { getDb } from "@/lib/db";
 import { ensureSeeded } from "@/lib/seed";
+import {
+  BlobPaperRecord,
+  deleteBlobPaper,
+  isPaperBlobEnabled,
+  listBlobPapers,
+  saveBlobPaper,
+} from "@/lib/papers-blob-store";
 
 const STORAGE_DIR = process.env.VERCEL
   ? path.join(/*turbopackIgnore: true*/ "/tmp", "jauhar-papers")
@@ -32,6 +39,37 @@ export async function GET(req: Request) {
   const sortOrder = url.searchParams.get("sort") === "asc" ? "ASC" : "DESC";
 
   const db = getDb();
+
+  // Re-sync any admin-uploaded papers persisted in Vercel Blob into current DB instance
+  const blobPapers: BlobPaperRecord[] = await listBlobPapers().catch(() => []);
+  const blobFileSet = new Set(blobPapers.map((b) => b.file_path));
+  for (const bp of blobPapers) {
+    db.prepare(`
+      INSERT INTO papers (id, subject_id, year, shift, title, file_path, file_size, original_filename, is_official, uploaded_by, uploaded_at)
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      ON CONFLICT(subject_id, year, shift) DO UPDATE SET
+        title = excluded.title,
+        file_path = excluded.file_path,
+        file_size = excluded.file_size,
+        original_filename = excluded.original_filename,
+        is_official = excluded.is_official,
+        uploaded_by = excluded.uploaded_by,
+        uploaded_at = excluded.uploaded_at
+    `).run(
+      bp.id,
+      bp.subject_id,
+      bp.year,
+      bp.shift,
+      bp.title,
+      bp.file_path,
+      bp.file_size,
+      bp.original_filename,
+      bp.is_official,
+      bp.uploaded_by,
+      bp.uploaded_at
+    );
+  }
+
   let query = `
     SELECT p.*, s.name_en as subject_name_en, s.name_hi as subject_name_hi
     FROM papers p
@@ -68,7 +106,8 @@ export async function GET(req: Request) {
 
   const papers = rows.map((r) => ({
     ...r,
-    is_available: paperExistsOnDisk(r.file_path),
+    is_available:
+      paperExistsOnDisk(r.file_path) || Boolean(r.file_path && blobFileSet.has(r.file_path)),
   }));
 
   return NextResponse.json({ papers });
@@ -143,6 +182,25 @@ export async function POST(req: Request) {
       SET title = ?, file_path = ?, file_size = ?, original_filename = ?, is_official = ?, uploaded_by = ?, uploaded_at = ?
       WHERE id = ?
     `).run(paperTitle, filename, buffer.length, file.name, isOfficial, user.email, now, existing.id);
+
+    if (isPaperBlobEnabled()) {
+      await saveBlobPaper(
+        {
+          id: existing.id,
+          subject_id: subjectId,
+          year,
+          shift,
+          title: paperTitle,
+          file_path: filename,
+          file_size: buffer.length,
+          original_filename: file.name,
+          is_official: isOfficial,
+          uploaded_by: user.email,
+          uploaded_at: now,
+        },
+        buffer
+      );
+    }
     return NextResponse.json({ ok: true, id: existing.id });
   }
 
@@ -163,6 +221,25 @@ export async function POST(req: Request) {
     user.email,
     now
   );
+
+  if (isPaperBlobEnabled()) {
+    await saveBlobPaper(
+      {
+        id: newId,
+        subject_id: subjectId,
+        year,
+        shift,
+        title: paperTitle,
+        file_path: filename,
+        file_size: buffer.length,
+        original_filename: file.name,
+        is_official: isOfficial,
+        uploaded_by: user.email,
+        uploaded_at: now,
+      },
+      buffer
+    );
+  }
 
   return NextResponse.json({ ok: true, id: newId });
 }
@@ -191,6 +268,8 @@ export async function DELETE(req: Request) {
     const fullPath = path.join(STORAGE_DIR, row.file_path);
     if (fs.existsSync(fullPath)) fs.unlinkSync(fullPath);
   }
+
+  await deleteBlobPaper(paperId, row.file_path).catch(() => {});
 
   db.prepare(
     "UPDATE papers SET file_path = NULL, file_size = NULL, original_filename = NULL, uploaded_by = NULL, uploaded_at = NULL WHERE id = ?"

@@ -12,8 +12,10 @@ export default async function AdminPage() {
   const unlocked = await isAdminAuthorized(user);
   const db = getDb();
 
-  const subjects = db.prepare("SELECT * FROM subjects ORDER BY sort_order ASC").all() as unknown as SubjectItem[];
-  const chapters = db
+  const rawSubjects = db
+    .prepare("SELECT * FROM subjects ORDER BY sort_order ASC")
+    .all() as unknown as SubjectItem[];
+  const rawChapters = db
     .prepare(
       `SELECT c.*, COALESCE(q.published_count, 0) as published_count,
               0 as is_completed, 0 as answered_count, 0 as correct_count, 0 as retry_count
@@ -27,10 +29,15 @@ export default async function AdminPage() {
     )
     .all() as unknown as ChapterItem[];
 
+  // Convert node:sqlite null-prototype rows into plain objects for Client Components
+  const subjects: SubjectItem[] = rawSubjects.map((s) => ({ ...s }));
+  const chapters: ChapterItem[] = rawChapters.map((c) => ({ ...c }));
+
   return (
     <AdminPortal
       initialUnlocked={unlocked}
       loggedIn={Boolean(user)}
+      userRole={user?.role || null}
       lang={user?.preferred_lang || "en"}
       subjects={subjects}
       chapters={chapters}

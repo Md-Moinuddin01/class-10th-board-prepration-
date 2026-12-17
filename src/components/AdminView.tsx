@@ -1,7 +1,24 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Bell, Check, Clock, Plus, Send, Sparkles, Trash2, Upload, ShieldAlert, CheckCheck, Users } from "lucide-react";
+import {
+  Bell,
+  Check,
+  CheckCheck,
+  Clock,
+  ExternalLink,
+  FileText,
+  Pencil,
+  Plus,
+  Search,
+  Send,
+  ShieldAlert,
+  Sparkles,
+  Trash2,
+  Upload,
+  Users,
+  X,
+} from "lucide-react";
 import { Lang } from "@/lib/i18n";
 import { ChapterItem, SubjectItem } from "./SubjectsView";
 
@@ -44,6 +61,17 @@ interface AdminQuestion {
   status: "draft" | "verified" | "published";
 }
 
+interface AdminPaperRow {
+  id: string;
+  subject_id: string;
+  year: number;
+  shift: string;
+  title: string;
+  is_available: boolean;
+  uploaded_at: string | null;
+  subject_name_en: string;
+}
+
 export function AdminView({
   lang,
   subjects,
@@ -59,6 +87,10 @@ export function AdminView({
   const [selectedSubject, setSelectedSubject] = useState("math");
   const [selectedChapter, setSelectedChapter] = useState("math-core-ch-1");
 
+  // Feedback banner
+  const [statusMsg, setStatusMsg] = useState<{ type: "ok" | "err"; text: string } | null>(null);
+  const [busy, setBusy] = useState(false);
+
   // Users & Push Notification analytics
   const [userStats, setUserStats] = useState<{
     totalUsers: number;
@@ -66,10 +98,14 @@ export function AdminView({
     activeSubscribers: number;
     users: AdminUserRow[];
   } | null>(null);
+  const [usersLoading, setUsersLoading] = useState(true);
+  const [usersError, setUsersError] = useState<string | null>(null);
+  const [userSearch, setUserSearch] = useState("");
   const [notifyTarget, setNotifyTarget] = useState("all");
   const [notifyTitle, setNotifyTitle] = useState("Jauhar Exam Prep • Study Reminder");
   const [notifyBody, setNotifyBody] = useState("");
 
+  // MCQ Manager state
   const [counts, setCounts] = useState<{
     total: number;
     draft_count: number;
@@ -78,9 +114,9 @@ export function AdminView({
   } | null>(null);
   const [batches, setBatches] = useState<BatchItem[]>([]);
   const [questions, setQuestions] = useState<AdminQuestion[]>([]);
+  const [questionsLoading, setQuestionsLoading] = useState(false);
+  const [questionsError, setQuestionsError] = useState<string | null>(null);
   const [aiBatchEnabled, setAiBatchEnabled] = useState(false);
-  const [message, setMessage] = useState<string | null>(null);
-  const [busy, setBusy] = useState(false);
 
   // Add 1 Question form
   const [qEn, setQEn] = useState("");
@@ -92,15 +128,25 @@ export function AdminView({
   const [correctIdx, setCorrectIdx] = useState(0);
   const [expEn, setExpEn] = useState("");
 
+  // Inline Edit Question state
+  const [editingId, setEditingId] = useState<string | null>(null);
+  const [editQEn, setEditQEn] = useState("");
+  const [editQHi, setEditQHi] = useState("");
+  const [editOpts, setEditOpts] = useState<[string, string, string, string]>(["", "", "", ""]);
+  const [editCorrectIdx, setEditCorrectIdx] = useState(0);
+  const [editExpEn, setEditExpEn] = useState("");
+
   // Import JSON batch
   const [importJson, setImportJson] = useState("");
 
-  // PDF Upload state
+  // PDF Upload + Library state
   const [pdfSubject, setPdfSubject] = useState("math");
   const [pdfYear, setPdfYear] = useState("2026");
   const [pdfShift, setPdfShift] = useState("Annual");
   const [pdfTitle, setPdfTitle] = useState("");
   const [pdfFile, setPdfFile] = useState<File | null>(null);
+  const [pdfList, setPdfList] = useState<AdminPaperRow[]>([]);
+  const [pdfLoading, setPdfLoading] = useState(false);
 
   const subjectChapters = chapters.filter((c) => c.subject_id === selectedSubject);
 
@@ -111,37 +157,83 @@ export function AdminView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selectedSubject]);
 
+  async function loadUsersAnalytics() {
+    setUsersLoading(true);
+    setUsersError(null);
+    try {
+      const res = await fetch("/api/admin/users");
+      const data = await res.json();
+      if (!res.ok) {
+        setUsersError(data.error || "Could not load users.");
+        return;
+      }
+      setUserStats(data);
+    } catch {
+      setUsersError("Network error loading user analytics.");
+    } finally {
+      setUsersLoading(false);
+    }
+  }
+
   async function loadAdminQuestions() {
-    const res = await fetch(`/api/admin/questions?chapterId=${encodeURIComponent(selectedChapter)}`);
-    if (!res.ok) return;
-    const data = await res.json();
-    setCounts(data.counts);
-    setBatches(data.batches || []);
-    setQuestions(data.questions || []);
-    setAiBatchEnabled(Boolean(data.aiBatchGeneratorEnabled));
+    setQuestionsLoading(true);
+    setQuestionsError(null);
+    try {
+      const res = await fetch(`/api/admin/questions?chapterId=${encodeURIComponent(selectedChapter)}`);
+      const data = await res.json();
+      if (!res.ok) {
+        setQuestionsError(data.error || "Could not load chapter MCQs.");
+        return;
+      }
+      setCounts(data.counts);
+      setBatches(data.batches || []);
+      setQuestions(data.questions || []);
+      setAiBatchEnabled(Boolean(data.aiBatchGeneratorEnabled));
+    } catch {
+      setQuestionsError("Network error loading MCQs.");
+    } finally {
+      setQuestionsLoading(false);
+    }
+  }
+
+  async function loadAdminPapers() {
+    setPdfLoading(true);
+    try {
+      const res = await fetch(
+        `/api/papers?subjectId=${encodeURIComponent(pdfSubject)}&year=${encodeURIComponent(pdfYear)}`
+      );
+      if (res.ok) {
+        const data = await res.json();
+        setPdfList((data.papers || []).filter((p: AdminPaperRow) => p.is_available));
+      }
+    } catch {
+      // keep existing
+    } finally {
+      setPdfLoading(false);
+    }
   }
 
   useEffect(() => {
-    loadAdminQuestions();
+    if (tab === "users") loadUsersAnalytics();
+    if (tab === "mcq") loadAdminQuestions();
+    if (tab === "pdf") loadAdminPapers();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [tab]);
+
+  useEffect(() => {
+    if (tab === "mcq") loadAdminQuestions();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selectedChapter]);
 
-  async function loadUsersAnalytics() {
-    const res = await fetch("/api/admin/users");
-    if (!res.ok) return;
-    setUserStats(await res.json());
-  }
-
   useEffect(() => {
-    if (tab === "users") {
-      loadUsersAnalytics();
-    }
-  }, [tab]);
+    if (tab === "pdf") loadAdminPapers();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pdfSubject, pdfYear]);
 
   async function handleSendNotification(e: React.FormEvent) {
     e.preventDefault();
     setBusy(true);
-    setMessage(null);
+    setStatusMsg(null);
     try {
       const res = await fetch("/api/admin/notify", {
         method: "POST",
@@ -154,15 +246,24 @@ export function AdminView({
       });
       const data = await res.json();
       if (!res.ok) {
-        setMessage(data.error || "Failed to send notification.");
+        setStatusMsg({ type: "err", text: data.error || "Failed to send notification." });
+      } else if (data.targetedUsers === 0 || (data.sent === 0 && data.failed === 0)) {
+        setStatusMsg({
+          type: "err",
+          text: "0 active push subscriptions found for the selected user(s). Students must tap 'Enable Reminders' in Calendar & Reminders first.",
+        });
       } else {
-        setMessage(
-          `Push sent to ${data.sent} device(s) across ${data.targetedUsers} targeted user(s)` +
+        setStatusMsg({
+          type: "ok",
+          text:
+            `Push sent to ${data.sent} device(s) across ${data.targetedUsers} targeted user(s)` +
             (data.failed ? ` (${data.failed} failed)` : "") +
-            "."
-        );
+            ".",
+        });
         setNotifyBody("");
       }
+    } catch {
+      setStatusMsg({ type: "err", text: "Network error sending push notification." });
     } finally {
       setBusy(false);
     }
@@ -171,7 +272,7 @@ export function AdminView({
   async function handleAddSingle(e: React.FormEvent) {
     e.preventDefault();
     setBusy(true);
-    setMessage(null);
+    setStatusMsg(null);
     try {
       const res = await fetch("/api/admin/questions", {
         method: "POST",
@@ -192,9 +293,12 @@ export function AdminView({
       });
       const data = await res.json();
       if (!res.ok) {
-        setMessage(data.error || "Failed to add question");
+        setStatusMsg({ type: "err", text: data.error || "Failed to add question." });
       } else {
-        setMessage(`Added ${data.inserted} draft question (duplicates removed: ${data.duplicatesRemoved}). Verify before publishing!`);
+        setStatusMsg({
+          type: "ok",
+          text: `Added ${data.inserted} draft question (duplicates removed: ${data.duplicatesRemoved}). Verify & publish below!`,
+        });
         setQEn("");
         setQHi("");
         setOptA("");
@@ -205,6 +309,61 @@ export function AdminView({
         await loadAdminQuestions();
         onDataChanged();
       }
+    } catch {
+      setStatusMsg({ type: "err", text: "Network error adding question." });
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  function startEditQuestion(q: AdminQuestion) {
+    setEditingId(q.id);
+    setEditQEn(q.question_en);
+    setEditQHi(q.question_hi || "");
+    setEditOpts([
+      q.options_en[0] || "",
+      q.options_en[1] || "",
+      q.options_en[2] || "",
+      q.options_en[3] || "",
+    ]);
+    setEditCorrectIdx(q.correct_index);
+    setEditExpEn(q.explanation_en || "");
+  }
+
+  async function handleSaveEdit(e: React.FormEvent) {
+    e.preventDefault();
+    if (!editingId) return;
+    setBusy(true);
+    setStatusMsg(null);
+    try {
+      const res = await fetch("/api/admin/questions", {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          questionId: editingId,
+          action: "edit_question",
+          question: {
+            question_en: editQEn,
+            question_hi: editQHi || editQEn,
+            options_en: editOpts,
+            options_hi: editOpts,
+            correct_index: editCorrectIdx,
+            explanation_en: editExpEn,
+            explanation_hi: editExpEn,
+          },
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setStatusMsg({ type: "err", text: data.error || "Failed to update question." });
+      } else {
+        setStatusMsg({ type: "ok", text: "Question updated and verified!" });
+        setEditingId(null);
+        await loadAdminQuestions();
+        onDataChanged();
+      }
+    } catch {
+      setStatusMsg({ type: "err", text: "Network error saving edited question." });
     } finally {
       setBusy(false);
     }
@@ -212,7 +371,7 @@ export function AdminView({
 
   async function handleImportBatch() {
     setBusy(true);
-    setMessage(null);
+    setStatusMsg(null);
     try {
       const parsed = JSON.parse(importJson);
       const res = await fetch("/api/admin/questions", {
@@ -226,17 +385,18 @@ export function AdminView({
       });
       const data = await res.json();
       if (!res.ok) {
-        setMessage(data.error || "Import failed");
+        setStatusMsg({ type: "err", text: data.error || "Import failed." });
       } else {
-        setMessage(
-          `Imported ${data.inserted} questions into ${data.batchesCreated} batch(es) of 20. Duplicates removed: ${data.duplicatesRemoved}. Status: Draft (check answers before publishing).`
-        );
+        setStatusMsg({
+          type: "ok",
+          text: `Imported ${data.inserted} questions into ${data.batchesCreated} batch(es) of 20. Duplicates removed: ${data.duplicatesRemoved}. Check answers before publishing.`,
+        });
         setImportJson("");
         await loadAdminQuestions();
         onDataChanged();
       }
     } catch {
-      setMessage("Invalid JSON format. Provide an array of MCQ objects.");
+      setStatusMsg({ type: "err", text: "Invalid JSON format or network error. Provide an array of 4-option MCQ objects." });
     } finally {
       setBusy(false);
     }
@@ -244,7 +404,7 @@ export function AdminView({
 
   async function handleGenerateAiBatch20() {
     setBusy(true);
-    setMessage(null);
+    setStatusMsg(null);
     try {
       const res = await fetch("/api/admin/questions", {
         method: "POST",
@@ -256,13 +416,17 @@ export function AdminView({
       });
       const data = await res.json();
       if (!res.ok) {
-        setMessage(data.error || "AI batch generation failed");
+        setStatusMsg({ type: "err", text: data.error || "AI batch generation failed." });
       } else {
-        setMessage(
-          `Generated ${data.inserted} unique draft questions (duplicates removed: ${data.duplicatesRemoved}). Check answers before publishing!`
-        );
+        setStatusMsg({
+          type: "ok",
+          text: `Generated ${data.inserted} unique draft questions (duplicates removed: ${data.duplicatesRemoved}). Check answers before publishing!`,
+        });
         await loadAdminQuestions();
+        onDataChanged();
       }
+    } catch {
+      setStatusMsg({ type: "err", text: "Network error generating AI batch." });
     } finally {
       setBusy(false);
     }
@@ -270,7 +434,7 @@ export function AdminView({
 
   async function batchAction(batchId: string, action: "verify_batch" | "publish_batch") {
     setBusy(true);
-    setMessage(null);
+    setStatusMsg(null);
     try {
       const res = await fetch("/api/admin/questions", {
         method: "PATCH",
@@ -278,16 +442,21 @@ export function AdminView({
         body: JSON.stringify({ batchId, action }),
       });
       const data = await res.json();
-      if (!res.ok) setMessage(data.error);
-      else {
-        setMessage(
-          action === "verify_batch"
-            ? "Batch marked as checked/verified. Ready to publish!"
-            : "Batch published to students!"
-        );
+      if (!res.ok) {
+        setStatusMsg({ type: "err", text: data.error || "Batch update failed." });
+      } else {
+        setStatusMsg({
+          type: "ok",
+          text:
+            action === "verify_batch"
+              ? "Batch marked as checked/verified. Ready to publish!"
+              : "Batch published to students!",
+        });
         await loadAdminQuestions();
         onDataChanged();
       }
+    } catch {
+      setStatusMsg({ type: "err", text: "Network error updating batch." });
     } finally {
       setBusy(false);
     }
@@ -298,11 +467,18 @@ export function AdminView({
     action: "verify_question" | "publish_question" | "delete"
   ) {
     setBusy(true);
+    setStatusMsg(null);
     try {
       if (action === "delete") {
-        await fetch(`/api/admin/questions?questionId=${encodeURIComponent(questionId)}`, {
+        const res = await fetch(`/api/admin/questions?questionId=${encodeURIComponent(questionId)}`, {
           method: "DELETE",
         });
+        if (!res.ok) {
+          const d = await res.json().catch(() => ({}));
+          setStatusMsg({ type: "err", text: d.error || "Delete failed." });
+          return;
+        }
+        setStatusMsg({ type: "ok", text: "Question deleted." });
       } else {
         const res = await fetch("/api/admin/questions", {
           method: "PATCH",
@@ -310,10 +486,19 @@ export function AdminView({
           body: JSON.stringify({ questionId, action }),
         });
         const data = await res.json();
-        if (!res.ok) setMessage(data.error);
+        if (!res.ok) {
+          setStatusMsg({ type: "err", text: data.error || "Action failed." });
+          return;
+        }
+        setStatusMsg({
+          type: "ok",
+          text: action === "verify_question" ? "Question verified!" : "Question published!",
+        });
       }
       await loadAdminQuestions();
       onDataChanged();
+    } catch {
+      setStatusMsg({ type: "err", text: "Network error updating question." });
     } finally {
       setBusy(false);
     }
@@ -322,11 +507,11 @@ export function AdminView({
   async function handlePdfUpload(e: React.FormEvent) {
     e.preventDefault();
     if (!pdfFile) {
-      setMessage("Please choose a PDF file.");
+      setStatusMsg({ type: "err", text: "Please choose a PDF file." });
       return;
     }
     setBusy(true);
-    setMessage(null);
+    setStatusMsg(null);
     try {
       const fd = new FormData();
       fd.append("file", pdfFile);
@@ -339,27 +524,63 @@ export function AdminView({
       const res = await fetch("/api/papers", { method: "POST", body: fd });
       const data = await res.json();
       if (!res.ok) {
-        setMessage(data.error || "Upload failed");
+        setStatusMsg({ type: "err", text: data.error || "Upload failed." });
       } else {
-        setMessage(`PDF uploaded and stored locally (${pdfSubject} ${pdfYear}).`);
+        setStatusMsg({
+          type: "ok",
+          text: `PDF uploaded and saved (${pdfSubject} ${pdfYear} • ${pdfShift}).`,
+        });
         setPdfFile(null);
         setPdfTitle("");
+        await loadAdminPapers();
       }
+    } catch {
+      setStatusMsg({ type: "err", text: "Network error uploading PDF." });
     } finally {
       setBusy(false);
     }
   }
 
+  async function handleDeletePaper(paperId: string) {
+    setBusy(true);
+    setStatusMsg(null);
+    try {
+      const res = await fetch(`/api/papers?paperId=${encodeURIComponent(paperId)}`, {
+        method: "DELETE",
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setStatusMsg({ type: "err", text: data.error || "Failed to delete PDF." });
+      } else {
+        setStatusMsg({ type: "ok", text: "PDF removed from library." });
+        await loadAdminPapers();
+      }
+    } catch {
+      setStatusMsg({ type: "err", text: "Network error deleting PDF." });
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  const filteredUsers = (userStats?.users || []).filter((u) => {
+    const q = userSearch.trim().toLowerCase();
+    if (!q) return true;
+    return u.name.toLowerCase().includes(q) || u.email.toLowerCase().includes(q);
+  });
+
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 12 }} className="animate-enter">
       <div className="glass-card" style={{ padding: 14 }}>
         <h1 style={{ margin: "0 0 8px", fontSize: 19, fontWeight: 800 }}>
-          {lang === "hi" ? "एडमिन पैनल (उपयोगकर्ता, MCQ व PDF)" : "Admin Panel (Users, MCQs & PDFs)"}
+          {lang === "hi" ? "एडमिन डैशबोर्ड (उपयोगकर्ता, MCQ व PDF)" : "Admin Dashboard (Users, MCQs & PDFs)"}
         </h1>
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 6 }}>
           <button
             type="button"
-            onClick={() => setTab("users")}
+            onClick={() => {
+              setTab("users");
+              setStatusMsg(null);
+            }}
             className={tab === "users" ? "btn-primary" : "btn-secondary"}
             style={{ minHeight: 42, fontSize: 12, padding: "6px 8px" }}
           >
@@ -367,7 +588,10 @@ export function AdminView({
           </button>
           <button
             type="button"
-            onClick={() => setTab("mcq")}
+            onClick={() => {
+              setTab("mcq");
+              setStatusMsg(null);
+            }}
             className={tab === "mcq" ? "btn-primary" : "btn-secondary"}
             style={{ minHeight: 42, fontSize: 12, padding: "6px 8px" }}
           >
@@ -375,7 +599,10 @@ export function AdminView({
           </button>
           <button
             type="button"
-            onClick={() => setTab("pdf")}
+            onClick={() => {
+              setTab("pdf");
+              setStatusMsg(null);
+            }}
             className={tab === "pdf" ? "btn-primary" : "btn-secondary"}
             style={{ minHeight: 42, fontSize: 12, padding: "6px 8px" }}
           >
@@ -384,18 +611,38 @@ export function AdminView({
         </div>
       </div>
 
-      {message ? (
+      {statusMsg ? (
         <div
           role="status"
           className="glass-card"
           style={{
-            padding: 12,
-            borderColor: "var(--border-accent)",
-            background: "rgba(245, 158, 11, 0.14)",
+            padding: "10px 12px",
+            display: "flex",
+            justifyContent: "space-between",
+            alignItems: "center",
+            gap: 8,
+            borderColor: statusMsg.type === "err" ? "rgba(251, 113, 133, 0.5)" : "rgba(190, 242, 100, 0.45)",
+            background: statusMsg.type === "err" ? "var(--accent-rose-soft)" : "rgba(16, 185, 129, 0.14)",
+            color: statusMsg.type === "err" ? "#fecdd3" : "#ecfccb",
             fontSize: 13,
           }}
         >
-          {message}
+          <span>{statusMsg.text}</span>
+          <button
+            type="button"
+            onClick={() => setStatusMsg(null)}
+            aria-label="Dismiss message"
+            style={{
+              background: "transparent",
+              border: 0,
+              color: "inherit",
+              cursor: "pointer",
+              padding: 4,
+              display: "flex",
+            }}
+          >
+            <X size={15} />
+          </button>
         </div>
       ) : null}
 
@@ -459,7 +706,7 @@ export function AdminView({
               <label htmlFor="notify-msg" className="field-label">Message</label>
               <textarea
                 id="notify-msg"
-                className="field-input"
+                className="field-textarea"
                 rows={3}
                 required
                 placeholder="Write a reminder or announcement for students..."
@@ -468,32 +715,58 @@ export function AdminView({
               />
             </div>
             <button type="submit" disabled={busy} className="btn-primary">
-              <Send size={15} /> Send Notification
+              <Send size={15} /> {busy ? "Sending..." : "Send Notification"}
             </button>
           </form>
 
           <div className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 10 }}>
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
               <h2 style={{ margin: 0, fontSize: 15, fontWeight: 700, display: "flex", alignItems: "center", gap: 6 }}>
                 <Users size={16} color="#ff5a1f" />
                 <span>Registered Users &amp; Study Progress</span>
               </h2>
               <button
                 type="button"
+                disabled={usersLoading}
                 onClick={loadUsersAnalytics}
                 className="btn-secondary"
                 style={{ minHeight: 34, padding: "4px 10px", fontSize: 12 }}
               >
-                Refresh
+                {usersLoading ? "Loading..." : "Refresh"}
               </button>
             </div>
 
-            {!userStats ? (
+            <div style={{ position: "relative" }}>
+              <Search size={14} style={{ position: "absolute", left: 12, top: "50%", transform: "translateY(-50%)", color: "var(--text-muted)" }} />
+              <input
+                type="search"
+                className="field-input"
+                style={{ paddingLeft: 34, minHeight: 40, fontSize: 13 }}
+                placeholder="Search user by name or email..."
+                value={userSearch}
+                onChange={(e) => setUserSearch(e.target.value)}
+              />
+            </div>
+
+            {usersError ? (
+              <div style={{ padding: 10, borderRadius: 10, background: "var(--accent-rose-soft)", color: "#fecdd3", fontSize: 13 }}>
+                {usersError}{" "}
+                <button
+                  type="button"
+                  onClick={loadUsersAnalytics}
+                  style={{ background: "transparent", border: 0, color: "#fff", textDecoration: "underline", cursor: "pointer" }}
+                >
+                  Retry
+                </button>
+              </div>
+            ) : usersLoading && !userStats ? (
               <p style={{ margin: 0, fontSize: 13, color: "var(--text-muted)" }}>Loading users...</p>
-            ) : userStats.users.length === 0 ? (
-              <p style={{ margin: 0, fontSize: 13, color: "var(--text-muted)" }}>No signed-in users yet.</p>
+            ) : filteredUsers.length === 0 ? (
+              <p style={{ margin: 0, fontSize: 13, color: "var(--text-muted)" }}>
+                {userSearch.trim() ? "No matching users found." : "No signed-in users yet."}
+              </p>
             ) : (
-              userStats.users.map((u) => {
+              filteredUsers.map((u) => {
                 const hrs = Math.floor(u.activeMinutes / 60);
                 const mins = u.activeMinutes % 60;
                 const timeStr = hrs > 0 ? `${hrs}h ${mins}m` : `${mins}m`;
@@ -530,11 +803,14 @@ export function AdminView({
                       </div>
                       <button
                         type="button"
-                        onClick={() => setNotifyTarget(u.userId)}
+                        onClick={() => {
+                          setNotifyTarget(u.userId);
+                          document.getElementById("notify-msg")?.focus();
+                        }}
                         className="btn-ghost"
                         style={{ minHeight: 32, padding: "4px 8px", fontSize: 11, flexShrink: 0 }}
                       >
-                        <Bell size={12} /> Select
+                        <Bell size={12} /> Push
                       </button>
                     </div>
 
@@ -559,7 +835,11 @@ export function AdminView({
                         <span>Time in app: <strong>{timeStr}</strong> ({u.studyDaysCount}d)</span>
                       </div>
                       <div>
-                        Push devices: <strong>{u.pushDevices}</strong> • Logins: {u.loginCount}
+                        Push:{" "}
+                        <strong style={{ color: u.pushDevices > 0 ? "#bef264" : "var(--text-muted)" }}>
+                          {u.pushDevices > 0 ? `${u.pushDevices} active` : "off"}
+                        </strong>{" "}
+                        • Logins: {u.loginCount}
                       </div>
                     </div>
 
@@ -606,7 +886,9 @@ export function AdminView({
               </select>
             </div>
 
-            {counts ? (
+            {questionsError ? (
+              <div style={{ fontSize: 12, color: "#fecdd3" }}>{questionsError}</div>
+            ) : counts ? (
               <div style={{ display: "flex", flexWrap: "wrap", gap: 8, fontSize: 12 }}>
                 <span style={{ padding: "4px 8px", borderRadius: 8, background: "rgba(16,185,129,0.16)", color: "#6ee7b7" }}>
                   Published: {counts.published_count}
@@ -635,7 +917,6 @@ export function AdminView({
             </button>
           </div>
 
-          {/* Batch Check & Publish Workflow */}
           {batches.length > 0 ? (
             <div className="glass-card" style={{ padding: 14 }}>
               <h2 style={{ margin: "0 0 10px", fontSize: 15 }}>Batches of 20 (Check → Publish)</h2>
@@ -689,7 +970,6 @@ export function AdminView({
             </div>
           ) : null}
 
-          {/* Add Single Question */}
           <form
             onSubmit={handleAddSingle}
             className="glass-card"
@@ -737,7 +1017,6 @@ export function AdminView({
             </button>
           </form>
 
-          {/* Bulk JSON Import in batches of 20 */}
           <div className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 10 }}>
             <h2 style={{ margin: 0, fontSize: 15 }}>Import MCQs (JSON Array → Auto 20-Batches)</h2>
             <textarea
@@ -748,135 +1027,279 @@ export function AdminView({
               onChange={(e) => setImportJson(e.target.value)}
             />
             <button type="button" disabled={busy || !importJson.trim()} onClick={handleImportBatch} className="btn-secondary">
-              <Upload size={16} /> Import & Deduplicate
+              <Upload size={16} /> Import &amp; Deduplicate
             </button>
           </div>
 
-          {/* Question List (Draft/Verified/Published) */}
           <div className="glass-card" style={{ padding: 14 }}>
             <h2 style={{ margin: "0 0 10px", fontSize: 15 }}>
-              Questions in Chapter ({questions.length} shown)
+              Questions in Chapter ({questionsLoading ? "Loading..." : `${questions.length} shown`})
             </h2>
-            <div style={{ display: "flex", flexDirection: "column", gap: 8, maxHeight: 360, overflowY: "auto" }}>
-              {questions.map((q) => (
-                <div
-                  key={q.id}
-                  style={{
-                    padding: 10,
-                    borderRadius: 10,
-                    background: "rgba(15,23,42,0.8)",
-                    border: "1px solid var(--border-subtle)",
-                    fontSize: 12,
-                  }}
-                >
-                  <div style={{ fontWeight: 700, marginBottom: 4 }}>{q.question_en}</div>
-                  <div style={{ color: "var(--text-muted)", marginBottom: 6 }}>
-                    Ans: {q.options_en[q.correct_index]} • Status: <strong>{q.status}</strong>
-                  </div>
-                  <div style={{ display: "flex", gap: 6 }}>
-                    {q.status === "draft" ? (
+            <div style={{ display: "flex", flexDirection: "column", gap: 8, maxHeight: 420, overflowY: "auto" }}>
+              {questions.map((q) =>
+                editingId === q.id ? (
+                  <form
+                    key={q.id}
+                    onSubmit={handleSaveEdit}
+                    style={{
+                      padding: 12,
+                      borderRadius: 10,
+                      background: "rgba(255, 90, 31, 0.1)",
+                      border: "1px solid var(--border-accent)",
+                      display: "flex",
+                      flexDirection: "column",
+                      gap: 8,
+                    }}
+                  >
+                    <input
+                      className="field-input"
+                      required
+                      value={editQEn}
+                      onChange={(e) => setEditQEn(e.target.value)}
+                      placeholder="Question (English)"
+                    />
+                    <input
+                      className="field-input"
+                      value={editQHi}
+                      onChange={(e) => setEditQHi(e.target.value)}
+                      placeholder="Question (Hindi - optional)"
+                    />
+                    <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 6 }}>
+                      {editOpts.map((val, idx) => (
+                        <input
+                          key={idx}
+                          className="field-input"
+                          required
+                          value={val}
+                          onChange={(e) => {
+                            const next: [string, string, string, string] = [...editOpts] as [string, string, string, string];
+                            next[idx] = e.target.value;
+                            setEditOpts(next);
+                          }}
+                        />
+                      ))}
+                    </div>
+                    <select
+                      className="field-select"
+                      value={editCorrectIdx}
+                      onChange={(e) => setEditCorrectIdx(Number(e.target.value))}
+                    >
+                      <option value={0}>Correct: Option A</option>
+                      <option value={1}>Correct: Option B</option>
+                      <option value={2}>Correct: Option C</option>
+                      <option value={3}>Correct: Option D</option>
+                    </select>
+                    <input
+                      className="field-input"
+                      required
+                      value={editExpEn}
+                      onChange={(e) => setEditExpEn(e.target.value)}
+                      placeholder="Explanation"
+                    />
+                    <div style={{ display: "flex", gap: 6 }}>
+                      <button type="submit" disabled={busy} className="btn-primary" style={{ minHeight: 36, fontSize: 12 }}>
+                        <Check size={14} /> Save Changes
+                      </button>
                       <button
                         type="button"
-                        onClick={() => questionAction(q.id, "verify_question")}
+                        onClick={() => setEditingId(null)}
+                        className="btn-secondary"
+                        style={{ minHeight: 36, fontSize: 12 }}
+                      >
+                        Cancel
+                      </button>
+                    </div>
+                  </form>
+                ) : (
+                  <div
+                    key={q.id}
+                    style={{
+                      padding: 10,
+                      borderRadius: 10,
+                      background: "rgba(15,23,42,0.8)",
+                      border: "1px solid var(--border-subtle)",
+                      fontSize: 12,
+                    }}
+                  >
+                    <div style={{ fontWeight: 700, marginBottom: 4 }}>{q.question_en}</div>
+                    <div style={{ color: "var(--text-muted)", marginBottom: 6 }}>
+                      Ans: {q.options_en[q.correct_index]} • Status: <strong>{q.status}</strong>
+                    </div>
+                    <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
+                      <button
+                        type="button"
+                        disabled={busy}
+                        onClick={() => startEditQuestion(q)}
                         className="btn-secondary"
                         style={{ minHeight: 32, padding: "4px 8px", fontSize: 11 }}
                       >
-                        <Check size={13} /> Verify Answer
+                        <Pencil size={12} /> Edit
                       </button>
-                    ) : null}
-                    {q.status === "verified" ? (
+                      {q.status === "draft" ? (
+                        <button
+                          type="button"
+                          disabled={busy}
+                          onClick={() => questionAction(q.id, "verify_question")}
+                          className="btn-secondary"
+                          style={{ minHeight: 32, padding: "4px 8px", fontSize: 11 }}
+                        >
+                          <Check size={13} /> Verify Answer
+                        </button>
+                      ) : null}
+                      {q.status === "verified" ? (
+                        <button
+                          type="button"
+                          disabled={busy}
+                          onClick={() => questionAction(q.id, "publish_question")}
+                          className="btn-primary"
+                          style={{ minHeight: 32, padding: "4px 8px", fontSize: 11 }}
+                        >
+                          Publish
+                        </button>
+                      ) : null}
                       <button
                         type="button"
-                        onClick={() => questionAction(q.id, "publish_question")}
-                        className="btn-primary"
-                        style={{ minHeight: 32, padding: "4px 8px", fontSize: 11 }}
+                        disabled={busy}
+                        onClick={() => questionAction(q.id, "delete")}
+                        className="btn-ghost"
+                        style={{ minHeight: 32, padding: "4px 8px", fontSize: 11, color: "#fda4af" }}
+                        aria-label="Delete question"
                       >
-                        Publish
+                        <Trash2 size={13} />
                       </button>
-                    ) : null}
+                    </div>
+                  </div>
+                )
+              )}
+            </div>
+          </div>
+        </>
+      ) : (
+        <>
+          <form
+            onSubmit={handlePdfUpload}
+            className="glass-card"
+            style={{ padding: 14, display: "flex", flexDirection: "column", gap: 12 }}
+          >
+            <div style={{ display: "flex", gap: 8, alignItems: "flex-start", fontSize: 12, color: "#fde68a" }}>
+              <ShieldAlert size={18} style={{ flexShrink: 0 }} />
+              <span>
+                Upload only official BSEB papers or files you have permission to use. Stored cleanly in app storage.
+              </span>
+            </div>
+
+            <div className="field-group">
+              <label htmlFor="pdf-subj" className="field-label">Subject</label>
+              <select id="pdf-subj" className="field-select" value={pdfSubject} onChange={(e) => setPdfSubject(e.target.value)}>
+                {subjects.map((s) => (
+                  <option key={s.id} value={s.id}>{s.name_en}</option>
+                ))}
+              </select>
+            </div>
+
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8 }}>
+              <div className="field-group">
+                <label htmlFor="pdf-yr" className="field-label">Year (2014–2026)</label>
+                <select id="pdf-yr" className="field-select" value={pdfYear} onChange={(e) => setPdfYear(e.target.value)}>
+                  {Array.from({ length: 13 }, (_, i) => 2026 - i).map((y) => (
+                    <option key={y} value={String(y)}>{y}</option>
+                  ))}
+                </select>
+              </div>
+              <div className="field-group">
+                <label htmlFor="pdf-sh" className="field-label">Shift</label>
+                <select id="pdf-sh" className="field-select" value={pdfShift} onChange={(e) => setPdfShift(e.target.value)}>
+                  <option value="Annual">Annual</option>
+                  <option value="First Shift">First Shift</option>
+                  <option value="Second Shift">Second Shift</option>
+                </select>
+              </div>
+            </div>
+
+            <div className="field-group">
+              <label htmlFor="pdf-title" className="field-label">Title (optional)</label>
+              <input
+                id="pdf-title"
+                className="field-input"
+                placeholder="e.g. BSEB Class 10 Math 2026 Official Paper"
+                value={pdfTitle}
+                onChange={(e) => setPdfTitle(e.target.value)}
+              />
+            </div>
+
+            <div className="field-group">
+              <label htmlFor="pdf-file" className="field-label">PDF File (max 30 MB)</label>
+              <input
+                id="pdf-file"
+                type="file"
+                accept="application/pdf"
+                required
+                onChange={(e) => setPdfFile(e.target.files?.[0] || null)}
+                className="field-input"
+                style={{ padding: 10 }}
+              />
+            </div>
+
+            <button type="submit" disabled={busy} className="btn-primary">
+              <Upload size={16} /> {busy ? "Uploading..." : "Store PDF in Library"}
+            </button>
+          </form>
+
+          <div className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 8 }}>
+            <h2 style={{ margin: 0, fontSize: 15, display: "flex", alignItems: "center", gap: 6 }}>
+              <FileText size={16} color="#ff5a1f" />
+              <span>Available PDFs ({pdfYear} • {subjects.find((s) => s.id === pdfSubject)?.name_en})</span>
+            </h2>
+            {pdfLoading ? (
+              <p style={{ margin: 0, fontSize: 13, color: "var(--text-muted)" }}>Loading papers...</p>
+            ) : pdfList.length === 0 ? (
+              <p style={{ margin: 0, fontSize: 13, color: "var(--text-muted)" }}>No PDF stored for this subject/year filter yet.</p>
+            ) : (
+              pdfList.map((p) => (
+                <div
+                  key={p.id}
+                  style={{
+                    padding: 10,
+                    borderRadius: 10,
+                    background: "rgba(15,23,42,0.78)",
+                    border: "1px solid var(--border-subtle)",
+                    display: "flex",
+                    justifyContent: "space-between",
+                    alignItems: "center",
+                    gap: 8,
+                    fontSize: 12,
+                  }}
+                >
+                  <div style={{ minWidth: 0 }}>
+                    <div style={{ fontWeight: 700 }}>{p.title}</div>
+                    <div style={{ color: "var(--text-muted)" }}>{p.shift}</div>
+                  </div>
+                  <div style={{ display: "flex", gap: 6, flexShrink: 0 }}>
+                    <a
+                      href={`/api/papers/${encodeURIComponent(p.id)}/file`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-secondary"
+                      style={{ minHeight: 32, padding: "4px 8px", fontSize: 11, textDecoration: "none" }}
+                    >
+                      <ExternalLink size={12} /> View
+                    </a>
                     <button
                       type="button"
-                      onClick={() => questionAction(q.id, "delete")}
+                      disabled={busy}
+                      onClick={() => handleDeletePaper(p.id)}
                       className="btn-ghost"
                       style={{ minHeight: 32, padding: "4px 8px", fontSize: 11, color: "#fda4af" }}
+                      aria-label="Delete PDF"
                     >
                       <Trash2 size={13} />
                     </button>
                   </div>
                 </div>
-              ))}
-            </div>
+              ))
+            )}
           </div>
         </>
-      ) : (
-        <form
-          onSubmit={handlePdfUpload}
-          className="glass-card"
-          style={{ padding: 14, display: "flex", flexDirection: "column", gap: 12 }}
-        >
-          <div style={{ display: "flex", gap: 8, alignItems: "flex-start", fontSize: 12, color: "#fde68a" }}>
-            <ShieldAlert size={18} style={{ flexShrink: 0 }} />
-            <span>
-              Upload only official BSEB papers or files you have permission to use. Stored directly on this server.
-            </span>
-          </div>
-
-          <div className="field-group">
-            <label htmlFor="pdf-subj" className="field-label">Subject</label>
-            <select id="pdf-subj" className="field-select" value={pdfSubject} onChange={(e) => setPdfSubject(e.target.value)}>
-              {subjects.map((s) => (
-                <option key={s.id} value={s.id}>{s.name_en}</option>
-              ))}
-            </select>
-          </div>
-
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8 }}>
-            <div className="field-group">
-              <label htmlFor="pdf-yr" className="field-label">Year (2014–2026)</label>
-              <select id="pdf-yr" className="field-select" value={pdfYear} onChange={(e) => setPdfYear(e.target.value)}>
-                {Array.from({ length: 13 }, (_, i) => 2026 - i).map((y) => (
-                  <option key={y} value={String(y)}>{y}</option>
-                ))}
-              </select>
-            </div>
-            <div className="field-group">
-              <label htmlFor="pdf-sh" className="field-label">Shift</label>
-              <select id="pdf-sh" className="field-select" value={pdfShift} onChange={(e) => setPdfShift(e.target.value)}>
-                <option value="Annual">Annual</option>
-                <option value="First Shift">First Shift</option>
-                <option value="Second Shift">Second Shift</option>
-              </select>
-            </div>
-          </div>
-
-          <div className="field-group">
-            <label htmlFor="pdf-title" className="field-label">Title (optional)</label>
-            <input
-              id="pdf-title"
-              className="field-input"
-              placeholder="e.g. BSEB Class 10 Math 2026 Official Paper"
-              value={pdfTitle}
-              onChange={(e) => setPdfTitle(e.target.value)}
-            />
-          </div>
-
-          <div className="field-group">
-            <label htmlFor="pdf-file" className="field-label">PDF File (max 30 MB)</label>
-            <input
-              id="pdf-file"
-              type="file"
-              accept="application/pdf"
-              required
-              onChange={(e) => setPdfFile(e.target.files?.[0] || null)}
-              className="field-input"
-              style={{ padding: 10 }}
-            />
-          </div>
-
-          <button type="submit" disabled={busy} className="btn-primary">
-            <Upload size={16} /> Store PDF in Library
-          </button>
-        </form>
       )}
     </div>
   );

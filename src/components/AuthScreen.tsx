@@ -117,6 +117,10 @@ export function AuthScreen({
         setLoading(false);
         return;
       }
+      if (data.isAdmin && typeof window !== "undefined") {
+        window.location.assign("/admin");
+        return;
+      }
       onAuthenticated();
     } catch {
       setError("Network error. Please try again.");
