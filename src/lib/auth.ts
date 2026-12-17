@@ -138,7 +138,7 @@ export function createSession(
 
   const { token, expiresAt, sid } = encodeSignedSession(userObj);
   db.prepare(`
-    INSERT INTO sessions (id, user_id, expires_at, created_at)
+    INSERT OR IGNORE INTO sessions (id, user_id, expires_at, created_at)
     VALUES (?, ?, ?, ?)
   `).run(sid, userObj.id, expiresAt.toISOString(), new Date().toISOString());
 
@@ -195,12 +195,12 @@ export async function getCurrentUser(): Promise<AuthUser | null> {
     };
   }
 
-  // Self-contained signed session: check DB first, auto-rehydrate on ephemeral serverless /tmp cold starts
+  // Self-contained signed session: check DB by id or email, auto-rehydrate cleanly across serverless /tmp cold starts
   let userRow = db
     .prepare(
-      "SELECT id, name, email, role, preferred_lang, second_language, wallpaper_choice FROM users WHERE id = ?"
+      "SELECT id, name, email, role, preferred_lang, second_language, wallpaper_choice FROM users WHERE id = ? OR LOWER(email) = LOWER(?)"
     )
-    .get(decoded.uid) as AuthUser | undefined;
+    .get(decoded.uid, decoded.email) as AuthUser | undefined;
 
   if (!userRow) {
     db.prepare(`
@@ -216,25 +216,24 @@ export async function getCurrentUser(): Promise<AuthUser | null> {
       decoded.wallpaper_choice ?? 1,
       new Date().toISOString()
     );
-    db.prepare(`
-      INSERT OR IGNORE INTO sessions (id, user_id, expires_at, created_at)
-      VALUES (?, ?, ?, ?)
-    `).run(
-      decoded.sid,
-      decoded.uid,
-      new Date(decoded.exp).toISOString(),
-      new Date().toISOString()
-    );
-    userRow = {
-      id: decoded.uid,
-      name: decoded.name,
-      email: decoded.email,
-      role: decoded.role,
-      preferred_lang: decoded.preferred_lang,
-      second_language: decoded.second_language,
-      wallpaper_choice: decoded.wallpaper_choice ?? 1,
-    };
+    userRow = db
+      .prepare(
+        "SELECT id, name, email, role, preferred_lang, second_language, wallpaper_choice FROM users WHERE id = ? OR LOWER(email) = LOWER(?)"
+      )
+      .get(decoded.uid, decoded.email) as AuthUser | undefined;
   }
+
+  if (!userRow) return null;
+
+  db.prepare(`
+    INSERT OR IGNORE INTO sessions (id, user_id, expires_at, created_at)
+    VALUES (?, ?, ?, ?)
+  `).run(
+    decoded.sid,
+    userRow.id,
+    new Date(decoded.exp).toISOString(),
+    new Date().toISOString()
+  );
 
   seedUserDefaults(userRow.id);
 

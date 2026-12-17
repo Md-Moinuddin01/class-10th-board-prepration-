@@ -73,21 +73,17 @@ export async function POST(req: Request) {
 
     if (!user) {
       const role = isAdminEmail ? "admin" : "student";
-      const userId = crypto.randomUUID();
+      const userId = `g-${fbUser.localId}`;
       db.prepare(`
-        INSERT INTO users (id, name, email, google_id, role, preferred_lang, second_language, wallpaper_choice, created_at)
+        INSERT OR IGNORE INTO users (id, name, email, google_id, role, preferred_lang, second_language, wallpaper_choice, created_at)
         VALUES (?, ?, ?, ?, ?, ?, ?, 1, ?)
       `).run(userId, displayName, email, fbUser.localId, role, preferredLang, secondLang, new Date().toISOString());
 
-      user = {
-        id: userId,
-        name: displayName,
-        email,
-        role,
-        preferred_lang: preferredLang,
-        second_language: secondLang,
-        wallpaper_choice: 1,
-      };
+      user = db
+        .prepare(
+          "SELECT id, name, email, role, preferred_lang, second_language, wallpaper_choice FROM users WHERE google_id = ? OR LOWER(email) = ?"
+        )
+        .get(fbUser.localId, email) as NonNullable<typeof user>;
     } else {
       const nextRole = isAdminEmail ? "admin" : user.role;
       db.prepare("UPDATE users SET google_id = COALESCE(google_id, ?), role = ? WHERE id = ?").run(

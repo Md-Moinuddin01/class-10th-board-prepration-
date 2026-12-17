@@ -200,7 +200,7 @@ export async function listAllUserActivities(): Promise<AdminUserReport[]> {
   const localUsers = db.prepare("SELECT id FROM users").all() as Array<{ id: string }>;
   for (const row of localUsers) {
     const snap = computeLocalSnapshot(row.id);
-    if (snap) mergedMap.set(snap.userId, snap);
+    if (snap) mergedMap.set(snap.email.toLowerCase(), snap);
   }
 
   if (blobEnabled()) {
@@ -224,18 +224,28 @@ export async function listAllUserActivities(): Promise<AdminUserReport[]> {
       })
     );
 
+    const pushRecords = await listAllPushRecords();
+    const pushMap = new Map<string, number>();
+    for (const pr of pushRecords) {
+      pushMap.set(pr.userId, pr.subscriptions.length);
+    }
+
     for (const rec of records) {
       if (!rec) continue;
-      const existing = mergedMap.get(rec.userId);
+      const key = rec.email.toLowerCase();
+      const existing = mergedMap.get(key);
       if (!existing) {
-        mergedMap.set(rec.userId, rec);
+        mergedMap.set(key, rec);
       } else {
         const totalChapters = existing.totalChapters || rec.totalChapters;
         const completedChapters = Math.max(existing.completedChapters, rec.completedChapters);
         const totalAnswered = Math.max(existing.totalAnswered, rec.totalAnswered);
         const totalCorrect = Math.max(existing.totalCorrect, rec.totalCorrect);
-        mergedMap.set(rec.userId, {
+        const preferredUserId =
+          rec.userId.startsWith("admin-") || rec.userId.startsWith("g-") ? rec.userId : existing.userId;
+        mergedMap.set(key, {
           ...existing,
+          userId: preferredUserId,
           lastSeenAt: existing.lastSeenAt > rec.lastSeenAt ? existing.lastSeenAt : rec.lastSeenAt,
           activeMinutes: Math.max(existing.activeMinutes, rec.activeMinutes),
           loginCount: Math.max(existing.loginCount, rec.loginCount),
@@ -249,6 +259,14 @@ export async function listAllUserActivities(): Promise<AdminUserReport[]> {
         });
       }
     }
+
+    const listOut: AdminUserReport[] = Array.from(mergedMap.values()).map((u) => ({
+      ...u,
+      pushDevices: pushMap.get(u.userId) || 0,
+    }));
+
+    listOut.sort((a, b) => (a.lastSeenAt < b.lastSeenAt ? 1 : -1));
+    return listOut;
   }
 
   const pushRecords = await listAllPushRecords();

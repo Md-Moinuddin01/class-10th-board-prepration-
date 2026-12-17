@@ -46,22 +46,18 @@ export async function POST(req: Request) {
       | undefined;
 
     if (!userRow) {
-      const adminId = crypto.randomUUID();
+      const adminId = `admin-${crypto.createHash("sha256").update(expectedAdminEmail).digest("hex").slice(0, 16)}`;
       const now = new Date().toISOString();
       db.prepare(
-        `INSERT INTO users (id, name, email, role, preferred_lang, second_language, wallpaper_choice, last_seen_at, active_minutes, login_count, created_at)
+        `INSERT OR IGNORE INTO users (id, name, email, role, preferred_lang, second_language, wallpaper_choice, last_seen_at, active_minutes, login_count, created_at)
          VALUES (?, 'Admin', ?, 'admin', 'en', 'sanskrit', 1, ?, 0, 1, ?)`
       ).run(adminId, expectedAdminEmail, now, now);
 
-      userRow = {
-        id: adminId,
-        name: "Admin",
-        email: expectedAdminEmail,
-        role: "admin",
-        preferred_lang: "en",
-        second_language: "sanskrit",
-        wallpaper_choice: 1,
-      };
+      userRow = db
+        .prepare(
+          "SELECT id, name, email, role, preferred_lang, second_language, wallpaper_choice FROM users WHERE LOWER(email) = ?"
+        )
+        .get(expectedAdminEmail) as NonNullable<typeof userRow>;
     } else if (userRow.role !== "admin") {
       db.prepare("UPDATE users SET role = 'admin' WHERE id = ?").run(userRow.id);
       userRow = { ...userRow, role: "admin" };
