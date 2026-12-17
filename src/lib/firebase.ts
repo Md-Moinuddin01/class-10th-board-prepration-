@@ -22,7 +22,15 @@ export const firebaseConfig = {
 
 export function getFirebaseClientApp(): FirebaseApp | null {
   if (typeof window === "undefined") return null;
-  return getApps().length > 0 ? getApp() : initializeApp(firebaseConfig);
+  if (getApps().length > 0) return getApp();
+  // Use same-origin authDomain on deployed HTTPS hosts (proxied via /__/auth/* in next.config.ts)
+  // so signInWithRedirect avoids third-party cookie partitioning on Chrome/Safari/Android.
+  const isLocal =
+    window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1";
+  const effectiveConfig = isLocal
+    ? firebaseConfig
+    : { ...firebaseConfig, authDomain: window.location.host };
+  return initializeApp(effectiveConfig);
 }
 
 export function getFirebaseAuth(): Auth | null {

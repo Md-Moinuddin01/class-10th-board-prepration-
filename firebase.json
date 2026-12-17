@@ -8,6 +8,7 @@
         "authorizedRedirectUris": [
           "https://jauhar-xm-pre.firebaseapp.com/__/auth/handler",
           "https://jauhar-xm-pre.web.app/__/auth/handler",
+          "https://class-10th-board-prepration.vercel.app/__/auth/handler",
           "http://localhost"
         ]
       }
