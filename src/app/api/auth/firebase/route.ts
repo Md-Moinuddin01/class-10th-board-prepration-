@@ -1,10 +1,10 @@
 import crypto from "node:crypto";
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { getDb } from "@/lib/db";
-import { ensureSeeded, seedUserDefaults } from "@/lib/seed";
+import { ensureCoreSeeded, seedUserDefaults } from "@/lib/seed";
 import { createSession, SESSION_COOKIE_NAME } from "@/lib/auth";
 import { firebaseConfig } from "@/lib/firebase";
-import { syncUserActivitySnapshot } from "@/lib/activity-store";
+import { recordActivityFastSqlite, syncUserActivitySnapshot } from "@/lib/activity-store";
 
 export async function POST(req: Request) {
   try {
@@ -47,7 +47,7 @@ export async function POST(req: Request) {
       );
     }
 
-    ensureSeeded();
+    ensureCoreSeeded();
     const db = getDb();
     const email = fbUser.email.toLowerCase();
     const displayName = (fbUser.displayName || email.split("@")[0]).slice(0, 80);
@@ -95,7 +95,13 @@ export async function POST(req: Request) {
     }
 
     seedUserDefaults(user.id);
-    await syncUserActivitySnapshot(user.id, { incrementLogin: true }).catch(() => {});
+    recordActivityFastSqlite(user.id, { incrementLogin: true });
+    after(async () => {
+      await syncUserActivitySnapshot(user.id, {
+        incrementLogin: true,
+        alreadyRecordedLocally: true,
+      }).catch(() => {});
+    });
     const { token, expiresAt } = createSession(user.id);
 
     const res = NextResponse.json({ user });

@@ -2,9 +2,14 @@
 
 import { useEffect, useState } from "react";
 import {
+  Activity,
+  ArrowLeft,
   Bell,
+  BookOpen,
+  CalendarClock,
   Check,
   CheckCheck,
+  ChevronRight,
   Clock,
   ExternalLink,
   FileText,
@@ -27,10 +32,14 @@ interface AdminUserRow {
   name: string;
   email: string;
   role: "student" | "admin";
+  secondLanguage?: "sanskrit" | "urdu";
   createdAt: string;
   lastSeenAt: string;
   activeMinutes: number;
+  activeSeconds: number;
   loginCount: number;
+  openCount: number;
+  openTimestamps: string[];
   totalChapters: number;
   completedChapters: number;
   syllabusPct: number;
@@ -39,6 +48,56 @@ interface AdminUserRow {
   accuracyPct: number;
   studyDaysCount: number;
   pushDevices: number;
+}
+
+interface SubjectBreakdownItem {
+  subjectId: string;
+  name_en: string;
+  name_hi: string;
+  totalChapters: number;
+  completedChapters: number;
+  remainingChapters: number;
+  totalPublishedMcqs: number;
+  answeredCount: number;
+  correctCount: number;
+  remainingMcqs: number;
+  accuracyPct: number;
+  status: "completed" | "in_progress" | "remaining";
+}
+
+interface ChapterBreakdownItem {
+  chapterId: string;
+  subjectId: string;
+  subjectName: string;
+  sectionEn: string;
+  chapterNumber: number;
+  titleEn: string;
+  titleHi: string;
+  publishedCount: number;
+  answeredCount: number;
+  correctCount: number;
+  retryCount: number;
+  isCompleted: boolean;
+  status: "completed" | "in_progress" | "remaining";
+}
+
+interface RecentSessionSummary {
+  id: string;
+  chapterId: string;
+  chapterTitle: string;
+  subjectName: string;
+  mode: string;
+  totalQuestions: number;
+  correctCount: number;
+  wrongCount: number;
+  completedAt: string;
+}
+
+interface DetailedUserProfileResponse {
+  profile: AdminUserRow & { totalWrongRetry: number };
+  subjectBreakdown: SubjectBreakdownItem[];
+  chapterBreakdown: ChapterBreakdownItem[];
+  recentSessions: RecentSessionSummary[];
 }
 
 interface BatchItem {
@@ -72,6 +131,33 @@ interface AdminPaperRow {
   subject_name_en: string;
 }
 
+function formatDuration(totalSeconds: number, fallbackMinutes = 0): string {
+  const secs = Math.max(totalSeconds || 0, (fallbackMinutes || 0) * 60);
+  if (secs <= 0) return "0m";
+  if (secs < 60) return `${secs}s`;
+  const hrs = Math.floor(secs / 3600);
+  const mins = Math.floor((secs % 3600) / 60);
+  const remSecs = secs % 60;
+  if (hrs > 0) return `${hrs}h ${mins}m`;
+  return remSecs > 0 && mins < 5 ? `${mins}m ${remSecs}s` : `${mins}m`;
+}
+
+function formatIst(iso: string): string {
+  try {
+    return new Date(iso).toLocaleString("en-IN", {
+      timeZone: "Asia/Kolkata",
+      day: "2-digit",
+      month: "short",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: true,
+    });
+  } catch {
+    return iso;
+  }
+}
+
 export function AdminView({
   lang,
   subjects,
@@ -87,7 +173,6 @@ export function AdminView({
   const [selectedSubject, setSelectedSubject] = useState("math");
   const [selectedChapter, setSelectedChapter] = useState("math-core-ch-1");
 
-  // Feedback banner
   const [statusMsg, setStatusMsg] = useState<{ type: "ok" | "err"; text: string } | null>(null);
   const [busy, setBusy] = useState(false);
 
@@ -96,6 +181,10 @@ export function AdminView({
     totalUsers: number;
     studentCount: number;
     activeSubscribers: number;
+    totalUsageSeconds: number;
+    totalUsageMinutes: number;
+    totalAppOpens: number;
+    totalQuestionsSolved: number;
     users: AdminUserRow[];
   } | null>(null);
   const [usersLoading, setUsersLoading] = useState(true);
@@ -104,6 +193,12 @@ export function AdminView({
   const [notifyTarget, setNotifyTarget] = useState("all");
   const [notifyTitle, setNotifyTitle] = useState("Jauhar Exam Prep • Study Reminder");
   const [notifyBody, setNotifyBody] = useState("");
+
+  // Clicked User Profile Drill-Down state
+  const [selectedProfile, setSelectedProfile] = useState<DetailedUserProfileResponse | null>(null);
+  const [profileLoading, setProfileLoading] = useState(false);
+  const [profileError, setProfileError] = useState<string | null>(null);
+  const [chapterFilterMode, setChapterFilterMode] = useState<"remaining" | "solved">("remaining");
 
   // MCQ Manager state
   const [counts, setCounts] = useState<{
@@ -172,6 +267,26 @@ export function AdminView({
       setUsersError("Network error loading user analytics.");
     } finally {
       setUsersLoading(false);
+    }
+  }
+
+  async function openUserProfile(userId: string) {
+    setProfileLoading(true);
+    setProfileError(null);
+    setSelectedProfile(null);
+    try {
+      const res = await fetch(`/api/admin/users/${encodeURIComponent(userId)}`);
+      const data = await res.json();
+      if (!res.ok) {
+        setProfileError(data.error || "Could not load user profile details.");
+        return;
+      }
+      setSelectedProfile(data);
+      setNotifyTarget(userId);
+    } catch {
+      setProfileError("Network error loading user profile.");
+    } finally {
+      setProfileLoading(false);
     }
   }
 
@@ -647,211 +762,578 @@ export function AdminView({
       ) : null}
 
       {tab === "users" ? (
-        <>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 8 }}>
-            <div className="glass-card" style={{ padding: 12 }}>
-              <div style={{ fontSize: 11, color: "var(--text-muted)" }}>Total Users</div>
-              <div style={{ fontSize: 22, fontWeight: 800, marginTop: 2 }}>
-                {userStats?.totalUsers ?? "—"}
-              </div>
-            </div>
-            <div className="glass-card" style={{ padding: 12 }}>
-              <div style={{ fontSize: 11, color: "var(--text-muted)" }}>Students</div>
-              <div style={{ fontSize: 22, fontWeight: 800, marginTop: 2, color: "#10b981" }}>
-                {userStats?.studentCount ?? "—"}
-              </div>
-            </div>
-            <div className="glass-card" style={{ padding: 12 }}>
-              <div style={{ fontSize: 11, color: "var(--text-muted)" }}>Push Active</div>
-              <div style={{ fontSize: 22, fontWeight: 800, marginTop: 2, color: "#fcd34d" }}>
-                {userStats?.activeSubscribers ?? "—"}
-              </div>
-            </div>
-          </div>
-
-          <form onSubmit={handleSendNotification} className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 10 }}>
-            <h2 style={{ margin: 0, fontSize: 15, fontWeight: 700, display: "flex", alignItems: "center", gap: 6 }}>
-              <Bell size={16} color="#ff5a1f" />
-              <span>Send Push Notification to Student(s)</span>
-            </h2>
-            <div className="field-group">
-              <label htmlFor="notify-target" className="field-label">Recipient</label>
-              <select
-                id="notify-target"
-                className="field-select"
-                value={notifyTarget}
-                onChange={(e) => setNotifyTarget(e.target.value)}
-              >
-                <option value="all">
-                  All subscribed users ({userStats?.activeSubscribers ?? 0} with push)
-                </option>
-                {(userStats?.users || []).map((u) => (
-                  <option key={u.userId} value={u.userId}>
-                    {u.name} ({u.email}) — {u.pushDevices} device(s)
-                  </option>
-                ))}
-              </select>
-            </div>
-            <div className="field-group">
-              <label htmlFor="notify-title" className="field-label">Notification Title</label>
-              <input
-                id="notify-title"
-                className="field-input"
-                required
-                value={notifyTitle}
-                onChange={(e) => setNotifyTitle(e.target.value)}
-              />
-            </div>
-            <div className="field-group">
-              <label htmlFor="notify-msg" className="field-label">Message</label>
-              <textarea
-                id="notify-msg"
-                className="field-textarea"
-                rows={3}
-                required
-                placeholder="Write a reminder or announcement for students..."
-                value={notifyBody}
-                onChange={(e) => setNotifyBody(e.target.value)}
-              />
-            </div>
-            <button type="submit" disabled={busy} className="btn-primary">
-              <Send size={15} /> {busy ? "Sending..." : "Send Notification"}
-            </button>
-          </form>
-
-          <div className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 10 }}>
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
-              <h2 style={{ margin: 0, fontSize: 15, fontWeight: 700, display: "flex", alignItems: "center", gap: 6 }}>
-                <Users size={16} color="#ff5a1f" />
-                <span>Registered Users &amp; Study Progress</span>
-              </h2>
+        selectedProfile || profileLoading || profileError ? (
+          <div style={{ display: "flex", flexDirection: "column", gap: 12 }} className="animate-enter">
+            <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8 }}>
               <button
                 type="button"
-                disabled={usersLoading}
-                onClick={loadUsersAnalytics}
+                onClick={() => {
+                  setSelectedProfile(null);
+                  setProfileError(null);
+                }}
                 className="btn-secondary"
-                style={{ minHeight: 34, padding: "4px 10px", fontSize: 12 }}
+                style={{ minHeight: 38, padding: "6px 12px", fontSize: 12 }}
               >
-                {usersLoading ? "Loading..." : "Refresh"}
+                <ArrowLeft size={14} /> Back to All Users
               </button>
-            </div>
-
-            <div style={{ position: "relative" }}>
-              <Search size={14} style={{ position: "absolute", left: 12, top: "50%", transform: "translateY(-50%)", color: "var(--text-muted)" }} />
-              <input
-                type="search"
-                className="field-input"
-                style={{ paddingLeft: 34, minHeight: 40, fontSize: 13 }}
-                placeholder="Search user by name or email..."
-                value={userSearch}
-                onChange={(e) => setUserSearch(e.target.value)}
-              />
-            </div>
-
-            {usersError ? (
-              <div style={{ padding: 10, borderRadius: 10, background: "var(--accent-rose-soft)", color: "#fecdd3", fontSize: 13 }}>
-                {usersError}{" "}
+              {selectedProfile ? (
                 <button
                   type="button"
-                  onClick={loadUsersAnalytics}
-                  style={{ background: "transparent", border: 0, color: "#fff", textDecoration: "underline", cursor: "pointer" }}
+                  onClick={() => openUserProfile(selectedProfile.profile.userId)}
+                  className="btn-ghost"
+                  style={{ minHeight: 36, fontSize: 12 }}
                 >
-                  Retry
+                  Refresh Profile
                 </button>
-              </div>
-            ) : usersLoading && !userStats ? (
-              <p style={{ margin: 0, fontSize: 13, color: "var(--text-muted)" }}>Loading users...</p>
-            ) : filteredUsers.length === 0 ? (
-              <p style={{ margin: 0, fontSize: 13, color: "var(--text-muted)" }}>
-                {userSearch.trim() ? "No matching users found." : "No signed-in users yet."}
-              </p>
-            ) : (
-              filteredUsers.map((u) => {
-                const hrs = Math.floor(u.activeMinutes / 60);
-                const mins = u.activeMinutes % 60;
-                const timeStr = hrs > 0 ? `${hrs}h ${mins}m` : `${mins}m`;
-                return (
-                  <div
-                    key={u.userId}
-                    style={{
-                      padding: 12,
-                      borderRadius: 12,
-                      background: "rgba(255,255,255,0.03)",
-                      border: "1px solid var(--border-subtle)",
-                    }}
-                  >
-                    <div style={{ display: "flex", justifyContent: "space-between", gap: 8, alignItems: "flex-start" }}>
-                      <div style={{ minWidth: 0 }}>
-                        <div style={{ fontSize: 14, fontWeight: 700, color: "#f8fafc" }}>
-                          {u.name}{" "}
-                          <span
-                            style={{
-                              fontSize: 10,
-                              padding: "2px 6px",
-                              borderRadius: 999,
-                              background: u.role === "admin" ? "var(--accent-amber-soft)" : "rgba(255,255,255,0.08)",
-                              color: u.role === "admin" ? "#fcd34d" : "#94a3b8",
-                              marginLeft: 4,
-                            }}
-                          >
-                            {u.role}
-                          </span>
-                        </div>
-                        <div style={{ fontSize: 12, color: "var(--text-muted)", wordBreak: "break-all" }}>
-                          {u.email}
-                        </div>
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() => {
-                          setNotifyTarget(u.userId);
-                          document.getElementById("notify-msg")?.focus();
-                        }}
-                        className="btn-ghost"
-                        style={{ minHeight: 32, padding: "4px 8px", fontSize: 11, flexShrink: 0 }}
-                      >
-                        <Bell size={12} /> Push
-                      </button>
-                    </div>
+              ) : null}
+            </div>
 
-                    <div
+            {profileLoading ? (
+              <div className="glass-card" style={{ padding: 24, textAlign: "center", fontSize: 13, color: "var(--text-secondary)" }}>
+                Loading complete user profile...
+              </div>
+            ) : profileError ? (
+              <div className="glass-card" style={{ padding: 16, color: "#fecdd3", fontSize: 13 }}>
+                {profileError}
+              </div>
+            ) : selectedProfile ? (
+              <>
+                <div className="glass-card" style={{ padding: 14 }}>
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 8 }}>
+                    <div>
+                      <h2 style={{ margin: 0, fontSize: 18, fontWeight: 800 }}>
+                        {selectedProfile.profile.name}
+                      </h2>
+                      <div style={{ fontSize: 12, color: "var(--text-muted)", wordBreak: "break-all" }}>
+                        {selectedProfile.profile.email} • {selectedProfile.profile.role} • 2nd Lang:{" "}
+                        {selectedProfile.profile.secondLanguage || "sanskrit"}
+                      </div>
+                      <div style={{ fontSize: 11, color: "var(--text-muted)", marginTop: 4 }}>
+                        Joined: {formatIst(selectedProfile.profile.createdAt)} IST • Last active:{" "}
+                        {formatIst(selectedProfile.profile.lastSeenAt)} IST
+                      </div>
+                    </div>
+                    <span
                       style={{
-                        display: "grid",
-                        gridTemplateColumns: "1fr 1fr",
-                        gap: 8,
-                        marginTop: 10,
-                        fontSize: 12,
-                        color: "var(--text-secondary)",
+                        fontSize: 11,
+                        padding: "4px 8px",
+                        borderRadius: 999,
+                        background:
+                          selectedProfile.profile.pushDevices > 0
+                            ? "rgba(190, 242, 100, 0.16)"
+                            : "rgba(255,255,255,0.08)",
+                        color: selectedProfile.profile.pushDevices > 0 ? "#bef264" : "var(--text-muted)",
+                        fontWeight: 700,
                       }}
                     >
-                      <div>
-                        Work: <strong>{u.completedChapters}/{u.totalChapters}</strong> ch ({u.syllabusPct}%)
-                      </div>
-                      <div>
-                        MCQs: <strong>{u.totalAnswered}</strong> solved ({u.accuracyPct}% acc)
-                      </div>
-                      <div style={{ display: "flex", alignItems: "center", gap: 4 }}>
-                        <Clock size={12} color="#10b981" />
-                        <span>Time in app: <strong>{timeStr}</strong> ({u.studyDaysCount}d)</span>
-                      </div>
-                      <div>
-                        Push:{" "}
-                        <strong style={{ color: u.pushDevices > 0 ? "#bef264" : "var(--text-muted)" }}>
-                          {u.pushDevices > 0 ? `${u.pushDevices} active` : "off"}
-                        </strong>{" "}
-                        • Logins: {u.loginCount}
+                      {selectedProfile.profile.pushDevices > 0
+                        ? `Push: ${selectedProfile.profile.pushDevices}`
+                        : "Push Off"}
+                    </span>
+                  </div>
+
+                  <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, marginTop: 12 }}>
+                    <div style={{ padding: 10, borderRadius: 12, background: "rgba(255,255,255,0.04)" }}>
+                      <div style={{ fontSize: 11, color: "var(--text-muted)" }}>Total Time Open</div>
+                      <div style={{ fontSize: 18, fontWeight: 800, color: "#6ee7b7" }}>
+                        {formatDuration(
+                          selectedProfile.profile.activeSeconds,
+                          selectedProfile.profile.activeMinutes
+                        )}
                       </div>
                     </div>
-
-                    <div style={{ fontSize: 11, color: "var(--text-muted)", marginTop: 6 }}>
-                      Last active: {new Date(u.lastSeenAt).toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })} IST
+                    <div style={{ padding: 10, borderRadius: 12, background: "rgba(255,255,255,0.04)" }}>
+                      <div style={{ fontSize: 11, color: "var(--text-muted)" }}>App Opened Count</div>
+                      <div style={{ fontSize: 18, fontWeight: 800, color: "#fcd34d" }}>
+                        {selectedProfile.profile.openCount} times
+                      </div>
+                    </div>
+                    <div style={{ padding: 10, borderRadius: 12, background: "rgba(255,255,255,0.04)" }}>
+                      <div style={{ fontSize: 11, color: "var(--text-muted)" }}>Questions Solved</div>
+                      <div style={{ fontSize: 18, fontWeight: 800 }}>
+                        {selectedProfile.profile.totalAnswered}{" "}
+                        <span style={{ fontSize: 12, color: "#6ee7b7" }}>
+                          ({selectedProfile.profile.accuracyPct}% acc)
+                        </span>
+                      </div>
+                    </div>
+                    <div style={{ padding: 10, borderRadius: 12, background: "rgba(255,255,255,0.04)" }}>
+                      <div style={{ fontSize: 11, color: "var(--text-muted)" }}>Chapters Progress</div>
+                      <div style={{ fontSize: 18, fontWeight: 800 }}>
+                        {selectedProfile.profile.completedChapters}/{selectedProfile.profile.totalChapters}{" "}
+                        <span style={{ fontSize: 12, color: "var(--text-muted)" }}>
+                          ({selectedProfile.profile.syllabusPct}%)
+                        </span>
+                      </div>
                     </div>
                   </div>
-                );
-              })
-            )}
+                </div>
+
+                {/* App Open Timestamps Log */}
+                <div className="glass-card" style={{ padding: 14 }}>
+                  <h3 style={{ margin: "0 0 8px", fontSize: 14, fontWeight: 700, display: "flex", alignItems: "center", gap: 6 }}>
+                    <CalendarClock size={16} color="#ff5a1f" />
+                    <span>
+                      App Open Times ({selectedProfile.profile.openCount} total opens,{" "}
+                      {selectedProfile.profile.openTimestamps.length} logged)
+                    </span>
+                  </h3>
+                  {selectedProfile.profile.openTimestamps.length === 0 ? (
+                    <p style={{ margin: 0, fontSize: 12, color: "var(--text-muted)" }}>
+                      No app open timestamps recorded yet.
+                    </p>
+                  ) : (
+                    <div style={{ display: "flex", flexDirection: "column", gap: 6, maxHeight: 180, overflowY: "auto" }}>
+                      {selectedProfile.profile.openTimestamps.map((ts, idx) => (
+                        <div
+                          key={`${ts}-${idx}`}
+                          style={{
+                            padding: "6px 10px",
+                            borderRadius: 8,
+                            background: "rgba(15,23,42,0.75)",
+                            border: "1px solid var(--border-subtle)",
+                            fontSize: 12,
+                            display: "flex",
+                            justifyContent: "space-between",
+                          }}
+                        >
+                          <span style={{ color: "var(--text-muted)" }}>
+                            Open #{selectedProfile.profile.openCount - idx}
+                          </span>
+                          <strong>{formatIst(ts)} IST</strong>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+
+                {/* Subjects Solved vs Remaining */}
+                <div className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 8 }}>
+                  <h3 style={{ margin: 0, fontSize: 14, fontWeight: 700, display: "flex", alignItems: "center", gap: 6 }}>
+                    <BookOpen size={16} color="#ff5a1f" />
+                    <span>Subjects Solved &amp; Remaining</span>
+                  </h3>
+                  {selectedProfile.subjectBreakdown.map((sub) => (
+                    <div
+                      key={sub.subjectId}
+                      style={{
+                        padding: 10,
+                        borderRadius: 10,
+                        background: "rgba(15,23,42,0.75)",
+                        border: "1px solid var(--border-subtle)",
+                        fontSize: 12,
+                      }}
+                    >
+                      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 6 }}>
+                        <strong>
+                          {sub.name_en} ({sub.name_hi})
+                        </strong>
+                        <span
+                          style={{
+                            fontSize: 10,
+                            padding: "2px 7px",
+                            borderRadius: 999,
+                            fontWeight: 700,
+                            background:
+                              sub.status === "completed"
+                                ? "rgba(16,185,129,0.2)"
+                                : sub.status === "in_progress"
+                                ? "rgba(245,158,11,0.2)"
+                                : "rgba(255,255,255,0.08)",
+                            color:
+                              sub.status === "completed"
+                                ? "#6ee7b7"
+                                : sub.status === "in_progress"
+                                ? "#fcd34d"
+                                : "var(--text-muted)",
+                          }}
+                        >
+                          {sub.status === "completed"
+                            ? "Solved"
+                            : sub.status === "in_progress"
+                            ? "In Progress"
+                            : "Remaining"}
+                        </span>
+                      </div>
+                      <div style={{ display: "flex", flexWrap: "wrap", gap: 10, marginTop: 6, color: "var(--text-secondary)" }}>
+                        <span>
+                          Chapters: <strong>{sub.completedChapters}</strong>/{sub.totalChapters} ({sub.remainingChapters} left)
+                        </span>
+                        <span>
+                          MCQs: <strong>{sub.answeredCount}</strong>/{sub.totalPublishedMcqs} solved ({sub.remainingMcqs} left)
+                        </span>
+                        <span>Acc: {sub.accuracyPct}%</span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+
+                {/* Chapters Remaining vs Solved */}
+                <div className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 8 }}>
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
+                    <h3 style={{ margin: 0, fontSize: 14, fontWeight: 700 }}>
+                      Chapter Progress Breakdown
+                    </h3>
+                    <div style={{ display: "flex", gap: 4 }}>
+                      <button
+                        type="button"
+                        onClick={() => setChapterFilterMode("remaining")}
+                        className={chapterFilterMode === "remaining" ? "btn-primary" : "btn-secondary"}
+                        style={{ minHeight: 30, padding: "4px 8px", fontSize: 11 }}
+                      >
+                        Remaining (
+                        {selectedProfile.chapterBreakdown.filter((c) => !c.isCompleted).length})
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setChapterFilterMode("solved")}
+                        className={chapterFilterMode === "solved" ? "btn-primary" : "btn-secondary"}
+                        style={{ minHeight: 30, padding: "4px 8px", fontSize: 11 }}
+                      >
+                        Solved / Active (
+                        {selectedProfile.chapterBreakdown.filter((c) => c.answeredCount > 0 || c.isCompleted).length})
+                      </button>
+                    </div>
+                  </div>
+
+                  <div style={{ display: "flex", flexDirection: "column", gap: 6, maxHeight: 260, overflowY: "auto" }}>
+                    {selectedProfile.chapterBreakdown
+                      .filter((c) =>
+                        chapterFilterMode === "remaining"
+                          ? !c.isCompleted
+                          : c.answeredCount > 0 || c.isCompleted
+                      )
+                      .map((c) => (
+                        <div
+                          key={c.chapterId}
+                          style={{
+                            padding: 8,
+                            borderRadius: 8,
+                            background: "rgba(255,255,255,0.03)",
+                            border: "1px solid var(--border-subtle)",
+                            fontSize: 12,
+                            display: "flex",
+                            justifyContent: "space-between",
+                            gap: 8,
+                          }}
+                        >
+                          <div style={{ minWidth: 0 }}>
+                            <div style={{ fontWeight: 700 }}>
+                              {c.subjectName} Ch {c.chapterNumber}: {c.titleEn}
+                            </div>
+                            <div style={{ fontSize: 11, color: "var(--text-muted)" }}>
+                              Solved: {c.answeredCount}/{c.publishedCount} MCQs • Correct: {c.correctCount} • Retry: {c.retryCount}
+                            </div>
+                          </div>
+                          <span style={{ fontSize: 11, color: c.isCompleted ? "#6ee7b7" : "#fcd34d", flexShrink: 0 }}>
+                            {c.isCompleted ? "Done" : c.answeredCount > 0 ? "Active" : "Remaining"}
+                          </span>
+                        </div>
+                      ))}
+                  </div>
+                </div>
+
+                {/* Recent 10-MCQ Session History */}
+                <div className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 8 }}>
+                  <h3 style={{ margin: 0, fontSize: 14, fontWeight: 700 }}>
+                    Recent 10-MCQ Practice Sessions ({selectedProfile.recentSessions.length})
+                  </h3>
+                  {selectedProfile.recentSessions.length === 0 ? (
+                    <p style={{ margin: 0, fontSize: 12, color: "var(--text-muted)" }}>
+                      No completed 10-MCQ sessions yet.
+                    </p>
+                  ) : (
+                    selectedProfile.recentSessions.map((s) => (
+                      <div
+                        key={s.id}
+                        style={{
+                          padding: 8,
+                          borderRadius: 8,
+                          background: "rgba(15,23,42,0.75)",
+                          border: "1px solid var(--border-subtle)",
+                          fontSize: 12,
+                          display: "flex",
+                          justifyContent: "space-between",
+                          gap: 8,
+                        }}
+                      >
+                        <div>
+                          <strong>{s.subjectName}</strong>: {s.chapterTitle}
+                          <div style={{ fontSize: 11, color: "var(--text-muted)" }}>
+                            {formatIst(s.completedAt)} IST
+                          </div>
+                        </div>
+                        <div style={{ textAlign: "right", flexShrink: 0 }}>
+                          <strong style={{ color: "#6ee7b7" }}>
+                            {s.correctCount}/{s.totalQuestions}
+                          </strong>
+                          <div style={{ fontSize: 11, color: "#fda4af" }}>{s.wrongCount} wrong</div>
+                        </div>
+                      </div>
+                    ))
+                  )}
+                </div>
+
+                {/* Direct Push to this User */}
+                <form onSubmit={handleSendNotification} className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 10 }}>
+                  <h3 style={{ margin: 0, fontSize: 14, fontWeight: 700, display: "flex", alignItems: "center", gap: 6 }}>
+                    <Bell size={15} color="#ff5a1f" />
+                    <span>Send Push Notification to {selectedProfile.profile.name}</span>
+                  </h3>
+                  <input
+                    className="field-input"
+                    required
+                    value={notifyTitle}
+                    onChange={(e) => setNotifyTitle(e.target.value)}
+                    placeholder="Title"
+                  />
+                  <textarea
+                    className="field-textarea"
+                    rows={2}
+                    required
+                    value={notifyBody}
+                    onChange={(e) => setNotifyBody(e.target.value)}
+                    placeholder={`Message for ${selectedProfile.profile.name}...`}
+                  />
+                  <button type="submit" disabled={busy} className="btn-primary">
+                    <Send size={15} /> {busy ? "Sending..." : "Send Direct Push"}
+                  </button>
+                </form>
+              </>
+            ) : null}
           </div>
-        </>
+        ) : (
+          <>
+            {/* Global Usage Summary Cards */}
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 8 }}>
+              <div className="glass-card" style={{ padding: 10 }}>
+                <div style={{ fontSize: 10, color: "var(--text-muted)" }}>Total Users</div>
+                <div style={{ fontSize: 20, fontWeight: 800, marginTop: 2 }}>
+                  {userStats?.totalUsers ?? "—"}
+                </div>
+              </div>
+              <div className="glass-card" style={{ padding: 10 }}>
+                <div style={{ fontSize: 10, color: "var(--text-muted)" }}>Total App Usage</div>
+                <div style={{ fontSize: 20, fontWeight: 800, marginTop: 2, color: "#6ee7b7" }}>
+                  {userStats ? formatDuration(userStats.totalUsageSeconds, userStats.totalUsageMinutes) : "—"}
+                </div>
+              </div>
+              <div className="glass-card" style={{ padding: 10 }}>
+                <div style={{ fontSize: 10, color: "var(--text-muted)" }}>Total App Opens</div>
+                <div style={{ fontSize: 20, fontWeight: 800, marginTop: 2, color: "#fcd34d" }}>
+                  {userStats?.totalAppOpens ?? "—"}
+                </div>
+              </div>
+              <div className="glass-card" style={{ padding: 10 }}>
+                <div style={{ fontSize: 10, color: "var(--text-muted)" }}>Students</div>
+                <div style={{ fontSize: 18, fontWeight: 800, marginTop: 2 }}>
+                  {userStats?.studentCount ?? "—"}
+                </div>
+              </div>
+              <div className="glass-card" style={{ padding: 10 }}>
+                <div style={{ fontSize: 10, color: "var(--text-muted)" }}>MCQs Solved</div>
+                <div style={{ fontSize: 18, fontWeight: 800, marginTop: 2, color: "#7dd3fc" }}>
+                  {userStats?.totalQuestionsSolved ?? "—"}
+                </div>
+              </div>
+              <div className="glass-card" style={{ padding: 10 }}>
+                <div style={{ fontSize: 10, color: "var(--text-muted)" }}>Push Active</div>
+                <div style={{ fontSize: 18, fontWeight: 800, marginTop: 2, color: "#bef264" }}>
+                  {userStats?.activeSubscribers ?? "—"}
+                </div>
+              </div>
+            </div>
+
+            <form onSubmit={handleSendNotification} className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 10 }}>
+              <h2 style={{ margin: 0, fontSize: 15, fontWeight: 700, display: "flex", alignItems: "center", gap: 6 }}>
+                <Bell size={16} color="#ff5a1f" />
+                <span>Send Push Notification to Student(s)</span>
+              </h2>
+              <div className="field-group">
+                <label htmlFor="notify-target" className="field-label">Recipient</label>
+                <select
+                  id="notify-target"
+                  className="field-select"
+                  value={notifyTarget}
+                  onChange={(e) => setNotifyTarget(e.target.value)}
+                >
+                  <option value="all">
+                    All subscribed users ({userStats?.activeSubscribers ?? 0} with push)
+                  </option>
+                  {(userStats?.users || []).map((u) => (
+                    <option key={u.userId} value={u.userId}>
+                      {u.name} ({u.email}) — {u.pushDevices} device(s)
+                    </option>
+                  ))}
+                </select>
+              </div>
+              <div className="field-group">
+                <label htmlFor="notify-title" className="field-label">Notification Title</label>
+                <input
+                  id="notify-title"
+                  className="field-input"
+                  required
+                  value={notifyTitle}
+                  onChange={(e) => setNotifyTitle(e.target.value)}
+                />
+              </div>
+              <div className="field-group">
+                <label htmlFor="notify-msg" className="field-label">Message</label>
+                <textarea
+                  id="notify-msg"
+                  className="field-textarea"
+                  rows={3}
+                  required
+                  placeholder="Write a reminder or announcement for students..."
+                  value={notifyBody}
+                  onChange={(e) => setNotifyBody(e.target.value)}
+                />
+              </div>
+              <button type="submit" disabled={busy} className="btn-primary">
+                <Send size={15} /> {busy ? "Sending..." : "Send Notification"}
+              </button>
+            </form>
+
+            <div className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 10 }}>
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
+                <h2 style={{ margin: 0, fontSize: 15, fontWeight: 700, display: "flex", alignItems: "center", gap: 6 }}>
+                  <Users size={16} color="#ff5a1f" />
+                  <span>Users (Tap Profile for Full Details)</span>
+                </h2>
+                <button
+                  type="button"
+                  disabled={usersLoading}
+                  onClick={loadUsersAnalytics}
+                  className="btn-secondary"
+                  style={{ minHeight: 34, padding: "4px 10px", fontSize: 12 }}
+                >
+                  {usersLoading ? "Loading..." : "Refresh"}
+                </button>
+              </div>
+
+              <div style={{ position: "relative" }}>
+                <Search size={14} style={{ position: "absolute", left: 12, top: "50%", transform: "translateY(-50%)", color: "var(--text-muted)" }} />
+                <input
+                  type="search"
+                  className="field-input"
+                  style={{ paddingLeft: 34, minHeight: 40, fontSize: 13 }}
+                  placeholder="Search user by name or email..."
+                  value={userSearch}
+                  onChange={(e) => setUserSearch(e.target.value)}
+                />
+              </div>
+
+              {usersError ? (
+                <div style={{ padding: 10, borderRadius: 10, background: "var(--accent-rose-soft)", color: "#fecdd3", fontSize: 13 }}>
+                  {usersError}{" "}
+                  <button
+                    type="button"
+                    onClick={loadUsersAnalytics}
+                    style={{ background: "transparent", border: 0, color: "#fff", textDecoration: "underline", cursor: "pointer" }}
+                  >
+                    Retry
+                  </button>
+                </div>
+              ) : usersLoading && !userStats ? (
+                <p style={{ margin: 0, fontSize: 13, color: "var(--text-muted)" }}>Loading users...</p>
+              ) : filteredUsers.length === 0 ? (
+                <p style={{ margin: 0, fontSize: 13, color: "var(--text-muted)" }}>
+                  {userSearch.trim() ? "No matching users found." : "No signed-in users yet."}
+                </p>
+              ) : (
+                filteredUsers.map((u) => {
+                  const timeStr = formatDuration(u.activeSeconds, u.activeMinutes);
+                  const latestOpen = u.openTimestamps?.[0] || u.lastSeenAt;
+                  return (
+                    <div
+                      key={u.userId}
+                      style={{
+                        padding: 12,
+                        borderRadius: 12,
+                        background: "rgba(255,255,255,0.03)",
+                        border: "1px solid var(--border-subtle)",
+                      }}
+                    >
+                      <div style={{ display: "flex", justifyContent: "space-between", gap: 8, alignItems: "flex-start" }}>
+                        <button
+                          type="button"
+                          onClick={() => openUserProfile(u.userId)}
+                          style={{
+                            flex: 1,
+                            minWidth: 0,
+                            textAlign: "left",
+                            background: "transparent",
+                            border: 0,
+                            padding: 0,
+                            color: "inherit",
+                            cursor: "pointer",
+                          }}
+                        >
+                          <div style={{ fontSize: 14, fontWeight: 700, color: "#f8fafc", display: "flex", alignItems: "center", gap: 4 }}>
+                            <span>{u.name}</span>
+                            <span
+                              style={{
+                                fontSize: 10,
+                                padding: "2px 6px",
+                                borderRadius: 999,
+                                background: u.role === "admin" ? "var(--accent-amber-soft)" : "rgba(255,255,255,0.08)",
+                                color: u.role === "admin" ? "#fcd34d" : "#94a3b8",
+                              }}
+                            >
+                              {u.role}
+                            </span>
+                            <ChevronRight size={14} color="#94a3b8" />
+                          </div>
+                          <div style={{ fontSize: 12, color: "var(--text-muted)", wordBreak: "break-all" }}>
+                            {u.email}
+                          </div>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => openUserProfile(u.userId)}
+                          className="btn-secondary"
+                          style={{ minHeight: 32, padding: "4px 10px", fontSize: 11, flexShrink: 0 }}
+                        >
+                          Profile
+                        </button>
+                      </div>
+
+                      <div
+                        style={{
+                          display: "grid",
+                          gridTemplateColumns: "1fr 1fr",
+                          gap: 8,
+                          marginTop: 10,
+                          fontSize: 12,
+                          color: "var(--text-secondary)",
+                        }}
+                      >
+                        <div>
+                          Work: <strong>{u.completedChapters}/{u.totalChapters}</strong> ch ({u.syllabusPct}%)
+                        </div>
+                        <div>
+                          MCQs: <strong>{u.totalAnswered}</strong> solved ({u.accuracyPct}% acc)
+                        </div>
+                        <div style={{ display: "flex", alignItems: "center", gap: 4 }}>
+                          <Clock size={12} color="#10b981" />
+                          <span>Usage: <strong>{timeStr}</strong> ({u.studyDaysCount}d)</span>
+                        </div>
+                        <div style={{ display: "flex", alignItems: "center", gap: 4 }}>
+                          <Activity size={12} color="#fcd34d" />
+                          <span>Opened: <strong>{u.openCount}×</strong> • Push {u.pushDevices > 0 ? "on" : "off"}</span>
+                        </div>
+                      </div>
+
+                      <div style={{ fontSize: 11, color: "var(--text-muted)", marginTop: 6 }}>
+                        Last opened: {formatIst(latestOpen)} IST
+                      </div>
+                    </div>
+                  );
+                })
+              )}
+            </div>
+          </>
+        )
       ) : tab === "mcq" ? (
         <>
           <div className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 10 }}>

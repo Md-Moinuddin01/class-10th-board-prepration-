@@ -112,10 +112,12 @@ function getNext6Days() {
 
 export function AppShell({
   initialUser,
+  initialDashboard = null,
   googleEnabled,
   initialError,
 }: {
   initialUser: AuthUser | null;
+  initialDashboard?: DashboardData | null;
   googleEnabled: boolean;
   initialError?: string | null;
 }) {
@@ -124,12 +126,14 @@ export function AppShell({
   const [wallpaperChoice, setWallpaperChoice] = useState<number>(
     normalizeWallpaperChoice(initialUser?.wallpaper_choice)
   );
-  const [dashboard, setDashboard] = useState<DashboardData | null>(null);
+  const [dashboard, setDashboard] = useState<DashboardData | null>(initialDashboard);
   const [activeTab, setActiveTab] = useState<"home" | "subjects" | "papers" | "calendar" | "doubt">("home");
   const [activeChapterId, setActiveChapterId] = useState<string | null>(null);
   const [homeSubjectFilter, setHomeSubjectFilter] = useState<string>("math");
   const [searchQuery, setSearchQuery] = useState("");
   const settingsDialogRef = useRef<HTMLDialogElement | null>(null);
+  const initialDashConsumedRef = useRef<boolean>(Boolean(initialDashboard));
+  const appOpenSentForRef = useRef<string | null>(null);
 
   const t = UI_TEXT[lang];
   const weekDays = useMemo(() => getNext6Days(), []);
@@ -189,17 +193,47 @@ export function AppShell({
 
     const dashRes = await fetch("/api/dashboard");
     if (dashRes.ok) {
-      setDashboard(await dashRes.json());
+      const d = await dashRes.json();
+      setDashboard(d);
+      try {
+        window.localStorage.setItem(`jauhar_dash_v1_${meData.user.id}`, JSON.stringify(d));
+      } catch {
+        // ignore quota
+      }
     }
   }
 
   useEffect(() => {
     if (user) {
-      fetch("/api/dashboard")
-        .then((r) => (r.ok ? r.json() : null))
-        .then((d) => {
-          if (d) setDashboard(d);
-        });
+      if (initialDashConsumedRef.current && dashboard) {
+        initialDashConsumedRef.current = false;
+        try {
+          window.localStorage.setItem(`jauhar_dash_v1_${user.id}`, JSON.stringify(dashboard));
+        } catch {
+          // ignore
+        }
+      } else {
+        try {
+          const cached = window.localStorage.getItem(`jauhar_dash_v1_${user.id}`);
+          if (cached && !dashboard) {
+            setDashboard(JSON.parse(cached));
+          }
+        } catch {
+          // ignore
+        }
+        fetch("/api/dashboard")
+          .then((r) => (r.ok ? r.json() : null))
+          .then((d) => {
+            if (d) {
+              setDashboard(d);
+              try {
+                window.localStorage.setItem(`jauhar_dash_v1_${user.id}`, JSON.stringify(d));
+              } catch {
+                // ignore
+              }
+            }
+          });
+      }
 
       // Silently re-sync existing phone push subscription when app opens
       if (
@@ -224,13 +258,21 @@ export function AppShell({
     }
   }, [user]);
 
-  // Track active time spent inside the app (1-minute heartbeat while visible)
+  // Track exact app opens + active usage duration (30s heartbeat while visible)
   useEffect(() => {
     if (!user?.id) return;
+    const shouldRecordOpen = appOpenSentForRef.current !== user.id;
+    if (shouldRecordOpen) {
+      appOpenSentForRef.current = user.id;
+    }
+
     fetch("/api/activity/ping", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ addMinutes: 0 }),
+      body: JSON.stringify({
+        event: shouldRecordOpen ? "app_open" : "heartbeat",
+        addSeconds: 0,
+      }),
     }).catch(() => {});
 
     const timer = setInterval(() => {
@@ -238,10 +280,10 @@ export function AppShell({
         fetch("/api/activity/ping", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ addMinutes: 1 }),
+          body: JSON.stringify({ event: "heartbeat", addSeconds: 30 }),
         }).catch(() => {});
       }
-    }, 60_000);
+    }, 30_000);
 
     return () => clearInterval(timer);
   }, [user?.id]);

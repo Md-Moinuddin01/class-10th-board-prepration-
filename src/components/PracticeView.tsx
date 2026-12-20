@@ -168,11 +168,30 @@ export function PracticeView({
   }
 
   async function handleSelectOption(optIdx: number) {
-    if (selectedIdx !== null || submitting || mode === "history") return;
+    if (selectedIdx !== null || mode === "history") return;
     const q = questions[currentIdx];
     if (!q) return;
 
+    // Instant 0ms UI feedback using verified question data while persisting in background
+    const isCorrect = optIdx === q.correct_index;
     setSelectedIdx(optIdx);
+    const nextRecords = [...setHistory, { question: q, selectedIndex: optIdx, isCorrect }];
+    setSetHistory(nextRecords);
+    setStats((prev) =>
+      prev
+        ? {
+            ...prev,
+            answered_count: mode === "next10" ? prev.answered_count + 1 : prev.answered_count,
+            correct_count:
+              mode === "next10" && isCorrect ? prev.correct_count + 1 : prev.correct_count,
+            retry_count:
+              mode === "next10"
+                ? prev.retry_count + (isCorrect ? 0 : 1)
+                : Math.max(0, prev.retry_count - (isCorrect ? 1 : 0)),
+          }
+        : prev
+    );
+
     setSubmitting(true);
     try {
       const res = await fetch(`/api/practice/${chapterId}`, {
@@ -180,15 +199,13 @@ export function PracticeView({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ questionId: q.id, selectedIndex: optIdx }),
       });
-      const data = await res.json();
-      const isCorrect = Boolean(data.is_correct);
-      if (data.stats) {
-        setStats((prev) => (prev ? { ...prev, ...data.stats } : prev));
+      if (res.ok) {
+        const data = await res.json();
+        if (data.stats) {
+          setStats((prev) => (prev ? { ...prev, ...data.stats } : prev));
+        }
       }
-      const nextRecords = [...setHistory, { question: q, selectedIndex: optIdx, isCorrect }];
-      setSetHistory(nextRecords);
 
-      // Persist finished 10-question set to History immediately when last question is answered
       if (nextRecords.length >= questions.length) {
         await persistCompletedSession(nextRecords, mode);
       }

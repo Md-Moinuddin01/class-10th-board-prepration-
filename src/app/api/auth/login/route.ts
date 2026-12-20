@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { getDb } from "@/lib/db";
-import { ensureSeeded, seedUserDefaults } from "@/lib/seed";
+import { ensureCoreSeeded, seedUserDefaults } from "@/lib/seed";
 import {
   ADMIN_COOKIE_NAME,
   createAdminUnlockToken,
@@ -9,11 +9,11 @@ import {
   SESSION_COOKIE_NAME,
   verifyAdminPassword,
 } from "@/lib/auth";
-import { syncUserActivitySnapshot } from "@/lib/activity-store";
+import { recordActivityFastSqlite, syncUserActivitySnapshot } from "@/lib/activity-store";
 
 export async function POST(req: Request) {
   try {
-    ensureSeeded();
+    ensureCoreSeeded();
     const body = await req.json().catch(() => ({}));
     const email = String(body.email ?? "").trim().toLowerCase();
     const password = String(body.password ?? "");
@@ -64,7 +64,13 @@ export async function POST(req: Request) {
     }
 
     seedUserDefaults(userRow.id);
-    await syncUserActivitySnapshot(userRow.id, { incrementLogin: true }).catch(() => {});
+    recordActivityFastSqlite(userRow.id, { incrementLogin: true });
+    after(async () => {
+      await syncUserActivitySnapshot(userRow.id, {
+        incrementLogin: true,
+        alreadyRecordedLocally: true,
+      }).catch(() => {});
+    });
 
     const { token, expiresAt } = createSession(userRow.id);
     const adminToken = createAdminUnlockToken(userRow.id);

@@ -2,7 +2,7 @@ import crypto from "node:crypto";
 import { NextResponse } from "next/server";
 import { getCurrentUser, isAdminAuthorized } from "@/lib/auth";
 import { getDb } from "@/lib/db";
-import { ensureSeeded, normalizeQuestionHash } from "@/lib/seed";
+import { ensureQuestionsSeeded, normalizeQuestionHash } from "@/lib/seed";
 
 interface IncomingQuestion {
   question_en: string;
@@ -55,9 +55,9 @@ export async function GET(req: Request) {
     return NextResponse.json({ error: "Admin access required" }, { status: 403 });
   }
 
-  ensureSeeded();
   const url = new URL(req.url);
   const chapterId = url.searchParams.get("chapterId") || "math-core-ch-1";
+  ensureQuestionsSeeded(chapterId);
   const db = getDb();
 
   const batches = db
@@ -98,9 +98,9 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Admin access required" }, { status: 403 });
   }
 
-  ensureSeeded();
   const body = await req.json();
   const chapterId = String(body.chapterId ?? "");
+  ensureQuestionsSeeded(chapterId);
   const action = String(body.action ?? "import_batch");
   const db = getDb();
 
@@ -294,8 +294,8 @@ export async function PATCH(req: Request) {
     return NextResponse.json({ error: "Admin access required" }, { status: 403 });
   }
 
-  ensureSeeded();
   const body = await req.json();
+  ensureQuestionsSeeded();
   const db = getDb();
   const now = new Date().toISOString();
 

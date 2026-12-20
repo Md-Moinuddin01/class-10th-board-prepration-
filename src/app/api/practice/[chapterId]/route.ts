@@ -1,9 +1,9 @@
 import crypto from "node:crypto";
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { getCurrentUser } from "@/lib/auth";
 import { getDb, getIstDateString } from "@/lib/db";
-import { ensureSeeded } from "@/lib/seed";
-import { syncUserActivitySnapshot } from "@/lib/activity-store";
+import { ensureQuestionsSeeded } from "@/lib/seed";
+import { recordActivityFastSqlite, syncUserActivitySnapshot } from "@/lib/activity-store";
 import {
   hydrateChapterPracticeFromBlob,
   PracticeSessionItemDetail,
@@ -50,8 +50,8 @@ export async function GET(
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 
-  ensureSeeded();
   const { chapterId } = await context.params;
+  ensureQuestionsSeeded(chapterId);
   await hydrateChapterPracticeFromBlob(user.id, chapterId).catch(() => {});
 
   const url = new URL(req.url);
@@ -212,8 +212,8 @@ export async function POST(
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 
-  ensureSeeded();
   const { chapterId } = await context.params;
+  ensureQuestionsSeeded(chapterId);
   await hydrateChapterPracticeFromBlob(user.id, chapterId).catch(() => {});
 
   const body = await req.json();
@@ -235,8 +235,12 @@ export async function POST(
         "INSERT INTO user_chapter_progress (user_id, chapter_id, is_completed, answered_count, correct_count, last_practiced_at) VALUES (?, ?, ?, 0, 0, ?)"
       ).run(user.id, chapterId, isCompleted, now);
     }
-    await syncChapterPracticeToBlob(user.id, chapterId).catch(() => {});
-    await syncUserActivitySnapshot(user.id).catch(() => {});
+    after(async () => {
+      await Promise.all([
+        syncChapterPracticeToBlob(user.id, chapterId).catch(() => {}),
+        syncUserActivitySnapshot(user.id).catch(() => {}),
+      ]);
+    });
     return NextResponse.json({ ok: true, is_completed: isCompleted === 1 });
   }
 
@@ -249,8 +253,12 @@ export async function POST(
       user.id,
       chapterId
     );
-    await syncChapterPracticeToBlob(user.id, chapterId, { isReset: true }).catch(() => {});
-    await syncUserActivitySnapshot(user.id).catch(() => {});
+    after(async () => {
+      await Promise.all([
+        syncChapterPracticeToBlob(user.id, chapterId, { isReset: true }).catch(() => {}),
+        syncUserActivitySnapshot(user.id).catch(() => {}),
+      ]);
+    });
     return NextResponse.json({ ok: true });
   }
 
@@ -293,7 +301,9 @@ export async function POST(
       now
     );
 
-    await syncChapterPracticeToBlob(user.id, chapterId).catch(() => {});
+    after(async () => {
+      await syncChapterPracticeToBlob(user.id, chapterId).catch(() => {});
+    });
     const history = readChapterHistory(user.id, chapterId);
     return NextResponse.json({ ok: true, history });
   }
@@ -373,8 +383,14 @@ export async function POST(
       questions_answered = study_activity_days.questions_answered + 1
   `).run(user.id, todayIst);
 
-  await syncChapterPracticeToBlob(user.id, chapterId).catch(() => {});
-  await syncUserActivitySnapshot(user.id).catch(() => {});
+  recordActivityFastSqlite(user.id, {});
+
+  after(async () => {
+    await Promise.all([
+      syncChapterPracticeToBlob(user.id, chapterId).catch(() => {}),
+      syncUserActivitySnapshot(user.id, { alreadyRecordedLocally: true }).catch(() => {}),
+    ]);
+  });
 
   return NextResponse.json({
     is_correct: isCorrect === 1,

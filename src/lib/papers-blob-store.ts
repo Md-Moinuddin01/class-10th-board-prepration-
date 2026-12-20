@@ -2,6 +2,12 @@ import { del, get, put } from "@vercel/blob";
 
 const UPLOADED_MANIFEST_PATH = "papers/uploads/manifest.json";
 const UPLOADED_FILES_PREFIX = "papers/uploads/";
+const CACHE_TTL_MS = 30_000;
+
+declare global {
+  // eslint-disable-next-line no-var
+  var __jauharBlobPapersCache: { items: BlobPaperRecord[]; expiresAt: number } | undefined;
+}
 
 export interface BlobPaperRecord {
   id: string;
@@ -21,14 +27,27 @@ export function isPaperBlobEnabled(): boolean {
   return Boolean(process.env.BLOB_READ_WRITE_TOKEN);
 }
 
+export function invalidateBlobPapersCache(): void {
+  globalThis.__jauharBlobPapersCache = undefined;
+}
+
 export async function listBlobPapers(): Promise<BlobPaperRecord[]> {
   if (!isPaperBlobEnabled()) return [];
+  const cached = globalThis.__jauharBlobPapersCache;
+  if (cached && cached.expiresAt > Date.now()) {
+    return cached.items;
+  }
   try {
     const res = await get(UPLOADED_MANIFEST_PATH, { access: "private" });
-    if (!res || res.statusCode !== 200 || !res.stream) return [];
+    if (!res || res.statusCode !== 200 || !res.stream) {
+      globalThis.__jauharBlobPapersCache = { items: [], expiresAt: Date.now() + CACHE_TTL_MS };
+      return [];
+    }
     const text = await new Response(res.stream).text();
     const parsed = JSON.parse(text);
-    return Array.isArray(parsed) ? (parsed as BlobPaperRecord[]) : [];
+    const items = Array.isArray(parsed) ? (parsed as BlobPaperRecord[]) : [];
+    globalThis.__jauharBlobPapersCache = { items, expiresAt: Date.now() + CACHE_TTL_MS };
+    return items;
   } catch {
     return [];
   }
@@ -40,6 +59,7 @@ async function saveManifest(records: BlobPaperRecord[]): Promise<void> {
     allowOverwrite: true,
     contentType: "application/json",
   });
+  globalThis.__jauharBlobPapersCache = { items: records, expiresAt: Date.now() + CACHE_TTL_MS };
 }
 
 export async function saveBlobPaper(record: BlobPaperRecord, buffer: Buffer): Promise<void> {
@@ -51,6 +71,7 @@ export async function saveBlobPaper(record: BlobPaperRecord, buffer: Buffer): Pr
     contentType: "application/pdf",
   });
 
+  invalidateBlobPapersCache();
   const existing = await listBlobPapers();
   const prevSameSlot = existing.find(
     (r) =>
@@ -84,6 +105,7 @@ export async function getBlobPaperBuffer(filePath: string): Promise<Buffer | nul
 
 export async function deleteBlobPaper(paperId: string, filePath?: string | null): Promise<void> {
   if (!isPaperBlobEnabled()) return;
+  invalidateBlobPapersCache();
   const existing = await listBlobPapers();
   const target = existing.find((r) => r.id === paperId || (filePath && r.file_path === filePath));
   if (target) {

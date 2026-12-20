@@ -31,7 +31,10 @@ function initSchema(db: DatabaseSync) {
       wallpaper_choice INTEGER NOT NULL DEFAULT 1,
       last_seen_at TEXT,
       active_minutes INTEGER NOT NULL DEFAULT 0,
+      active_seconds INTEGER NOT NULL DEFAULT 0,
       login_count INTEGER NOT NULL DEFAULT 1,
+      open_count INTEGER NOT NULL DEFAULT 0,
+      open_timestamps_json TEXT NOT NULL DEFAULT '[]',
       created_at TEXT NOT NULL
     );
 
@@ -204,7 +207,10 @@ function initSchema(db: DatabaseSync) {
   const alterColumns = [
     "ALTER TABLE users ADD COLUMN last_seen_at TEXT",
     "ALTER TABLE users ADD COLUMN active_minutes INTEGER NOT NULL DEFAULT 0",
+    "ALTER TABLE users ADD COLUMN active_seconds INTEGER NOT NULL DEFAULT 0",
     "ALTER TABLE users ADD COLUMN login_count INTEGER NOT NULL DEFAULT 1",
+    "ALTER TABLE users ADD COLUMN open_count INTEGER NOT NULL DEFAULT 0",
+    "ALTER TABLE users ADD COLUMN open_timestamps_json TEXT NOT NULL DEFAULT '[]'",
   ];
   for (const sql of alterColumns) {
     try {

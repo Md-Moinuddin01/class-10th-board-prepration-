@@ -1,6 +1,6 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { getCurrentUser } from "@/lib/auth";
-import { syncUserActivitySnapshot } from "@/lib/activity-store";
+import { recordActivityFastSqlite, syncUserActivitySnapshot } from "@/lib/activity-store";
 
 export async function POST(req: Request) {
   const user = await getCurrentUser();
@@ -9,8 +9,29 @@ export async function POST(req: Request) {
   }
 
   const body = await req.json().catch(() => ({}));
-  const addMinutes = Number(body.addMinutes) === 1 ? 1 : 0;
+  const recordOpen = body.event === "app_open";
+  const addSeconds = Number.isFinite(Number(body.addSeconds)) ? Number(body.addSeconds) : 0;
+  const addMinutes = Number.isFinite(Number(body.addMinutes)) ? Number(body.addMinutes) : 0;
 
-  const snapshot = await syncUserActivitySnapshot(user.id, { addMinutes }).catch(() => null);
-  return NextResponse.json({ ok: true, activeMinutes: snapshot?.activeMinutes ?? 0 });
+  const stats = recordActivityFastSqlite(user.id, {
+    addSeconds,
+    addMinutes,
+    recordOpen,
+  });
+
+  after(async () => {
+    await syncUserActivitySnapshot(user.id, {
+      addSeconds,
+      addMinutes,
+      recordOpen,
+      alreadyRecordedLocally: true,
+    }).catch(() => {});
+  });
+
+  return NextResponse.json({
+    ok: true,
+    activeSeconds: stats.activeSeconds,
+    activeMinutes: stats.activeMinutes,
+    openCount: stats.openCount,
+  });
 }

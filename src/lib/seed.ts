@@ -16,12 +16,6 @@ type SeedQuestionEntry = {
   batch_number: number;
 };
 
-function loadSeedJson(filename: string): SeedQuestionEntry[] {
-  const fullPath = path.join(/*turbopackIgnore: true*/ process.cwd(), "src", "lib", filename);
-  if (!fs.existsSync(/*turbopackIgnore: true*/ fullPath)) return [];
-  return JSON.parse(fs.readFileSync(/*turbopackIgnore: true*/ fullPath, "utf8")) as SeedQuestionEntry[];
-}
-
 type BundledPaperEntry = {
   file: string;
   size: number;
@@ -31,102 +25,63 @@ type BundledPaperEntry = {
   title: string;
 };
 
+const SEEDED_CHAPTER_MANIFEST: Array<[string, string, string, number]> = [
+  ["math-core-ch-1", "math-ch1", "seed-math-ch1.json", 200],
+  ["math-core-ch-2", "math-ch2", "seed-math-ch2.json", 200],
+  ["science-chemistry-ch-1", "chem-ch1", "seed-chem-ch1.json", 200],
+  ["science-chemistry-ch-2", "chem-ch2", "seed-chem-ch2.json", 200],
+  ["science-chemistry-ch-3", "chem-ch3", "seed-chem-ch3.json", 200],
+  ["science-chemistry-ch-4", "chem-ch4", "seed-chem-ch4.json", 200],
+  ["science-chemistry-ch-5", "chem-ch5", "seed-chem-ch5.json", 200],
+];
+
+declare global {
+  // eslint-disable-next-line no-var
+  var __jauharCoreSeeded: boolean | undefined;
+  // eslint-disable-next-line no-var
+  var __jauharSeededQuestionChapters: Set<string> | undefined;
+}
+
+function loadSeedJson(filename: string): SeedQuestionEntry[] {
+  const fullPath = path.join(/*turbopackIgnore: true*/ process.cwd(), "src", "lib", filename);
+  if (!fs.existsSync(/*turbopackIgnore: true*/ fullPath)) return [];
+  return JSON.parse(fs.readFileSync(/*turbopackIgnore: true*/ fullPath, "utf8")) as SeedQuestionEntry[];
+}
+
 export function normalizeQuestionHash(text: string): string {
   const normalized = text.trim().toLowerCase().replace(/\s+/g, " ");
   return crypto.createHash("sha256").update(normalized).digest("hex");
 }
 
-export function ensureSeeded(): void {
-  if (globalThis.__jauharSeeded) return;
+/** Fast (<2ms) seeding for subjects, chapters, and paper catalog only. */
+export function ensureCoreSeeded(): void {
+  if (globalThis.__jauharCoreSeeded) return;
   const db = getDb();
 
   const subjectCount = (db.prepare("SELECT COUNT(*) as c FROM subjects").get() as { c: number }).c;
   if (subjectCount === 0) {
-    const insertSubject = db.prepare(`
-      INSERT INTO subjects (id, name_en, name_hi, book_en, book_hi, sort_order, is_elective_pair)
-      VALUES (?, ?, ?, ?, ?, ?, ?)
-    `);
-    for (const s of BSEB_SUBJECTS) {
-      insertSubject.run(s.id, s.name_en, s.name_hi, s.book_en, s.book_hi, s.sort_order, s.is_elective_pair ?? 0);
-    }
-  }
+    const insertSubj = db.prepare(
+      "INSERT OR IGNORE INTO subjects (id, name_en, name_hi, book_en, book_hi, sort_order, is_elective_pair) VALUES (?, ?, ?, ?, ?, ?, ?)"
+    );
+    const insertChap = db.prepare(
+      "INSERT OR IGNORE INTO chapters (id, subject_id, section_en, section_hi, chapter_number, title_en, title_hi, target_mcq_count, sort_order) VALUES (?, ?, ?, ?, ?, ?, ?, 200, ?)"
+    );
 
-  const chapterCount = (db.prepare("SELECT COUNT(*) as c FROM chapters").get() as { c: number }).c;
-  if (chapterCount === 0) {
-    const insertChapter = db.prepare(`
-      INSERT INTO chapters (id, subject_id, section_en, section_hi, chapter_number, title_en, title_hi, target_mcq_count, sort_order)
-      VALUES (?, ?, ?, ?, ?, ?, ?, 200, ?)
-    `);
-    for (const ch of BSEB_CHAPTERS) {
-      insertChapter.run(
-        ch.id,
-        ch.subject_id,
-        ch.section_en,
-        ch.section_hi,
-        ch.chapter_number,
-        ch.title_en,
-        ch.title_hi,
-        ch.sort_order
-      );
-    }
-  }
-
-  const seededChapters: Array<[string, string, string, number]> = [
-    ["math-core-ch-1", "math-ch1", "seed-math-ch1.json", 200],
-    ["math-core-ch-2", "math-ch2", "seed-math-ch2.json", 200],
-    ["science-chemistry-ch-1", "chem-ch1", "seed-chem-ch1.json", 200],
-    ["science-chemistry-ch-2", "chem-ch2", "seed-chem-ch2.json", 200],
-    ["science-chemistry-ch-3", "chem-ch3", "seed-chem-ch3.json", 200],
-    ["science-chemistry-ch-4", "chem-ch4", "seed-chem-ch4.json", 200],
-    ["science-chemistry-ch-5", "chem-ch5", "seed-chem-ch5.json", 200],
-  ];
-
-  const nowSeed = new Date().toISOString();
-  const insertBatch = db.prepare(`
-    INSERT OR IGNORE INTO question_batches (id, chapter_id, batch_number, total_generated, duplicates_removed, status, checked_at, published_at, created_at)
-    VALUES (?, ?, ?, ?, 0, 'published', ?, ?, ?)
-  `);
-  const insertQuestion = db.prepare(`
-    INSERT OR IGNORE INTO questions (
-      id, chapter_id, question_en, question_hi, options_en_json, options_hi_json,
-      correct_index, explanation_en, explanation_hi, question_hash, batch_id, status, checked_by, created_at
-    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'published', 'system-verified', ?)
-  `);
-
-  for (const [chapterId, prefix, filename, expectedCount] of seededChapters) {
-    const existingCount = (
-      db.prepare("SELECT COUNT(*) as c FROM questions WHERE chapter_id = ?").get(chapterId) as { c: number }
-    ).c;
-    if (existingCount >= expectedCount) continue;
-
-    const rows = loadSeedJson(filename);
-    if (rows.length === 0) continue;
-
-    const batchIds = new Map<number, string>();
     db.exec("BEGIN");
     try {
-      for (let b = 1; b <= 10; b++) {
-        const bId = `batch-${prefix}-${b}`;
-        batchIds.set(b, bId);
-        insertBatch.run(bId, chapterId, b, 20, nowSeed, nowSeed, nowSeed);
+      for (const s of BSEB_SUBJECTS) {
+        insertSubj.run(s.id, s.name_en, s.name_hi, s.book_en, s.book_hi, s.sort_order, s.is_elective_pair ?? 0);
       }
-
-      for (let i = 0; i < rows.length; i++) {
-        const q = rows[i];
-        const bId = batchIds.get(q.batch_number) ?? `batch-${prefix}-1`;
-        insertQuestion.run(
-          `q-${prefix}-${String(i + 1).padStart(3, "0")}`,
-          chapterId,
-          q.question_en,
-          q.question_hi,
-          JSON.stringify(q.options_en),
-          JSON.stringify(q.options_hi),
-          q.correct_index,
-          q.explanation_en,
-          q.explanation_hi,
-          normalizeQuestionHash(q.question_en),
-          bId,
-          nowSeed
+      for (const c of BSEB_CHAPTERS) {
+        insertChap.run(
+          c.id,
+          c.subject_id,
+          c.section_en,
+          c.section_hi,
+          c.chapter_number,
+          c.title_en,
+          c.title_hi,
+          c.sort_order
         );
       }
       db.exec("COMMIT");
@@ -136,7 +91,6 @@ export function ensureSeeded(): void {
     }
   }
 
-  // Seed 2014-2026 previous year paper slots (marked Not added yet until PDF uploaded)
   const paperCount = (db.prepare("SELECT COUNT(*) as c FROM papers").get() as { c: number }).c;
   if (paperCount === 0) {
     const insertPaper = db.prepare(`
@@ -162,9 +116,8 @@ export function ensureSeeded(): void {
     }
   }
 
-  // Index all bundled 2018-2026 PDFs from static manifest idempotently
   const entries = bundledPapers as BundledPaperEntry[];
-  if (entries.length > 0) {
+  if (entries.length > 0 && paperCount < entries.length) {
     const upsertBundled = db.prepare(`
       INSERT INTO papers (id, subject_id, year, shift, title, file_path, file_size, original_filename, is_official, uploaded_by, uploaded_at)
       VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1, 'bundled', ?)
@@ -204,7 +157,96 @@ export function ensureSeeded(): void {
     }
   }
 
-  globalThis.__jauharSeeded = true;
+  globalThis.__jauharCoreSeeded = true;
+}
+
+/** Lazy per-chapter or full MCQ seeding so auth/papers/ping routes stay fast (<2ms). */
+export function ensureQuestionsSeeded(onlyChapterId?: string): void {
+  ensureCoreSeeded();
+  if (globalThis.__jauharSeeded) return;
+  if (!globalThis.__jauharSeededQuestionChapters) {
+    globalThis.__jauharSeededQuestionChapters = new Set();
+  }
+
+  const targets = onlyChapterId
+    ? SEEDED_CHAPTER_MANIFEST.filter(([cid]) => cid === onlyChapterId)
+    : SEEDED_CHAPTER_MANIFEST;
+
+  if (targets.length === 0) return;
+
+  const db = getDb();
+  const nowSeed = new Date().toISOString();
+  const insertBatch = db.prepare(`
+    INSERT OR IGNORE INTO question_batches (id, chapter_id, batch_number, total_generated, duplicates_removed, status, checked_at, published_at, created_at)
+    VALUES (?, ?, ?, ?, 0, 'published', ?, ?, ?)
+  `);
+  const insertQuestion = db.prepare(`
+    INSERT OR IGNORE INTO questions (
+      id, chapter_id, question_en, question_hi, options_en_json, options_hi_json,
+      correct_index, explanation_en, explanation_hi, question_hash, batch_id, status, checked_by, created_at
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'published', 'system-verified', ?)
+  `);
+
+  for (const [chapterId, prefix, filename, expectedCount] of targets) {
+    if (globalThis.__jauharSeededQuestionChapters.has(chapterId)) continue;
+
+    const existingCount = (
+      db.prepare("SELECT COUNT(*) as c FROM questions WHERE chapter_id = ?").get(chapterId) as { c: number }
+    ).c;
+    if (existingCount >= expectedCount) {
+      globalThis.__jauharSeededQuestionChapters.add(chapterId);
+      continue;
+    }
+
+    const rows = loadSeedJson(filename);
+    if (rows.length === 0) continue;
+
+    const batchIds = new Map<number, string>();
+    db.exec("BEGIN");
+    try {
+      for (let b = 1; b <= 10; b++) {
+        const bId = `batch-${prefix}-${b}`;
+        batchIds.set(b, bId);
+        insertBatch.run(bId, chapterId, b, 20, nowSeed, nowSeed, nowSeed);
+      }
+
+      for (let i = 0; i < rows.length; i++) {
+        const q = rows[i];
+        const bId = batchIds.get(q.batch_number) ?? `batch-${prefix}-1`;
+        insertQuestion.run(
+          `q-${prefix}-${String(i + 1).padStart(3, "0")}`,
+          chapterId,
+          q.question_en,
+          q.question_hi,
+          JSON.stringify(q.options_en),
+          JSON.stringify(q.options_hi),
+          q.correct_index,
+          q.explanation_en,
+          q.explanation_hi,
+          normalizeQuestionHash(q.question_en),
+          bId,
+          nowSeed
+        );
+      }
+      db.exec("COMMIT");
+      globalThis.__jauharSeededQuestionChapters.add(chapterId);
+    } catch (err) {
+      db.exec("ROLLBACK");
+      throw err;
+    }
+  }
+
+  if (
+    !onlyChapterId &&
+    SEEDED_CHAPTER_MANIFEST.every(([cid]) => globalThis.__jauharSeededQuestionChapters?.has(cid))
+  ) {
+    globalThis.__jauharSeeded = true;
+  }
+}
+
+export function ensureSeeded(): void {
+  ensureCoreSeeded();
+  ensureQuestionsSeeded();
 }
 
 export function seedUserDefaults(userId: string): void {
@@ -236,8 +278,13 @@ export function seedUserDefaults(userId: string): void {
     }
   }
 
-  db.prepare(`
-    INSERT OR IGNORE INTO reminder_settings (user_id, enabled, start_hour, end_hour, interval_minutes, timezone)
-    VALUES (?, 1, 6, 22, 60, 'Asia/Kolkata')
-  `).run(userId);
+  const remCount = (
+    db.prepare("SELECT COUNT(*) as c FROM reminder_settings WHERE user_id = ?").get(userId) as { c: number }
+  ).c;
+  if (remCount === 0) {
+    db.prepare(`
+      INSERT OR IGNORE INTO reminder_settings (user_id, enabled, start_hour, end_hour, interval_minutes, timezone)
+      VALUES (?, 1, 6, 22, 60, 'Asia/Kolkata')
+    `).run(userId);
+  }
 }

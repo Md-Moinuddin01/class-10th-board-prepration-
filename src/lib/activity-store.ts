@@ -1,18 +1,25 @@
 import { get, list, put } from "@vercel/blob";
 import { getDb } from "./db";
 import { listAllPushRecords } from "./push-store";
+import { ensureCoreSeeded, ensureQuestionsSeeded } from "./seed";
+import { hydrateAllUserPracticeFromBlob } from "./practice-store";
 
 const ACTIVITY_PREFIX = "activity/users/";
+const MAX_OPEN_TIMESTAMPS = 100;
 
 export interface UserActivitySnapshot {
   userId: string;
   name: string;
   email: string;
   role: "student" | "admin";
+  secondLanguage: "sanskrit" | "urdu";
   createdAt: string;
   lastSeenAt: string;
   activeMinutes: number;
+  activeSeconds: number;
   loginCount: number;
+  openCount: number;
+  openTimestamps: string[];
   totalChapters: number;
   completedChapters: number;
   syllabusPct: number;
@@ -26,12 +33,71 @@ export interface AdminUserReport extends UserActivitySnapshot {
   pushDevices: number;
 }
 
+export interface SubjectBreakdownItem {
+  subjectId: string;
+  name_en: string;
+  name_hi: string;
+  totalChapters: number;
+  completedChapters: number;
+  remainingChapters: number;
+  totalPublishedMcqs: number;
+  answeredCount: number;
+  correctCount: number;
+  remainingMcqs: number;
+  accuracyPct: number;
+  status: "completed" | "in_progress" | "remaining";
+}
+
+export interface ChapterBreakdownItem {
+  chapterId: string;
+  subjectId: string;
+  subjectName: string;
+  sectionEn: string;
+  chapterNumber: number;
+  titleEn: string;
+  titleHi: string;
+  publishedCount: number;
+  answeredCount: number;
+  correctCount: number;
+  retryCount: number;
+  isCompleted: boolean;
+  status: "completed" | "in_progress" | "remaining";
+}
+
+export interface RecentSessionSummary {
+  id: string;
+  chapterId: string;
+  chapterTitle: string;
+  subjectName: string;
+  mode: string;
+  totalQuestions: number;
+  correctCount: number;
+  wrongCount: number;
+  completedAt: string;
+}
+
+export interface DetailedUserReport {
+  profile: AdminUserReport & { totalWrongRetry: number };
+  subjectBreakdown: SubjectBreakdownItem[];
+  chapterBreakdown: ChapterBreakdownItem[];
+  recentSessions: RecentSessionSummary[];
+}
+
 function blobEnabled(): boolean {
   return Boolean(process.env.BLOB_READ_WRITE_TOKEN);
 }
 
 function blobPath(userId: string): string {
   return `${ACTIVITY_PREFIX}${encodeURIComponent(userId)}.json`;
+}
+
+function mergeTimestamps(a: string[] | undefined, b: string[] | undefined): string[] {
+  const set = new Set<string>();
+  for (const t of a || []) if (t) set.add(t);
+  for (const t of b || []) if (t) set.add(t);
+  return Array.from(set)
+    .sort((x, y) => (x < y ? 1 : -1))
+    .slice(0, MAX_OPEN_TIMESTAMPS);
 }
 
 async function getBlobRecord(userId: string): Promise<UserActivitySnapshot | null> {
@@ -55,6 +121,16 @@ async function putBlobRecord(snapshot: UserActivitySnapshot): Promise<void> {
   });
 }
 
+function parseTimestamps(raw: string | null | undefined): string[] {
+  if (!raw) return [];
+  try {
+    const arr = JSON.parse(raw);
+    return Array.isArray(arr) ? arr.filter((x) => typeof x === "string") : [];
+  } catch {
+    return [];
+  }
+}
+
 function computeLocalSnapshot(userId: string): UserActivitySnapshot | null {
   const db = getDb();
   const userRow = db
@@ -62,7 +138,10 @@ function computeLocalSnapshot(userId: string): UserActivitySnapshot | null {
       `SELECT id, name, email, role, second_language, created_at,
               COALESCE(last_seen_at, created_at) as last_seen_at,
               COALESCE(active_minutes, 0) as active_minutes,
-              COALESCE(login_count, 1) as login_count
+              COALESCE(active_seconds, 0) as active_seconds,
+              COALESCE(login_count, 1) as login_count,
+              COALESCE(open_count, 0) as open_count,
+              COALESCE(open_timestamps_json, '[]') as open_timestamps_json
        FROM users WHERE id = ?`
     )
     .get(userId) as
@@ -75,7 +154,10 @@ function computeLocalSnapshot(userId: string): UserActivitySnapshot | null {
         created_at: string;
         last_seen_at: string;
         active_minutes: number;
+        active_seconds: number;
         login_count: number;
+        open_count: number;
+        open_timestamps_json: string;
       }
     | undefined;
 
@@ -117,16 +199,23 @@ function computeLocalSnapshot(userId: string): UserActivitySnapshot | null {
   const completedChapters = chapterStats.completed_chapters || 0;
   const totalAnswered = attemptStats.total_answered || 0;
   const totalCorrect = attemptStats.total_correct || 0;
+  const activeSeconds = Math.max(userRow.active_seconds || 0, (userRow.active_minutes || 0) * 60);
+  const openTimestamps = parseTimestamps(userRow.open_timestamps_json);
+  const openCount = Math.max(userRow.open_count || 0, openTimestamps.length);
 
   return {
     userId: userRow.id,
     name: userRow.name,
     email: userRow.email,
     role: userRow.role,
+    secondLanguage: activeSecondLang,
     createdAt: userRow.created_at,
     lastSeenAt: userRow.last_seen_at,
-    activeMinutes: userRow.active_minutes || 0,
+    activeMinutes: Math.floor(activeSeconds / 60),
+    activeSeconds,
     loginCount: userRow.login_count || 1,
+    openCount,
+    openTimestamps,
     totalChapters,
     completedChapters,
     syllabusPct: totalChapters > 0 ? Math.round((completedChapters / totalChapters) * 100) : 0,
@@ -137,43 +226,122 @@ function computeLocalSnapshot(userId: string): UserActivitySnapshot | null {
   };
 }
 
-export async function syncUserActivitySnapshot(
+/** Fast (<1ms) SQLite update used on hot paths before background Blob sync in `after()`. */
+export function recordActivityFastSqlite(
   userId: string,
-  opts?: { addMinutes?: number; incrementLogin?: boolean }
-): Promise<UserActivitySnapshot | null> {
+  opts?: { addSeconds?: number; addMinutes?: number; recordOpen?: boolean; incrementLogin?: boolean }
+): { activeSeconds: number; activeMinutes: number; openCount: number } {
   const db = getDb();
   const now = new Date().toISOString();
-  const existingBlob = await getBlobRecord(userId);
 
-  const localBefore = db
+  const row = db
     .prepare(
-      "SELECT COALESCE(active_minutes, 0) as active_minutes, COALESCE(login_count, 1) as login_count FROM users WHERE id = ?"
+      `SELECT COALESCE(active_minutes, 0) as active_minutes,
+              COALESCE(active_seconds, 0) as active_seconds,
+              COALESCE(login_count, 1) as login_count,
+              COALESCE(open_count, 0) as open_count,
+              COALESCE(open_timestamps_json, '[]') as open_timestamps_json
+       FROM users WHERE id = ?`
     )
-    .get(userId) as { active_minutes: number; login_count: number } | undefined;
+    .get(userId) as
+    | {
+        active_minutes: number;
+        active_seconds: number;
+        login_count: number;
+        open_count: number;
+        open_timestamps_json: string;
+      }
+    | undefined;
 
-  if (!localBefore) return existingBlob;
+  if (!row) return { activeSeconds: 0, activeMinutes: 0, openCount: 0 };
 
-  const baseMinutes = Math.max(localBefore.active_minutes, existingBlob?.activeMinutes || 0);
-  const baseLogins = Math.max(localBefore.login_count, existingBlob?.loginCount || 0);
-  const addMin = Math.max(0, Math.min(5, Math.floor(opts?.addMinutes || 0)));
-  const addLogin = opts?.incrementLogin ? 1 : 0;
+  const addSec = Math.max(
+    0,
+    Math.min(300, Math.floor((opts?.addSeconds || 0) + (opts?.addMinutes || 0) * 60))
+  );
+  const nextSeconds = Math.max(row.active_seconds, row.active_minutes * 60) + addSec;
+  const nextMinutes = Math.floor(nextSeconds / 60);
+  const nextLogins = row.login_count + (opts?.incrementLogin ? 1 : 0);
+
+  let timestamps = parseTimestamps(row.open_timestamps_json);
+  let nextOpenCount = row.open_count;
+  if (opts?.recordOpen) {
+    nextOpenCount += 1;
+    timestamps = [now, ...timestamps].slice(0, MAX_OPEN_TIMESTAMPS);
+  }
 
   db.prepare(
     `UPDATE users
-     SET last_seen_at = ?, active_minutes = ?, login_count = ?
+     SET last_seen_at = ?, active_minutes = ?, active_seconds = ?, login_count = ?, open_count = ?, open_timestamps_json = ?
      WHERE id = ?`
-  ).run(now, baseMinutes + addMin, baseLogins + addLogin, userId);
+  ).run(now, nextMinutes, nextSeconds, nextLogins, nextOpenCount, JSON.stringify(timestamps), userId);
 
+  return { activeSeconds: nextSeconds, activeMinutes: nextMinutes, openCount: nextOpenCount };
+}
+
+export async function syncUserActivitySnapshot(
+  userId: string,
+  opts?: {
+    addSeconds?: number;
+    addMinutes?: number;
+    recordOpen?: boolean;
+    incrementLogin?: boolean;
+    alreadyRecordedLocally?: boolean;
+  }
+): Promise<UserActivitySnapshot | null> {
+  const db = getDb();
+  const now = new Date().toISOString();
+
+  if (!opts?.alreadyRecordedLocally) {
+    recordActivityFastSqlite(userId, opts);
+  }
+
+  const existingBlob = await getBlobRecord(userId);
   const localSnapshot = computeLocalSnapshot(userId);
   if (!localSnapshot) return existingBlob;
 
-  // Preserve highest progress counters across ephemeral cold starts on serverless
+  const blobSeconds = existingBlob
+    ? Math.max(existingBlob.activeSeconds || 0, (existingBlob.activeMinutes || 0) * 60)
+    : 0;
+  const localSeconds = Math.max(localSnapshot.activeSeconds, localSnapshot.activeMinutes * 60);
+  const mergedSeconds = opts?.alreadyRecordedLocally
+    ? Math.max(localSeconds, blobSeconds) + Math.max(0, Math.min(300, Math.floor((opts?.addSeconds || 0) + (opts?.addMinutes || 0) * 60)))
+    : Math.max(
+        localSeconds,
+        blobSeconds + Math.max(0, Math.min(300, Math.floor((opts?.addSeconds || 0) + (opts?.addMinutes || 0) * 60)))
+      );
+
+  const mergedTimestamps = mergeTimestamps(localSnapshot.openTimestamps, existingBlob?.openTimestamps);
+  const mergedOpenCount = opts?.alreadyRecordedLocally
+    ? Math.max(localSnapshot.openCount, (existingBlob?.openCount || 0) + (opts?.recordOpen ? 1 : 0), mergedTimestamps.length)
+    : Math.max(localSnapshot.openCount, (existingBlob?.openCount || 0) + (opts?.recordOpen ? 1 : 0), mergedTimestamps.length);
+
+  // Sync higher values back into SQLite if Blob had more
+  if (
+    mergedSeconds > localSnapshot.activeSeconds ||
+    mergedOpenCount > localSnapshot.openCount ||
+    mergedTimestamps.length > localSnapshot.openTimestamps.length
+  ) {
+    db.prepare(
+      `UPDATE users SET active_seconds = ?, active_minutes = ?, open_count = ?, open_timestamps_json = ? WHERE id = ?`
+    ).run(
+      mergedSeconds,
+      Math.floor(mergedSeconds / 60),
+      mergedOpenCount,
+      JSON.stringify(mergedTimestamps),
+      userId
+    );
+  }
+
   const merged: UserActivitySnapshot = existingBlob
     ? {
         ...localSnapshot,
-        lastSeenAt: now,
-        activeMinutes: Math.max(localSnapshot.activeMinutes, existingBlob.activeMinutes),
+        lastSeenAt: localSnapshot.lastSeenAt > existingBlob.lastSeenAt ? localSnapshot.lastSeenAt : existingBlob.lastSeenAt || now,
+        activeSeconds: mergedSeconds,
+        activeMinutes: Math.floor(mergedSeconds / 60),
         loginCount: Math.max(localSnapshot.loginCount, existingBlob.loginCount),
+        openCount: mergedOpenCount,
+        openTimestamps: mergedTimestamps,
         totalChapters: localSnapshot.totalChapters || existingBlob.totalChapters,
         completedChapters: Math.max(localSnapshot.completedChapters, existingBlob.completedChapters),
         totalAnswered: Math.max(localSnapshot.totalAnswered, existingBlob.totalAnswered),
@@ -203,6 +371,8 @@ export async function listAllUserActivities(): Promise<AdminUserReport[]> {
     if (snap) mergedMap.set(snap.email.toLowerCase(), snap);
   }
 
+  const pushPromise = listAllPushRecords();
+
   if (blobEnabled()) {
     let cursor: string | undefined;
     const blobs: Array<{ pathname: string }> = [];
@@ -224,18 +394,23 @@ export async function listAllUserActivities(): Promise<AdminUserReport[]> {
       })
     );
 
-    const pushRecords = await listAllPushRecords();
-    const pushMap = new Map<string, number>();
-    for (const pr of pushRecords) {
-      pushMap.set(pr.userId, pr.subscriptions.length);
-    }
-
     for (const rec of records) {
       if (!rec) continue;
       const key = rec.email.toLowerCase();
       const existing = mergedMap.get(key);
+      const recSeconds = Math.max(rec.activeSeconds || 0, (rec.activeMinutes || 0) * 60);
+      const recTimestamps = rec.openTimestamps || [];
+      const recOpenCount = Math.max(rec.openCount || 0, recTimestamps.length);
+
       if (!existing) {
-        mergedMap.set(key, rec);
+        mergedMap.set(key, {
+          ...rec,
+          secondLanguage: rec.secondLanguage === "urdu" ? "urdu" : "sanskrit",
+          activeSeconds: recSeconds,
+          activeMinutes: Math.floor(recSeconds / 60),
+          openCount: recOpenCount,
+          openTimestamps: recTimestamps,
+        });
       } else {
         const totalChapters = existing.totalChapters || rec.totalChapters;
         const completedChapters = Math.max(existing.completedChapters, rec.completedChapters);
@@ -243,12 +418,17 @@ export async function listAllUserActivities(): Promise<AdminUserReport[]> {
         const totalCorrect = Math.max(existing.totalCorrect, rec.totalCorrect);
         const preferredUserId =
           rec.userId.startsWith("admin-") || rec.userId.startsWith("g-") ? rec.userId : existing.userId;
+        const maxSeconds = Math.max(existing.activeSeconds, recSeconds);
+        const mergedTs = mergeTimestamps(existing.openTimestamps, recTimestamps);
         mergedMap.set(key, {
           ...existing,
           userId: preferredUserId,
           lastSeenAt: existing.lastSeenAt > rec.lastSeenAt ? existing.lastSeenAt : rec.lastSeenAt,
-          activeMinutes: Math.max(existing.activeMinutes, rec.activeMinutes),
+          activeSeconds: maxSeconds,
+          activeMinutes: Math.floor(maxSeconds / 60),
           loginCount: Math.max(existing.loginCount, rec.loginCount),
+          openCount: Math.max(existing.openCount, recOpenCount, mergedTs.length),
+          openTimestamps: mergedTs,
           totalChapters,
           completedChapters,
           syllabusPct: totalChapters > 0 ? Math.round((completedChapters / totalChapters) * 100) : 0,
@@ -259,17 +439,9 @@ export async function listAllUserActivities(): Promise<AdminUserReport[]> {
         });
       }
     }
-
-    const listOut: AdminUserReport[] = Array.from(mergedMap.values()).map((u) => ({
-      ...u,
-      pushDevices: pushMap.get(u.userId) || 0,
-    }));
-
-    listOut.sort((a, b) => (a.lastSeenAt < b.lastSeenAt ? 1 : -1));
-    return listOut;
   }
 
-  const pushRecords = await listAllPushRecords();
+  const pushRecords = await pushPromise;
   const pushMap = new Map<string, number>();
   for (const pr of pushRecords) {
     pushMap.set(pr.userId, pr.subscriptions.length);
@@ -282,4 +454,206 @@ export async function listAllUserActivities(): Promise<AdminUserReport[]> {
 
   listOut.sort((a, b) => (a.lastSeenAt < b.lastSeenAt ? 1 : -1));
   return listOut;
+}
+
+export async function getDetailedUserActivity(userId: string): Promise<DetailedUserReport | null> {
+  ensureCoreSeeded();
+  ensureQuestionsSeeded();
+
+  const allUsers = await listAllUserActivities();
+  const profileMatch = allUsers.find((u) => u.userId === userId);
+  if (!profileMatch) return null;
+
+  const db = getDb();
+  // Ensure user row exists in local SQLite on cold serverless Lambda before hydrating practice
+  db.prepare(
+    `INSERT OR IGNORE INTO users (id, name, email, role, second_language, created_at)
+     VALUES (?, ?, ?, ?, ?, ?)`
+  ).run(
+    profileMatch.userId,
+    profileMatch.name,
+    profileMatch.email,
+    profileMatch.role,
+    profileMatch.secondLanguage,
+    profileMatch.createdAt
+  );
+
+  await hydrateAllUserPracticeFromBlob(profileMatch.userId).catch(() => {});
+
+  const activeSecondLang = profileMatch.secondLanguage === "urdu" ? "urdu" : "sanskrit";
+
+  const subjects = db
+    .prepare("SELECT id, name_en, name_hi, is_elective_pair FROM subjects ORDER BY sort_order ASC")
+    .all() as Array<{ id: string; name_en: string; name_hi: string; is_elective_pair: number }>;
+
+  const chapterRows = db
+    .prepare(
+      `SELECT
+         c.id, c.subject_id, s.name_en as subject_name, c.section_en, c.chapter_number, c.title_en, c.title_hi,
+         COALESCE(q_pub.published_count, 0) as published_count,
+         COALESCE(p.is_completed, 0) as is_completed,
+         COALESCE(att.answered_count, 0) as answered_count,
+         COALESCE(att.correct_count, 0) as correct_count,
+         COALESCE(att.retry_count, 0) as retry_count
+       FROM chapters c
+       JOIN subjects s ON s.id = c.subject_id
+       LEFT JOIN (
+         SELECT chapter_id, COUNT(*) as published_count
+         FROM questions WHERE status = 'published'
+         GROUP BY chapter_id
+       ) q_pub ON q_pub.chapter_id = c.id
+       LEFT JOIN user_chapter_progress p ON p.chapter_id = c.id AND p.user_id = ?
+       LEFT JOIN (
+         SELECT chapter_id,
+                COUNT(*) as answered_count,
+                COALESCE(SUM(CASE WHEN is_correct = 1 THEN 1 ELSE 0 END), 0) as correct_count,
+                COALESCE(SUM(CASE WHEN needs_retry = 1 THEN 1 ELSE 0 END), 0) as retry_count
+         FROM user_question_attempts
+         WHERE user_id = ?
+         GROUP BY chapter_id
+       ) att ON att.chapter_id = c.id
+       WHERE c.subject_id NOT IN ('sanskrit', 'urdu') OR c.subject_id = ?
+       ORDER BY s.sort_order ASC, c.sort_order ASC`
+    )
+    .all(profileMatch.userId, profileMatch.userId, activeSecondLang) as Array<{
+    id: string;
+    subject_id: string;
+    subject_name: string;
+    section_en: string;
+    chapter_number: number;
+    title_en: string;
+    title_hi: string;
+    published_count: number;
+    is_completed: number;
+    answered_count: number;
+    correct_count: number;
+    retry_count: number;
+  }>;
+
+  const chapterBreakdown: ChapterBreakdownItem[] = chapterRows.map((c) => {
+    const isCompleted = c.is_completed === 1;
+    const status: ChapterBreakdownItem["status"] = isCompleted
+      ? "completed"
+      : c.answered_count > 0
+      ? "in_progress"
+      : "remaining";
+    return {
+      chapterId: c.id,
+      subjectId: c.subject_id,
+      subjectName: c.subject_name,
+      sectionEn: c.section_en,
+      chapterNumber: c.chapter_number,
+      titleEn: c.title_en,
+      titleHi: c.title_hi,
+      publishedCount: c.published_count,
+      answeredCount: c.answered_count,
+      correctCount: c.correct_count,
+      retryCount: c.retry_count,
+      isCompleted,
+      status,
+    };
+  });
+
+  const relevantSubjects = subjects.filter(
+    (s) => s.is_elective_pair === 0 || s.id === activeSecondLang
+  );
+
+  const subjectBreakdown: SubjectBreakdownItem[] = relevantSubjects.map((s) => {
+    const chs = chapterBreakdown.filter((c) => c.subjectId === s.id);
+    const totalChapters = chs.length;
+    const completedChapters = chs.filter((c) => c.isCompleted).length;
+    const remainingChapters = totalChapters - completedChapters;
+    const totalPublishedMcqs = chs.reduce((acc, c) => acc + c.publishedCount, 0);
+    const answeredCount = chs.reduce((acc, c) => acc + c.answeredCount, 0);
+    const correctCount = chs.reduce((acc, c) => acc + c.correctCount, 0);
+    const remainingMcqs = Math.max(0, totalPublishedMcqs - answeredCount);
+    const accuracyPct = answeredCount > 0 ? Math.round((correctCount / answeredCount) * 100) : 0;
+    const status: SubjectBreakdownItem["status"] =
+      totalChapters > 0 && completedChapters === totalChapters
+        ? "completed"
+        : answeredCount > 0 || completedChapters > 0
+        ? "in_progress"
+        : "remaining";
+
+    return {
+      subjectId: s.id,
+      name_en: s.name_en,
+      name_hi: s.name_hi,
+      totalChapters,
+      completedChapters,
+      remainingChapters,
+      totalPublishedMcqs,
+      answeredCount,
+      correctCount,
+      remainingMcqs,
+      accuracyPct,
+      status,
+    };
+  });
+
+  const totalWrongRetry = chapterBreakdown.reduce((acc, c) => acc + c.retryCount, 0);
+  const totalAnswered = Math.max(
+    profileMatch.totalAnswered,
+    chapterBreakdown.reduce((acc, c) => acc + c.answeredCount, 0)
+  );
+  const totalCorrect = Math.max(
+    profileMatch.totalCorrect,
+    chapterBreakdown.reduce((acc, c) => acc + c.correctCount, 0)
+  );
+  const completedChapters = Math.max(
+    profileMatch.completedChapters,
+    chapterBreakdown.filter((c) => c.isCompleted).length
+  );
+  const totalChapters = chapterBreakdown.length || profileMatch.totalChapters;
+
+  const sessionRows = db
+    .prepare(
+      `SELECT ps.id, ps.chapter_id, c.title_en as chapter_title, s.name_en as subject_name,
+              ps.mode, ps.total_questions, ps.correct_count, ps.wrong_count, ps.completed_at
+       FROM practice_sessions ps
+       JOIN chapters c ON c.id = ps.chapter_id
+       JOIN subjects s ON s.id = c.subject_id
+       WHERE ps.user_id = ?
+       ORDER BY ps.completed_at DESC
+       LIMIT 25`
+    )
+    .all(profileMatch.userId) as Array<{
+    id: string;
+    chapter_id: string;
+    chapter_title: string;
+    subject_name: string;
+    mode: string;
+    total_questions: number;
+    correct_count: number;
+    wrong_count: number;
+    completed_at: string;
+  }>;
+
+  const recentSessions: RecentSessionSummary[] = sessionRows.map((r) => ({
+    id: r.id,
+    chapterId: r.chapter_id,
+    chapterTitle: r.chapter_title,
+    subjectName: r.subject_name,
+    mode: r.mode,
+    totalQuestions: r.total_questions,
+    correctCount: r.correct_count,
+    wrongCount: r.wrong_count,
+    completedAt: r.completed_at,
+  }));
+
+  return {
+    profile: {
+      ...profileMatch,
+      totalChapters,
+      completedChapters,
+      syllabusPct: totalChapters > 0 ? Math.round((completedChapters / totalChapters) * 100) : 0,
+      totalAnswered,
+      totalCorrect,
+      accuracyPct: totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : 0,
+      totalWrongRetry,
+    },
+    subjectBreakdown,
+    chapterBreakdown,
+    recentSessions,
+  };
 }

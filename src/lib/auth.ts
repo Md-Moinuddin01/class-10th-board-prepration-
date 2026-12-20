@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 import { cookies } from "next/headers";
 import { getDb } from "./db";
-import { ensureSeeded, seedUserDefaults } from "./seed";
+import { ensureCoreSeeded, seedUserDefaults } from "./seed";
 
 export const SESSION_COOKIE_NAME = "jauhar_session";
 export const ADMIN_COOKIE_NAME = "jauhar_admin_token";
@@ -158,7 +158,7 @@ export function deleteSessionByCookie(cookieVal: string | undefined): void {
 }
 
 export async function getCurrentUser(): Promise<AuthUser | null> {
-  ensureSeeded();
+  ensureCoreSeeded();
   const cookieStore = await cookies();
   const raw = cookieStore.get(SESSION_COOKIE_NAME)?.value;
   if (!raw) return null;

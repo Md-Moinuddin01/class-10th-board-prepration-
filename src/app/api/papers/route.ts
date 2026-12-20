@@ -4,7 +4,7 @@ import crypto from "node:crypto";
 import { NextResponse } from "next/server";
 import { getCurrentUser, isAdminAuthorized } from "@/lib/auth";
 import { getDb } from "@/lib/db";
-import { ensureSeeded } from "@/lib/seed";
+import { ensureCoreSeeded } from "@/lib/seed";
 import {
   BlobPaperRecord,
   deleteBlobPaper,
@@ -32,7 +32,7 @@ export async function GET(req: Request) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 
-  ensureSeeded();
+  ensureCoreSeeded();
   const url = new URL(req.url);
   const subjectId = url.searchParams.get("subjectId") || "all";
   const yearParam = url.searchParams.get("year") || "all";
@@ -119,7 +119,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Admin access required" }, { status: 403 });
   }
 
-  ensureSeeded();
+  ensureCoreSeeded();
   const formData = await req.formData();
   const file = formData.get("file");
   const subjectId = String(formData.get("subjectId") ?? "");
