@@ -1,0 +1,4002 @@
+[
+  {
+    "question_en": "A pair of linear equations a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0 has a unique solution when:",
+    "question_hi": "रैखिक समीकरण युग्म a₁x + b₁y + c₁ = 0 और a₂x + b₂y + c₂ = 0 का अद्वितीय हल तब होता है जब:",
+    "options_en": [
+      "a₁/a₂ ≠ b₁/b₂",
+      "a₁/a₂ = b₁/b₂ = c₁/c₂",
+      "a₁/a₂ = b₁/b₂ ≠ c₁/c₂",
+      "a₁/a₂ = c₁/c₂"
+    ],
+    "options_hi": [
+      "a₁/a₂ ≠ b₁/b₂",
+      "a₁/a₂ = b₁/b₂ = c₁/c₂",
+      "a₁/a₂ = b₁/b₂ ≠ c₁/c₂",
+      "a₁/a₂ = c₁/c₂"
+    ],
+    "correct_index": 0,
+    "explanation_en": "When a₁/a₂ ≠ b₁/b₂, the lines intersect at a single point.",
+    "explanation_hi": "जब a₁/a₂ ≠ b₁/b₂ हो तो रेखाएँ एक बिंदु पर प्रतिच्छेद करती हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "If a₁/a₂ = b₁/b₂ ≠ c₁/c₂, the lines represented by the linear equations are:",
+    "question_hi": "यदि a₁/a₂ = b₁/b₂ ≠ c₁/c₂ हो, तो समीकरणों द्वारा निरूपित रेखाएँ होती हैं:",
+    "options_en": [
+      "Perpendicular",
+      "Parallel (no solution)",
+      "Intersecting (unique solution)",
+      "Coincident (infinite solutions)"
+    ],
+    "options_hi": [
+      "लंबवत",
+      "समांतर (कोई हल नहीं)",
+      "प्रतिच्छेदी (अद्वितीय हल)",
+      "संपाती (अनंत हल)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Parallel lines never intersect, so the pair is inconsistent with no solution.",
+    "explanation_hi": "समांतर रेखाएँ कभी नहीं मिलतीं, इसलिए कोई हल नहीं होता।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "If a₁/a₂ = b₁/b₂ = c₁/c₂, the pair of linear equations has:",
+    "question_hi": "यदि a₁/a₂ = b₁/b₂ = c₁/c₂ हो, तो रैखिक समीकरण युग्म के हल होते हैं:",
+    "options_en": [
+      "Exactly one solution",
+      "Two solutions",
+      "Infinitely many solutions",
+      "No solution"
+    ],
+    "options_hi": [
+      "केवल एक हल",
+      "दो हल",
+      "अपरिमित रूप से अनेक हल",
+      "कोई हल नहीं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Equal ratios indicate coincident lines with infinitely many common solutions.",
+    "explanation_hi": "तीनों अनुपात बराबर होने पर रेखाएँ संपाती होती हैं तथा अनंत हल होते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the graph of the equation x = 5?",
+    "question_hi": "समीकरण x = 5 का आलेख कैसी रेखा होती है?",
+    "options_en": [
+      "A line parallel to the x-axis",
+      "A line passing through origin",
+      "A parabola",
+      "A line parallel to the y-axis"
+    ],
+    "options_hi": [
+      "x-अक्ष के समांतर एक रेखा",
+      "मूल बिंदु से जाने वाली रेखा",
+      "परवलय",
+      "y-अक्ष के समांतर एक रेखा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "x = constant is a vertical line parallel to the y-axis.",
+    "explanation_hi": "x = अचर हमेशा y-अक्ष के समांतर रेखा होती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the graph of the equation y = -3?",
+    "question_hi": "समीकरण y = -3 का आलेख कैसी रेखा होती है?",
+    "options_en": [
+      "A circle",
+      "A line parallel to the x-axis",
+      "A line parallel to the y-axis",
+      "A line passing through (0, 0)"
+    ],
+    "options_hi": [
+      "वृत्त",
+      "x-अक्ष के समांतर एक रेखा",
+      "y-अक्ष के समांतर एक रेखा",
+      "मूल बिंदु से जाने वाली रेखा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "y = constant is a horizontal line parallel to the x-axis.",
+    "explanation_hi": "y = अचर हमेशा x-अक्ष के समांतर क्षैतिज रेखा होती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "An inconsistent pair of linear equations in two variables has:",
+    "question_hi": "दो चरों वाले असंगत रैखिक समीकरण युग्म के कितने हल होते हैं?",
+    "options_en": [
+      "Two solutions",
+      "Infinitely many solutions",
+      "No solution",
+      "One solution"
+    ],
+    "options_hi": [
+      "दो हल",
+      "अनेक हल",
+      "कोई हल नहीं",
+      "एक हल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Inconsistent systems correspond to parallel lines with zero solutions.",
+    "explanation_hi": "असंगत युग्म की रेखाएँ समांतर होती हैं, अतः कोई हल नहीं होता।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "The equation of the x-axis is:",
+    "question_hi": "x-अक्ष का समीकरण क्या है?",
+    "options_en": [
+      "x + y = 0",
+      "x = y",
+      "y = 0",
+      "x = 0"
+    ],
+    "options_hi": [
+      "x + y = 0",
+      "x = y",
+      "y = 0",
+      "x = 0"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Every point on the x-axis has y = 0.",
+    "explanation_hi": "x-अक्ष पर प्रत्येक बिंदु का y-निर्देशांक 0 होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "The equation of the y-axis is:",
+    "question_hi": "y-अक्ष का समीकरण क्या है?",
+    "options_en": [
+      "x + y = 1",
+      "y = x",
+      "x = 0",
+      "y = 0"
+    ],
+    "options_hi": [
+      "x + y = 1",
+      "y = x",
+      "x = 0",
+      "y = 0"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Every point on the y-axis has x = 0.",
+    "explanation_hi": "y-अक्ष पर प्रत्येक बिंदु का x-निर्देशांक 0 होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Where do the lines x = 4 and y = 7 intersect?",
+    "question_hi": "रेखाएँ x = 4 तथा y = 7 किस बिंदु पर काटती हैं?",
+    "options_en": [
+      "(4, 0)",
+      "(4, 7)",
+      "(7, 4)",
+      "(0, 0)"
+    ],
+    "options_hi": [
+      "(4, 0)",
+      "(4, 7)",
+      "(7, 4)",
+      "(0, 0)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The point satisfying x = 4 and y = 7 is (4, 7).",
+    "explanation_hi": "दोनों को संतुष्ट करने वाला बिंदु (4, 7) है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "How many solutions does a single linear equation in two variables (ax + by + c = 0) have?",
+    "question_hi": "दो चरों वाले एक रैखिक समीकरण (ax + by + c = 0) के कितने हल होते हैं?",
+    "options_en": [
+      "Infinitely many",
+      "Only one",
+      "Exactly two",
+      "Zero"
+    ],
+    "options_hi": [
+      "अपरिमित रूप से अनेक",
+      "केवल एक",
+      "केवल दो",
+      "शून्य"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Every point on the straight line is a solution, so there are infinitely many solutions.",
+    "explanation_hi": "रेखा पर स्थित प्रत्येक बिंदु इसका हल होता है, अतः अनंत हल होते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + 2y = 4 and x - y = 0.",
+    "question_hi": "समीकरण युग्म 2x + 2y = 4 तथा x - y = 0 को हल कीजिए।",
+    "options_en": [
+      "x = 2, y = 0",
+      "x = 0, y = 3",
+      "x = 1, y = 1 (1)",
+      "x = 1, y = 1"
+    ],
+    "options_hi": [
+      "x = 2, y = 0",
+      "x = 0, y = 3",
+      "x = 1, y = 1 (1)",
+      "x = 1, y = 1"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Substituting x = y + 0 in the first equation gives x = 1 and y = 1.",
+    "explanation_hi": "x = y + 0 रखने पर x = 1 और y = 1 प्राप्त होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + y = 4 and x - y = -1.",
+    "question_hi": "समीकरण युग्म 2x + y = 4 तथा x - y = -1 को हल कीजिए।",
+    "options_en": [
+      "x = 1, y = 2 (1)",
+      "x = 1, y = 2",
+      "x = 2, y = 1",
+      "x = 0, y = 4"
+    ],
+    "options_hi": [
+      "x = 1, y = 2 (1)",
+      "x = 1, y = 2",
+      "x = 2, y = 1",
+      "x = 0, y = 4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting x = y + -1 in the first equation gives x = 1 and y = 2.",
+    "explanation_hi": "x = y + -1 रखने पर x = 1 और y = 2 प्राप्त होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + 2y = 8 and x - y = -2.",
+    "question_hi": "समीकरण युग्म 2x + 2y = 8 तथा x - y = -2 को हल कीजिए।",
+    "options_en": [
+      "x = 1, y = 3",
+      "x = 3, y = 1",
+      "x = 2, y = 2",
+      "x = 0, y = 5"
+    ],
+    "options_hi": [
+      "x = 1, y = 3",
+      "x = 3, y = 1",
+      "x = 2, y = 2",
+      "x = 0, y = 5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Substituting x = y + -2 in the first equation gives x = 1 and y = 3.",
+    "explanation_hi": "x = y + -2 रखने पर x = 1 और y = 3 प्राप्त होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + y = 6 and x - y = -3.",
+    "question_hi": "समीकरण युग्म 2x + y = 6 तथा x - y = -3 को हल कीजिए।",
+    "options_en": [
+      "x = 4, y = 1",
+      "x = 2, y = 3",
+      "x = 0, y = 6",
+      "x = 1, y = 4"
+    ],
+    "options_hi": [
+      "x = 4, y = 1",
+      "x = 2, y = 3",
+      "x = 0, y = 6",
+      "x = 1, y = 4"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Substituting x = y + -3 in the first equation gives x = 1 and y = 4.",
+    "explanation_hi": "x = y + -3 रखने पर x = 1 और y = 4 प्राप्त होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + 2y = 12 and x - y = -4.",
+    "question_hi": "समीकरण युग्म 2x + 2y = 12 तथा x - y = -4 को हल कीजिए।",
+    "options_en": [
+      "x = 0, y = 7",
+      "x = 1, y = 5",
+      "x = 5, y = 1",
+      "x = 2, y = 4"
+    ],
+    "options_hi": [
+      "x = 0, y = 7",
+      "x = 1, y = 5",
+      "x = 5, y = 1",
+      "x = 2, y = 4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting x = y + -4 in the first equation gives x = 1 and y = 5.",
+    "explanation_hi": "x = y + -4 रखने पर x = 1 और y = 5 प्राप्त होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + y = 8 and x - y = -5.",
+    "question_hi": "समीकरण युग्म 2x + y = 8 तथा x - y = -5 को हल कीजिए।",
+    "options_en": [
+      "x = 1, y = 6",
+      "x = 6, y = 1",
+      "x = 2, y = 5",
+      "x = 0, y = 8"
+    ],
+    "options_hi": [
+      "x = 1, y = 6",
+      "x = 6, y = 1",
+      "x = 2, y = 5",
+      "x = 0, y = 8"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Substituting x = y + -5 in the first equation gives x = 1 and y = 6.",
+    "explanation_hi": "x = y + -5 रखने पर x = 1 और y = 6 प्राप्त होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + 2y = 16 and x - y = -6.",
+    "question_hi": "समीकरण युग्म 2x + 2y = 16 तथा x - y = -6 को हल कीजिए।",
+    "options_en": [
+      "x = 0, y = 9",
+      "x = 1, y = 7",
+      "x = 7, y = 1",
+      "x = 2, y = 6"
+    ],
+    "options_hi": [
+      "x = 0, y = 9",
+      "x = 1, y = 7",
+      "x = 7, y = 1",
+      "x = 2, y = 6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting x = y + -6 in the first equation gives x = 1 and y = 7.",
+    "explanation_hi": "x = y + -6 रखने पर x = 1 और y = 7 प्राप्त होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + y = 10 and x - y = -7.",
+    "question_hi": "समीकरण युग्म 2x + y = 10 तथा x - y = -7 को हल कीजिए।",
+    "options_en": [
+      "x = 2, y = 7",
+      "x = 0, y = 10",
+      "x = 1, y = 8",
+      "x = 8, y = 1"
+    ],
+    "options_hi": [
+      "x = 2, y = 7",
+      "x = 0, y = 10",
+      "x = 1, y = 8",
+      "x = 8, y = 1"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + -7 in the first equation gives x = 1 and y = 8.",
+    "explanation_hi": "x = y + -7 रखने पर x = 1 और y = 8 प्राप्त होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + 2y = 20 and x - y = -8.",
+    "question_hi": "समीकरण युग्म 2x + 2y = 20 तथा x - y = -8 को हल कीजिए।",
+    "options_en": [
+      "x = 9, y = 1",
+      "x = 2, y = 8",
+      "x = 0, y = 11",
+      "x = 1, y = 9"
+    ],
+    "options_hi": [
+      "x = 9, y = 1",
+      "x = 2, y = 8",
+      "x = 0, y = 11",
+      "x = 1, y = 9"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Substituting x = y + -8 in the first equation gives x = 1 and y = 9.",
+    "explanation_hi": "x = y + -8 रखने पर x = 1 और y = 9 प्राप्त होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + 2y = 8 and x - y = 1.",
+    "question_hi": "समीकरण युग्म 3x + 2y = 8 तथा x - y = 1 को हल कीजिए।",
+    "options_en": [
+      "x = 3, y = 0",
+      "x = 1, y = 3",
+      "x = 2, y = 1",
+      "x = 1, y = 2"
+    ],
+    "options_hi": [
+      "x = 3, y = 0",
+      "x = 1, y = 3",
+      "x = 2, y = 1",
+      "x = 1, y = 2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + 1 in the first equation gives x = 2 and y = 1.",
+    "explanation_hi": "x = y + 1 रखने पर x = 2 और y = 1 प्राप्त होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + y = 8 and x - y = 0.",
+    "question_hi": "समीकरण युग्म 3x + y = 8 तथा x - y = 0 को हल कीजिए।",
+    "options_en": [
+      "x = 3, y = 1",
+      "x = 1, y = 4",
+      "x = 2, y = 2 (1)",
+      "x = 2, y = 2"
+    ],
+    "options_hi": [
+      "x = 3, y = 1",
+      "x = 1, y = 4",
+      "x = 2, y = 2 (1)",
+      "x = 2, y = 2"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Substituting x = y + 0 in the first equation gives x = 2 and y = 2.",
+    "explanation_hi": "x = y + 0 रखने पर x = 2 और y = 2 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + 2y = 12 and x - y = -1.",
+    "question_hi": "समीकरण युग्म 3x + 2y = 12 तथा x - y = -1 को हल कीजिए।",
+    "options_en": [
+      "x = 2, y = 3",
+      "x = 3, y = 2",
+      "x = 1, y = 5",
+      "x = 2, y = 3 (1)"
+    ],
+    "options_hi": [
+      "x = 2, y = 3",
+      "x = 3, y = 2",
+      "x = 1, y = 5",
+      "x = 2, y = 3 (1)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Substituting x = y + -1 in the first equation gives x = 2 and y = 3.",
+    "explanation_hi": "x = y + -1 रखने पर x = 2 और y = 3 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + y = 10 and x - y = -2.",
+    "question_hi": "समीकरण युग्म 3x + y = 10 तथा x - y = -2 को हल कीजिए।",
+    "options_en": [
+      "x = 3, y = 3",
+      "x = 1, y = 6",
+      "x = 2, y = 4",
+      "x = 4, y = 2"
+    ],
+    "options_hi": [
+      "x = 3, y = 3",
+      "x = 1, y = 6",
+      "x = 2, y = 4",
+      "x = 4, y = 2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + -2 in the first equation gives x = 2 and y = 4.",
+    "explanation_hi": "x = y + -2 रखने पर x = 2 और y = 4 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + 2y = 16 and x - y = -3.",
+    "question_hi": "समीकरण युग्म 3x + 2y = 16 तथा x - y = -3 को हल कीजिए।",
+    "options_en": [
+      "x = 3, y = 4",
+      "x = 1, y = 7",
+      "x = 2, y = 5",
+      "x = 5, y = 2"
+    ],
+    "options_hi": [
+      "x = 3, y = 4",
+      "x = 1, y = 7",
+      "x = 2, y = 5",
+      "x = 5, y = 2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + -3 in the first equation gives x = 2 and y = 5.",
+    "explanation_hi": "x = y + -3 रखने पर x = 2 और y = 5 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + y = 12 and x - y = -4.",
+    "question_hi": "समीकरण युग्म 3x + y = 12 तथा x - y = -4 को हल कीजिए।",
+    "options_en": [
+      "x = 3, y = 5",
+      "x = 1, y = 8",
+      "x = 2, y = 6",
+      "x = 6, y = 2"
+    ],
+    "options_hi": [
+      "x = 3, y = 5",
+      "x = 1, y = 8",
+      "x = 2, y = 6",
+      "x = 6, y = 2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + -4 in the first equation gives x = 2 and y = 6.",
+    "explanation_hi": "x = y + -4 रखने पर x = 2 और y = 6 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + 2y = 20 and x - y = -5.",
+    "question_hi": "समीकरण युग्म 3x + 2y = 20 तथा x - y = -5 को हल कीजिए।",
+    "options_en": [
+      "x = 3, y = 6",
+      "x = 1, y = 9",
+      "x = 2, y = 7",
+      "x = 7, y = 2"
+    ],
+    "options_hi": [
+      "x = 3, y = 6",
+      "x = 1, y = 9",
+      "x = 2, y = 7",
+      "x = 7, y = 2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + -5 in the first equation gives x = 2 and y = 7.",
+    "explanation_hi": "x = y + -5 रखने पर x = 2 और y = 7 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + 2y = 24 and x - y = -7.",
+    "question_hi": "समीकरण युग्म 3x + 2y = 24 तथा x - y = -7 को हल कीजिए।",
+    "options_en": [
+      "x = 1, y = 11",
+      "x = 2, y = 9",
+      "x = 9, y = 2",
+      "x = 3, y = 8"
+    ],
+    "options_hi": [
+      "x = 1, y = 11",
+      "x = 2, y = 9",
+      "x = 9, y = 2",
+      "x = 3, y = 8"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting x = y + -7 in the first equation gives x = 2 and y = 9.",
+    "explanation_hi": "x = y + -7 रखने पर x = 2 और y = 9 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + y = 5 and x - y = 1.",
+    "question_hi": "समीकरण युग्म x + y = 5 तथा x - y = 1 को हल कीजिए।",
+    "options_en": [
+      "x = 2, y = 3",
+      "x = 4, y = 1",
+      "x = 2, y = 4",
+      "x = 3, y = 2"
+    ],
+    "options_hi": [
+      "x = 2, y = 3",
+      "x = 4, y = 1",
+      "x = 2, y = 4",
+      "x = 3, y = 2"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Substituting x = y + 1 in the first equation gives x = 3 and y = 2.",
+    "explanation_hi": "x = y + 1 रखने पर x = 3 और y = 2 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + y = 7 and x - y = -1.",
+    "question_hi": "समीकरण युग्म x + y = 7 तथा x - y = -1 को हल कीजिए।",
+    "options_en": [
+      "x = 2, y = 6",
+      "x = 3, y = 4 (1)",
+      "x = 3, y = 4",
+      "x = 4, y = 3"
+    ],
+    "options_hi": [
+      "x = 2, y = 6",
+      "x = 3, y = 4 (1)",
+      "x = 3, y = 4",
+      "x = 4, y = 3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + -1 in the first equation gives x = 3 and y = 4.",
+    "explanation_hi": "x = y + -1 रखने पर x = 3 और y = 4 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + y = 9 and x - y = -3.",
+    "question_hi": "समीकरण युग्म x + y = 9 तथा x - y = -3 को हल कीजिए।",
+    "options_en": [
+      "x = 4, y = 5",
+      "x = 2, y = 8",
+      "x = 3, y = 6",
+      "x = 6, y = 3"
+    ],
+    "options_hi": [
+      "x = 4, y = 5",
+      "x = 2, y = 8",
+      "x = 3, y = 6",
+      "x = 6, y = 3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + -3 in the first equation gives x = 3 and y = 6.",
+    "explanation_hi": "x = y + -3 रखने पर x = 3 और y = 6 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + y = 11 and x - y = -5.",
+    "question_hi": "समीकरण युग्म x + y = 11 तथा x - y = -5 को हल कीजिए।",
+    "options_en": [
+      "x = 2, y = 10",
+      "x = 3, y = 8",
+      "x = 8, y = 3",
+      "x = 4, y = 7"
+    ],
+    "options_hi": [
+      "x = 2, y = 10",
+      "x = 3, y = 8",
+      "x = 8, y = 3",
+      "x = 4, y = 7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting x = y + -5 in the first equation gives x = 3 and y = 8.",
+    "explanation_hi": "x = y + -5 रखने पर x = 3 और y = 8 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + 2y = 10 and x - y = 3.",
+    "question_hi": "समीकरण युग्म 2x + 2y = 10 तथा x - y = 3 को हल कीजिए।",
+    "options_en": [
+      "x = 3, y = 3",
+      "x = 4, y = 1",
+      "x = 1, y = 4",
+      "x = 5, y = 0"
+    ],
+    "options_hi": [
+      "x = 3, y = 3",
+      "x = 4, y = 1",
+      "x = 1, y = 4",
+      "x = 5, y = 0"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting x = y + 3 in the first equation gives x = 4 and y = 1.",
+    "explanation_hi": "x = y + 3 रखने पर x = 4 और y = 1 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + 2y = 14 and x - y = 1.",
+    "question_hi": "समीकरण युग्म 2x + 2y = 14 तथा x - y = 1 को हल कीजिए।",
+    "options_en": [
+      "x = 3, y = 5",
+      "x = 4, y = 3",
+      "x = 3, y = 4",
+      "x = 5, y = 2"
+    ],
+    "options_hi": [
+      "x = 3, y = 5",
+      "x = 4, y = 3",
+      "x = 3, y = 4",
+      "x = 5, y = 2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting x = y + 1 in the first equation gives x = 4 and y = 3.",
+    "explanation_hi": "x = y + 1 रखने पर x = 4 और y = 3 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + 2y = 18 and x - y = -1.",
+    "question_hi": "समीकरण युग्म 2x + 2y = 18 तथा x - y = -1 को हल कीजिए।",
+    "options_en": [
+      "x = 4, y = 5 (1)",
+      "x = 4, y = 5",
+      "x = 5, y = 4",
+      "x = 3, y = 7"
+    ],
+    "options_hi": [
+      "x = 4, y = 5 (1)",
+      "x = 4, y = 5",
+      "x = 5, y = 4",
+      "x = 3, y = 7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting x = y + -1 in the first equation gives x = 4 and y = 5.",
+    "explanation_hi": "x = y + -1 रखने पर x = 4 और y = 5 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + 2y = 22 and x - y = -3.",
+    "question_hi": "समीकरण युग्म 2x + 2y = 22 तथा x - y = -3 को हल कीजिए।",
+    "options_en": [
+      "x = 5, y = 6",
+      "x = 3, y = 9",
+      "x = 4, y = 7",
+      "x = 7, y = 4"
+    ],
+    "options_hi": [
+      "x = 5, y = 6",
+      "x = 3, y = 9",
+      "x = 4, y = 7",
+      "x = 7, y = 4"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + -3 in the first equation gives x = 4 and y = 7.",
+    "explanation_hi": "x = y + -3 रखने पर x = 4 और y = 7 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + 2y = 26 and x - y = -5.",
+    "question_hi": "समीकरण युग्म 2x + 2y = 26 तथा x - y = -5 को हल कीजिए।",
+    "options_en": [
+      "x = 4, y = 9",
+      "x = 9, y = 4",
+      "x = 5, y = 8",
+      "x = 3, y = 11"
+    ],
+    "options_hi": [
+      "x = 4, y = 9",
+      "x = 9, y = 4",
+      "x = 5, y = 8",
+      "x = 3, y = 11"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Substituting x = y + -5 in the first equation gives x = 4 and y = 9.",
+    "explanation_hi": "x = y + -5 रखने पर x = 4 और y = 9 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + y = 17 and x - y = 3.",
+    "question_hi": "समीकरण युग्म 3x + y = 17 तथा x - y = 3 को हल कीजिए।",
+    "options_en": [
+      "x = 4, y = 4",
+      "x = 5, y = 2",
+      "x = 2, y = 5",
+      "x = 6, y = 1"
+    ],
+    "options_hi": [
+      "x = 4, y = 4",
+      "x = 5, y = 2",
+      "x = 2, y = 5",
+      "x = 6, y = 1"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting x = y + 3 in the first equation gives x = 5 and y = 2.",
+    "explanation_hi": "x = y + 3 रखने पर x = 5 और y = 2 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + y = 19 and x - y = 1.",
+    "question_hi": "समीकरण युग्म 3x + y = 19 तथा x - y = 1 को हल कीजिए।",
+    "options_en": [
+      "x = 5, y = 4",
+      "x = 4, y = 5",
+      "x = 6, y = 3",
+      "x = 4, y = 6"
+    ],
+    "options_hi": [
+      "x = 5, y = 4",
+      "x = 4, y = 5",
+      "x = 6, y = 3",
+      "x = 4, y = 6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Substituting x = y + 1 in the first equation gives x = 5 and y = 4.",
+    "explanation_hi": "x = y + 1 रखने पर x = 5 और y = 4 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + y = 21 and x - y = -1.",
+    "question_hi": "समीकरण युग्म 3x + y = 21 तथा x - y = -1 को हल कीजिए।",
+    "options_en": [
+      "x = 5, y = 6",
+      "x = 6, y = 5",
+      "x = 4, y = 8",
+      "x = 5, y = 6 (1)"
+    ],
+    "options_hi": [
+      "x = 5, y = 6",
+      "x = 6, y = 5",
+      "x = 4, y = 8",
+      "x = 5, y = 6 (1)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Substituting x = y + -1 in the first equation gives x = 5 and y = 6.",
+    "explanation_hi": "x = y + -1 रखने पर x = 5 और y = 6 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + y = 23 and x - y = -3.",
+    "question_hi": "समीकरण युग्म 3x + y = 23 तथा x - y = -3 को हल कीजिए।",
+    "options_en": [
+      "x = 6, y = 7",
+      "x = 4, y = 10",
+      "x = 5, y = 8",
+      "x = 8, y = 5"
+    ],
+    "options_hi": [
+      "x = 6, y = 7",
+      "x = 4, y = 10",
+      "x = 5, y = 8",
+      "x = 8, y = 5"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + -3 in the first equation gives x = 5 and y = 8.",
+    "explanation_hi": "x = y + -3 रखने पर x = 5 और y = 8 प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + 2y = 8 and x - y = 5.",
+    "question_hi": "समीकरण युग्म x + 2y = 8 तथा x - y = 5 को हल कीजिए।",
+    "options_en": [
+      "x = 5, y = 3",
+      "x = 6, y = 1",
+      "x = 1, y = 6",
+      "x = 7, y = 0"
+    ],
+    "options_hi": [
+      "x = 5, y = 3",
+      "x = 6, y = 1",
+      "x = 1, y = 6",
+      "x = 7, y = 0"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting x = y + 5 in the first equation gives x = 6 and y = 1.",
+    "explanation_hi": "x = y + 5 रखने पर x = 6 और y = 1 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + 2y = 12 and x - y = 3.",
+    "question_hi": "समीकरण युग्म x + 2y = 12 तथा x - y = 3 को हल कीजिए।",
+    "options_en": [
+      "x = 5, y = 5",
+      "x = 6, y = 3",
+      "x = 3, y = 6",
+      "x = 7, y = 2"
+    ],
+    "options_hi": [
+      "x = 5, y = 5",
+      "x = 6, y = 3",
+      "x = 3, y = 6",
+      "x = 7, y = 2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting x = y + 3 in the first equation gives x = 6 and y = 3.",
+    "explanation_hi": "x = y + 3 रखने पर x = 6 और y = 3 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + 2y = 16 and x - y = 1.",
+    "question_hi": "समीकरण युग्म x + 2y = 16 तथा x - y = 1 को हल कीजिए।",
+    "options_en": [
+      "x = 5, y = 6",
+      "x = 7, y = 4",
+      "x = 5, y = 7",
+      "x = 6, y = 5"
+    ],
+    "options_hi": [
+      "x = 5, y = 6",
+      "x = 7, y = 4",
+      "x = 5, y = 7",
+      "x = 6, y = 5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Substituting x = y + 1 in the first equation gives x = 6 and y = 5.",
+    "explanation_hi": "x = y + 1 रखने पर x = 6 और y = 5 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + 2y = 20 and x - y = -1.",
+    "question_hi": "समीकरण युग्म x + 2y = 20 तथा x - y = -1 को हल कीजिए।",
+    "options_en": [
+      "x = 6, y = 7",
+      "x = 7, y = 6",
+      "x = 5, y = 9",
+      "x = 6, y = 7 (1)"
+    ],
+    "options_hi": [
+      "x = 6, y = 7",
+      "x = 7, y = 6",
+      "x = 5, y = 9",
+      "x = 6, y = 7 (1)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Substituting x = y + -1 in the first equation gives x = 6 and y = 7.",
+    "explanation_hi": "x = y + -1 रखने पर x = 6 और y = 7 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + 2y = 24 and x - y = -3.",
+    "question_hi": "समीकरण युग्म x + 2y = 24 तथा x - y = -3 को हल कीजिए।",
+    "options_en": [
+      "x = 6, y = 9",
+      "x = 9, y = 6",
+      "x = 7, y = 8",
+      "x = 5, y = 11"
+    ],
+    "options_hi": [
+      "x = 6, y = 9",
+      "x = 9, y = 6",
+      "x = 7, y = 8",
+      "x = 5, y = 11"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Substituting x = y + -3 in the first equation gives x = 6 and y = 9.",
+    "explanation_hi": "x = y + -3 रखने पर x = 6 और y = 9 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + y = 16 and x - y = 5.",
+    "question_hi": "समीकरण युग्म 2x + y = 16 तथा x - y = 5 को हल कीजिए।",
+    "options_en": [
+      "x = 7, y = 2",
+      "x = 2, y = 7",
+      "x = 8, y = 1",
+      "x = 6, y = 4"
+    ],
+    "options_hi": [
+      "x = 7, y = 2",
+      "x = 2, y = 7",
+      "x = 8, y = 1",
+      "x = 6, y = 4"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Substituting x = y + 5 in the first equation gives x = 7 and y = 2.",
+    "explanation_hi": "x = y + 5 रखने पर x = 7 और y = 2 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + y = 18 and x - y = 3.",
+    "question_hi": "समीकरण युग्म 2x + y = 18 तथा x - y = 3 को हल कीजिए।",
+    "options_en": [
+      "x = 6, y = 6",
+      "x = 7, y = 4",
+      "x = 4, y = 7",
+      "x = 8, y = 3"
+    ],
+    "options_hi": [
+      "x = 6, y = 6",
+      "x = 7, y = 4",
+      "x = 4, y = 7",
+      "x = 8, y = 3"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting x = y + 3 in the first equation gives x = 7 and y = 4.",
+    "explanation_hi": "x = y + 3 रखने पर x = 7 और y = 4 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + y = 20 and x - y = 1.",
+    "question_hi": "समीकरण युग्म 2x + y = 20 तथा x - y = 1 को हल कीजिए।",
+    "options_en": [
+      "x = 6, y = 7",
+      "x = 8, y = 5",
+      "x = 6, y = 8",
+      "x = 7, y = 6"
+    ],
+    "options_hi": [
+      "x = 6, y = 7",
+      "x = 8, y = 5",
+      "x = 6, y = 8",
+      "x = 7, y = 6"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Substituting x = y + 1 in the first equation gives x = 7 and y = 6.",
+    "explanation_hi": "x = y + 1 रखने पर x = 7 और y = 6 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + y = 22 and x - y = -1.",
+    "question_hi": "समीकरण युग्म 2x + y = 22 तथा x - y = -1 को हल कीजिए।",
+    "options_en": [
+      "x = 6, y = 10",
+      "x = 7, y = 8 (1)",
+      "x = 7, y = 8",
+      "x = 8, y = 7"
+    ],
+    "options_hi": [
+      "x = 6, y = 10",
+      "x = 7, y = 8 (1)",
+      "x = 7, y = 8",
+      "x = 8, y = 7"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + -1 in the first equation gives x = 7 and y = 8.",
+    "explanation_hi": "x = y + -1 रखने पर x = 7 और y = 8 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + 2y = 26 and x - y = 7.",
+    "question_hi": "समीकरण युग्म 3x + 2y = 26 तथा x - y = 7 को हल कीजिए।",
+    "options_en": [
+      "x = 1, y = 8",
+      "x = 9, y = 0",
+      "x = 7, y = 3",
+      "x = 8, y = 1"
+    ],
+    "options_hi": [
+      "x = 1, y = 8",
+      "x = 9, y = 0",
+      "x = 7, y = 3",
+      "x = 8, y = 1"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Substituting x = y + 7 in the first equation gives x = 8 and y = 1.",
+    "explanation_hi": "x = y + 7 रखने पर x = 8 और y = 1 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + 2y = 30 and x - y = 5.",
+    "question_hi": "समीकरण युग्म 3x + 2y = 30 तथा x - y = 5 को हल कीजिए।",
+    "options_en": [
+      "x = 9, y = 2",
+      "x = 7, y = 5",
+      "x = 8, y = 3",
+      "x = 3, y = 8"
+    ],
+    "options_hi": [
+      "x = 9, y = 2",
+      "x = 7, y = 5",
+      "x = 8, y = 3",
+      "x = 3, y = 8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + 5 in the first equation gives x = 8 and y = 3.",
+    "explanation_hi": "x = y + 5 रखने पर x = 8 और y = 3 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + 2y = 34 and x - y = 3.",
+    "question_hi": "समीकरण युग्म 3x + 2y = 34 तथा x - y = 3 को हल कीजिए।",
+    "options_en": [
+      "x = 8, y = 5",
+      "x = 5, y = 8",
+      "x = 9, y = 4",
+      "x = 7, y = 7"
+    ],
+    "options_hi": [
+      "x = 8, y = 5",
+      "x = 5, y = 8",
+      "x = 9, y = 4",
+      "x = 7, y = 7"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Substituting x = y + 3 in the first equation gives x = 8 and y = 5.",
+    "explanation_hi": "x = y + 3 रखने पर x = 8 और y = 5 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + 2y = 38 and x - y = 1.",
+    "question_hi": "समीकरण युग्म 3x + 2y = 38 तथा x - y = 1 को हल कीजिए।",
+    "options_en": [
+      "x = 7, y = 8",
+      "x = 9, y = 6",
+      "x = 7, y = 9",
+      "x = 8, y = 7"
+    ],
+    "options_hi": [
+      "x = 7, y = 8",
+      "x = 9, y = 6",
+      "x = 7, y = 9",
+      "x = 8, y = 7"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Substituting x = y + 1 in the first equation gives x = 8 and y = 7.",
+    "explanation_hi": "x = y + 1 रखने पर x = 8 और y = 7 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + 2y = 42 and x - y = -1.",
+    "question_hi": "समीकरण युग्म 3x + 2y = 42 तथा x - y = -1 को हल कीजिए।",
+    "options_en": [
+      "x = 7, y = 11",
+      "x = 8, y = 9 (1)",
+      "x = 8, y = 9",
+      "x = 9, y = 8"
+    ],
+    "options_hi": [
+      "x = 7, y = 11",
+      "x = 8, y = 9 (1)",
+      "x = 8, y = 9",
+      "x = 9, y = 8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + -1 in the first equation gives x = 8 and y = 9.",
+    "explanation_hi": "x = y + -1 रखने पर x = 8 और y = 9 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + y = 11 and x - y = 7.",
+    "question_hi": "समीकरण युग्म x + y = 11 तथा x - y = 7 को हल कीजिए।",
+    "options_en": [
+      "x = 9, y = 2",
+      "x = 2, y = 9",
+      "x = 10, y = 1",
+      "x = 8, y = 4"
+    ],
+    "options_hi": [
+      "x = 9, y = 2",
+      "x = 2, y = 9",
+      "x = 10, y = 1",
+      "x = 8, y = 4"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Substituting x = y + 7 in the first equation gives x = 9 and y = 2.",
+    "explanation_hi": "x = y + 7 रखने पर x = 9 और y = 2 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + y = 13 and x - y = 5.",
+    "question_hi": "समीकरण युग्म x + y = 13 तथा x - y = 5 को हल कीजिए।",
+    "options_en": [
+      "x = 10, y = 3",
+      "x = 8, y = 6",
+      "x = 9, y = 4",
+      "x = 4, y = 9"
+    ],
+    "options_hi": [
+      "x = 10, y = 3",
+      "x = 8, y = 6",
+      "x = 9, y = 4",
+      "x = 4, y = 9"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + 5 in the first equation gives x = 9 and y = 4.",
+    "explanation_hi": "x = y + 5 रखने पर x = 9 और y = 4 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + y = 15 and x - y = 3.",
+    "question_hi": "समीकरण युग्म x + y = 15 तथा x - y = 3 को हल कीजिए।",
+    "options_en": [
+      "x = 8, y = 8",
+      "x = 9, y = 6",
+      "x = 6, y = 9",
+      "x = 10, y = 5"
+    ],
+    "options_hi": [
+      "x = 8, y = 8",
+      "x = 9, y = 6",
+      "x = 6, y = 9",
+      "x = 10, y = 5"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting x = y + 3 in the first equation gives x = 9 and y = 6.",
+    "explanation_hi": "x = y + 3 रखने पर x = 9 और y = 6 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + y = 17 and x - y = 1.",
+    "question_hi": "समीकरण युग्म x + y = 17 तथा x - y = 1 को हल कीजिए।",
+    "options_en": [
+      "x = 8, y = 9",
+      "x = 10, y = 7",
+      "x = 8, y = 10",
+      "x = 9, y = 8"
+    ],
+    "options_hi": [
+      "x = 8, y = 9",
+      "x = 10, y = 7",
+      "x = 8, y = 10",
+      "x = 9, y = 8"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Substituting x = y + 1 in the first equation gives x = 9 and y = 8.",
+    "explanation_hi": "x = y + 1 रखने पर x = 9 और y = 8 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + 2y = 22 and x - y = 9.",
+    "question_hi": "समीकरण युग्म 2x + 2y = 22 तथा x - y = 9 को हल कीजिए।",
+    "options_en": [
+      "x = 11, y = 0",
+      "x = 9, y = 3",
+      "x = 10, y = 1",
+      "x = 1, y = 10"
+    ],
+    "options_hi": [
+      "x = 11, y = 0",
+      "x = 9, y = 3",
+      "x = 10, y = 1",
+      "x = 1, y = 10"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + 9 in the first equation gives x = 10 and y = 1.",
+    "explanation_hi": "x = y + 9 रखने पर x = 10 और y = 1 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + 2y = 26 and x - y = 7.",
+    "question_hi": "समीकरण युग्म 2x + 2y = 26 तथा x - y = 7 को हल कीजिए।",
+    "options_en": [
+      "x = 3, y = 10",
+      "x = 11, y = 2",
+      "x = 9, y = 5",
+      "x = 10, y = 3"
+    ],
+    "options_hi": [
+      "x = 3, y = 10",
+      "x = 11, y = 2",
+      "x = 9, y = 5",
+      "x = 10, y = 3"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Substituting x = y + 7 in the first equation gives x = 10 and y = 3.",
+    "explanation_hi": "x = y + 7 रखने पर x = 10 और y = 3 प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + 2y = 30 and x - y = 5.",
+    "question_hi": "समीकरण युग्म 2x + 2y = 30 तथा x - y = 5 को हल कीजिए।",
+    "options_en": [
+      "x = 11, y = 4",
+      "x = 9, y = 7",
+      "x = 10, y = 5",
+      "x = 5, y = 10"
+    ],
+    "options_hi": [
+      "x = 11, y = 4",
+      "x = 9, y = 7",
+      "x = 10, y = 5",
+      "x = 5, y = 10"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + 5 in the first equation gives x = 10 and y = 5.",
+    "explanation_hi": "x = y + 5 रखने पर x = 10 और y = 5 प्राप्त होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + 2y = 34 and x - y = 3.",
+    "question_hi": "समीकरण युग्म 2x + 2y = 34 तथा x - y = 3 को हल कीजिए।",
+    "options_en": [
+      "x = 9, y = 9",
+      "x = 10, y = 7",
+      "x = 7, y = 10",
+      "x = 11, y = 6"
+    ],
+    "options_hi": [
+      "x = 9, y = 9",
+      "x = 10, y = 7",
+      "x = 7, y = 10",
+      "x = 11, y = 6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting x = y + 3 in the first equation gives x = 10 and y = 7.",
+    "explanation_hi": "x = y + 3 रखने पर x = 10 और y = 7 प्राप्त होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 2x + 2y = 38 and x - y = 1.",
+    "question_hi": "समीकरण युग्म 2x + 2y = 38 तथा x - y = 1 को हल कीजिए।",
+    "options_en": [
+      "x = 10, y = 9",
+      "x = 9, y = 10",
+      "x = 11, y = 8",
+      "x = 9, y = 11"
+    ],
+    "options_hi": [
+      "x = 10, y = 9",
+      "x = 9, y = 10",
+      "x = 11, y = 8",
+      "x = 9, y = 11"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Substituting x = y + 1 in the first equation gives x = 10 and y = 9.",
+    "explanation_hi": "x = y + 1 रखने पर x = 10 और y = 9 प्राप्त होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + y = 35 and x - y = 9.",
+    "question_hi": "समीकरण युग्म 3x + y = 35 तथा x - y = 9 को हल कीजिए।",
+    "options_en": [
+      "x = 12, y = 1",
+      "x = 10, y = 4",
+      "x = 11, y = 2",
+      "x = 2, y = 11"
+    ],
+    "options_hi": [
+      "x = 12, y = 1",
+      "x = 10, y = 4",
+      "x = 11, y = 2",
+      "x = 2, y = 11"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + 9 in the first equation gives x = 11 and y = 2.",
+    "explanation_hi": "x = y + 9 रखने पर x = 11 और y = 2 प्राप्त होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + y = 37 and x - y = 7.",
+    "question_hi": "समीकरण युग्म 3x + y = 37 तथा x - y = 7 को हल कीजिए।",
+    "options_en": [
+      "x = 11, y = 4",
+      "x = 4, y = 11",
+      "x = 12, y = 3",
+      "x = 10, y = 6"
+    ],
+    "options_hi": [
+      "x = 11, y = 4",
+      "x = 4, y = 11",
+      "x = 12, y = 3",
+      "x = 10, y = 6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Substituting x = y + 7 in the first equation gives x = 11 and y = 4.",
+    "explanation_hi": "x = y + 7 रखने पर x = 11 और y = 4 प्राप्त होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + y = 39 and x - y = 5.",
+    "question_hi": "समीकरण युग्म 3x + y = 39 तथा x - y = 5 को हल कीजिए।",
+    "options_en": [
+      "x = 12, y = 5",
+      "x = 10, y = 8",
+      "x = 11, y = 6",
+      "x = 6, y = 11"
+    ],
+    "options_hi": [
+      "x = 12, y = 5",
+      "x = 10, y = 8",
+      "x = 11, y = 6",
+      "x = 6, y = 11"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + 5 in the first equation gives x = 11 and y = 6.",
+    "explanation_hi": "x = y + 5 रखने पर x = 11 और y = 6 प्राप्त होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Solve the pair of linear equations: 3x + y = 41 and x - y = 3.",
+    "question_hi": "समीकरण युग्म 3x + y = 41 तथा x - y = 3 को हल कीजिए।",
+    "options_en": [
+      "x = 12, y = 7",
+      "x = 10, y = 10",
+      "x = 11, y = 8",
+      "x = 8, y = 11"
+    ],
+    "options_hi": [
+      "x = 12, y = 7",
+      "x = 10, y = 10",
+      "x = 11, y = 8",
+      "x = 8, y = 11"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + 3 in the first equation gives x = 11 and y = 8.",
+    "explanation_hi": "x = y + 3 रखने पर x = 11 और y = 8 प्राप्त होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + 2y = 14 and x - y = 11.",
+    "question_hi": "समीकरण युग्म x + 2y = 14 तथा x - y = 11 को हल कीजिए।",
+    "options_en": [
+      "x = 11, y = 3",
+      "x = 12, y = 1",
+      "x = 1, y = 12",
+      "x = 13, y = 0"
+    ],
+    "options_hi": [
+      "x = 11, y = 3",
+      "x = 12, y = 1",
+      "x = 1, y = 12",
+      "x = 13, y = 0"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting x = y + 11 in the first equation gives x = 12 and y = 1.",
+    "explanation_hi": "x = y + 11 रखने पर x = 12 और y = 1 प्राप्त होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + 2y = 18 and x - y = 9.",
+    "question_hi": "समीकरण युग्म x + 2y = 18 तथा x - y = 9 को हल कीजिए।",
+    "options_en": [
+      "x = 12, y = 3",
+      "x = 3, y = 12",
+      "x = 13, y = 2",
+      "x = 11, y = 5"
+    ],
+    "options_hi": [
+      "x = 12, y = 3",
+      "x = 3, y = 12",
+      "x = 13, y = 2",
+      "x = 11, y = 5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Substituting x = y + 9 in the first equation gives x = 12 and y = 3.",
+    "explanation_hi": "x = y + 9 रखने पर x = 12 और y = 3 प्राप्त होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + 2y = 22 and x - y = 7.",
+    "question_hi": "समीकरण युग्म x + 2y = 22 तथा x - y = 7 को हल कीजिए।",
+    "options_en": [
+      "x = 5, y = 12",
+      "x = 13, y = 4",
+      "x = 11, y = 7",
+      "x = 12, y = 5"
+    ],
+    "options_hi": [
+      "x = 5, y = 12",
+      "x = 13, y = 4",
+      "x = 11, y = 7",
+      "x = 12, y = 5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Substituting x = y + 7 in the first equation gives x = 12 and y = 5.",
+    "explanation_hi": "x = y + 7 रखने पर x = 12 और y = 5 प्राप्त होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + 2y = 26 and x - y = 5.",
+    "question_hi": "समीकरण युग्म x + 2y = 26 तथा x - y = 5 को हल कीजिए।",
+    "options_en": [
+      "x = 7, y = 12",
+      "x = 13, y = 6",
+      "x = 11, y = 9",
+      "x = 12, y = 7"
+    ],
+    "options_hi": [
+      "x = 7, y = 12",
+      "x = 13, y = 6",
+      "x = 11, y = 9",
+      "x = 12, y = 7"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Substituting x = y + 5 in the first equation gives x = 12 and y = 7.",
+    "explanation_hi": "x = y + 5 रखने पर x = 12 और y = 7 प्राप्त होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Solve the pair of linear equations: x + 2y = 30 and x - y = 3.",
+    "question_hi": "समीकरण युग्म x + 2y = 30 तथा x - y = 3 को हल कीजिए।",
+    "options_en": [
+      "x = 13, y = 8",
+      "x = 11, y = 11",
+      "x = 12, y = 9",
+      "x = 9, y = 12"
+    ],
+    "options_hi": [
+      "x = 13, y = 8",
+      "x = 11, y = 11",
+      "x = 12, y = 9",
+      "x = 9, y = 12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Substituting x = y + 3 in the first equation gives x = 12 and y = 9.",
+    "explanation_hi": "x = y + 3 रखने पर x = 12 और y = 9 प्राप्त होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "For what value of k does x + 3y = 4 and 2x + ky = 9 have no solution?",
+    "question_hi": "k के किस मान के लिए x + 3y = 4 और 2x + ky = 9 का कोई हल नहीं होगा?",
+    "options_en": [
+      "3",
+      "6",
+      "-6",
+      "8"
+    ],
+    "options_hi": [
+      "3",
+      "6",
+      "-6",
+      "8"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Parallel lines: 1/2 = 3/k ≠ 4/9 ⇒ k = 6.",
+    "explanation_hi": "कोई हल न होने के लिए 1/2 = 3/k ≠ 4/9 ⇒ k = 6.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "For what value of k does 2x + 4y = 5 and 4x + ky = 11 have no solution?",
+    "question_hi": "k के किस मान के लिए 2x + 4y = 5 और 4x + ky = 11 का कोई हल नहीं होगा?",
+    "options_en": [
+      "10",
+      "4",
+      "8",
+      "-8"
+    ],
+    "options_hi": [
+      "10",
+      "4",
+      "8",
+      "-8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel lines: 2/4 = 4/k ≠ 5/11 ⇒ k = 8.",
+    "explanation_hi": "कोई हल न होने के लिए 2/4 = 4/k ≠ 5/11 ⇒ k = 8.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "For what value of k does 3x + 5y = 6 and 6x + ky = 13 have no solution?",
+    "question_hi": "k के किस मान के लिए 3x + 5y = 6 और 6x + ky = 13 का कोई हल नहीं होगा?",
+    "options_en": [
+      "10",
+      "-10",
+      "12",
+      "5"
+    ],
+    "options_hi": [
+      "10",
+      "-10",
+      "12",
+      "5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Parallel lines: 3/6 = 5/k ≠ 6/13 ⇒ k = 10.",
+    "explanation_hi": "कोई हल न होने के लिए 3/6 = 5/k ≠ 6/13 ⇒ k = 10.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "For what value of k does 4x + 2y = 7 and 8x + ky = 15 have no solution?",
+    "question_hi": "k के किस मान के लिए 4x + 2y = 7 और 8x + ky = 15 का कोई हल नहीं होगा?",
+    "options_en": [
+      "4",
+      "-4",
+      "6",
+      "2"
+    ],
+    "options_hi": [
+      "4",
+      "-4",
+      "6",
+      "2"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Parallel lines: 4/8 = 2/k ≠ 7/15 ⇒ k = 4.",
+    "explanation_hi": "कोई हल न होने के लिए 4/8 = 2/k ≠ 7/15 ⇒ k = 4.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "For what value of k does 5x + 3y = 8 and 10x + ky = 17 have no solution?",
+    "question_hi": "k के किस मान के लिए 5x + 3y = 8 और 10x + ky = 17 का कोई हल नहीं होगा?",
+    "options_en": [
+      "3",
+      "6",
+      "-6",
+      "8"
+    ],
+    "options_hi": [
+      "3",
+      "6",
+      "-6",
+      "8"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Parallel lines: 5/10 = 3/k ≠ 8/17 ⇒ k = 6.",
+    "explanation_hi": "कोई हल न होने के लिए 5/10 = 3/k ≠ 8/17 ⇒ k = 6.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "For what value of k does x + 3y = 4 and 3x + ky = 13 have no solution?",
+    "question_hi": "k के किस मान के लिए x + 3y = 4 और 3x + ky = 13 का कोई हल नहीं होगा?",
+    "options_en": [
+      "3",
+      "9",
+      "-9",
+      "11"
+    ],
+    "options_hi": [
+      "3",
+      "9",
+      "-9",
+      "11"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Parallel lines: 1/3 = 3/k ≠ 4/13 ⇒ k = 9.",
+    "explanation_hi": "कोई हल न होने के लिए 1/3 = 3/k ≠ 4/13 ⇒ k = 9.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "For what value of k does 2x + 4y = 5 and 6x + ky = 16 have no solution?",
+    "question_hi": "k के किस मान के लिए 2x + 4y = 5 और 6x + ky = 16 का कोई हल नहीं होगा?",
+    "options_en": [
+      "14",
+      "4",
+      "12",
+      "-12"
+    ],
+    "options_hi": [
+      "14",
+      "4",
+      "12",
+      "-12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel lines: 2/6 = 4/k ≠ 5/16 ⇒ k = 12.",
+    "explanation_hi": "कोई हल न होने के लिए 2/6 = 4/k ≠ 5/16 ⇒ k = 12.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "For what value of k does 3x + 5y = 6 and 9x + ky = 19 have no solution?",
+    "question_hi": "k के किस मान के लिए 3x + 5y = 6 और 9x + ky = 19 का कोई हल नहीं होगा?",
+    "options_en": [
+      "5",
+      "15",
+      "-15",
+      "17"
+    ],
+    "options_hi": [
+      "5",
+      "15",
+      "-15",
+      "17"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Parallel lines: 3/9 = 5/k ≠ 6/19 ⇒ k = 15.",
+    "explanation_hi": "कोई हल न होने के लिए 3/9 = 5/k ≠ 6/19 ⇒ k = 15.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "For what value of k does 4x + 2y = 7 and 12x + ky = 22 have no solution?",
+    "question_hi": "k के किस मान के लिए 4x + 2y = 7 और 12x + ky = 22 का कोई हल नहीं होगा?",
+    "options_en": [
+      "2",
+      "6",
+      "-6",
+      "8"
+    ],
+    "options_hi": [
+      "2",
+      "6",
+      "-6",
+      "8"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Parallel lines: 4/12 = 2/k ≠ 7/22 ⇒ k = 6.",
+    "explanation_hi": "कोई हल न होने के लिए 4/12 = 2/k ≠ 7/22 ⇒ k = 6.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 5x + 3y = 8 and 15x + ky = 25 have no solution?",
+    "question_hi": "k के किस मान के लिए 5x + 3y = 8 और 15x + ky = 25 का कोई हल नहीं होगा?",
+    "options_en": [
+      "3",
+      "9",
+      "-9",
+      "11"
+    ],
+    "options_hi": [
+      "3",
+      "9",
+      "-9",
+      "11"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Parallel lines: 5/15 = 3/k ≠ 8/25 ⇒ k = 9.",
+    "explanation_hi": "कोई हल न होने के लिए 5/15 = 3/k ≠ 8/25 ⇒ k = 9.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does x + 3y = 4 and 4x + ky = 17 have no solution?",
+    "question_hi": "k के किस मान के लिए x + 3y = 4 और 4x + ky = 17 का कोई हल नहीं होगा?",
+    "options_en": [
+      "14",
+      "3",
+      "12",
+      "-12"
+    ],
+    "options_hi": [
+      "14",
+      "3",
+      "12",
+      "-12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel lines: 1/4 = 3/k ≠ 4/17 ⇒ k = 12.",
+    "explanation_hi": "कोई हल न होने के लिए 1/4 = 3/k ≠ 4/17 ⇒ k = 12.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 2x + 4y = 5 and 8x + ky = 21 have no solution?",
+    "question_hi": "k के किस मान के लिए 2x + 4y = 5 और 8x + ky = 21 का कोई हल नहीं होगा?",
+    "options_en": [
+      "18",
+      "4",
+      "16",
+      "-16"
+    ],
+    "options_hi": [
+      "18",
+      "4",
+      "16",
+      "-16"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel lines: 2/8 = 4/k ≠ 5/21 ⇒ k = 16.",
+    "explanation_hi": "कोई हल न होने के लिए 2/8 = 4/k ≠ 5/21 ⇒ k = 16.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 3x + 5y = 6 and 12x + ky = 25 have no solution?",
+    "question_hi": "k के किस मान के लिए 3x + 5y = 6 और 12x + ky = 25 का कोई हल नहीं होगा?",
+    "options_en": [
+      "22",
+      "5",
+      "20",
+      "-20"
+    ],
+    "options_hi": [
+      "22",
+      "5",
+      "20",
+      "-20"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel lines: 3/12 = 5/k ≠ 6/25 ⇒ k = 20.",
+    "explanation_hi": "कोई हल न होने के लिए 3/12 = 5/k ≠ 6/25 ⇒ k = 20.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 4x + 2y = 7 and 16x + ky = 29 have no solution?",
+    "question_hi": "k के किस मान के लिए 4x + 2y = 7 और 16x + ky = 29 का कोई हल नहीं होगा?",
+    "options_en": [
+      "10",
+      "2",
+      "8",
+      "-8"
+    ],
+    "options_hi": [
+      "10",
+      "2",
+      "8",
+      "-8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel lines: 4/16 = 2/k ≠ 7/29 ⇒ k = 8.",
+    "explanation_hi": "कोई हल न होने के लिए 4/16 = 2/k ≠ 7/29 ⇒ k = 8.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 5x + 3y = 8 and 20x + ky = 33 have no solution?",
+    "question_hi": "k के किस मान के लिए 5x + 3y = 8 और 20x + ky = 33 का कोई हल नहीं होगा?",
+    "options_en": [
+      "14",
+      "3",
+      "12",
+      "-12"
+    ],
+    "options_hi": [
+      "14",
+      "3",
+      "12",
+      "-12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel lines: 5/20 = 3/k ≠ 8/33 ⇒ k = 12.",
+    "explanation_hi": "कोई हल न होने के लिए 5/20 = 3/k ≠ 8/33 ⇒ k = 12.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does x + 3y = 4 and 5x + ky = 21 have no solution?",
+    "question_hi": "k के किस मान के लिए x + 3y = 4 और 5x + ky = 21 का कोई हल नहीं होगा?",
+    "options_en": [
+      "3",
+      "15",
+      "-15",
+      "17"
+    ],
+    "options_hi": [
+      "3",
+      "15",
+      "-15",
+      "17"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Parallel lines: 1/5 = 3/k ≠ 4/21 ⇒ k = 15.",
+    "explanation_hi": "कोई हल न होने के लिए 1/5 = 3/k ≠ 4/21 ⇒ k = 15.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 2x + 4y = 5 and 10x + ky = 26 have no solution?",
+    "question_hi": "k के किस मान के लिए 2x + 4y = 5 और 10x + ky = 26 का कोई हल नहीं होगा?",
+    "options_en": [
+      "22",
+      "4",
+      "20",
+      "-20"
+    ],
+    "options_hi": [
+      "22",
+      "4",
+      "20",
+      "-20"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel lines: 2/10 = 4/k ≠ 5/26 ⇒ k = 20.",
+    "explanation_hi": "कोई हल न होने के लिए 2/10 = 4/k ≠ 5/26 ⇒ k = 20.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 3x + 5y = 6 and 15x + ky = 31 have no solution?",
+    "question_hi": "k के किस मान के लिए 3x + 5y = 6 और 15x + ky = 31 का कोई हल नहीं होगा?",
+    "options_en": [
+      "27",
+      "5",
+      "25",
+      "-25"
+    ],
+    "options_hi": [
+      "27",
+      "5",
+      "25",
+      "-25"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel lines: 3/15 = 5/k ≠ 6/31 ⇒ k = 25.",
+    "explanation_hi": "कोई हल न होने के लिए 3/15 = 5/k ≠ 6/31 ⇒ k = 25.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 4x + 2y = 7 and 20x + ky = 36 have no solution?",
+    "question_hi": "k के किस मान के लिए 4x + 2y = 7 और 20x + ky = 36 का कोई हल नहीं होगा?",
+    "options_en": [
+      "10",
+      "-10",
+      "12",
+      "2"
+    ],
+    "options_hi": [
+      "10",
+      "-10",
+      "12",
+      "2"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Parallel lines: 4/20 = 2/k ≠ 7/36 ⇒ k = 10.",
+    "explanation_hi": "कोई हल न होने के लिए 4/20 = 2/k ≠ 7/36 ⇒ k = 10.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 5x + 3y = 8 and 25x + ky = 41 have no solution?",
+    "question_hi": "k के किस मान के लिए 5x + 3y = 8 और 25x + ky = 41 का कोई हल नहीं होगा?",
+    "options_en": [
+      "3",
+      "15",
+      "-15",
+      "17"
+    ],
+    "options_hi": [
+      "3",
+      "15",
+      "-15",
+      "17"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Parallel lines: 5/25 = 3/k ≠ 8/41 ⇒ k = 15.",
+    "explanation_hi": "कोई हल न होने के लिए 5/25 = 3/k ≠ 8/41 ⇒ k = 15.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does x + 3y = 4 and 6x + ky = 25 have no solution?",
+    "question_hi": "k के किस मान के लिए x + 3y = 4 और 6x + ky = 25 का कोई हल नहीं होगा?",
+    "options_en": [
+      "18",
+      "-18",
+      "20",
+      "3"
+    ],
+    "options_hi": [
+      "18",
+      "-18",
+      "20",
+      "3"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Parallel lines: 1/6 = 3/k ≠ 4/25 ⇒ k = 18.",
+    "explanation_hi": "कोई हल न होने के लिए 1/6 = 3/k ≠ 4/25 ⇒ k = 18.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 2x + 4y = 5 and 12x + ky = 31 have no solution?",
+    "question_hi": "k के किस मान के लिए 2x + 4y = 5 और 12x + ky = 31 का कोई हल नहीं होगा?",
+    "options_en": [
+      "-24",
+      "26",
+      "4",
+      "24"
+    ],
+    "options_hi": [
+      "-24",
+      "26",
+      "4",
+      "24"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Parallel lines: 2/12 = 4/k ≠ 5/31 ⇒ k = 24.",
+    "explanation_hi": "कोई हल न होने के लिए 2/12 = 4/k ≠ 5/31 ⇒ k = 24.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 3x + 5y = 6 and 18x + ky = 37 have no solution?",
+    "question_hi": "k के किस मान के लिए 3x + 5y = 6 और 18x + ky = 37 का कोई हल नहीं होगा?",
+    "options_en": [
+      "32",
+      "5",
+      "30",
+      "-30"
+    ],
+    "options_hi": [
+      "32",
+      "5",
+      "30",
+      "-30"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel lines: 3/18 = 5/k ≠ 6/37 ⇒ k = 30.",
+    "explanation_hi": "कोई हल न होने के लिए 3/18 = 5/k ≠ 6/37 ⇒ k = 30.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 4x + 2y = 7 and 24x + ky = 43 have no solution?",
+    "question_hi": "k के किस मान के लिए 4x + 2y = 7 और 24x + ky = 43 का कोई हल नहीं होगा?",
+    "options_en": [
+      "14",
+      "2",
+      "12",
+      "-12"
+    ],
+    "options_hi": [
+      "14",
+      "2",
+      "12",
+      "-12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel lines: 4/24 = 2/k ≠ 7/43 ⇒ k = 12.",
+    "explanation_hi": "कोई हल न होने के लिए 4/24 = 2/k ≠ 7/43 ⇒ k = 12.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 5x + 3y = 8 and 30x + ky = 49 have no solution?",
+    "question_hi": "k के किस मान के लिए 5x + 3y = 8 और 30x + ky = 49 का कोई हल नहीं होगा?",
+    "options_en": [
+      "18",
+      "-18",
+      "20",
+      "3"
+    ],
+    "options_hi": [
+      "18",
+      "-18",
+      "20",
+      "3"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Parallel lines: 5/30 = 3/k ≠ 8/49 ⇒ k = 18.",
+    "explanation_hi": "कोई हल न होने के लिए 5/30 = 3/k ≠ 8/49 ⇒ k = 18.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does x + 3y = 4 and 7x + ky = 29 have no solution?",
+    "question_hi": "k के किस मान के लिए x + 3y = 4 और 7x + ky = 29 का कोई हल नहीं होगा?",
+    "options_en": [
+      "23",
+      "3",
+      "21",
+      "-21"
+    ],
+    "options_hi": [
+      "23",
+      "3",
+      "21",
+      "-21"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel lines: 1/7 = 3/k ≠ 4/29 ⇒ k = 21.",
+    "explanation_hi": "कोई हल न होने के लिए 1/7 = 3/k ≠ 4/29 ⇒ k = 21.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 2x + 4y = 5 and 14x + ky = 36 have no solution?",
+    "question_hi": "k के किस मान के लिए 2x + 4y = 5 और 14x + ky = 36 का कोई हल नहीं होगा?",
+    "options_en": [
+      "4",
+      "28",
+      "-28",
+      "30"
+    ],
+    "options_hi": [
+      "4",
+      "28",
+      "-28",
+      "30"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Parallel lines: 2/14 = 4/k ≠ 5/36 ⇒ k = 28.",
+    "explanation_hi": "कोई हल न होने के लिए 2/14 = 4/k ≠ 5/36 ⇒ k = 28.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 3x + 5y = 6 and 21x + ky = 43 have no solution?",
+    "question_hi": "k के किस मान के लिए 3x + 5y = 6 और 21x + ky = 43 का कोई हल नहीं होगा?",
+    "options_en": [
+      "5",
+      "35",
+      "-35",
+      "37"
+    ],
+    "options_hi": [
+      "5",
+      "35",
+      "-35",
+      "37"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Parallel lines: 3/21 = 5/k ≠ 6/43 ⇒ k = 35.",
+    "explanation_hi": "कोई हल न होने के लिए 3/21 = 5/k ≠ 6/43 ⇒ k = 35.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For what value of k does 4x + 2y = 7 and 28x + ky = 50 have no solution?",
+    "question_hi": "k के किस मान के लिए 4x + 2y = 7 और 28x + ky = 50 का कोई हल नहीं होगा?",
+    "options_en": [
+      "14",
+      "-14",
+      "16",
+      "2"
+    ],
+    "options_hi": [
+      "14",
+      "-14",
+      "16",
+      "2"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Parallel lines: 4/28 = 2/k ≠ 7/50 ⇒ k = 14.",
+    "explanation_hi": "कोई हल न होने के लिए 4/28 = 2/k ≠ 7/50 ⇒ k = 14.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For what value of k does 5x + 3y = 8 and 35x + ky = 57 have no solution?",
+    "question_hi": "k के किस मान के लिए 5x + 3y = 8 और 35x + ky = 57 का कोई हल नहीं होगा?",
+    "options_en": [
+      "23",
+      "3",
+      "21",
+      "-21"
+    ],
+    "options_hi": [
+      "23",
+      "3",
+      "21",
+      "-21"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel lines: 5/35 = 3/k ≠ 8/57 ⇒ k = 21.",
+    "explanation_hi": "कोई हल न होने के लिए 5/35 = 3/k ≠ 8/57 ⇒ k = 21.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For what value of k does x + 3y = 4 and 8x + ky = 33 have no solution?",
+    "question_hi": "k के किस मान के लिए x + 3y = 4 और 8x + ky = 33 का कोई हल नहीं होगा?",
+    "options_en": [
+      "-24",
+      "26",
+      "3",
+      "24"
+    ],
+    "options_hi": [
+      "-24",
+      "26",
+      "3",
+      "24"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Parallel lines: 1/8 = 3/k ≠ 4/33 ⇒ k = 24.",
+    "explanation_hi": "कोई हल न होने के लिए 1/8 = 3/k ≠ 4/33 ⇒ k = 24.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For what value of k does 2x + 4y = 5 and 16x + ky = 41 have no solution?",
+    "question_hi": "k के किस मान के लिए 2x + 4y = 5 और 16x + ky = 41 का कोई हल नहीं होगा?",
+    "options_en": [
+      "4",
+      "32",
+      "-32",
+      "34"
+    ],
+    "options_hi": [
+      "4",
+      "32",
+      "-32",
+      "34"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Parallel lines: 2/16 = 4/k ≠ 5/41 ⇒ k = 32.",
+    "explanation_hi": "कोई हल न होने के लिए 2/16 = 4/k ≠ 5/41 ⇒ k = 32.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For what value of k does 3x + 5y = 6 and 24x + ky = 49 have no solution?",
+    "question_hi": "k के किस मान के लिए 3x + 5y = 6 और 24x + ky = 49 का कोई हल नहीं होगा?",
+    "options_en": [
+      "40",
+      "-40",
+      "42",
+      "5"
+    ],
+    "options_hi": [
+      "40",
+      "-40",
+      "42",
+      "5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Parallel lines: 3/24 = 5/k ≠ 6/49 ⇒ k = 40.",
+    "explanation_hi": "कोई हल न होने के लिए 3/24 = 5/k ≠ 6/49 ⇒ k = 40.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For what value of k does 4x + 2y = 7 and 32x + ky = 57 have no solution?",
+    "question_hi": "k के किस मान के लिए 4x + 2y = 7 और 32x + ky = 57 का कोई हल नहीं होगा?",
+    "options_en": [
+      "18",
+      "2",
+      "16",
+      "-16"
+    ],
+    "options_hi": [
+      "18",
+      "2",
+      "16",
+      "-16"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel lines: 4/32 = 2/k ≠ 7/57 ⇒ k = 16.",
+    "explanation_hi": "कोई हल न होने के लिए 4/32 = 2/k ≠ 7/57 ⇒ k = 16.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For what value of k does 5x + 3y = 8 and 40x + ky = 65 have no solution?",
+    "question_hi": "k के किस मान के लिए 5x + 3y = 8 और 40x + ky = 65 का कोई हल नहीं होगा?",
+    "options_en": [
+      "-24",
+      "26",
+      "3",
+      "24"
+    ],
+    "options_hi": [
+      "-24",
+      "26",
+      "3",
+      "24"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Parallel lines: 5/40 = 3/k ≠ 8/65 ⇒ k = 24.",
+    "explanation_hi": "कोई हल न होने के लिए 5/40 = 3/k ≠ 8/65 ⇒ k = 24.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For which values of k does 2x + 3y = 5 and 4x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 2x + 3y = 5 और 4x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 4",
+      "k ≠ 6",
+      "k = 6",
+      "k ≠ -6"
+    ],
+    "options_hi": [
+      "k = 4",
+      "k ≠ 6",
+      "k = 6",
+      "k ≠ -6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unique solution needs 2/4 ≠ 3/k ⇒ k ≠ 6.",
+    "explanation_hi": "अद्वितीय हल के लिए 2/4 ≠ 3/k ⇒ k ≠ 6.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For which values of k does 2x + 4y = 5 and 6x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 2x + 4y = 5 और 6x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k ≠ -12",
+      "k = 6",
+      "k ≠ 12",
+      "k = 12"
+    ],
+    "options_hi": [
+      "k ≠ -12",
+      "k = 6",
+      "k ≠ 12",
+      "k = 12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Unique solution needs 2/6 ≠ 4/k ⇒ k ≠ 12.",
+    "explanation_hi": "अद्वितीय हल के लिए 2/6 ≠ 4/k ⇒ k ≠ 12.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For which values of k does 2x + 1y = 5 and 8x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 2x + 1y = 5 और 8x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 8",
+      "k ≠ 4",
+      "k = 4",
+      "k ≠ -4"
+    ],
+    "options_hi": [
+      "k = 8",
+      "k ≠ 4",
+      "k = 4",
+      "k ≠ -4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unique solution needs 2/8 ≠ 1/k ⇒ k ≠ 4.",
+    "explanation_hi": "अद्वितीय हल के लिए 2/8 ≠ 1/k ⇒ k ≠ 4.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For which values of k does 2x + 2y = 5 and 10x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 2x + 2y = 5 और 10x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k ≠ 10",
+      "k = 10",
+      "k ≠ -10",
+      "k ≠ 10 (1)"
+    ],
+    "options_hi": [
+      "k ≠ 10",
+      "k = 10",
+      "k ≠ -10",
+      "k ≠ 10 (1)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Unique solution needs 2/10 ≠ 2/k ⇒ k ≠ 10.",
+    "explanation_hi": "अद्वितीय हल के लिए 2/10 ≠ 2/k ⇒ k ≠ 10.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For which values of k does 2x + 3y = 5 and 12x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 2x + 3y = 5 और 12x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 18",
+      "k ≠ -18",
+      "k = 12",
+      "k ≠ 18"
+    ],
+    "options_hi": [
+      "k = 18",
+      "k ≠ -18",
+      "k = 12",
+      "k ≠ 18"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Unique solution needs 2/12 ≠ 3/k ⇒ k ≠ 18.",
+    "explanation_hi": "अद्वितीय हल के लिए 2/12 ≠ 3/k ⇒ k ≠ 18.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For which values of k does 3x + 3y = 5 and 6x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 3x + 3y = 5 और 6x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k ≠ 6 (1)",
+      "k ≠ 6",
+      "k = 6",
+      "k ≠ -6"
+    ],
+    "options_hi": [
+      "k ≠ 6 (1)",
+      "k ≠ 6",
+      "k = 6",
+      "k ≠ -6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unique solution needs 3/6 ≠ 3/k ⇒ k ≠ 6.",
+    "explanation_hi": "अद्वितीय हल के लिए 3/6 ≠ 3/k ⇒ k ≠ 6.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For which values of k does 3x + 4y = 5 and 9x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 3x + 4y = 5 और 9x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k ≠ -12",
+      "k = 9",
+      "k ≠ 12",
+      "k = 12"
+    ],
+    "options_hi": [
+      "k ≠ -12",
+      "k = 9",
+      "k ≠ 12",
+      "k = 12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Unique solution needs 3/9 ≠ 4/k ⇒ k ≠ 12.",
+    "explanation_hi": "अद्वितीय हल के लिए 3/9 ≠ 4/k ⇒ k ≠ 12.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For which values of k does 3x + 1y = 5 and 12x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 3x + 1y = 5 और 12x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 12",
+      "k ≠ 4",
+      "k = 4",
+      "k ≠ -4"
+    ],
+    "options_hi": [
+      "k = 12",
+      "k ≠ 4",
+      "k = 4",
+      "k ≠ -4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unique solution needs 3/12 ≠ 1/k ⇒ k ≠ 4.",
+    "explanation_hi": "अद्वितीय हल के लिए 3/12 ≠ 1/k ⇒ k ≠ 4.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For which values of k does 3x + 2y = 5 and 15x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 3x + 2y = 5 और 15x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k ≠ 10",
+      "k = 10",
+      "k ≠ -10",
+      "k = 15"
+    ],
+    "options_hi": [
+      "k ≠ 10",
+      "k = 10",
+      "k ≠ -10",
+      "k = 15"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Unique solution needs 3/15 ≠ 2/k ⇒ k ≠ 10.",
+    "explanation_hi": "अद्वितीय हल के लिए 3/15 ≠ 2/k ⇒ k ≠ 10.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For which values of k does 3x + 3y = 5 and 18x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 3x + 3y = 5 और 18x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 18",
+      "k ≠ -18",
+      "k ≠ 18 (1)",
+      "k ≠ 18"
+    ],
+    "options_hi": [
+      "k = 18",
+      "k ≠ -18",
+      "k ≠ 18 (1)",
+      "k ≠ 18"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Unique solution needs 3/18 ≠ 3/k ⇒ k ≠ 18.",
+    "explanation_hi": "अद्वितीय हल के लिए 3/18 ≠ 3/k ⇒ k ≠ 18.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For which values of k does 4x + 3y = 5 and 8x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 4x + 3y = 5 और 8x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 8",
+      "k ≠ 6",
+      "k = 6",
+      "k ≠ -6"
+    ],
+    "options_hi": [
+      "k = 8",
+      "k ≠ 6",
+      "k = 6",
+      "k ≠ -6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unique solution needs 4/8 ≠ 3/k ⇒ k ≠ 6.",
+    "explanation_hi": "अद्वितीय हल के लिए 4/8 ≠ 3/k ⇒ k ≠ 6.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For which values of k does 4x + 4y = 5 and 12x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 4x + 4y = 5 और 12x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k ≠ -12",
+      "k ≠ 12 (1)",
+      "k ≠ 12",
+      "k = 12"
+    ],
+    "options_hi": [
+      "k ≠ -12",
+      "k ≠ 12 (1)",
+      "k ≠ 12",
+      "k = 12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Unique solution needs 4/12 ≠ 4/k ⇒ k ≠ 12.",
+    "explanation_hi": "अद्वितीय हल के लिए 4/12 ≠ 4/k ⇒ k ≠ 12.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For which values of k does 4x + 1y = 5 and 16x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 4x + 1y = 5 और 16x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 16",
+      "k ≠ 4",
+      "k = 4",
+      "k ≠ -4"
+    ],
+    "options_hi": [
+      "k = 16",
+      "k ≠ 4",
+      "k = 4",
+      "k ≠ -4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unique solution needs 4/16 ≠ 1/k ⇒ k ≠ 4.",
+    "explanation_hi": "अद्वितीय हल के लिए 4/16 ≠ 1/k ⇒ k ≠ 4.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "For which values of k does 4x + 2y = 5 and 20x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 4x + 2y = 5 और 20x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k ≠ 10",
+      "k = 10",
+      "k ≠ -10",
+      "k = 20"
+    ],
+    "options_hi": [
+      "k ≠ 10",
+      "k = 10",
+      "k ≠ -10",
+      "k = 20"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Unique solution needs 4/20 ≠ 2/k ⇒ k ≠ 10.",
+    "explanation_hi": "अद्वितीय हल के लिए 4/20 ≠ 2/k ⇒ k ≠ 10.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 4x + 3y = 5 and 24x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 4x + 3y = 5 और 24x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 18",
+      "k ≠ -18",
+      "k = 24",
+      "k ≠ 18"
+    ],
+    "options_hi": [
+      "k = 18",
+      "k ≠ -18",
+      "k = 24",
+      "k ≠ 18"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Unique solution needs 4/24 ≠ 3/k ⇒ k ≠ 18.",
+    "explanation_hi": "अद्वितीय हल के लिए 4/24 ≠ 3/k ⇒ k ≠ 18.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 5x + 3y = 5 and 10x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 5x + 3y = 5 और 10x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 10",
+      "k ≠ 6",
+      "k = 6",
+      "k ≠ -6"
+    ],
+    "options_hi": [
+      "k = 10",
+      "k ≠ 6",
+      "k = 6",
+      "k ≠ -6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unique solution needs 5/10 ≠ 3/k ⇒ k ≠ 6.",
+    "explanation_hi": "अद्वितीय हल के लिए 5/10 ≠ 3/k ⇒ k ≠ 6.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 5x + 4y = 5 and 15x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 5x + 4y = 5 और 15x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k ≠ -12",
+      "k = 15",
+      "k ≠ 12",
+      "k = 12"
+    ],
+    "options_hi": [
+      "k ≠ -12",
+      "k = 15",
+      "k ≠ 12",
+      "k = 12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Unique solution needs 5/15 ≠ 4/k ⇒ k ≠ 12.",
+    "explanation_hi": "अद्वितीय हल के लिए 5/15 ≠ 4/k ⇒ k ≠ 12.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 5x + 1y = 5 and 20x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 5x + 1y = 5 और 20x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 20",
+      "k ≠ 4",
+      "k = 4",
+      "k ≠ -4"
+    ],
+    "options_hi": [
+      "k = 20",
+      "k ≠ 4",
+      "k = 4",
+      "k ≠ -4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unique solution needs 5/20 ≠ 1/k ⇒ k ≠ 4.",
+    "explanation_hi": "अद्वितीय हल के लिए 5/20 ≠ 1/k ⇒ k ≠ 4.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 5x + 2y = 5 and 25x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 5x + 2y = 5 और 25x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k ≠ 10",
+      "k = 10",
+      "k ≠ -10",
+      "k = 25"
+    ],
+    "options_hi": [
+      "k ≠ 10",
+      "k = 10",
+      "k ≠ -10",
+      "k = 25"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Unique solution needs 5/25 ≠ 2/k ⇒ k ≠ 10.",
+    "explanation_hi": "अद्वितीय हल के लिए 5/25 ≠ 2/k ⇒ k ≠ 10.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 5x + 3y = 5 and 30x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 5x + 3y = 5 और 30x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 18",
+      "k ≠ -18",
+      "k = 30",
+      "k ≠ 18"
+    ],
+    "options_hi": [
+      "k = 18",
+      "k ≠ -18",
+      "k = 30",
+      "k ≠ 18"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Unique solution needs 5/30 ≠ 3/k ⇒ k ≠ 18.",
+    "explanation_hi": "अद्वितीय हल के लिए 5/30 ≠ 3/k ⇒ k ≠ 18.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 6x + 3y = 5 and 12x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 6x + 3y = 5 और 12x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 12",
+      "k ≠ 6",
+      "k = 6",
+      "k ≠ -6"
+    ],
+    "options_hi": [
+      "k = 12",
+      "k ≠ 6",
+      "k = 6",
+      "k ≠ -6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unique solution needs 6/12 ≠ 3/k ⇒ k ≠ 6.",
+    "explanation_hi": "अद्वितीय हल के लिए 6/12 ≠ 3/k ⇒ k ≠ 6.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 6x + 4y = 5 and 18x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 6x + 4y = 5 और 18x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k ≠ -12",
+      "k = 18",
+      "k ≠ 12",
+      "k = 12"
+    ],
+    "options_hi": [
+      "k ≠ -12",
+      "k = 18",
+      "k ≠ 12",
+      "k = 12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Unique solution needs 6/18 ≠ 4/k ⇒ k ≠ 12.",
+    "explanation_hi": "अद्वितीय हल के लिए 6/18 ≠ 4/k ⇒ k ≠ 12.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 6x + 1y = 5 and 24x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 6x + 1y = 5 और 24x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 24",
+      "k ≠ 4",
+      "k = 4",
+      "k ≠ -4"
+    ],
+    "options_hi": [
+      "k = 24",
+      "k ≠ 4",
+      "k = 4",
+      "k ≠ -4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unique solution needs 6/24 ≠ 1/k ⇒ k ≠ 4.",
+    "explanation_hi": "अद्वितीय हल के लिए 6/24 ≠ 1/k ⇒ k ≠ 4.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 6x + 2y = 5 and 30x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 6x + 2y = 5 और 30x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k ≠ 10",
+      "k = 10",
+      "k ≠ -10",
+      "k = 30"
+    ],
+    "options_hi": [
+      "k ≠ 10",
+      "k = 10",
+      "k ≠ -10",
+      "k = 30"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Unique solution needs 6/30 ≠ 2/k ⇒ k ≠ 10.",
+    "explanation_hi": "अद्वितीय हल के लिए 6/30 ≠ 2/k ⇒ k ≠ 10.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 6x + 3y = 5 and 36x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 6x + 3y = 5 और 36x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 18",
+      "k ≠ -18",
+      "k = 36",
+      "k ≠ 18"
+    ],
+    "options_hi": [
+      "k = 18",
+      "k ≠ -18",
+      "k = 36",
+      "k ≠ 18"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Unique solution needs 6/36 ≠ 3/k ⇒ k ≠ 18.",
+    "explanation_hi": "अद्वितीय हल के लिए 6/36 ≠ 3/k ⇒ k ≠ 18.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 7x + 3y = 5 and 14x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 7x + 3y = 5 और 14x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 14",
+      "k ≠ 6",
+      "k = 6",
+      "k ≠ -6"
+    ],
+    "options_hi": [
+      "k = 14",
+      "k ≠ 6",
+      "k = 6",
+      "k ≠ -6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unique solution needs 7/14 ≠ 3/k ⇒ k ≠ 6.",
+    "explanation_hi": "अद्वितीय हल के लिए 7/14 ≠ 3/k ⇒ k ≠ 6.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 7x + 4y = 5 and 21x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 7x + 4y = 5 और 21x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k ≠ -12",
+      "k = 21",
+      "k ≠ 12",
+      "k = 12"
+    ],
+    "options_hi": [
+      "k ≠ -12",
+      "k = 21",
+      "k ≠ 12",
+      "k = 12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Unique solution needs 7/21 ≠ 4/k ⇒ k ≠ 12.",
+    "explanation_hi": "अद्वितीय हल के लिए 7/21 ≠ 4/k ⇒ k ≠ 12.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 7x + 1y = 5 and 28x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 7x + 1y = 5 और 28x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 28",
+      "k ≠ 4",
+      "k = 4",
+      "k ≠ -4"
+    ],
+    "options_hi": [
+      "k = 28",
+      "k ≠ 4",
+      "k = 4",
+      "k ≠ -4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unique solution needs 7/28 ≠ 1/k ⇒ k ≠ 4.",
+    "explanation_hi": "अद्वितीय हल के लिए 7/28 ≠ 1/k ⇒ k ≠ 4.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 7x + 2y = 5 and 35x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 7x + 2y = 5 और 35x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k ≠ 10",
+      "k = 10",
+      "k ≠ -10",
+      "k = 35"
+    ],
+    "options_hi": [
+      "k ≠ 10",
+      "k = 10",
+      "k ≠ -10",
+      "k = 35"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Unique solution needs 7/35 ≠ 2/k ⇒ k ≠ 10.",
+    "explanation_hi": "अद्वितीय हल के लिए 7/35 ≠ 2/k ⇒ k ≠ 10.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "For which values of k does 7x + 3y = 5 and 42x + ky = 9 have a unique solution?",
+    "question_hi": "k के किन मानों के लिए 7x + 3y = 5 और 42x + ky = 9 का अद्वितीय हल होगा?",
+    "options_en": [
+      "k = 18",
+      "k ≠ -18",
+      "k = 42",
+      "k ≠ 18"
+    ],
+    "options_hi": [
+      "k = 18",
+      "k ≠ -18",
+      "k = 42",
+      "k ≠ 18"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Unique solution needs 7/42 ≠ 3/k ⇒ k ≠ 18.",
+    "explanation_hi": "अद्वितीय हल के लिए 7/42 ≠ 3/k ⇒ k ≠ 18.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "If 2x + y = 5 and 4x + ky = 10 represent coincident lines, find k.",
+    "question_hi": "यदि 2x + y = 5 तथा 4x + ky = 10 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "2",
+      "-2",
+      "5",
+      "10"
+    ],
+    "options_hi": [
+      "2",
+      "-2",
+      "5",
+      "10"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Coincident lines: 2/4 = 1/k = 5/10 ⇒ k = 2.",
+    "explanation_hi": "संपाती रेखाओं के लिए 2/4 = 1/k = 5/10 ⇒ k = 2.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "If 3x + 2y = 7 and 6x + ky = 14 represent coincident lines, find k.",
+    "question_hi": "यदि 3x + 2y = 7 तथा 6x + ky = 14 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "4",
+      "-4",
+      "7",
+      "14"
+    ],
+    "options_hi": [
+      "4",
+      "-4",
+      "7",
+      "14"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Coincident lines: 3/6 = 2/k = 7/14 ⇒ k = 4.",
+    "explanation_hi": "संपाती रेखाओं के लिए 3/6 = 2/k = 7/14 ⇒ k = 4.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "If 4x + 3y = 9 and 8x + ky = 18 represent coincident lines, find k.",
+    "question_hi": "यदि 4x + 3y = 9 तथा 8x + ky = 18 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "18",
+      "6",
+      "-6",
+      "9"
+    ],
+    "options_hi": [
+      "18",
+      "6",
+      "-6",
+      "9"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Coincident lines: 4/8 = 3/k = 9/18 ⇒ k = 6.",
+    "explanation_hi": "संपाती रेखाओं के लिए 4/8 = 3/k = 9/18 ⇒ k = 6.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "If 5x + 4y = 11 and 10x + ky = 22 represent coincident lines, find k.",
+    "question_hi": "यदि 5x + 4y = 11 तथा 10x + ky = 22 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "11",
+      "22",
+      "8",
+      "-8"
+    ],
+    "options_hi": [
+      "11",
+      "22",
+      "8",
+      "-8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Coincident lines: 5/10 = 4/k = 11/22 ⇒ k = 8.",
+    "explanation_hi": "संपाती रेखाओं के लिए 5/10 = 4/k = 11/22 ⇒ k = 8.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 6x + 5y = 13 and 12x + ky = 26 represent coincident lines, find k.",
+    "question_hi": "यदि 6x + 5y = 13 तथा 12x + ky = 26 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "10",
+      "-10",
+      "13",
+      "26"
+    ],
+    "options_hi": [
+      "10",
+      "-10",
+      "13",
+      "26"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Coincident lines: 6/12 = 5/k = 13/26 ⇒ k = 10.",
+    "explanation_hi": "संपाती रेखाओं के लिए 6/12 = 5/k = 13/26 ⇒ k = 10.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 2x + y = 5 and 6x + ky = 15 represent coincident lines, find k.",
+    "question_hi": "यदि 2x + y = 5 तथा 6x + ky = 15 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "3",
+      "-3",
+      "6",
+      "15"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "6",
+      "15"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Coincident lines: 2/6 = 1/k = 5/15 ⇒ k = 3.",
+    "explanation_hi": "संपाती रेखाओं के लिए 2/6 = 1/k = 5/15 ⇒ k = 3.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 3x + 2y = 7 and 9x + ky = 21 represent coincident lines, find k.",
+    "question_hi": "यदि 3x + 2y = 7 तथा 9x + ky = 21 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "21",
+      "6",
+      "-6",
+      "9"
+    ],
+    "options_hi": [
+      "21",
+      "6",
+      "-6",
+      "9"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Coincident lines: 3/9 = 2/k = 7/21 ⇒ k = 6.",
+    "explanation_hi": "संपाती रेखाओं के लिए 3/9 = 2/k = 7/21 ⇒ k = 6.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 4x + 3y = 9 and 12x + ky = 27 represent coincident lines, find k.",
+    "question_hi": "यदि 4x + 3y = 9 तथा 12x + ky = 27 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "27",
+      "9",
+      "-9",
+      "12"
+    ],
+    "options_hi": [
+      "27",
+      "9",
+      "-9",
+      "12"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Coincident lines: 4/12 = 3/k = 9/27 ⇒ k = 9.",
+    "explanation_hi": "संपाती रेखाओं के लिए 4/12 = 3/k = 9/27 ⇒ k = 9.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 5x + 4y = 11 and 15x + ky = 33 represent coincident lines, find k.",
+    "question_hi": "यदि 5x + 4y = 11 तथा 15x + ky = 33 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "15",
+      "33",
+      "12",
+      "-12"
+    ],
+    "options_hi": [
+      "15",
+      "33",
+      "12",
+      "-12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Coincident lines: 5/15 = 4/k = 11/33 ⇒ k = 12.",
+    "explanation_hi": "संपाती रेखाओं के लिए 5/15 = 4/k = 11/33 ⇒ k = 12.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 6x + 5y = 13 and 18x + ky = 39 represent coincident lines, find k.",
+    "question_hi": "यदि 6x + 5y = 13 तथा 18x + ky = 39 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "39",
+      "15",
+      "-15",
+      "18"
+    ],
+    "options_hi": [
+      "39",
+      "15",
+      "-15",
+      "18"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Coincident lines: 6/18 = 5/k = 13/39 ⇒ k = 15.",
+    "explanation_hi": "संपाती रेखाओं के लिए 6/18 = 5/k = 13/39 ⇒ k = 15.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 2x + y = 5 and 8x + ky = 20 represent coincident lines, find k.",
+    "question_hi": "यदि 2x + y = 5 तथा 8x + ky = 20 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "4",
+      "-4",
+      "7",
+      "20"
+    ],
+    "options_hi": [
+      "4",
+      "-4",
+      "7",
+      "20"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Coincident lines: 2/8 = 1/k = 5/20 ⇒ k = 4.",
+    "explanation_hi": "संपाती रेखाओं के लिए 2/8 = 1/k = 5/20 ⇒ k = 4.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 3x + 2y = 7 and 12x + ky = 28 represent coincident lines, find k.",
+    "question_hi": "यदि 3x + 2y = 7 तथा 12x + ky = 28 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "11",
+      "28",
+      "8",
+      "-8"
+    ],
+    "options_hi": [
+      "11",
+      "28",
+      "8",
+      "-8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Coincident lines: 3/12 = 2/k = 7/28 ⇒ k = 8.",
+    "explanation_hi": "संपाती रेखाओं के लिए 3/12 = 2/k = 7/28 ⇒ k = 8.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 4x + 3y = 9 and 16x + ky = 36 represent coincident lines, find k.",
+    "question_hi": "यदि 4x + 3y = 9 तथा 16x + ky = 36 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "15",
+      "36",
+      "12",
+      "-12"
+    ],
+    "options_hi": [
+      "15",
+      "36",
+      "12",
+      "-12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Coincident lines: 4/16 = 3/k = 9/36 ⇒ k = 12.",
+    "explanation_hi": "संपाती रेखाओं के लिए 4/16 = 3/k = 9/36 ⇒ k = 12.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 5x + 4y = 11 and 20x + ky = 44 represent coincident lines, find k.",
+    "question_hi": "यदि 5x + 4y = 11 तथा 20x + ky = 44 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "19",
+      "44",
+      "16",
+      "-16"
+    ],
+    "options_hi": [
+      "19",
+      "44",
+      "16",
+      "-16"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Coincident lines: 5/20 = 4/k = 11/44 ⇒ k = 16.",
+    "explanation_hi": "संपाती रेखाओं के लिए 5/20 = 4/k = 11/44 ⇒ k = 16.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 6x + 5y = 13 and 24x + ky = 52 represent coincident lines, find k.",
+    "question_hi": "यदि 6x + 5y = 13 तथा 24x + ky = 52 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "23",
+      "52",
+      "20",
+      "-20"
+    ],
+    "options_hi": [
+      "23",
+      "52",
+      "20",
+      "-20"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Coincident lines: 6/24 = 5/k = 13/52 ⇒ k = 20.",
+    "explanation_hi": "संपाती रेखाओं के लिए 6/24 = 5/k = 13/52 ⇒ k = 20.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 2x + y = 5 and 10x + ky = 25 represent coincident lines, find k.",
+    "question_hi": "यदि 2x + y = 5 तथा 10x + ky = 25 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "25",
+      "5",
+      "-5",
+      "8"
+    ],
+    "options_hi": [
+      "25",
+      "5",
+      "-5",
+      "8"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Coincident lines: 2/10 = 1/k = 5/25 ⇒ k = 5.",
+    "explanation_hi": "संपाती रेखाओं के लिए 2/10 = 1/k = 5/25 ⇒ k = 5.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 3x + 2y = 7 and 15x + ky = 35 represent coincident lines, find k.",
+    "question_hi": "यदि 3x + 2y = 7 तथा 15x + ky = 35 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "10",
+      "-10",
+      "13",
+      "35"
+    ],
+    "options_hi": [
+      "10",
+      "-10",
+      "13",
+      "35"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Coincident lines: 3/15 = 2/k = 7/35 ⇒ k = 10.",
+    "explanation_hi": "संपाती रेखाओं के लिए 3/15 = 2/k = 7/35 ⇒ k = 10.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 4x + 3y = 9 and 20x + ky = 45 represent coincident lines, find k.",
+    "question_hi": "यदि 4x + 3y = 9 तथा 20x + ky = 45 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "45",
+      "15",
+      "-15",
+      "18"
+    ],
+    "options_hi": [
+      "45",
+      "15",
+      "-15",
+      "18"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Coincident lines: 4/20 = 3/k = 9/45 ⇒ k = 15.",
+    "explanation_hi": "संपाती रेखाओं के लिए 4/20 = 3/k = 9/45 ⇒ k = 15.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 5x + 4y = 11 and 25x + ky = 55 represent coincident lines, find k.",
+    "question_hi": "यदि 5x + 4y = 11 तथा 25x + ky = 55 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "23",
+      "55",
+      "20",
+      "-20"
+    ],
+    "options_hi": [
+      "23",
+      "55",
+      "20",
+      "-20"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Coincident lines: 5/25 = 4/k = 11/55 ⇒ k = 20.",
+    "explanation_hi": "संपाती रेखाओं के लिए 5/25 = 4/k = 11/55 ⇒ k = 20.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 6x + 5y = 13 and 30x + ky = 65 represent coincident lines, find k.",
+    "question_hi": "यदि 6x + 5y = 13 तथा 30x + ky = 65 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "28",
+      "65",
+      "25",
+      "-25"
+    ],
+    "options_hi": [
+      "28",
+      "65",
+      "25",
+      "-25"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Coincident lines: 6/30 = 5/k = 13/65 ⇒ k = 25.",
+    "explanation_hi": "संपाती रेखाओं के लिए 6/30 = 5/k = 13/65 ⇒ k = 25.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 2x + y = 5 and 12x + ky = 30 represent coincident lines, find k.",
+    "question_hi": "यदि 2x + y = 5 तथा 12x + ky = 30 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "30",
+      "6",
+      "-6",
+      "9"
+    ],
+    "options_hi": [
+      "30",
+      "6",
+      "-6",
+      "9"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Coincident lines: 2/12 = 1/k = 5/30 ⇒ k = 6.",
+    "explanation_hi": "संपाती रेखाओं के लिए 2/12 = 1/k = 5/30 ⇒ k = 6.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 3x + 2y = 7 and 18x + ky = 42 represent coincident lines, find k.",
+    "question_hi": "यदि 3x + 2y = 7 तथा 18x + ky = 42 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "15",
+      "42",
+      "12",
+      "-12"
+    ],
+    "options_hi": [
+      "15",
+      "42",
+      "12",
+      "-12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Coincident lines: 3/18 = 2/k = 7/42 ⇒ k = 12.",
+    "explanation_hi": "संपाती रेखाओं के लिए 3/18 = 2/k = 7/42 ⇒ k = 12.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 4x + 3y = 9 and 24x + ky = 54 represent coincident lines, find k.",
+    "question_hi": "यदि 4x + 3y = 9 तथा 24x + ky = 54 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "18",
+      "-18",
+      "21",
+      "54"
+    ],
+    "options_hi": [
+      "18",
+      "-18",
+      "21",
+      "54"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Coincident lines: 4/24 = 3/k = 9/54 ⇒ k = 18.",
+    "explanation_hi": "संपाती रेखाओं के लिए 4/24 = 3/k = 9/54 ⇒ k = 18.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If 5x + 4y = 11 and 30x + ky = 66 represent coincident lines, find k.",
+    "question_hi": "यदि 5x + 4y = 11 तथा 30x + ky = 66 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "-24",
+      "27",
+      "66",
+      "24"
+    ],
+    "options_hi": [
+      "-24",
+      "27",
+      "66",
+      "24"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Coincident lines: 5/30 = 4/k = 11/66 ⇒ k = 24.",
+    "explanation_hi": "संपाती रेखाओं के लिए 5/30 = 4/k = 11/66 ⇒ k = 24.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If 6x + 5y = 13 and 36x + ky = 78 represent coincident lines, find k.",
+    "question_hi": "यदि 6x + 5y = 13 तथा 36x + ky = 78 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "33",
+      "78",
+      "30",
+      "-30"
+    ],
+    "options_hi": [
+      "33",
+      "78",
+      "30",
+      "-30"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Coincident lines: 6/36 = 5/k = 13/78 ⇒ k = 30.",
+    "explanation_hi": "संपाती रेखाओं के लिए 6/36 = 5/k = 13/78 ⇒ k = 30.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If 2x + y = 5 and 14x + ky = 35 represent coincident lines, find k.",
+    "question_hi": "यदि 2x + y = 5 तथा 14x + ky = 35 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "-7",
+      "10",
+      "35",
+      "7"
+    ],
+    "options_hi": [
+      "-7",
+      "10",
+      "35",
+      "7"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Coincident lines: 2/14 = 1/k = 5/35 ⇒ k = 7.",
+    "explanation_hi": "संपाती रेखाओं के लिए 2/14 = 1/k = 5/35 ⇒ k = 7.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If 3x + 2y = 7 and 21x + ky = 49 represent coincident lines, find k.",
+    "question_hi": "यदि 3x + 2y = 7 तथा 21x + ky = 49 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "14",
+      "-14",
+      "17",
+      "49"
+    ],
+    "options_hi": [
+      "14",
+      "-14",
+      "17",
+      "49"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Coincident lines: 3/21 = 2/k = 7/49 ⇒ k = 14.",
+    "explanation_hi": "संपाती रेखाओं के लिए 3/21 = 2/k = 7/49 ⇒ k = 14.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If 4x + 3y = 9 and 28x + ky = 63 represent coincident lines, find k.",
+    "question_hi": "यदि 4x + 3y = 9 तथा 28x + ky = 63 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "24",
+      "63",
+      "21",
+      "-21"
+    ],
+    "options_hi": [
+      "24",
+      "63",
+      "21",
+      "-21"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Coincident lines: 4/28 = 3/k = 9/63 ⇒ k = 21.",
+    "explanation_hi": "संपाती रेखाओं के लिए 4/28 = 3/k = 9/63 ⇒ k = 21.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If 5x + 4y = 11 and 35x + ky = 77 represent coincident lines, find k.",
+    "question_hi": "यदि 5x + 4y = 11 तथा 35x + ky = 77 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "77",
+      "28",
+      "-28",
+      "31"
+    ],
+    "options_hi": [
+      "77",
+      "28",
+      "-28",
+      "31"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Coincident lines: 5/35 = 4/k = 11/77 ⇒ k = 28.",
+    "explanation_hi": "संपाती रेखाओं के लिए 5/35 = 4/k = 11/77 ⇒ k = 28.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If 6x + 5y = 13 and 42x + ky = 91 represent coincident lines, find k.",
+    "question_hi": "यदि 6x + 5y = 13 तथा 42x + ky = 91 संपाती रेखाएँ हैं, तो k का मान है:",
+    "options_en": [
+      "91",
+      "35",
+      "-35",
+      "38"
+    ],
+    "options_hi": [
+      "91",
+      "35",
+      "-35",
+      "38"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Coincident lines: 6/42 = 5/k = 13/91 ⇒ k = 35.",
+    "explanation_hi": "संपाती रेखाओं के लिए 6/42 = 5/k = 13/91 ⇒ k = 35.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If (1, k) is a solution of 2x + 4y = 18, find k.",
+    "question_hi": "यदि (1, k) समीकरण 2x + 4y = 18 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "4",
+      "5",
+      "3",
+      "7"
+    ],
+    "options_hi": [
+      "4",
+      "5",
+      "3",
+      "7"
+    ],
+    "correct_index": 0,
+    "explanation_en": "2(1) + 4k = 18 ⇒ k = 4.",
+    "explanation_hi": "2(1) + 4k = 18 ⇒ k = 4.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If (2, k) is a solution of 2x + 4y = 24, find k.",
+    "question_hi": "यदि (2, k) समीकरण 2x + 4y = 24 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "8",
+      "5",
+      "6",
+      "4"
+    ],
+    "options_hi": [
+      "8",
+      "5",
+      "6",
+      "4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "2(2) + 4k = 24 ⇒ k = 5.",
+    "explanation_hi": "2(2) + 4k = 24 ⇒ k = 5.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If (3, k) is a solution of 2x + 4y = 10, find k.",
+    "question_hi": "यदि (3, k) समीकरण 2x + 4y = 10 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "0",
+      "4",
+      "1",
+      "2"
+    ],
+    "options_hi": [
+      "0",
+      "4",
+      "1",
+      "2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "2(3) + 4k = 10 ⇒ k = 1.",
+    "explanation_hi": "2(3) + 4k = 10 ⇒ k = 1.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If (4, k) is a solution of 2x + 4y = 16, find k.",
+    "question_hi": "यदि (4, k) समीकरण 2x + 4y = 16 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "2",
+      "3",
+      "1",
+      "5"
+    ],
+    "options_hi": [
+      "2",
+      "3",
+      "1",
+      "5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "2(4) + 4k = 16 ⇒ k = 2.",
+    "explanation_hi": "2(4) + 4k = 16 ⇒ k = 2.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If (5, k) is a solution of 2x + 4y = 22, find k.",
+    "question_hi": "यदि (5, k) समीकरण 2x + 4y = 22 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "3",
+      "4",
+      "2",
+      "6"
+    ],
+    "options_hi": [
+      "3",
+      "4",
+      "2",
+      "6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "2(5) + 4k = 22 ⇒ k = 3.",
+    "explanation_hi": "2(5) + 4k = 22 ⇒ k = 3.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If (6, k) is a solution of 2x + 4y = 28, find k.",
+    "question_hi": "यदि (6, k) समीकरण 2x + 4y = 28 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "4",
+      "5",
+      "3",
+      "7"
+    ],
+    "options_hi": [
+      "4",
+      "5",
+      "3",
+      "7"
+    ],
+    "correct_index": 0,
+    "explanation_en": "2(6) + 4k = 28 ⇒ k = 4.",
+    "explanation_hi": "2(6) + 4k = 28 ⇒ k = 4.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If (1, k) is a solution of 3x + 2y = 13, find k.",
+    "question_hi": "यदि (1, k) समीकरण 3x + 2y = 13 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "8",
+      "5",
+      "6",
+      "4"
+    ],
+    "options_hi": [
+      "8",
+      "5",
+      "6",
+      "4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "3(1) + 2k = 13 ⇒ k = 5.",
+    "explanation_hi": "3(1) + 2k = 13 ⇒ k = 5.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If (2, k) is a solution of 3x + 2y = 8, find k.",
+    "question_hi": "यदि (2, k) समीकरण 3x + 2y = 8 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "0",
+      "4",
+      "1",
+      "2"
+    ],
+    "options_hi": [
+      "0",
+      "4",
+      "1",
+      "2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "3(2) + 2k = 8 ⇒ k = 1.",
+    "explanation_hi": "3(2) + 2k = 8 ⇒ k = 1.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If (3, k) is a solution of 3x + 2y = 13, find k.",
+    "question_hi": "यदि (3, k) समीकरण 3x + 2y = 13 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "2",
+      "3",
+      "1",
+      "5"
+    ],
+    "options_hi": [
+      "2",
+      "3",
+      "1",
+      "5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "3(3) + 2k = 13 ⇒ k = 2.",
+    "explanation_hi": "3(3) + 2k = 13 ⇒ k = 2.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If (4, k) is a solution of 3x + 2y = 18, find k.",
+    "question_hi": "यदि (4, k) समीकरण 3x + 2y = 18 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "3",
+      "4",
+      "2",
+      "6"
+    ],
+    "options_hi": [
+      "3",
+      "4",
+      "2",
+      "6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "3(4) + 2k = 18 ⇒ k = 3.",
+    "explanation_hi": "3(4) + 2k = 18 ⇒ k = 3.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If (5, k) is a solution of 3x + 2y = 23, find k.",
+    "question_hi": "यदि (5, k) समीकरण 3x + 2y = 23 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "4",
+      "5",
+      "3",
+      "7"
+    ],
+    "options_hi": [
+      "4",
+      "5",
+      "3",
+      "7"
+    ],
+    "correct_index": 0,
+    "explanation_en": "3(5) + 2k = 23 ⇒ k = 4.",
+    "explanation_hi": "3(5) + 2k = 23 ⇒ k = 4.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If (6, k) is a solution of 3x + 2y = 28, find k.",
+    "question_hi": "यदि (6, k) समीकरण 3x + 2y = 28 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "8",
+      "5",
+      "6",
+      "4"
+    ],
+    "options_hi": [
+      "8",
+      "5",
+      "6",
+      "4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "3(6) + 2k = 28 ⇒ k = 5.",
+    "explanation_hi": "3(6) + 2k = 28 ⇒ k = 5.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If (1, k) is a solution of 4x + 3y = 7, find k.",
+    "question_hi": "यदि (1, k) समीकरण 4x + 3y = 7 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "0",
+      "4",
+      "1",
+      "2"
+    ],
+    "options_hi": [
+      "0",
+      "4",
+      "1",
+      "2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "4(1) + 3k = 7 ⇒ k = 1.",
+    "explanation_hi": "4(1) + 3k = 7 ⇒ k = 1.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If (2, k) is a solution of 4x + 3y = 14, find k.",
+    "question_hi": "यदि (2, k) समीकरण 4x + 3y = 14 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "2",
+      "3",
+      "1",
+      "5"
+    ],
+    "options_hi": [
+      "2",
+      "3",
+      "1",
+      "5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "4(2) + 3k = 14 ⇒ k = 2.",
+    "explanation_hi": "4(2) + 3k = 14 ⇒ k = 2.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If (3, k) is a solution of 4x + 3y = 21, find k.",
+    "question_hi": "यदि (3, k) समीकरण 4x + 3y = 21 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "3",
+      "4",
+      "2",
+      "6"
+    ],
+    "options_hi": [
+      "3",
+      "4",
+      "2",
+      "6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "4(3) + 3k = 21 ⇒ k = 3.",
+    "explanation_hi": "4(3) + 3k = 21 ⇒ k = 3.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If (4, k) is a solution of 4x + 3y = 28, find k.",
+    "question_hi": "यदि (4, k) समीकरण 4x + 3y = 28 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "4",
+      "5",
+      "3",
+      "7"
+    ],
+    "options_hi": [
+      "4",
+      "5",
+      "3",
+      "7"
+    ],
+    "correct_index": 0,
+    "explanation_en": "4(4) + 3k = 28 ⇒ k = 4.",
+    "explanation_hi": "4(4) + 3k = 28 ⇒ k = 4.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If (5, k) is a solution of 4x + 3y = 35, find k.",
+    "question_hi": "यदि (5, k) समीकरण 4x + 3y = 35 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "8",
+      "5",
+      "6",
+      "4"
+    ],
+    "options_hi": [
+      "8",
+      "5",
+      "6",
+      "4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "4(5) + 3k = 35 ⇒ k = 5.",
+    "explanation_hi": "4(5) + 3k = 35 ⇒ k = 5.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If (6, k) is a solution of 4x + 3y = 27, find k.",
+    "question_hi": "यदि (6, k) समीकरण 4x + 3y = 27 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "0",
+      "4",
+      "1",
+      "2"
+    ],
+    "options_hi": [
+      "0",
+      "4",
+      "1",
+      "2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "4(6) + 3k = 27 ⇒ k = 1.",
+    "explanation_hi": "4(6) + 3k = 27 ⇒ k = 1.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If (1, k) is a solution of 5x + 4y = 13, find k.",
+    "question_hi": "यदि (1, k) समीकरण 5x + 4y = 13 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "2",
+      "3",
+      "1",
+      "5"
+    ],
+    "options_hi": [
+      "2",
+      "3",
+      "1",
+      "5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "5(1) + 4k = 13 ⇒ k = 2.",
+    "explanation_hi": "5(1) + 4k = 13 ⇒ k = 2.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If (2, k) is a solution of 5x + 4y = 22, find k.",
+    "question_hi": "यदि (2, k) समीकरण 5x + 4y = 22 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "3",
+      "4",
+      "2",
+      "6"
+    ],
+    "options_hi": [
+      "3",
+      "4",
+      "2",
+      "6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "5(2) + 4k = 22 ⇒ k = 3.",
+    "explanation_hi": "5(2) + 4k = 22 ⇒ k = 3.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If (3, k) is a solution of 5x + 4y = 31, find k.",
+    "question_hi": "यदि (3, k) समीकरण 5x + 4y = 31 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "4",
+      "5",
+      "3",
+      "7"
+    ],
+    "options_hi": [
+      "4",
+      "5",
+      "3",
+      "7"
+    ],
+    "correct_index": 0,
+    "explanation_en": "5(3) + 4k = 31 ⇒ k = 4.",
+    "explanation_hi": "5(3) + 4k = 31 ⇒ k = 4.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If (4, k) is a solution of 5x + 4y = 40, find k.",
+    "question_hi": "यदि (4, k) समीकरण 5x + 4y = 40 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "8",
+      "5",
+      "6",
+      "4"
+    ],
+    "options_hi": [
+      "8",
+      "5",
+      "6",
+      "4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "5(4) + 4k = 40 ⇒ k = 5.",
+    "explanation_hi": "5(4) + 4k = 40 ⇒ k = 5.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If (5, k) is a solution of 5x + 4y = 29, find k.",
+    "question_hi": "यदि (5, k) समीकरण 5x + 4y = 29 का एक हल है, तो k का मान है:",
+    "options_en": [
+      "0",
+      "4",
+      "1",
+      "2"
+    ],
+    "options_hi": [
+      "0",
+      "4",
+      "1",
+      "2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "5(5) + 4k = 29 ⇒ k = 1.",
+    "explanation_hi": "5(5) + 4k = 29 ⇒ k = 1.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The sum of two numbers is 27 and their difference is 5. Find the larger number.",
+    "question_hi": "दो संख्याओं का योग 27 तथा अंतर 5 है। बड़ी संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "15",
+      "22",
+      "16",
+      "11"
+    ],
+    "options_hi": [
+      "15",
+      "22",
+      "16",
+      "11"
+    ],
+    "correct_index": 2,
+    "explanation_en": "x + y = 27 and x - y = 5 ⇒ 2x = 32 ⇒ x = 16.",
+    "explanation_hi": "x + y = 27 और x - y = 5 ⇒ x = 16.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Half the perimeter of a rectangular garden, whose length is 4 m more than its width, is 36 m. Find its width.",
+    "question_hi": "एक आयताकार बाग का अर्ध-परिमाप 36 m है जिसकी लंबाई चौड़ाई से 4 m अधिक है। चौड़ाई ज्ञात कीजिए।",
+    "options_en": [
+      "16 m",
+      "20 m",
+      "18 m",
+      "14 m"
+    ],
+    "options_hi": [
+      "16 m",
+      "20 m",
+      "18 m",
+      "14 m"
+    ],
+    "correct_index": 0,
+    "explanation_en": "l + w = 36 and l - w = 4 ⇒ w = 16 m.",
+    "explanation_hi": "l + w = 36 तथा l - w = 4 ⇒ चौड़ाई = 16 m.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Five years hence, father's age will be three times his son's age. Five years ago, father was seven times as old. Find son's present age.",
+    "question_hi": "5 वर्ष बाद पिता की आयु पुत्र की आयु की तीन गुनी होगी, तथा 5 वर्ष पूर्व सात गुनी थी। पुत्र की वर्तमान आयु है:",
+    "options_en": [
+      "12 years",
+      "8 years",
+      "10 years",
+      "15 years"
+    ],
+    "options_hi": [
+      "12 वर्ष",
+      "8 वर्ष",
+      "10 वर्ष",
+      "15 वर्ष"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Solving f+5 = 3(s+5) and f-5 = 7(s-5) gives s = 10 years.",
+    "explanation_hi": "दोनों समीकरण हल करने पर s = 10 वर्ष आता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The difference between two supplementary angles is 18°. Find the larger angle.",
+    "question_hi": "दो संपूरक कोणों का अंतर 18° है। बड़ा कोण क्या होगा?",
+    "options_en": [
+      "90°",
+      "99°",
+      "81°",
+      "108°"
+    ],
+    "options_hi": [
+      "90°",
+      "99°",
+      "81°",
+      "108°"
+    ],
+    "correct_index": 1,
+    "explanation_en": "x + y = 180° and x - y = 18° ⇒ x = 99°.",
+    "explanation_hi": "x + y = 180° तथा x - y = 18° ⇒ x = 99°.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "A fraction becomes 9/11 if 2 is added to both numerator and denominator. If 3 is added to both, it becomes 5/6. Find the fraction.",
+    "question_hi": "एक भिन्न के अंश और हर में 2 जोड़ने पर वह 9/11 हो जाती है और 3 जोड़ने पर 5/6। भिन्न ज्ञात कीजिए।",
+    "options_en": [
+      "3/5",
+      "7/9",
+      "5/7",
+      "9/11"
+    ],
+    "options_hi": [
+      "3/5",
+      "7/9",
+      "5/7",
+      "9/11"
+    ],
+    "correct_index": 1,
+    "explanation_en": "(7+2)/(9+2) = 9/11 and (7+3)/(9+3) = 10/12 = 5/6.",
+    "explanation_hi": "(7+2)/(9+2) = 9/11 तथा (7+3)/(9+3) = 5/6.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "A boat goes 10 km/h in still water and stream speed is 2 km/h. What is its downstream speed?",
+    "question_hi": "शांत जल में नाव की चाल 10 km/h और धारा की चाल 2 km/h है। धारा के अनुकूल चाल क्या है?",
+    "options_en": [
+      "10 km/h",
+      "20 km/h",
+      "12 km/h",
+      "8 km/h"
+    ],
+    "options_hi": [
+      "10 km/h",
+      "20 km/h",
+      "12 km/h",
+      "8 km/h"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Downstream speed = 10 + 2 = 12 km/h.",
+    "explanation_hi": "धारा के अनुकूल चाल = 10 + 2 = 12 km/h.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In a two-digit number, sum of digits is 9 and reversing digits increases it by 27. Find the original number.",
+    "question_hi": "दो अंकों की एक संख्या के अंकों का योग 9 है तथा अंक पलटने पर संख्या 27 बढ़ जाती है। मूल संख्या है:",
+    "options_en": [
+      "63",
+      "45",
+      "27",
+      "36"
+    ],
+    "options_hi": [
+      "63",
+      "45",
+      "27",
+      "36"
+    ],
+    "correct_index": 3,
+    "explanation_en": "3 + 6 = 9 and 63 - 36 = 27.",
+    "explanation_hi": "3 + 6 = 9 तथा 63 - 36 = 27.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Find the y-intercept point of the line 3x + 2y = 12.",
+    "question_hi": "रेखा 3x + 2y = 12, y-अक्ष को किस बिंदु पर काटती है?",
+    "options_en": [
+      "(0, 4)",
+      "(0, 6)",
+      "(6, 0)",
+      "(4, 0)"
+    ],
+    "options_hi": [
+      "(0, 4)",
+      "(0, 6)",
+      "(6, 0)",
+      "(4, 0)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "At y-axis x = 0 ⇒ 2y = 12 ⇒ y = 6.",
+    "explanation_hi": "y-अक्ष पर x = 0 ⇒ y = 6, बिंदु (0, 6).",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Find the x-intercept point of the line 5x - 3y = 15.",
+    "question_hi": "रेखा 5x - 3y = 15, x-अक्ष को किस बिंदु पर काटती है?",
+    "options_en": [
+      "(0, -5)",
+      "(-3, 0)",
+      "(3, 0)",
+      "(0, 3)"
+    ],
+    "options_hi": [
+      "(0, -5)",
+      "(-3, 0)",
+      "(3, 0)",
+      "(0, 3)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "At x-axis y = 0 ⇒ 5x = 15 ⇒ x = 3.",
+    "explanation_hi": "x-अक्ष पर y = 0 ⇒ x = 3, बिंदु (3, 0).",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The sum of two numbers is 45 and one is twice the other. Find the smaller number.",
+    "question_hi": "दो संख्याओं का योग 45 है और एक संख्या दूसरी की दोगुनी है। छोटी संख्या क्या है?",
+    "options_en": [
+      "10",
+      "15",
+      "30",
+      "20"
+    ],
+    "options_hi": [
+      "10",
+      "15",
+      "30",
+      "20"
+    ],
+    "correct_index": 1,
+    "explanation_en": "x + 2x = 45 ⇒ 3x = 45 ⇒ x = 15.",
+    "explanation_hi": "x + 2x = 45 ⇒ x = 15.",
+    "batch_number": 10
+  }
+]

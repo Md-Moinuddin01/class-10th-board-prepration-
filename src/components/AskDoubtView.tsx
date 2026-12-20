@@ -128,8 +128,8 @@ export function AskDoubtView({
           >
             <AlertTriangle size={16} style={{ flexShrink: 0, marginTop: 2 }} />
             <span>
-              Server API key not configured yet. Add <code>GEMINI_API_KEY</code> or <code>OPENAI_API_KEY</code> in{" "}
-              <code>.env.local</code> to activate live AI answers.
+              Server API key not configured yet. Add <code>OPENAI_API_KEY</code> (or <code>AI_GATEWAY_API_KEY</code> /{" "}
+              <code>GEMINI_API_KEY</code>) in server environment variables to activate live AI answers.
             </span>
           </div>
         ) : null}

@@ -28,6 +28,11 @@ type BundledPaperEntry = {
 const SEEDED_CHAPTER_MANIFEST: Array<[string, string, string, number]> = [
   ["math-core-ch-1", "math-ch1", "seed-math-ch1.json", 200],
   ["math-core-ch-2", "math-ch2", "seed-math-ch2.json", 200],
+  ["math-core-ch-3", "math-ch3", "seed-math-ch3.json", 200],
+  ["math-core-ch-4", "math-ch4", "seed-math-ch4.json", 200],
+  ["math-core-ch-5", "math-ch5", "seed-math-ch5.json", 200],
+  ["math-core-ch-6", "math-ch6", "seed-math-ch6.json", 200],
+  ["math-core-ch-7", "math-ch7", "seed-math-ch7.json", 200],
   ["science-chemistry-ch-1", "chem-ch1", "seed-chem-ch1.json", 200],
   ["science-chemistry-ch-2", "chem-ch2", "seed-chem-ch2.json", 200],
   ["science-chemistry-ch-3", "chem-ch3", "seed-chem-ch3.json", 200],
@@ -116,8 +121,11 @@ export function ensureCoreSeeded(): void {
     }
   }
 
+  const bundledCount = (
+    db.prepare("SELECT COUNT(*) as c FROM papers WHERE uploaded_by = 'bundled'").get() as { c: number }
+  ).c;
   const entries = bundledPapers as BundledPaperEntry[];
-  if (entries.length > 0 && paperCount < entries.length) {
+  if (entries.length > 0 && bundledCount < entries.length) {
     const upsertBundled = db.prepare(`
       INSERT INTO papers (id, subject_id, year, shift, title, file_path, file_size, original_filename, is_official, uploaded_by, uploaded_at)
       VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1, 'bundled', ?)

@@ -1,0 +1,4002 @@
+[
+  {
+    "question_en": "The standard form of a quadratic equation is:",
+    "question_hi": "द्विघात समीकरण का मानक रूप है:",
+    "options_en": [
+      "ax² + bx + c = 0 (a = 0)",
+      "ax² + bx + c = 0 (a ≠ 0)",
+      "ax + b = 0",
+      "ax³ + bx² + c = 0"
+    ],
+    "options_hi": [
+      "ax² + bx + c = 0 (a = 0)",
+      "ax² + bx + c = 0 (a ≠ 0)",
+      "ax + b = 0",
+      "ax³ + bx² + c = 0"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A quadratic equation has degree 2 with a ≠ 0.",
+    "explanation_hi": "द्विघात समीकरण की घात 2 होती है तथा a ≠ 0 होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "The discriminant D of ax² + bx + c = 0 is given by:",
+    "question_hi": "समीकरण ax² + bx + c = 0 का विविक्तकर (D) होता है:",
+    "options_en": [
+      "b² + 4ac",
+      "4ac - b²",
+      "√(b² - 4ac)",
+      "b² - 4ac"
+    ],
+    "options_hi": [
+      "b² + 4ac",
+      "4ac - b²",
+      "√(b² - 4ac)",
+      "b² - 4ac"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Discriminant D = b² - 4ac.",
+    "explanation_hi": "विविक्तकर D = b² - 4ac होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "When D > 0, the quadratic equation ax² + bx + c = 0 has:",
+    "question_hi": "जब D > 0 हो, तो द्विघात समीकरण के मूल होते हैं:",
+    "options_en": [
+      "Three real roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "तीन वास्तविक मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Positive D yields two unequal real roots.",
+    "explanation_hi": "D > 0 होने पर दो भिन्न वास्तविक मूल होते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "When D = 0, the roots of ax² + bx + c = 0 are:",
+    "question_hi": "जब D = 0 हो, तो ax² + bx + c = 0 के मूल होते हैं:",
+    "options_en": [
+      "Two equal real roots",
+      "Two distinct real roots",
+      "Imaginary roots",
+      "No roots"
+    ],
+    "options_hi": [
+      "दो बराबर वास्तविक मूल",
+      "दो भिन्न वास्तविक मूल",
+      "काल्पनिक मूल",
+      "कोई मूल नहीं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Equal roots occur when D = 0, each equal to -b/(2a).",
+    "explanation_hi": "D = 0 होने पर दोनों मूल समान (-b/2a) होते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "When D < 0, the quadratic equation has:",
+    "question_hi": "जब D < 0 हो, तो द्विघात समीकरण के मूल होते हैं:",
+    "options_en": [
+      "Two equal real roots",
+      "Two distinct real roots",
+      "One real root",
+      "No real roots"
+    ],
+    "options_hi": [
+      "दो समान वास्तविक मूल",
+      "दो भिन्न वास्तविक मूल",
+      "एक वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Negative D gives no real roots.",
+    "explanation_hi": "D < 0 होने पर कोई वास्तविक मूल नहीं होता।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the quadratic formula for ax² + bx + c = 0?",
+    "question_hi": "द्विघात सूत्र (श्रीधराचार्य सूत्र) क्या है?",
+    "options_en": [
+      "x = (-b ± √(b² - 4ac)) / a",
+      "x = (-b ± √(b² - 4ac)) / (2a)",
+      "x = (b ± √(b² - 4ac)) / (2a)",
+      "x = (-b ± √(b² + 4ac)) / (2a)"
+    ],
+    "options_hi": [
+      "x = (-b ± √(b² - 4ac)) / a",
+      "x = (-b ± √(b² - 4ac)) / (2a)",
+      "x = (b ± √(b² - 4ac)) / (2a)",
+      "x = (-b ± √(b² + 4ac)) / (2a)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Sridharacharya's formula gives x = (-b ± √(b² - 4ac))/(2a).",
+    "explanation_hi": "श्रीधराचार्य सूत्र x = (-b ± √(b² - 4ac))/(2a) है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is NOT a quadratic equation?",
+    "question_hi": "निम्नलिखित में से कौन द्विघात समीकरण नहीं है?",
+    "options_en": [
+      "2x² = 5x",
+      "(x - 2)(x + 3) = 0",
+      "(x + 1)² = x² + 3x + 5",
+      "x² - 4x + 1 = 0"
+    ],
+    "options_hi": [
+      "2x² = 5x",
+      "(x - 2)(x + 3) = 0",
+      "(x + 1)² = x² + 3x + 5",
+      "x² - 4x + 1 = 0"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The x² terms cancel out, leaving a linear equation.",
+    "explanation_hi": "x² कट जाने के कारण यह रैखिक समीकरण बन जाता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is a quadratic equation?",
+    "question_hi": "निम्नलिखित में से कौन-सा समीकरण द्विघात समीकरण है?",
+    "options_en": [
+      "x³ - x = 0",
+      "3x + 5 = 2x - 1",
+      "x(x + 3) = 7",
+      "x + 1/x = x²"
+    ],
+    "options_hi": [
+      "x³ - x = 0",
+      "3x + 5 = 2x - 1",
+      "x(x + 3) = 7",
+      "x + 1/x = x²"
+    ],
+    "correct_index": 2,
+    "explanation_en": "x(x + 3) = 7 expands to x² + 3x - 7 = 0.",
+    "explanation_hi": "x(x + 3) = 7 ⇒ x² + 3x - 7 = 0 एक द्विघात समीकरण है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "If roots of ax² + bx + c = 0 are equal, then each root equals:",
+    "question_hi": "यदि ax² + bx + c = 0 के मूल समान हैं, तो प्रत्येक मूल होगा:",
+    "options_en": [
+      "b/(2a)",
+      "-c/a",
+      "-b/a",
+      "-b/(2a)"
+    ],
+    "options_hi": [
+      "b/(2a)",
+      "-c/a",
+      "-b/a",
+      "-b/(2a)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "When D = 0, x = -b/(2a).",
+    "explanation_hi": "D = 0 होने पर x = -b/(2a) होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "How many maximum roots can a quadratic equation have?",
+    "question_hi": "द्विघात समीकरण के अधिकतम कितने मूल हो सकते हैं?",
+    "options_en": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "options_hi": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Degree 2 implies at most 2 roots.",
+    "explanation_hi": "घात 2 होने के कारण अधिकतम 2 मूल होते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation x² - 5x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 5x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "13",
+      "-37",
+      "41",
+      "37"
+    ],
+    "options_hi": [
+      "13",
+      "-37",
+      "41",
+      "37"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = b² - 4ac = (-5)² - 4(1)(-3) = 37.",
+    "explanation_hi": "D = b² - 4ac = (-5)² - 4(1)(-3) = 37.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation x² - 5x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 5x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "37",
+      "-13",
+      "17",
+      "13"
+    ],
+    "options_hi": [
+      "37",
+      "-13",
+      "17",
+      "13"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = b² - 4ac = (-5)² - 4(1)(3) = 13.",
+    "explanation_hi": "D = b² - 4ac = (-5)² - 4(1)(3) = 13.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation x² - 3x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 3x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-21",
+      "25",
+      "21",
+      "-3"
+    ],
+    "options_hi": [
+      "-21",
+      "25",
+      "21",
+      "-3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = b² - 4ac = (-3)² - 4(1)(-3) = 21.",
+    "explanation_hi": "D = b² - 4ac = (-3)² - 4(1)(-3) = 21.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation x² - 3x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 3x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "3",
+      "1",
+      "-3",
+      "21"
+    ],
+    "options_hi": [
+      "3",
+      "1",
+      "-3",
+      "21"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = b² - 4ac = (-3)² - 4(1)(3) = -3.",
+    "explanation_hi": "D = b² - 4ac = (-3)² - 4(1)(3) = -3.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation x² - x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण x² - x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-11",
+      "-13",
+      "17",
+      "13"
+    ],
+    "options_hi": [
+      "-11",
+      "-13",
+      "17",
+      "13"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = b² - 4ac = (-1)² - 4(1)(-3) = 13.",
+    "explanation_hi": "D = b² - 4ac = (-1)² - 4(1)(-3) = 13.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation x² - x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण x² - x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "11",
+      "-7",
+      "-11",
+      "13"
+    ],
+    "options_hi": [
+      "11",
+      "-7",
+      "-11",
+      "13"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = b² - 4ac = (-1)² - 4(1)(3) = -11.",
+    "explanation_hi": "D = b² - 4ac = (-1)² - 4(1)(3) = -11.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation x² + x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण x² + x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-11",
+      "-13",
+      "17",
+      "13"
+    ],
+    "options_hi": [
+      "-11",
+      "-13",
+      "17",
+      "13"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = b² - 4ac = (1)² - 4(1)(-3) = 13.",
+    "explanation_hi": "D = b² - 4ac = (1)² - 4(1)(-3) = 13.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation x² + x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण x² + x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "11",
+      "-7",
+      "-11",
+      "13"
+    ],
+    "options_hi": [
+      "11",
+      "-7",
+      "-11",
+      "13"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = b² - 4ac = (1)² - 4(1)(3) = -11.",
+    "explanation_hi": "D = b² - 4ac = (1)² - 4(1)(3) = -11.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation x² + 3x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण x² + 3x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-21",
+      "25",
+      "21",
+      "-3"
+    ],
+    "options_hi": [
+      "-21",
+      "25",
+      "21",
+      "-3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = b² - 4ac = (3)² - 4(1)(-3) = 21.",
+    "explanation_hi": "D = b² - 4ac = (3)² - 4(1)(-3) = 21.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation x² + 3x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण x² + 3x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "3",
+      "1",
+      "-3",
+      "21"
+    ],
+    "options_hi": [
+      "3",
+      "1",
+      "-3",
+      "21"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = b² - 4ac = (3)² - 4(1)(3) = -3.",
+    "explanation_hi": "D = b² - 4ac = (3)² - 4(1)(3) = -3.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation x² + 5x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण x² + 5x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "13",
+      "-37",
+      "41",
+      "37"
+    ],
+    "options_hi": [
+      "13",
+      "-37",
+      "41",
+      "37"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = b² - 4ac = (5)² - 4(1)(-3) = 37.",
+    "explanation_hi": "D = b² - 4ac = (5)² - 4(1)(-3) = 37.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation x² + 5x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण x² + 5x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "37",
+      "-13",
+      "17",
+      "13"
+    ],
+    "options_hi": [
+      "37",
+      "-13",
+      "17",
+      "13"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = b² - 4ac = (5)² - 4(1)(3) = 13.",
+    "explanation_hi": "D = b² - 4ac = (5)² - 4(1)(3) = 13.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation x² + 7x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण x² + 7x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "61",
+      "37",
+      "-61",
+      "65"
+    ],
+    "options_hi": [
+      "61",
+      "37",
+      "-61",
+      "65"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = b² - 4ac = (7)² - 4(1)(-3) = 61.",
+    "explanation_hi": "D = b² - 4ac = (7)² - 4(1)(-3) = 61.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation x² + 7x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण x² + 7x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "61",
+      "-37",
+      "41",
+      "37"
+    ],
+    "options_hi": [
+      "61",
+      "-37",
+      "41",
+      "37"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = b² - 4ac = (7)² - 4(1)(3) = 37.",
+    "explanation_hi": "D = b² - 4ac = (7)² - 4(1)(3) = 37.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 2x² - 5x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 2x² - 5x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "49",
+      "1",
+      "-49",
+      "53"
+    ],
+    "options_hi": [
+      "49",
+      "1",
+      "-49",
+      "53"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = b² - 4ac = (-5)² - 4(2)(-3) = 49.",
+    "explanation_hi": "D = b² - 4ac = (-5)² - 4(2)(-3) = 49.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 2x² - 5x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 2x² - 5x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-1",
+      "5",
+      "1",
+      "49"
+    ],
+    "options_hi": [
+      "-1",
+      "5",
+      "1",
+      "49"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = b² - 4ac = (-5)² - 4(2)(3) = 1.",
+    "explanation_hi": "D = b² - 4ac = (-5)² - 4(2)(3) = 1.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 2x² - 3x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 2x² - 3x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-15",
+      "-33",
+      "37",
+      "33"
+    ],
+    "options_hi": [
+      "-15",
+      "-33",
+      "37",
+      "33"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = b² - 4ac = (-3)² - 4(2)(-3) = 33.",
+    "explanation_hi": "D = b² - 4ac = (-3)² - 4(2)(-3) = 33.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 2x² - 3x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 2x² - 3x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-11",
+      "-15",
+      "33",
+      "15"
+    ],
+    "options_hi": [
+      "-11",
+      "-15",
+      "33",
+      "15"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = b² - 4ac = (-3)² - 4(2)(3) = -15.",
+    "explanation_hi": "D = b² - 4ac = (-3)² - 4(2)(3) = -15.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 2x² - x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 2x² - x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-25",
+      "29",
+      "25",
+      "-23"
+    ],
+    "options_hi": [
+      "-25",
+      "29",
+      "25",
+      "-23"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = b² - 4ac = (-1)² - 4(2)(-3) = 25.",
+    "explanation_hi": "D = b² - 4ac = (-1)² - 4(2)(-3) = 25.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 2x² - x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 2x² - x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-19",
+      "-23",
+      "25",
+      "23"
+    ],
+    "options_hi": [
+      "-19",
+      "-23",
+      "25",
+      "23"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = b² - 4ac = (-1)² - 4(2)(3) = -23.",
+    "explanation_hi": "D = b² - 4ac = (-1)² - 4(2)(3) = -23.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 2x² + x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 2x² + x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-25",
+      "29",
+      "25",
+      "-23"
+    ],
+    "options_hi": [
+      "-25",
+      "29",
+      "25",
+      "-23"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = b² - 4ac = (1)² - 4(2)(-3) = 25.",
+    "explanation_hi": "D = b² - 4ac = (1)² - 4(2)(-3) = 25.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 2x² + x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 2x² + x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-19",
+      "-23",
+      "25",
+      "23"
+    ],
+    "options_hi": [
+      "-19",
+      "-23",
+      "25",
+      "23"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = b² - 4ac = (1)² - 4(2)(3) = -23.",
+    "explanation_hi": "D = b² - 4ac = (1)² - 4(2)(3) = -23.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 2x² + 3x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 2x² + 3x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-15",
+      "-33",
+      "37",
+      "33"
+    ],
+    "options_hi": [
+      "-15",
+      "-33",
+      "37",
+      "33"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = b² - 4ac = (3)² - 4(2)(-3) = 33.",
+    "explanation_hi": "D = b² - 4ac = (3)² - 4(2)(-3) = 33.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 2x² + 3x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 2x² + 3x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-11",
+      "-15",
+      "33",
+      "15"
+    ],
+    "options_hi": [
+      "-11",
+      "-15",
+      "33",
+      "15"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = b² - 4ac = (3)² - 4(2)(3) = -15.",
+    "explanation_hi": "D = b² - 4ac = (3)² - 4(2)(3) = -15.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 2x² + 5x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 2x² + 5x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "49",
+      "1",
+      "-49",
+      "53"
+    ],
+    "options_hi": [
+      "49",
+      "1",
+      "-49",
+      "53"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = b² - 4ac = (5)² - 4(2)(-3) = 49.",
+    "explanation_hi": "D = b² - 4ac = (5)² - 4(2)(-3) = 49.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 2x² + 5x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 2x² + 5x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-1",
+      "5",
+      "1",
+      "49"
+    ],
+    "options_hi": [
+      "-1",
+      "5",
+      "1",
+      "49"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = b² - 4ac = (5)² - 4(2)(3) = 1.",
+    "explanation_hi": "D = b² - 4ac = (5)² - 4(2)(3) = 1.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 2x² + 7x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 2x² + 7x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "77",
+      "73",
+      "25",
+      "-73"
+    ],
+    "options_hi": [
+      "77",
+      "73",
+      "25",
+      "-73"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = b² - 4ac = (7)² - 4(2)(-3) = 73.",
+    "explanation_hi": "D = b² - 4ac = (7)² - 4(2)(-3) = 73.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 2x² + 7x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 2x² + 7x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-25",
+      "29",
+      "25",
+      "73"
+    ],
+    "options_hi": [
+      "-25",
+      "29",
+      "25",
+      "73"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = b² - 4ac = (7)² - 4(2)(3) = 25.",
+    "explanation_hi": "D = b² - 4ac = (7)² - 4(2)(3) = 25.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 3x² - 5x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 3x² - 5x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "61",
+      "-11",
+      "-61",
+      "65"
+    ],
+    "options_hi": [
+      "61",
+      "-11",
+      "-61",
+      "65"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = b² - 4ac = (-5)² - 4(3)(-3) = 61.",
+    "explanation_hi": "D = b² - 4ac = (-5)² - 4(3)(-3) = 61.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 3x² - 5x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 3x² - 5x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "11",
+      "-7",
+      "-11",
+      "61"
+    ],
+    "options_hi": [
+      "11",
+      "-7",
+      "-11",
+      "61"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = b² - 4ac = (-5)² - 4(3)(3) = -11.",
+    "explanation_hi": "D = b² - 4ac = (-5)² - 4(3)(3) = -11.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 3x² - 3x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 3x² - 3x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "45",
+      "-27",
+      "-45",
+      "49"
+    ],
+    "options_hi": [
+      "45",
+      "-27",
+      "-45",
+      "49"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = b² - 4ac = (-3)² - 4(3)(-3) = 45.",
+    "explanation_hi": "D = b² - 4ac = (-3)² - 4(3)(-3) = 45.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 3x² - 3x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 3x² - 3x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "45",
+      "27",
+      "-23",
+      "-27"
+    ],
+    "options_hi": [
+      "45",
+      "27",
+      "-23",
+      "-27"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = b² - 4ac = (-3)² - 4(3)(3) = -27.",
+    "explanation_hi": "D = b² - 4ac = (-3)² - 4(3)(3) = -27.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 3x² - x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 3x² - x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-35",
+      "-37",
+      "41",
+      "37"
+    ],
+    "options_hi": [
+      "-35",
+      "-37",
+      "41",
+      "37"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = b² - 4ac = (-1)² - 4(3)(-3) = 37.",
+    "explanation_hi": "D = b² - 4ac = (-1)² - 4(3)(-3) = 37.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 3x² - x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 3x² - x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-31",
+      "-35",
+      "37",
+      "35"
+    ],
+    "options_hi": [
+      "-31",
+      "-35",
+      "37",
+      "35"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = b² - 4ac = (-1)² - 4(3)(3) = -35.",
+    "explanation_hi": "D = b² - 4ac = (-1)² - 4(3)(3) = -35.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 3x² + x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 3x² + x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-35",
+      "-37",
+      "41",
+      "37"
+    ],
+    "options_hi": [
+      "-35",
+      "-37",
+      "41",
+      "37"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = b² - 4ac = (1)² - 4(3)(-3) = 37.",
+    "explanation_hi": "D = b² - 4ac = (1)² - 4(3)(-3) = 37.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 3x² + x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 3x² + x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-31",
+      "-35",
+      "37",
+      "35"
+    ],
+    "options_hi": [
+      "-31",
+      "-35",
+      "37",
+      "35"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = b² - 4ac = (1)² - 4(3)(3) = -35.",
+    "explanation_hi": "D = b² - 4ac = (1)² - 4(3)(3) = -35.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 3x² + 3x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 3x² + 3x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "45",
+      "-27",
+      "-45",
+      "49"
+    ],
+    "options_hi": [
+      "45",
+      "-27",
+      "-45",
+      "49"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = b² - 4ac = (3)² - 4(3)(-3) = 45.",
+    "explanation_hi": "D = b² - 4ac = (3)² - 4(3)(-3) = 45.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 3x² + 3x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 3x² + 3x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "45",
+      "27",
+      "-23",
+      "-27"
+    ],
+    "options_hi": [
+      "45",
+      "27",
+      "-23",
+      "-27"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = b² - 4ac = (3)² - 4(3)(3) = -27.",
+    "explanation_hi": "D = b² - 4ac = (3)² - 4(3)(3) = -27.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 3x² + 5x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 3x² + 5x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "61",
+      "-11",
+      "-61",
+      "65"
+    ],
+    "options_hi": [
+      "61",
+      "-11",
+      "-61",
+      "65"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = b² - 4ac = (5)² - 4(3)(-3) = 61.",
+    "explanation_hi": "D = b² - 4ac = (5)² - 4(3)(-3) = 61.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 3x² + 5x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 3x² + 5x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "11",
+      "-7",
+      "-11",
+      "61"
+    ],
+    "options_hi": [
+      "11",
+      "-7",
+      "-11",
+      "61"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = b² - 4ac = (5)² - 4(3)(3) = -11.",
+    "explanation_hi": "D = b² - 4ac = (5)² - 4(3)(3) = -11.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 3x² + 7x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 3x² + 7x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-85",
+      "89",
+      "85",
+      "13"
+    ],
+    "options_hi": [
+      "-85",
+      "89",
+      "85",
+      "13"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = b² - 4ac = (7)² - 4(3)(-3) = 85.",
+    "explanation_hi": "D = b² - 4ac = (7)² - 4(3)(-3) = 85.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 3x² + 7x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 3x² + 7x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "85",
+      "-13",
+      "17",
+      "13"
+    ],
+    "options_hi": [
+      "85",
+      "-13",
+      "17",
+      "13"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = b² - 4ac = (7)² - 4(3)(3) = 13.",
+    "explanation_hi": "D = b² - 4ac = (7)² - 4(3)(3) = 13.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 4x² - 5x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 4x² - 5x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "77",
+      "73",
+      "-23",
+      "-73"
+    ],
+    "options_hi": [
+      "77",
+      "73",
+      "-23",
+      "-73"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = b² - 4ac = (-5)² - 4(4)(-3) = 73.",
+    "explanation_hi": "D = b² - 4ac = (-5)² - 4(4)(-3) = 73.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 4x² - 5x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 4x² - 5x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-19",
+      "-23",
+      "73",
+      "23"
+    ],
+    "options_hi": [
+      "-19",
+      "-23",
+      "73",
+      "23"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = b² - 4ac = (-5)² - 4(4)(3) = -23.",
+    "explanation_hi": "D = b² - 4ac = (-5)² - 4(4)(3) = -23.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 4x² - 3x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 4x² - 3x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-39",
+      "-57",
+      "61",
+      "57"
+    ],
+    "options_hi": [
+      "-39",
+      "-57",
+      "61",
+      "57"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = b² - 4ac = (-3)² - 4(4)(-3) = 57.",
+    "explanation_hi": "D = b² - 4ac = (-3)² - 4(4)(-3) = 57.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 4x² - 3x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 4x² - 3x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-39",
+      "57",
+      "39",
+      "-35"
+    ],
+    "options_hi": [
+      "-39",
+      "57",
+      "39",
+      "-35"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = b² - 4ac = (-3)² - 4(4)(3) = -39.",
+    "explanation_hi": "D = b² - 4ac = (-3)² - 4(4)(3) = -39.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 4x² - x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 4x² - x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "49",
+      "-47",
+      "-49",
+      "53"
+    ],
+    "options_hi": [
+      "49",
+      "-47",
+      "-49",
+      "53"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = b² - 4ac = (-1)² - 4(4)(-3) = 49.",
+    "explanation_hi": "D = b² - 4ac = (-1)² - 4(4)(-3) = 49.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 4x² - x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 4x² - x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-43",
+      "-47",
+      "49",
+      "47"
+    ],
+    "options_hi": [
+      "-43",
+      "-47",
+      "49",
+      "47"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = b² - 4ac = (-1)² - 4(4)(3) = -47.",
+    "explanation_hi": "D = b² - 4ac = (-1)² - 4(4)(3) = -47.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 4x² + x - 3 = 0.",
+    "question_hi": "द्विघात समीकरण 4x² + x - 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "49",
+      "-47",
+      "-49",
+      "53"
+    ],
+    "options_hi": [
+      "49",
+      "-47",
+      "-49",
+      "53"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = b² - 4ac = (1)² - 4(4)(-3) = 49.",
+    "explanation_hi": "D = b² - 4ac = (1)² - 4(4)(-3) = 49.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the discriminant (D) of the quadratic equation 4x² + x + 3 = 0.",
+    "question_hi": "द्विघात समीकरण 4x² + x + 3 = 0 का विविक्तकर (D) ज्ञात कीजिए।",
+    "options_en": [
+      "-43",
+      "-47",
+      "49",
+      "47"
+    ],
+    "options_hi": [
+      "-43",
+      "-47",
+      "49",
+      "47"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = b² - 4ac = (1)² - 4(4)(3) = -47.",
+    "explanation_hi": "D = b² - 4ac = (1)² - 4(4)(3) = -47.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the nature of the roots of x² - 4x + 4 = 0?",
+    "question_hi": "समीकरण x² - 4x + 4 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of x² + 2x + 5 = 0?",
+    "question_hi": "समीकरण x² + 2x + 5 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Two equal real roots",
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots"
+    ],
+    "options_hi": [
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = -16, so there are no real roots.",
+    "explanation_hi": "यहाँ D = -16, इसलिए कोई वास्तविक मूल नहीं हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of 2x² - 5x + 1 = 0?",
+    "question_hi": "समीकरण 2x² - 5x + 1 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Two equal real roots",
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots"
+    ],
+    "options_hi": [
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = 17, so there are two distinct real roots.",
+    "explanation_hi": "यहाँ D = 17, इसलिए दो भिन्न वास्तविक मूल हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of 3x² - 6x + 3 = 0?",
+    "question_hi": "समीकरण 3x² - 6x + 3 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Two equal real roots",
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots"
+    ],
+    "options_hi": [
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of x² + x + 1 = 0?",
+    "question_hi": "समीकरण x² + x + 1 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots"
+    ],
+    "options_hi": [
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = -3, so there are no real roots.",
+    "explanation_hi": "यहाँ D = -3, इसलिए कोई वास्तविक मूल नहीं हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of 4x² - 12x + 9 = 0?",
+    "question_hi": "समीकरण 4x² - 12x + 9 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots",
+      "Infinitely many roots"
+    ],
+    "options_hi": [
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of x² - 7x + 10 = 0?",
+    "question_hi": "समीकरण x² - 7x + 10 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots"
+    ],
+    "options_hi": [
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = 9, so there are two distinct real roots.",
+    "explanation_hi": "यहाँ D = 9, इसलिए दो भिन्न वास्तविक मूल हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of 2x² + 3x + 4 = 0?",
+    "question_hi": "समीकरण 2x² + 3x + 4 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = -23, so there are no real roots.",
+    "explanation_hi": "यहाँ D = -23, इसलिए कोई वास्तविक मूल नहीं हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of x² + 6x + 9 = 0?",
+    "question_hi": "समीकरण x² + 6x + 9 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of 5x² - 2x + 1 = 0?",
+    "question_hi": "समीकरण 5x² - 2x + 1 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Two equal real roots",
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots"
+    ],
+    "options_hi": [
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = -16, so there are no real roots.",
+    "explanation_hi": "यहाँ D = -16, इसलिए कोई वास्तविक मूल नहीं हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of 2x² - 8x + 8 = 0?",
+    "question_hi": "समीकरण 2x² - 8x + 8 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots"
+    ],
+    "options_hi": [
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of x² + 3x - 4 = 0?",
+    "question_hi": "समीकरण x² + 3x - 4 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots"
+    ],
+    "options_hi": [
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = 25, so there are two distinct real roots.",
+    "explanation_hi": "यहाँ D = 25, इसलिए दो भिन्न वास्तविक मूल हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of 3x² + 2x + 5 = 0?",
+    "question_hi": "समीकरण 3x² + 2x + 5 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = -56, so there are no real roots.",
+    "explanation_hi": "यहाँ D = -56, इसलिए कोई वास्तविक मूल नहीं हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of x² - 10x + 25 = 0?",
+    "question_hi": "समीकरण x² - 10x + 25 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of 2x² + 7x + 3 = 0?",
+    "question_hi": "समीकरण 2x² + 7x + 3 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Two equal real roots",
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots"
+    ],
+    "options_hi": [
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = 25, so there are two distinct real roots.",
+    "explanation_hi": "यहाँ D = 25, इसलिए दो भिन्न वास्तविक मूल हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of 4x² + 4x + 1 = 0?",
+    "question_hi": "समीकरण 4x² + 4x + 1 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots",
+      "Infinitely many roots"
+    ],
+    "options_hi": [
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of x² - 3x + 5 = 0?",
+    "question_hi": "समीकरण x² - 3x + 5 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots"
+    ],
+    "options_hi": [
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = -11, so there are no real roots.",
+    "explanation_hi": "यहाँ D = -11, इसलिए कोई वास्तविक मूल नहीं हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of 3x² - 5x - 2 = 0?",
+    "question_hi": "समीकरण 3x² - 5x - 2 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots",
+      "Infinitely many roots"
+    ],
+    "options_hi": [
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = 49, so there are two distinct real roots.",
+    "explanation_hi": "यहाँ D = 49, इसलिए दो भिन्न वास्तविक मूल हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of 9x² - 6x + 1 = 0?",
+    "question_hi": "समीकरण 9x² - 6x + 1 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of 2x² - x + 3 = 0?",
+    "question_hi": "समीकरण 2x² - x + 3 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = -23, so there are no real roots.",
+    "explanation_hi": "यहाँ D = -23, इसलिए कोई वास्तविक मूल नहीं हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the nature of the roots of x² + 8x + 16 = 0?",
+    "question_hi": "समीकरण x² + 8x + 16 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of 5x² + x + 2 = 0?",
+    "question_hi": "समीकरण 5x² + x + 2 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots"
+    ],
+    "options_hi": [
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = -39, so there are no real roots.",
+    "explanation_hi": "यहाँ D = -39, इसलिए कोई वास्तविक मूल नहीं हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of x² - 9x + 14 = 0?",
+    "question_hi": "समीकरण x² - 9x + 14 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots"
+    ],
+    "options_hi": [
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = 25, so there are two distinct real roots.",
+    "explanation_hi": "यहाँ D = 25, इसलिए दो भिन्न वास्तविक मूल हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of 4x² - 4x + 1 = 0?",
+    "question_hi": "समीकरण 4x² - 4x + 1 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots",
+      "Infinitely many roots"
+    ],
+    "options_hi": [
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of 3x² + 4x + 2 = 0?",
+    "question_hi": "समीकरण 3x² + 4x + 2 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = -8, so there are no real roots.",
+    "explanation_hi": "यहाँ D = -8, इसलिए कोई वास्तविक मूल नहीं हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of x² + 12x + 36 = 0?",
+    "question_hi": "समीकरण x² + 12x + 36 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of 2x² + 5x - 3 = 0?",
+    "question_hi": "समीकरण 2x² + 5x - 3 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Two equal real roots",
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots"
+    ],
+    "options_hi": [
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = 49, so there are two distinct real roots.",
+    "explanation_hi": "यहाँ D = 49, इसलिए दो भिन्न वास्तविक मूल हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of 6x² + x + 1 = 0?",
+    "question_hi": "समीकरण 6x² + x + 1 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = -23, so there are no real roots.",
+    "explanation_hi": "यहाँ D = -23, इसलिए कोई वास्तविक मूल नहीं हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of x² - 2x + 1 = 0?",
+    "question_hi": "समीकरण x² - 2x + 1 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of 7x² - 2x + 1 = 0?",
+    "question_hi": "समीकरण 7x² - 2x + 1 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = -24, so there are no real roots.",
+    "explanation_hi": "यहाँ D = -24, इसलिए कोई वास्तविक मूल नहीं हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of 2x² - 4x + 2 = 0?",
+    "question_hi": "समीकरण 2x² - 4x + 2 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots"
+    ],
+    "options_hi": [
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of x² - x - 6 = 0?",
+    "question_hi": "समीकरण x² - x - 6 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots"
+    ],
+    "options_hi": [
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = 25, so there are two distinct real roots.",
+    "explanation_hi": "यहाँ D = 25, इसलिए दो भिन्न वास्तविक मूल हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of 3x² + x + 2 = 0?",
+    "question_hi": "समीकरण 3x² + x + 2 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots",
+      "Infinitely many roots"
+    ],
+    "options_hi": [
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = -23, so there are no real roots.",
+    "explanation_hi": "यहाँ D = -23, इसलिए कोई वास्तविक मूल नहीं हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of x² + 14x + 49 = 0?",
+    "question_hi": "समीकरण x² + 14x + 49 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of 4x² + 3x - 1 = 0?",
+    "question_hi": "समीकरण 4x² + 3x - 1 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = 25, so there are two distinct real roots.",
+    "explanation_hi": "यहाँ D = 25, इसलिए दो भिन्न वास्तविक मूल हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of 2x² + x + 1 = 0?",
+    "question_hi": "समीकरण 2x² + x + 1 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = -7, so there are no real roots.",
+    "explanation_hi": "यहाँ D = -7, इसलिए कोई वास्तविक मूल नहीं हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of x² - 16x + 64 = 0?",
+    "question_hi": "समीकरण x² - 16x + 64 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of 3x² - 7x + 2 = 0?",
+    "question_hi": "समीकरण 3x² - 7x + 2 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots",
+      "Infinitely many roots"
+    ],
+    "options_hi": [
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = 25, so there are two distinct real roots.",
+    "explanation_hi": "यहाँ D = 25, इसलिए दो भिन्न वास्तविक मूल हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of 5x² + 2x + 1 = 0?",
+    "question_hi": "समीकरण 5x² + 2x + 1 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Two equal real roots",
+      "No real roots",
+      "Infinitely many roots",
+      "Two distinct real roots"
+    ],
+    "options_hi": [
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं",
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = -16, so there are no real roots.",
+    "explanation_hi": "यहाँ D = -16, इसलिए कोई वास्तविक मूल नहीं हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the nature of the roots of x² + 4x + 4 = 0?",
+    "question_hi": "समीकरण x² + 4x + 4 = 0 के मूलों की प्रकृति कैसी है?",
+    "options_en": [
+      "Infinitely many roots",
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots"
+    ],
+    "options_hi": [
+      "अनंत मूल",
+      "दो भिन्न वास्तविक मूल",
+      "दो समान वास्तविक मूल",
+      "कोई वास्तविक मूल नहीं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = 0, so there are two equal real roots.",
+    "explanation_hi": "यहाँ D = 0, इसलिए दो समान वास्तविक मूल हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² + 9x + 20 = 0.",
+    "question_hi": "द्विघात समीकरण x² + 9x + 20 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-5, 4",
+      "-4, -5",
+      "-5, -4",
+      "5, 4"
+    ],
+    "options_hi": [
+      "-5, 4",
+      "-4, -5",
+      "-5, -4",
+      "5, 4"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots -5 and -4.",
+    "explanation_hi": "गुणनखंड करने पर मूल -5 और -4 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² + 7x + 10 = 0.",
+    "question_hi": "द्विघात समीकरण x² + 7x + 10 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-5, -2",
+      "5, 2",
+      "-5, 2",
+      "-4, -3"
+    ],
+    "options_hi": [
+      "-5, -2",
+      "5, 2",
+      "-5, 2",
+      "-4, -3"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factoring gives roots -5 and -2.",
+    "explanation_hi": "गुणनखंड करने पर मूल -5 और -2 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² + 5x = 0.",
+    "question_hi": "द्विघात समीकरण x² + 5x = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-5, 0 (1)",
+      "-5, 0",
+      "5, 0",
+      "-4, -1"
+    ],
+    "options_hi": [
+      "-5, 0 (1)",
+      "-5, 0",
+      "5, 0",
+      "-4, -1"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factoring gives roots -5 and 0.",
+    "explanation_hi": "गुणनखंड करने पर मूल -5 और 0 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² + 3x - 10 = 0.",
+    "question_hi": "द्विघात समीकरण x² + 3x - 10 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-5, -2",
+      "-4, 1",
+      "-5, 2",
+      "5, -2"
+    ],
+    "options_hi": [
+      "-5, -2",
+      "-4, 1",
+      "-5, 2",
+      "5, -2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots -5 and 2.",
+    "explanation_hi": "गुणनखंड करने पर मूल -5 और 2 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² + x - 20 = 0.",
+    "question_hi": "द्विघात समीकरण x² + x - 20 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-5, -4",
+      "-4, 3",
+      "-5, 4",
+      "5, -4"
+    ],
+    "options_hi": [
+      "-5, -4",
+      "-4, 3",
+      "-5, 4",
+      "5, -4"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots -5 and 4.",
+    "explanation_hi": "गुणनखंड करने पर मूल -5 और 4 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - x - 30 = 0.",
+    "question_hi": "द्विघात समीकरण x² - x - 30 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-4, 5",
+      "-5, 6",
+      "5, -6",
+      "-5, -6"
+    ],
+    "options_hi": [
+      "-4, 5",
+      "-5, 6",
+      "5, -6",
+      "-5, -6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factoring gives roots -5 and 6.",
+    "explanation_hi": "गुणनखंड करने पर मूल -5 और 6 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 3x - 40 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 3x - 40 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "5, -8",
+      "-5, -8",
+      "-4, 7",
+      "-5, 8"
+    ],
+    "options_hi": [
+      "5, -8",
+      "-5, -8",
+      "-4, 7",
+      "-5, 8"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Factoring gives roots -5 and 8.",
+    "explanation_hi": "गुणनखंड करने पर मूल -5 और 8 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² + 7x + 12 = 0.",
+    "question_hi": "द्विघात समीकरण x² + 7x + 12 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-3, -4",
+      "-4, -3",
+      "4, 3",
+      "-4, 3"
+    ],
+    "options_hi": [
+      "-3, -4",
+      "-4, -3",
+      "4, 3",
+      "-4, 3"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factoring gives roots -4 and -3.",
+    "explanation_hi": "गुणनखंड करने पर मूल -4 और -3 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² + 5x + 4 = 0.",
+    "question_hi": "द्विघात समीकरण x² + 5x + 4 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-4, 1",
+      "-3, -2",
+      "-4, -1",
+      "4, 1"
+    ],
+    "options_hi": [
+      "-4, 1",
+      "-3, -2",
+      "-4, -1",
+      "4, 1"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots -4 and -1.",
+    "explanation_hi": "गुणनखंड करने पर मूल -4 और -1 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² + 3x - 4 = 0.",
+    "question_hi": "द्विघात समीकरण x² + 3x - 4 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-3, 0",
+      "-4, 1",
+      "4, -1",
+      "-4, -1"
+    ],
+    "options_hi": [
+      "-3, 0",
+      "-4, 1",
+      "4, -1",
+      "-4, -1"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factoring gives roots -4 and 1.",
+    "explanation_hi": "गुणनखंड करने पर मूल -4 और 1 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² + x - 12 = 0.",
+    "question_hi": "द्विघात समीकरण x² + x - 12 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-4, -3",
+      "-3, 2",
+      "-4, 3",
+      "4, -3"
+    ],
+    "options_hi": [
+      "-4, -3",
+      "-3, 2",
+      "-4, 3",
+      "4, -3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots -4 and 3.",
+    "explanation_hi": "गुणनखंड करने पर मूल -4 और 3 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - x - 20 = 0.",
+    "question_hi": "द्विघात समीकरण x² - x - 20 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-4, -5",
+      "-3, 4",
+      "-4, 5",
+      "4, -5"
+    ],
+    "options_hi": [
+      "-4, -5",
+      "-3, 4",
+      "-4, 5",
+      "4, -5"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots -4 and 5.",
+    "explanation_hi": "गुणनखंड करने पर मूल -4 और 5 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 3x - 28 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 3x - 28 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-4, 7",
+      "4, -7",
+      "-4, -7",
+      "-3, 6"
+    ],
+    "options_hi": [
+      "-4, 7",
+      "4, -7",
+      "-4, -7",
+      "-3, 6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factoring gives roots -4 and 7.",
+    "explanation_hi": "गुणनखंड करने पर मूल -4 और 7 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² + 5x + 6 = 0.",
+    "question_hi": "द्विघात समीकरण x² + 5x + 6 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-2, -3",
+      "-3, -2",
+      "3, 2",
+      "-3, 2"
+    ],
+    "options_hi": [
+      "-2, -3",
+      "-3, -2",
+      "3, 2",
+      "-3, 2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factoring gives roots -3 and -2.",
+    "explanation_hi": "गुणनखंड करने पर मूल -3 और -2 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² + 3x = 0.",
+    "question_hi": "द्विघात समीकरण x² + 3x = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-3, 0 (1)",
+      "-3, 0",
+      "3, 0",
+      "-2, -1"
+    ],
+    "options_hi": [
+      "-3, 0 (1)",
+      "-3, 0",
+      "3, 0",
+      "-2, -1"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factoring gives roots -3 and 0.",
+    "explanation_hi": "गुणनखंड करने पर मूल -3 और 0 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² + x - 6 = 0.",
+    "question_hi": "द्विघात समीकरण x² + x - 6 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-3, 2",
+      "3, -2",
+      "-3, -2",
+      "-2, 1"
+    ],
+    "options_hi": [
+      "-3, 2",
+      "3, -2",
+      "-3, -2",
+      "-2, 1"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factoring gives roots -3 and 2.",
+    "explanation_hi": "गुणनखंड करने पर मूल -3 और 2 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - x - 12 = 0.",
+    "question_hi": "द्विघात समीकरण x² - x - 12 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "3, -4",
+      "-3, -4",
+      "-2, 3",
+      "-3, 4"
+    ],
+    "options_hi": [
+      "3, -4",
+      "-3, -4",
+      "-2, 3",
+      "-3, 4"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Factoring gives roots -3 and 4.",
+    "explanation_hi": "गुणनखंड करने पर मूल -3 और 4 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 3x - 18 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 3x - 18 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-2, 5",
+      "-3, 6",
+      "3, -6",
+      "-3, -6"
+    ],
+    "options_hi": [
+      "-2, 5",
+      "-3, 6",
+      "3, -6",
+      "-3, -6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factoring gives roots -3 and 6.",
+    "explanation_hi": "गुणनखंड करने पर मूल -3 और 6 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 5x - 24 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 5x - 24 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-3, 8",
+      "3, -8",
+      "-3, -8",
+      "-2, 7"
+    ],
+    "options_hi": [
+      "-3, 8",
+      "3, -8",
+      "-3, -8",
+      "-2, 7"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factoring gives roots -3 and 8.",
+    "explanation_hi": "गुणनखंड करने पर मूल -3 और 8 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² + 3x + 2 = 0.",
+    "question_hi": "द्विघात समीकरण x² + 3x + 2 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "2, 1",
+      "-2, 1",
+      "-1, -2",
+      "-2, -1"
+    ],
+    "options_hi": [
+      "2, 1",
+      "-2, 1",
+      "-1, -2",
+      "-2, -1"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Factoring gives roots -2 and -1.",
+    "explanation_hi": "गुणनखंड करने पर मूल -2 और -1 मिलते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² + x - 2 = 0.",
+    "question_hi": "द्विघात समीकरण x² + x - 2 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-1, 0",
+      "-2, 1",
+      "2, -1",
+      "-2, -1"
+    ],
+    "options_hi": [
+      "-1, 0",
+      "-2, 1",
+      "2, -1",
+      "-2, -1"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factoring gives roots -2 and 1.",
+    "explanation_hi": "गुणनखंड करने पर मूल -2 और 1 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - x - 6 = 0.",
+    "question_hi": "द्विघात समीकरण x² - x - 6 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-2, -3",
+      "-1, 2",
+      "-2, 3",
+      "2, -3"
+    ],
+    "options_hi": [
+      "-2, -3",
+      "-1, 2",
+      "-2, 3",
+      "2, -3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots -2 and 3.",
+    "explanation_hi": "गुणनखंड करने पर मूल -2 और 3 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 3x - 10 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 3x - 10 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-2, -5",
+      "-1, 4",
+      "-2, 5",
+      "2, -5"
+    ],
+    "options_hi": [
+      "-2, -5",
+      "-1, 4",
+      "-2, 5",
+      "2, -5"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots -2 and 5.",
+    "explanation_hi": "गुणनखंड करने पर मूल -2 और 5 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 5x - 14 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 5x - 14 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-1, 6",
+      "-2, 7",
+      "2, -7",
+      "-2, -7"
+    ],
+    "options_hi": [
+      "-1, 6",
+      "-2, 7",
+      "2, -7",
+      "-2, -7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factoring gives roots -2 and 7.",
+    "explanation_hi": "गुणनखंड करने पर मूल -2 और 7 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² + x = 0.",
+    "question_hi": "द्विघात समीकरण x² + x = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-1, 0 (1)",
+      "-1, 0",
+      "1, 0",
+      "0, -1"
+    ],
+    "options_hi": [
+      "-1, 0 (1)",
+      "-1, 0",
+      "1, 0",
+      "0, -1"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factoring gives roots -1 and 0.",
+    "explanation_hi": "गुणनखंड करने पर मूल -1 और 0 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - x - 2 = 0.",
+    "question_hi": "द्विघात समीकरण x² - x - 2 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-1, -2",
+      "0, 1",
+      "-1, 2",
+      "1, -2"
+    ],
+    "options_hi": [
+      "-1, -2",
+      "0, 1",
+      "-1, 2",
+      "1, -2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots -1 and 2.",
+    "explanation_hi": "गुणनखंड करने पर मूल -1 और 2 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 3x - 4 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 3x - 4 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "1, -4",
+      "-1, -4",
+      "0, 3",
+      "-1, 4"
+    ],
+    "options_hi": [
+      "1, -4",
+      "-1, -4",
+      "0, 3",
+      "-1, 4"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Factoring gives roots -1 and 4.",
+    "explanation_hi": "गुणनखंड करने पर मूल -1 और 4 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 5x - 6 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 5x - 6 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "1, -6",
+      "-1, -6",
+      "0, 5",
+      "-1, 6"
+    ],
+    "options_hi": [
+      "1, -6",
+      "-1, -6",
+      "0, 5",
+      "-1, 6"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Factoring gives roots -1 and 6.",
+    "explanation_hi": "गुणनखंड करने पर मूल -1 और 6 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 7x - 8 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 7x - 8 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-1, 8",
+      "1, -8",
+      "-1, -8",
+      "0, 7"
+    ],
+    "options_hi": [
+      "-1, 8",
+      "1, -8",
+      "-1, -8",
+      "0, 7"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factoring gives roots -1 and 8.",
+    "explanation_hi": "गुणनखंड करने पर मूल -1 और 8 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - x = 0.",
+    "question_hi": "द्विघात समीकरण x² - x = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "1, 0",
+      "0, 1 (1)",
+      "0, 1",
+      "0, -1"
+    ],
+    "options_hi": [
+      "1, 0",
+      "0, 1 (1)",
+      "0, 1",
+      "0, -1"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots 0 and 1.",
+    "explanation_hi": "गुणनखंड करने पर मूल 0 और 1 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 3x = 0.",
+    "question_hi": "द्विघात समीकरण x² - 3x = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "0, -3",
+      "1, 2",
+      "0, 3 (1)",
+      "0, 3"
+    ],
+    "options_hi": [
+      "0, -3",
+      "1, 2",
+      "0, 3 (1)",
+      "0, 3"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Factoring gives roots 0 and 3.",
+    "explanation_hi": "गुणनखंड करने पर मूल 0 और 3 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 5x = 0.",
+    "question_hi": "द्विघात समीकरण x² - 5x = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "0, 5",
+      "0, -5",
+      "1, 4",
+      "0, 5 (1)"
+    ],
+    "options_hi": [
+      "0, 5",
+      "0, -5",
+      "1, 4",
+      "0, 5 (1)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factoring gives roots 0 and 5.",
+    "explanation_hi": "गुणनखंड करने पर मूल 0 और 5 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 7x = 0.",
+    "question_hi": "द्विघात समीकरण x² - 7x = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "1, 6",
+      "0, 7 (1)",
+      "0, 7",
+      "0, -7"
+    ],
+    "options_hi": [
+      "1, 6",
+      "0, 7 (1)",
+      "0, 7",
+      "0, -7"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots 0 and 7.",
+    "explanation_hi": "गुणनखंड करने पर मूल 0 और 7 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 3x + 2 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 3x + 2 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "1, -2",
+      "2, 1",
+      "1, 2",
+      "-1, -2"
+    ],
+    "options_hi": [
+      "1, -2",
+      "2, 1",
+      "1, 2",
+      "-1, -2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots 1 and 2.",
+    "explanation_hi": "गुणनखंड करने पर मूल 1 और 2 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 5x + 4 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 5x + 4 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "2, 3",
+      "1, 4",
+      "-1, -4",
+      "1, -4"
+    ],
+    "options_hi": [
+      "2, 3",
+      "1, 4",
+      "-1, -4",
+      "1, -4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factoring gives roots 1 and 4.",
+    "explanation_hi": "गुणनखंड करने पर मूल 1 और 4 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 7x + 6 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 7x + 6 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "1, 6",
+      "-1, -6",
+      "1, -6",
+      "2, 5"
+    ],
+    "options_hi": [
+      "1, 6",
+      "-1, -6",
+      "1, -6",
+      "2, 5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factoring gives roots 1 and 6.",
+    "explanation_hi": "गुणनखंड करने पर मूल 1 और 6 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 9x + 8 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 9x + 8 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "2, 7",
+      "1, 8",
+      "-1, -8",
+      "1, -8"
+    ],
+    "options_hi": [
+      "2, 7",
+      "1, 8",
+      "-1, -8",
+      "1, -8"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factoring gives roots 1 and 8.",
+    "explanation_hi": "गुणनखंड करने पर मूल 1 और 8 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 5x + 6 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 5x + 6 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "2, 3",
+      "-2, -3",
+      "2, -3",
+      "3, 2"
+    ],
+    "options_hi": [
+      "2, 3",
+      "-2, -3",
+      "2, -3",
+      "3, 2"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factoring gives roots 2 and 3.",
+    "explanation_hi": "गुणनखंड करने पर मूल 2 और 3 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 7x + 10 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 7x + 10 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "2, -5",
+      "3, 4",
+      "2, 5",
+      "-2, -5"
+    ],
+    "options_hi": [
+      "2, -5",
+      "3, 4",
+      "2, 5",
+      "-2, -5"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots 2 and 5.",
+    "explanation_hi": "गुणनखंड करने पर मूल 2 और 5 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 9x + 14 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 9x + 14 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "2, -7",
+      "3, 6",
+      "2, 7",
+      "-2, -7"
+    ],
+    "options_hi": [
+      "2, -7",
+      "3, 6",
+      "2, 7",
+      "-2, -7"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots 2 and 7.",
+    "explanation_hi": "गुणनखंड करने पर मूल 2 और 7 मिलते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 7x + 12 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 7x + 12 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "3, -4",
+      "4, 3",
+      "3, 4",
+      "-3, -4"
+    ],
+    "options_hi": [
+      "3, -4",
+      "4, 3",
+      "3, 4",
+      "-3, -4"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots 3 and 4.",
+    "explanation_hi": "गुणनखंड करने पर मूल 3 और 4 मिलते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 9x + 18 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 9x + 18 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-3, -6",
+      "3, -6",
+      "4, 5",
+      "3, 6"
+    ],
+    "options_hi": [
+      "-3, -6",
+      "3, -6",
+      "4, 5",
+      "3, 6"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Factoring gives roots 3 and 6.",
+    "explanation_hi": "गुणनखंड करने पर मूल 3 और 6 मिलते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 11x + 24 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 11x + 24 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "4, 7",
+      "3, 8",
+      "-3, -8",
+      "3, -8"
+    ],
+    "options_hi": [
+      "4, 7",
+      "3, 8",
+      "-3, -8",
+      "3, -8"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factoring gives roots 3 and 8.",
+    "explanation_hi": "गुणनखंड करने पर मूल 3 और 8 मिलते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 9x + 20 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 9x + 20 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "-4, -5",
+      "4, -5",
+      "5, 4",
+      "4, 5"
+    ],
+    "options_hi": [
+      "-4, -5",
+      "4, -5",
+      "5, 4",
+      "4, 5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Factoring gives roots 4 and 5.",
+    "explanation_hi": "गुणनखंड करने पर मूल 4 और 5 मिलते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 11x + 28 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 11x + 28 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "4, 7",
+      "-4, -7",
+      "4, -7",
+      "5, 6"
+    ],
+    "options_hi": [
+      "4, 7",
+      "-4, -7",
+      "4, -7",
+      "5, 6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factoring gives roots 4 and 7.",
+    "explanation_hi": "गुणनखंड करने पर मूल 4 और 7 मिलते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 11x + 30 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 11x + 30 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "5, -6",
+      "6, 5",
+      "5, 6",
+      "-5, -6"
+    ],
+    "options_hi": [
+      "5, -6",
+      "6, 5",
+      "5, 6",
+      "-5, -6"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots 5 and 6.",
+    "explanation_hi": "गुणनखंड करने पर मूल 5 और 6 मिलते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 13x + 40 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 13x + 40 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "5, -8",
+      "6, 7",
+      "5, 8",
+      "-5, -8"
+    ],
+    "options_hi": [
+      "5, -8",
+      "6, 7",
+      "5, 8",
+      "-5, -8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factoring gives roots 5 and 8.",
+    "explanation_hi": "गुणनखंड करने पर मूल 5 और 8 मिलते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Find the roots of the quadratic equation x² - 13x + 42 = 0.",
+    "question_hi": "द्विघात समीकरण x² - 13x + 42 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "6, 7",
+      "-6, -7",
+      "6, -7",
+      "7, 6"
+    ],
+    "options_hi": [
+      "6, 7",
+      "-6, -7",
+      "6, -7",
+      "7, 6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factoring gives roots 6 and 7.",
+    "explanation_hi": "गुणनखंड करने पर मूल 6 और 7 मिलते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "For what values of k does x² + kx + 1 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए x² + kx + 1 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "1",
+      "±2",
+      "±4",
+      "±1"
+    ],
+    "options_hi": [
+      "1",
+      "±2",
+      "±4",
+      "±1"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = k² - 4 = 0 ⇒ k = ±2.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 4 ⇒ k = ±2.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "For what values of k does x² + kx + 4 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए x² + kx + 4 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "4",
+      "±4",
+      "±6",
+      "±3"
+    ],
+    "options_hi": [
+      "4",
+      "±4",
+      "±6",
+      "±3"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = k² - 16 = 0 ⇒ k = ±4.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 16 ⇒ k = ±4.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "For what values of k does x² + kx + 9 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए x² + kx + 9 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "±8",
+      "±5",
+      "9",
+      "±6"
+    ],
+    "options_hi": [
+      "±8",
+      "±5",
+      "9",
+      "±6"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = k² - 36 = 0 ⇒ k = ±6.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 36 ⇒ k = ±6.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "For what values of k does x² + kx + 16 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए x² + kx + 16 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "16",
+      "±8",
+      "±10",
+      "±7"
+    ],
+    "options_hi": [
+      "16",
+      "±8",
+      "±10",
+      "±7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = k² - 64 = 0 ⇒ k = ±8.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 64 ⇒ k = ±8.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "For what values of k does x² + kx + 25 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए x² + kx + 25 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "±10",
+      "±12",
+      "±9",
+      "25"
+    ],
+    "options_hi": [
+      "±10",
+      "±12",
+      "±9",
+      "25"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = k² - 100 = 0 ⇒ k = ±10.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 100 ⇒ k = ±10.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "For what values of k does x² + kx + 36 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए x² + kx + 36 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "36",
+      "±12",
+      "±14",
+      "±11"
+    ],
+    "options_hi": [
+      "36",
+      "±12",
+      "±14",
+      "±11"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = k² - 144 = 0 ⇒ k = ±12.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 144 ⇒ k = ±12.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "For what values of k does x² + kx + 49 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए x² + kx + 49 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "±14",
+      "±16",
+      "±13",
+      "49"
+    ],
+    "options_hi": [
+      "±14",
+      "±16",
+      "±13",
+      "49"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = k² - 196 = 0 ⇒ k = ±14.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 196 ⇒ k = ±14.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "For what values of k does x² + kx + 64 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए x² + kx + 64 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "±16",
+      "±18",
+      "±15",
+      "64"
+    ],
+    "options_hi": [
+      "±16",
+      "±18",
+      "±15",
+      "64"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = k² - 256 = 0 ⇒ k = ±16.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 256 ⇒ k = ±16.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "For what values of k does 2x² + kx + 2 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 2x² + kx + 2 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "4",
+      "±4",
+      "±6",
+      "±3"
+    ],
+    "options_hi": [
+      "4",
+      "±4",
+      "±6",
+      "±3"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = k² - 16 = 0 ⇒ k = ±4.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 16 ⇒ k = ±4.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "For what values of k does 2x² + kx + 8 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 2x² + kx + 8 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "16",
+      "±8",
+      "±10",
+      "±7"
+    ],
+    "options_hi": [
+      "16",
+      "±8",
+      "±10",
+      "±7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = k² - 64 = 0 ⇒ k = ±8.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 64 ⇒ k = ±8.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "For what values of k does 2x² + kx + 18 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 2x² + kx + 18 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "36",
+      "±12",
+      "±14",
+      "±11"
+    ],
+    "options_hi": [
+      "36",
+      "±12",
+      "±14",
+      "±11"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = k² - 144 = 0 ⇒ k = ±12.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 144 ⇒ k = ±12.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "For what values of k does 2x² + kx + 32 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 2x² + kx + 32 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "±16",
+      "±18",
+      "±15",
+      "64"
+    ],
+    "options_hi": [
+      "±16",
+      "±18",
+      "±15",
+      "64"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = k² - 256 = 0 ⇒ k = ±16.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 256 ⇒ k = ±16.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "For what values of k does 3x² + kx + 3 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 3x² + kx + 3 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "±8",
+      "±5",
+      "9",
+      "±6"
+    ],
+    "options_hi": [
+      "±8",
+      "±5",
+      "9",
+      "±6"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = k² - 36 = 0 ⇒ k = ±6.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 36 ⇒ k = ±6.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "For what values of k does 3x² + kx + 12 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 3x² + kx + 12 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "36",
+      "±12",
+      "±14",
+      "±11"
+    ],
+    "options_hi": [
+      "36",
+      "±12",
+      "±14",
+      "±11"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = k² - 144 = 0 ⇒ k = ±12.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 144 ⇒ k = ±12.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "For what values of k does 3x² + kx + 27 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 3x² + kx + 27 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "±17",
+      "81",
+      "±18",
+      "±20"
+    ],
+    "options_hi": [
+      "±17",
+      "81",
+      "±18",
+      "±20"
+    ],
+    "correct_index": 2,
+    "explanation_en": "D = k² - 324 = 0 ⇒ k = ±18.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 324 ⇒ k = ±18.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "For what values of k does 4x² + kx + 1 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 4x² + kx + 1 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "4",
+      "±4",
+      "±6",
+      "±3"
+    ],
+    "options_hi": [
+      "4",
+      "±4",
+      "±6",
+      "±3"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = k² - 16 = 0 ⇒ k = ±4.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 16 ⇒ k = ±4.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "For what values of k does 4x² + kx + 4 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 4x² + kx + 4 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "16",
+      "±8",
+      "±10",
+      "±7"
+    ],
+    "options_hi": [
+      "16",
+      "±8",
+      "±10",
+      "±7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = k² - 64 = 0 ⇒ k = ±8.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 64 ⇒ k = ±8.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "For what values of k does 4x² + kx + 9 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 4x² + kx + 9 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "36",
+      "±12",
+      "±14",
+      "±11"
+    ],
+    "options_hi": [
+      "36",
+      "±12",
+      "±14",
+      "±11"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = k² - 144 = 0 ⇒ k = ±12.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 144 ⇒ k = ±12.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "For what values of k does 4x² + kx + 16 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 4x² + kx + 16 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "±16",
+      "±18",
+      "±15",
+      "64"
+    ],
+    "options_hi": [
+      "±16",
+      "±18",
+      "±15",
+      "64"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = k² - 256 = 0 ⇒ k = ±16.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 256 ⇒ k = ±16.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "For what values of k does 5x² + kx + 5 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 5x² + kx + 5 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "±10",
+      "±12",
+      "±9",
+      "25"
+    ],
+    "options_hi": [
+      "±10",
+      "±12",
+      "±9",
+      "25"
+    ],
+    "correct_index": 0,
+    "explanation_en": "D = k² - 100 = 0 ⇒ k = ±10.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 100 ⇒ k = ±10.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "For what values of k does 5x² + kx + 20 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 5x² + kx + 20 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "±22",
+      "±19",
+      "100",
+      "±20"
+    ],
+    "options_hi": [
+      "±22",
+      "±19",
+      "100",
+      "±20"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = k² - 400 = 0 ⇒ k = ±20.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 400 ⇒ k = ±20.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "For what values of k does 6x² + kx + 6 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 6x² + kx + 6 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "36",
+      "±12",
+      "±14",
+      "±11"
+    ],
+    "options_hi": [
+      "36",
+      "±12",
+      "±14",
+      "±11"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = k² - 144 = 0 ⇒ k = ±12.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 144 ⇒ k = ±12.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "For what values of k does 9x² + kx + 1 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 9x² + kx + 1 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "±8",
+      "±5",
+      "9",
+      "±6"
+    ],
+    "options_hi": [
+      "±8",
+      "±5",
+      "9",
+      "±6"
+    ],
+    "correct_index": 3,
+    "explanation_en": "D = k² - 36 = 0 ⇒ k = ±6.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 36 ⇒ k = ±6.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "For what values of k does 9x² + kx + 4 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 9x² + kx + 4 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "36",
+      "±12",
+      "±14",
+      "±11"
+    ],
+    "options_hi": [
+      "36",
+      "±12",
+      "±14",
+      "±11"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = k² - 144 = 0 ⇒ k = ±12.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 144 ⇒ k = ±12.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "For what values of k does 8x² + kx + 2 = 0 have two equal real roots?",
+    "question_hi": "k के किन मानों के लिए 8x² + kx + 2 = 0 के दो समान वास्तविक मूल होंगे?",
+    "options_en": [
+      "16",
+      "±8",
+      "±10",
+      "±7"
+    ],
+    "options_hi": [
+      "16",
+      "±8",
+      "±10",
+      "±7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "D = k² - 64 = 0 ⇒ k = ±8.",
+    "explanation_hi": "बराबर मूलों के लिए k² = 64 ⇒ k = ±8.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If x = 1 is one root of x² + 2x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 1 समीकरण x² + 2x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "-1",
+      "-6",
+      "-3",
+      "3"
+    ],
+    "options_hi": [
+      "-1",
+      "-6",
+      "-3",
+      "3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Putting x = 1 gives 3 + k = 0 ⇒ k = -3.",
+    "explanation_hi": "x = 1 रखने पर k = -3 प्राप्त होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If x = 1 is one root of 2x² + 3x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 1 समीकरण 2x² + 3x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "5",
+      "-3",
+      "-8",
+      "-5"
+    ],
+    "options_hi": [
+      "5",
+      "-3",
+      "-8",
+      "-5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Putting x = 1 gives 5 + k = 0 ⇒ k = -5.",
+    "explanation_hi": "x = 1 रखने पर k = -5 प्राप्त होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If x = 1 is one root of 3x² + 4x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 1 समीकरण 3x² + 4x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "-10",
+      "-7",
+      "7",
+      "-5"
+    ],
+    "options_hi": [
+      "-10",
+      "-7",
+      "7",
+      "-5"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Putting x = 1 gives 7 + k = 0 ⇒ k = -7.",
+    "explanation_hi": "x = 1 रखने पर k = -7 प्राप्त होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If x = 1 is one root of 4x² + 5x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 1 समीकरण 4x² + 5x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "-9",
+      "9",
+      "-7",
+      "-12"
+    ],
+    "options_hi": [
+      "-9",
+      "9",
+      "-7",
+      "-12"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Putting x = 1 gives 9 + k = 0 ⇒ k = -9.",
+    "explanation_hi": "x = 1 रखने पर k = -9 प्राप्त होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If x = 2 is one root of x² + 3x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 2 समीकरण x² + 3x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "10",
+      "-8",
+      "-13",
+      "-10"
+    ],
+    "options_hi": [
+      "10",
+      "-8",
+      "-13",
+      "-10"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Putting x = 2 gives 10 + k = 0 ⇒ k = -10.",
+    "explanation_hi": "x = 2 रखने पर k = -10 प्राप्त होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If x = 2 is one root of 2x² + 4x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 2 समीकरण 2x² + 4x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "-16",
+      "16",
+      "-14",
+      "-19"
+    ],
+    "options_hi": [
+      "-16",
+      "16",
+      "-14",
+      "-19"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Putting x = 2 gives 16 + k = 0 ⇒ k = -16.",
+    "explanation_hi": "x = 2 रखने पर k = -16 प्राप्त होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If x = 2 is one root of 3x² + 5x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 2 समीकरण 3x² + 5x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "22",
+      "-20",
+      "-25",
+      "-22"
+    ],
+    "options_hi": [
+      "22",
+      "-20",
+      "-25",
+      "-22"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Putting x = 2 gives 22 + k = 0 ⇒ k = -22.",
+    "explanation_hi": "x = 2 रखने पर k = -22 प्राप्त होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If x = 2 is one root of 4x² + 6x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 2 समीकरण 4x² + 6x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "28",
+      "-26",
+      "-31",
+      "-28"
+    ],
+    "options_hi": [
+      "28",
+      "-26",
+      "-31",
+      "-28"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Putting x = 2 gives 28 + k = 0 ⇒ k = -28.",
+    "explanation_hi": "x = 2 रखने पर k = -28 प्राप्त होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If x = 3 is one root of x² + 4x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 3 समीकरण x² + 4x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "-24",
+      "-21",
+      "21",
+      "-19"
+    ],
+    "options_hi": [
+      "-24",
+      "-21",
+      "21",
+      "-19"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Putting x = 3 gives 21 + k = 0 ⇒ k = -21.",
+    "explanation_hi": "x = 3 रखने पर k = -21 प्राप्त होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If x = 3 is one root of 2x² + 5x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 3 समीकरण 2x² + 5x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "33",
+      "-31",
+      "-36",
+      "-33"
+    ],
+    "options_hi": [
+      "33",
+      "-31",
+      "-36",
+      "-33"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Putting x = 3 gives 33 + k = 0 ⇒ k = -33.",
+    "explanation_hi": "x = 3 रखने पर k = -33 प्राप्त होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If x = 3 is one root of 3x² + 6x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 3 समीकरण 3x² + 6x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "-48",
+      "-45",
+      "45",
+      "-43"
+    ],
+    "options_hi": [
+      "-48",
+      "-45",
+      "45",
+      "-43"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Putting x = 3 gives 45 + k = 0 ⇒ k = -45.",
+    "explanation_hi": "x = 3 रखने पर k = -45 प्राप्त होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If x = 3 is one root of 4x² + 7x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 3 समीकरण 4x² + 7x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "57",
+      "-55",
+      "-60",
+      "-57"
+    ],
+    "options_hi": [
+      "57",
+      "-55",
+      "-60",
+      "-57"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Putting x = 3 gives 57 + k = 0 ⇒ k = -57.",
+    "explanation_hi": "x = 3 रखने पर k = -57 प्राप्त होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If x = 4 is one root of x² + 5x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 4 समीकरण x² + 5x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "-34",
+      "-39",
+      "-36",
+      "36"
+    ],
+    "options_hi": [
+      "-34",
+      "-39",
+      "-36",
+      "36"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Putting x = 4 gives 36 + k = 0 ⇒ k = -36.",
+    "explanation_hi": "x = 4 रखने पर k = -36 प्राप्त होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If x = 4 is one root of 2x² + 6x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 4 समीकरण 2x² + 6x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "-56",
+      "56",
+      "-54",
+      "-59"
+    ],
+    "options_hi": [
+      "-56",
+      "56",
+      "-54",
+      "-59"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Putting x = 4 gives 56 + k = 0 ⇒ k = -56.",
+    "explanation_hi": "x = 4 रखने पर k = -56 प्राप्त होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If x = 4 is one root of 3x² + 7x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 4 समीकरण 3x² + 7x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "-74",
+      "-79",
+      "-76",
+      "76"
+    ],
+    "options_hi": [
+      "-74",
+      "-79",
+      "-76",
+      "76"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Putting x = 4 gives 76 + k = 0 ⇒ k = -76.",
+    "explanation_hi": "x = 4 रखने पर k = -76 प्राप्त होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If x = 4 is one root of 4x² + 8x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 4 समीकरण 4x² + 8x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "-96",
+      "96",
+      "-94",
+      "-99"
+    ],
+    "options_hi": [
+      "-96",
+      "96",
+      "-94",
+      "-99"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Putting x = 4 gives 96 + k = 0 ⇒ k = -96.",
+    "explanation_hi": "x = 4 रखने पर k = -96 प्राप्त होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If x = 5 is one root of x² + 6x + k = 0, find the value of k.",
+    "question_hi": "यदि x = 5 समीकरण x² + 6x + k = 0 का एक मूल है, तो k का मान है:",
+    "options_en": [
+      "-55",
+      "55",
+      "-53",
+      "-58"
+    ],
+    "options_hi": [
+      "-55",
+      "55",
+      "-53",
+      "-58"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Putting x = 5 gives 55 + k = 0 ⇒ k = -55.",
+    "explanation_hi": "x = 5 रखने पर k = -55 प्राप्त होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The product of two consecutive positive integers is 306. Find the smaller integer.",
+    "question_hi": "दो क्रमागत धनात्मक पूर्णांकों का गुणनफल 306 है। छोटा पूर्णांक है:",
+    "options_en": [
+      "17",
+      "16",
+      "18",
+      "15"
+    ],
+    "options_hi": [
+      "17",
+      "16",
+      "18",
+      "15"
+    ],
+    "correct_index": 0,
+    "explanation_en": "17 × 18 = 306.",
+    "explanation_hi": "17 × 18 = 306.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Find two numbers whose sum is 27 and product is 182.",
+    "question_hi": "दो ऐसी संख्याएँ ज्ञात कीजिए जिनका योग 27 और गुणनफल 182 है।",
+    "options_en": [
+      "11, 16",
+      "10, 17",
+      "13, 14",
+      "12, 15"
+    ],
+    "options_hi": [
+      "11, 16",
+      "10, 17",
+      "13, 14",
+      "12, 15"
+    ],
+    "correct_index": 2,
+    "explanation_en": "13 + 14 = 27 and 13 × 14 = 182.",
+    "explanation_hi": "13 + 14 = 27 तथा 13 × 14 = 182.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The sum of squares of two consecutive positive integers is 365. Find them.",
+    "question_hi": "दो क्रमागत धनात्मक पूर्णांकों के वर्गों का योग 365 है। संख्याएँ हैं:",
+    "options_en": [
+      "14, 15",
+      "11, 12",
+      "13, 14",
+      "12, 13"
+    ],
+    "options_hi": [
+      "14, 15",
+      "11, 12",
+      "13, 14",
+      "12, 13"
+    ],
+    "correct_index": 2,
+    "explanation_en": "13² + 14² = 169 + 196 = 365.",
+    "explanation_hi": "13² + 14² = 365.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The altitude of a right triangle is 7 cm less than its base. Hypotenuse is 13 cm. Find base.",
+    "question_hi": "समकोण त्रिभुज की ऊँचाई आधार से 7 cm कम और कर्ण 13 cm है। आधार ज्ञात कीजिए।",
+    "options_en": [
+      "5 cm",
+      "10 cm",
+      "8 cm",
+      "12 cm"
+    ],
+    "options_hi": [
+      "5 cm",
+      "10 cm",
+      "8 cm",
+      "12 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "x² + (x - 7)² = 169 ⇒ x = 12 cm.",
+    "explanation_hi": "x² + (x - 7)² = 169 ⇒ आधार = 12 cm.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What are the roots of x² - 16 = 0?",
+    "question_hi": "समीकरण x² - 16 = 0 के मूल क्या हैं?",
+    "options_en": [
+      "±2",
+      "±4",
+      "±8",
+      "4 only"
+    ],
+    "options_hi": [
+      "±2",
+      "±4",
+      "±8",
+      "केवल 4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "x² = 16 ⇒ x = ±4.",
+    "explanation_hi": "x² = 16 ⇒ x = ±4.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Find the roots of 3x² - 27 = 0.",
+    "question_hi": "समीकरण 3x² - 27 = 0 के मूल ज्ञात कीजिए।",
+    "options_en": [
+      "±27",
+      "3 only",
+      "±3",
+      "±9"
+    ],
+    "options_hi": [
+      "±27",
+      "केवल 3",
+      "±3",
+      "±9"
+    ],
+    "correct_index": 2,
+    "explanation_en": "x² = 9 ⇒ x = ±3.",
+    "explanation_hi": "x² = 9 ⇒ x = ±3.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The sum of a number and its reciprocal is 10/3. Find the number.",
+    "question_hi": "एक संख्या और उसके व्युत्क्रम का योग 10/3 है। संख्या क्या है?",
+    "options_en": [
+      "3 or 1/3",
+      "2 or 1/2",
+      "4 or 1/4",
+      "3 only"
+    ],
+    "options_hi": [
+      "3 या 1/3",
+      "2 या 1/2",
+      "4 या 1/4",
+      "केवल 3"
+    ],
+    "correct_index": 0,
+    "explanation_en": "3 + 1/3 = 10/3.",
+    "explanation_hi": "3 + 1/3 = 10/3.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Area of a rectangle is 528 m². Length is 1 m more than twice breadth. Find breadth.",
+    "question_hi": "आयत का क्षेत्रफल 528 m² है। लंबाई चौड़ाई के दुगुने से 1 m अधिक है। चौड़ाई है:",
+    "options_en": [
+      "16 m",
+      "33 m",
+      "15 m",
+      "18 m"
+    ],
+    "options_hi": [
+      "16 m",
+      "33 m",
+      "15 m",
+      "18 m"
+    ],
+    "correct_index": 0,
+    "explanation_en": "16 × 33 = 528.",
+    "explanation_hi": "16 × (2×16 + 1) = 528.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Find the roots of x² + 5x = 0.",
+    "question_hi": "समीकरण x² + 5x = 0 के मूल हैं:",
+    "options_en": [
+      "-5 only",
+      "1, -5",
+      "0, -5",
+      "0, 5"
+    ],
+    "options_hi": [
+      "केवल -5",
+      "1, -5",
+      "0, -5",
+      "0, 5"
+    ],
+    "correct_index": 2,
+    "explanation_en": "x(x + 5) = 0 ⇒ x = 0, -5.",
+    "explanation_hi": "x(x + 5) = 0 ⇒ x = 0, -5.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If (x - 5)² = 0, the roots are:",
+    "question_hi": "समीकरण (x - 5)² = 0 के मूल हैं:",
+    "options_en": [
+      "-5, -5",
+      "5, -5",
+      "0, 5",
+      "5, 5"
+    ],
+    "options_hi": [
+      "-5, -5",
+      "5, -5",
+      "0, 5",
+      "5, 5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Repeated linear factor (x - 5)² = 0 gives equal roots 5, 5.",
+    "explanation_hi": "(x - 5)² = 0 के दोनों मूल 5, 5 हैं।",
+    "batch_number": 10
+  }
+]

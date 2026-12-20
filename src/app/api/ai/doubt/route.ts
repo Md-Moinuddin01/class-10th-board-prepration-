@@ -23,10 +23,12 @@ export async function GET() {
     .get(user.id, todayIst) as { c: number };
 
   const limit = getDailyLimit();
-  const provider = process.env.GEMINI_API_KEY
-    ? "gemini"
-    : process.env.OPENAI_API_KEY
+  const provider = process.env.OPENAI_API_KEY
     ? "openai"
+    : process.env.AI_GATEWAY_API_KEY
+    ? "ai-gateway"
+    : process.env.GEMINI_API_KEY
+    ? "gemini"
     : null;
 
   return NextResponse.json({
@@ -44,14 +46,15 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 
-  const geminiKey = process.env.GEMINI_API_KEY;
   const openaiKey = process.env.OPENAI_API_KEY;
+  const gatewayKey = process.env.AI_GATEWAY_API_KEY;
+  const geminiKey = process.env.GEMINI_API_KEY;
 
-  if (!geminiKey && !openaiKey) {
+  if (!openaiKey && !gatewayKey && !geminiKey) {
     return NextResponse.json(
       {
         error:
-          "AI Doubt Assistant requires GEMINI_API_KEY (or OPENAI_API_KEY) on the server in .env.local. Keys are never exposed to the browser.",
+          "AI Doubt Assistant requires OPENAI_API_KEY (or AI_GATEWAY_API_KEY / GEMINI_API_KEY) in server environment variables.",
       },
       { status: 503 }
     );
@@ -121,7 +124,41 @@ Rules:
 
   let replyText = "";
 
-  if (geminiKey) {
+  if (openaiKey || gatewayKey) {
+    const endpoint = openaiKey
+      ? "https://api.openai.com/v1/chat/completions"
+      : "https://ai-gateway.vercel.sh/v1/chat/completions";
+    const model = openaiKey ? "gpt-4o-mini" : "openai/gpt-4o-mini";
+    const bearer = openaiKey || gatewayKey || "";
+
+    const res = await fetch(endpoint, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${bearer}`,
+      },
+      body: JSON.stringify({
+        model,
+        temperature: 0.35,
+        max_tokens: 1000,
+        messages: [
+          { role: "system", content: systemInstruction },
+          { role: "user", content: question },
+        ],
+      }),
+    });
+
+    if (!res.ok) {
+      return NextResponse.json(
+        { error: `AI provider error (${res.status}). Check your server OpenAI / AI Gateway key and credits.` },
+        { status: 502 }
+      );
+    }
+    const data = (await res.json()) as {
+      choices?: Array<{ message?: { content?: string } }>;
+    };
+    replyText = data.choices?.[0]?.message?.content?.trim() || "";
+  } else if (geminiKey) {
     const res = await fetch(
       `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(
         geminiKey
@@ -147,34 +184,6 @@ Rules:
       candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
     };
     replyText = data.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || "";
-  } else if (openaiKey) {
-    const res = await fetch("https://api.openai.com/v1/chat/completions", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Authorization: `Bearer ${openaiKey}`,
-      },
-      body: JSON.stringify({
-        model: "gpt-4o-mini",
-        temperature: 0.35,
-        max_tokens: 1000,
-        messages: [
-          { role: "system", content: systemInstruction },
-          { role: "user", content: question },
-        ],
-      }),
-    });
-
-    if (!res.ok) {
-      return NextResponse.json(
-        { error: `AI provider error (${res.status}). Check server OPENAI_API_KEY.` },
-        { status: 502 }
-      );
-    }
-    const data = (await res.json()) as {
-      choices?: Array<{ message?: { content?: string } }>;
-    };
-    replyText = data.choices?.[0]?.message?.content?.trim() || "";
   }
 
   if (!replyText) {

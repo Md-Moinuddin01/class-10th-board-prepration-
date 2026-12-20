@@ -20,6 +20,7 @@ import {
   Bell,
   GraduationCap,
   ShieldCheck,
+  User,
 } from "lucide-react";
 import { Lang, UI_TEXT } from "@/lib/i18n";
 import { AuthUser } from "@/lib/auth";
@@ -34,6 +35,7 @@ import { SubjectsView } from "./SubjectsView";
 import { PapersView } from "./PapersView";
 import { CalendarPlanView } from "./CalendarPlanView";
 import { AskDoubtView } from "./AskDoubtView";
+import { ProfileAnalyticsView } from "./ProfileAnalyticsView";
 
 interface DashboardData {
   summary: {
@@ -127,7 +129,7 @@ export function AppShell({
     normalizeWallpaperChoice(initialUser?.wallpaper_choice)
   );
   const [dashboard, setDashboard] = useState<DashboardData | null>(initialDashboard);
-  const [activeTab, setActiveTab] = useState<"home" | "subjects" | "papers" | "calendar" | "doubt">("home");
+  const [activeTab, setActiveTab] = useState<"home" | "subjects" | "papers" | "calendar" | "doubt" | "profile">("home");
   const [activeChapterId, setActiveChapterId] = useState<string | null>(null);
   const [homeSubjectFilter, setHomeSubjectFilter] = useState<string>("math");
   const [searchQuery, setSearchQuery] = useState("");
@@ -154,7 +156,8 @@ export function AppShell({
           parsed.tab === "subjects" ||
           parsed.tab === "papers" ||
           parsed.tab === "calendar" ||
-          parsed.tab === "doubt"
+          parsed.tab === "doubt" ||
+          parsed.tab === "profile"
         ) {
           setActiveTab(parsed.tab);
         }
@@ -399,8 +402,13 @@ export function AppShell({
           <div style={{ display: "flex", alignItems: "center", gap: 10, minWidth: 0 }}>
             <button
               type="button"
-              onClick={() => settingsDialogRef.current?.showModal()}
-              aria-label="Open profile and settings"
+              onClick={() =>
+                navigateWithTransition(() => {
+                  setActiveChapterId(null);
+                  setActiveTab("profile");
+                })
+              }
+              aria-label="Open profile analytics"
               style={{
                 width: 42,
                 height: 42,
@@ -543,6 +551,17 @@ export function AppShell({
               lang={lang}
               subjects={dashboard.subjects}
               chapters={dashboard.chapters}
+            />
+          ) : activeTab === "profile" && dashboard ? (
+            <ProfileAnalyticsView
+              user={user}
+              lang={lang}
+              wallpaperChoice={wallpaperChoice}
+              summary={dashboard.summary}
+              subjects={dashboard.subjects}
+              chapters={dashboard.chapters}
+              weakChapters={dashboard.weakChapters}
+              onOpenChapter={(chId) => navigateWithTransition(() => setActiveChapterId(chId))}
             />
           ) : (
             <>
@@ -995,6 +1014,7 @@ export function AppShell({
               { id: "papers" as const, icon: FileText, label: t.navPapers },
               { id: "calendar" as const, icon: Calendar, label: t.navCalendar },
               { id: "doubt" as const, icon: Sparkles, label: t.navDoubt },
+              { id: "profile" as const, icon: User, label: lang === "hi" ? "प्रोफ़ाइल" : "Profile" },
             ].map((item) => {
               const Icon = item.icon;
               const isActive = activeTab === item.id && !activeChapterId;

@@ -1,0 +1,4002 @@
+[
+  {
+    "question_en": "All circles are:",
+    "question_hi": "सभी वृत्त होते हैं:",
+    "options_en": [
+      "Similar",
+      "Congruent",
+      "Equal in area",
+      "Concentric"
+    ],
+    "options_hi": [
+      "समरूप",
+      "सर्वांगसम",
+      "क्षेत्रफल में बराबर",
+      "संकेंद्रीय"
+    ],
+    "correct_index": 0,
+    "explanation_en": "All circles have the same shape regardless of radius, hence similar.",
+    "explanation_hi": "त्रिज्या भिन्न होने पर भी सभी वृत्त आकार में समान यानी समरूप होते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "All equilateral triangles are:",
+    "question_hi": "सभी समबाहु त्रिभुज होते हैं:",
+    "options_en": [
+      "Never similar",
+      "Right-angled",
+      "Always similar",
+      "Always congruent"
+    ],
+    "options_hi": [
+      "कभी समरूप नहीं",
+      "समकोण",
+      "हमेशा समरूप",
+      "हमेशा सर्वांगसम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Equilateral triangles all have angles 60°-60°-60°, so they are always similar.",
+    "explanation_hi": "सभी समबाहु त्रिभुजों के कोण 60° होते हैं, अतः वे हमेशा समरूप होते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Two triangles are similar if their corresponding angles are equal and corresponding sides are:",
+    "question_hi": "दो त्रिभुज समरूप होते हैं यदि उनके संगत कोण बराबर हों तथा संगत भुजाएँ हों:",
+    "options_en": [
+      "Perpendicular",
+      "In the same ratio (proportional)",
+      "Equal in length",
+      "Parallel"
+    ],
+    "options_hi": [
+      "लंबवत",
+      "एक ही अनुपात में (समानुपाती)",
+      "लंबाई में बराबर",
+      "समांतर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Similarity requires equal corresponding angles and proportional corresponding sides.",
+    "explanation_hi": "समरूपता के लिए संगत भुजाओं का समानुपाती होना आवश्यक है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Basic Proportionality Theorem (BPT) is also known as:",
+    "question_hi": "आधारभूत आनुपातिकता प्रमेय (BPT) को किस नाम से भी जाना जाता है?",
+    "options_en": [
+      "Euclid's Lemma",
+      "Heron's Formula",
+      "Thales' Theorem",
+      "Pythagoras Theorem"
+    ],
+    "options_hi": [
+      "यूक्लिड प्रमेयिका",
+      "हीरोन का सूत्र",
+      "थेल्स प्रमेय",
+      "पाइथागोरस प्रमेय"
+    ],
+    "correct_index": 2,
+    "explanation_en": "BPT was given by Greek mathematician Thales.",
+    "explanation_hi": "आधारभूत आनुपातिकता प्रमेय को थेल्स प्रमेय भी कहते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In ΔABC, if DE ∥ BC with D on AB and E on AC, then according to Thales' theorem:",
+    "question_hi": "ΔABC में यदि DE ∥ BC हो (जहाँ D, AB पर तथा E, AC पर है), तो थेल्स प्रमेय से:",
+    "options_en": [
+      "AD/DB = EC/AE",
+      "AB/BC = DE/AC",
+      "AD/DB = AE/EC",
+      "AD/AB = EC/AC"
+    ],
+    "options_hi": [
+      "AD/DB = EC/AE",
+      "AB/BC = DE/AC",
+      "AD/DB = AE/EC",
+      "AD/AB = EC/AC"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A line parallel to one side divides the other two sides in the same ratio.",
+    "explanation_hi": "एक भुजा के समांतर रेखा अन्य दोनों भुजाओं को समान अनुपात में विभाजित करती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "If ΔABC ~ ΔDEF, then the ratio of their areas ar(ΔABC)/ar(ΔDEF) equals:",
+    "question_hi": "यदि ΔABC ~ ΔDEF हो, तो उनके क्षेत्रफलों का अनुपात ar(ΔABC)/ar(ΔDEF) बराबर होता है:",
+    "options_en": [
+      "(AB/DE)²",
+      "AB/DE",
+      "√(AB/DE)",
+      "2(AB/DE)"
+    ],
+    "options_hi": [
+      "(AB/DE)²",
+      "AB/DE",
+      "√(AB/DE)",
+      "2(AB/DE)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Ratio of areas of two similar triangles equals the square of the ratio of corresponding sides.",
+    "explanation_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात उनकी संगत भुजाओं के वर्ग के अनुपात के बराबर होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In a right triangle ΔABC right-angled at B, by Pythagoras theorem:",
+    "question_hi": "समकोण त्रिभुज ΔABC में यदि ∠B = 90° हो, तो पाइथागोरस प्रमेय से:",
+    "options_en": [
+      "AC = AB + BC",
+      "AC² = AB² + BC²",
+      "AB² = AC² + BC²",
+      "BC² = AB² + AC²"
+    ],
+    "options_hi": [
+      "AC = AB + BC",
+      "AC² = AB² + BC²",
+      "AB² = AC² + BC²",
+      "BC² = AB² + AC²"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Square of hypotenuse AC equals sum of squares of the other two sides.",
+    "explanation_hi": "कर्ण AC का वर्ग अन्य दो भुजाओं के वर्गों के योग के बराबर होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is NOT a similarity criterion for two triangles?",
+    "question_hi": "निम्नलिखित में से कौन दो त्रिभुजों के समरूपता की कसौटी नहीं है?",
+    "options_en": [
+      "SSA",
+      "AAA",
+      "SAS",
+      "SSS"
+    ],
+    "options_hi": [
+      "SSA",
+      "AAA",
+      "SAS",
+      "SSS"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Valid similarity criteria are AAA (AA), SAS, and SSS.",
+    "explanation_hi": "समरूपता की कसौटियाँ AAA (AA), SAS तथा SSS हैं; SSA नहीं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In ΔABC, if AB² + BC² = AC², then which angle is 90°?",
+    "question_hi": "ΔABC में यदि AB² + BC² = AC² हो, तो कौन-सा कोण 90° का होगा?",
+    "options_en": [
+      "∠A",
+      "∠C",
+      "None",
+      "∠B"
+    ],
+    "options_hi": [
+      "∠A",
+      "∠C",
+      "कोई नहीं",
+      "∠B"
+    ],
+    "correct_index": 3,
+    "explanation_en": "By Converse of Pythagoras theorem, the angle opposite the longest side AC is ∠B = 90°.",
+    "explanation_hi": "पाइथागोरस प्रमेय के विलोम से सबसे बड़ी भुजा AC के सामने का कोण ∠B = 90° होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "If the ratio of perimeters of two similar triangles is 3 : 5, the ratio of their corresponding sides is:",
+    "question_hi": "यदि दो समरूप त्रिभुजों के परिमापों का अनुपात 3 : 5 है, तो उनकी संगत भुजाओं का अनुपात होगा:",
+    "options_en": [
+      "25 : 9",
+      "√3 : √5",
+      "3 : 5",
+      "9 : 25"
+    ],
+    "options_hi": [
+      "25 : 9",
+      "√3 : √5",
+      "3 : 5",
+      "9 : 25"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Ratio of perimeters of similar triangles equals the ratio of their corresponding sides.",
+    "explanation_hi": "समरूप त्रिभुजों के परिमापों का अनुपात संगत भुजाओं के अनुपात के बराबर होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 1 cm, DB = 2 cm, and AE = 2 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 1 cm, DB = 2 cm और AE = 2 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "3 cm",
+      "2 cm",
+      "4 cm",
+      "5 cm"
+    ],
+    "options_hi": [
+      "3 cm",
+      "2 cm",
+      "4 cm",
+      "5 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 1/2 = 2/EC ⇒ EC = 4 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 1/2 = 2/EC ⇒ EC = 4 cm.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 1 cm, DB = 3 cm, and AE = 2 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 1 cm, DB = 3 cm और AE = 2 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "3 cm",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "options_hi": [
+      "3 cm",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 1/3 = 2/EC ⇒ EC = 6 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 1/3 = 2/EC ⇒ EC = 6 cm.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 1 cm, DB = 4 cm, and AE = 2 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 1 cm, DB = 4 cm और AE = 2 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "4 cm",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "options_hi": [
+      "4 cm",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 1/4 = 2/EC ⇒ EC = 8 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 1/4 = 2/EC ⇒ EC = 8 cm.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 1 cm, DB = 2 cm, and AE = 3 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 1 cm, DB = 2 cm और AE = 3 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "2 cm",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "options_hi": [
+      "2 cm",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 1/2 = 3/EC ⇒ EC = 6 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 1/2 = 3/EC ⇒ EC = 6 cm.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 1 cm, DB = 3 cm, and AE = 3 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 1 cm, DB = 3 cm और AE = 3 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "3 cm",
+      "9 cm",
+      "10 cm",
+      "8 cm"
+    ],
+    "options_hi": [
+      "3 cm",
+      "9 cm",
+      "10 cm",
+      "8 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 1/3 = 3/EC ⇒ EC = 9 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 1/3 = 3/EC ⇒ EC = 9 cm.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 1 cm, DB = 4 cm, and AE = 3 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 1 cm, DB = 4 cm और AE = 3 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "13 cm",
+      "11 cm",
+      "4 cm",
+      "12 cm"
+    ],
+    "options_hi": [
+      "13 cm",
+      "11 cm",
+      "4 cm",
+      "12 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 1/4 = 3/EC ⇒ EC = 12 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 1/4 = 3/EC ⇒ EC = 12 cm.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 1 cm, DB = 2 cm, and AE = 4 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 1 cm, DB = 2 cm और AE = 4 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "2 cm",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "options_hi": [
+      "2 cm",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 1/2 = 4/EC ⇒ EC = 8 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 1/2 = 4/EC ⇒ EC = 8 cm.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 1 cm, DB = 3 cm, and AE = 4 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 1 cm, DB = 3 cm और AE = 4 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "13 cm",
+      "11 cm",
+      "3 cm",
+      "12 cm"
+    ],
+    "options_hi": [
+      "13 cm",
+      "11 cm",
+      "3 cm",
+      "12 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 1/3 = 4/EC ⇒ EC = 12 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 1/3 = 4/EC ⇒ EC = 12 cm.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 1 cm, DB = 4 cm, and AE = 4 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 1 cm, DB = 4 cm और AE = 4 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "15 cm",
+      "4 cm",
+      "16 cm",
+      "17 cm"
+    ],
+    "options_hi": [
+      "15 cm",
+      "4 cm",
+      "16 cm",
+      "17 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 1/4 = 4/EC ⇒ EC = 16 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 1/4 = 4/EC ⇒ EC = 16 cm.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 1 cm, DB = 2 cm, and AE = 5 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 1 cm, DB = 2 cm और AE = 5 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "2 cm",
+      "10 cm",
+      "11 cm",
+      "9 cm"
+    ],
+    "options_hi": [
+      "2 cm",
+      "10 cm",
+      "11 cm",
+      "9 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 1/2 = 5/EC ⇒ EC = 10 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 1/2 = 5/EC ⇒ EC = 10 cm.",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 1 cm, DB = 3 cm, and AE = 5 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 1 cm, DB = 3 cm और AE = 5 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "3 cm",
+      "15 cm",
+      "16 cm",
+      "14 cm"
+    ],
+    "options_hi": [
+      "3 cm",
+      "15 cm",
+      "16 cm",
+      "14 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 1/3 = 5/EC ⇒ EC = 15 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 1/3 = 5/EC ⇒ EC = 15 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 1 cm, DB = 4 cm, and AE = 5 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 1 cm, DB = 4 cm और AE = 5 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "4 cm",
+      "20 cm",
+      "21 cm",
+      "19 cm"
+    ],
+    "options_hi": [
+      "4 cm",
+      "20 cm",
+      "21 cm",
+      "19 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 1/4 = 5/EC ⇒ EC = 20 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 1/4 = 5/EC ⇒ EC = 20 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 2 cm, DB = 4 cm, and AE = 2 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 2 cm, DB = 4 cm और AE = 2 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "3 cm",
+      "4 cm (1)",
+      "4 cm",
+      "5 cm"
+    ],
+    "options_hi": [
+      "3 cm",
+      "4 cm (1)",
+      "4 cm",
+      "5 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 2/4 = 2/EC ⇒ EC = 4 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 2/4 = 2/EC ⇒ EC = 4 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 2 cm, DB = 6 cm, and AE = 2 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 2 cm, DB = 6 cm और AE = 2 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "6 cm (1)",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "options_hi": [
+      "6 cm (1)",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 2/6 = 2/EC ⇒ EC = 6 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 2/6 = 2/EC ⇒ EC = 6 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 2 cm, DB = 8 cm, and AE = 2 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 2 cm, DB = 8 cm और AE = 2 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "8 cm (1)",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "options_hi": [
+      "8 cm (1)",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 2/8 = 2/EC ⇒ EC = 8 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 2/8 = 2/EC ⇒ EC = 8 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 2 cm, DB = 4 cm, and AE = 3 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 2 cm, DB = 4 cm और AE = 3 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "4 cm",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "options_hi": [
+      "4 cm",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 2/4 = 3/EC ⇒ EC = 6 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 2/4 = 3/EC ⇒ EC = 6 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 2 cm, DB = 6 cm, and AE = 3 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 2 cm, DB = 6 cm और AE = 3 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "6 cm",
+      "9 cm",
+      "10 cm",
+      "8 cm"
+    ],
+    "options_hi": [
+      "6 cm",
+      "9 cm",
+      "10 cm",
+      "8 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 2/6 = 3/EC ⇒ EC = 9 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 2/6 = 3/EC ⇒ EC = 9 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 2 cm, DB = 8 cm, and AE = 3 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 2 cm, DB = 8 cm और AE = 3 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "13 cm",
+      "11 cm",
+      "8 cm",
+      "12 cm"
+    ],
+    "options_hi": [
+      "13 cm",
+      "11 cm",
+      "8 cm",
+      "12 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 2/8 = 3/EC ⇒ EC = 12 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 2/8 = 3/EC ⇒ EC = 12 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 2 cm, DB = 4 cm, and AE = 4 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 2 cm, DB = 4 cm और AE = 4 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "4 cm",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "options_hi": [
+      "4 cm",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 2/4 = 4/EC ⇒ EC = 8 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 2/4 = 4/EC ⇒ EC = 8 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 2 cm, DB = 6 cm, and AE = 4 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 2 cm, DB = 6 cm और AE = 4 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "13 cm",
+      "11 cm",
+      "6 cm",
+      "12 cm"
+    ],
+    "options_hi": [
+      "13 cm",
+      "11 cm",
+      "6 cm",
+      "12 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 2/6 = 4/EC ⇒ EC = 12 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 2/6 = 4/EC ⇒ EC = 12 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 2 cm, DB = 8 cm, and AE = 4 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 2 cm, DB = 8 cm और AE = 4 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "15 cm",
+      "8 cm",
+      "16 cm",
+      "17 cm"
+    ],
+    "options_hi": [
+      "15 cm",
+      "8 cm",
+      "16 cm",
+      "17 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 2/8 = 4/EC ⇒ EC = 16 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 2/8 = 4/EC ⇒ EC = 16 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 2 cm, DB = 4 cm, and AE = 5 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 2 cm, DB = 4 cm और AE = 5 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "4 cm",
+      "10 cm",
+      "11 cm",
+      "9 cm"
+    ],
+    "options_hi": [
+      "4 cm",
+      "10 cm",
+      "11 cm",
+      "9 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 2/4 = 5/EC ⇒ EC = 10 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 2/4 = 5/EC ⇒ EC = 10 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 2 cm, DB = 6 cm, and AE = 5 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 2 cm, DB = 6 cm और AE = 5 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "6 cm",
+      "15 cm",
+      "16 cm",
+      "14 cm"
+    ],
+    "options_hi": [
+      "6 cm",
+      "15 cm",
+      "16 cm",
+      "14 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 2/6 = 5/EC ⇒ EC = 15 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 2/6 = 5/EC ⇒ EC = 15 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 2 cm, DB = 8 cm, and AE = 5 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 2 cm, DB = 8 cm और AE = 5 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "8 cm",
+      "20 cm",
+      "21 cm",
+      "19 cm"
+    ],
+    "options_hi": [
+      "8 cm",
+      "20 cm",
+      "21 cm",
+      "19 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 2/8 = 5/EC ⇒ EC = 20 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 2/8 = 5/EC ⇒ EC = 20 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 3 cm, DB = 6 cm, and AE = 2 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 3 cm, DB = 6 cm और AE = 2 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "3 cm",
+      "6 cm",
+      "4 cm",
+      "5 cm"
+    ],
+    "options_hi": [
+      "3 cm",
+      "6 cm",
+      "4 cm",
+      "5 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 3/6 = 2/EC ⇒ EC = 4 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 3/6 = 2/EC ⇒ EC = 4 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 3 cm, DB = 9 cm, and AE = 2 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 3 cm, DB = 9 cm और AE = 2 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "9 cm",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "options_hi": [
+      "9 cm",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 3/9 = 2/EC ⇒ EC = 6 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 3/9 = 2/EC ⇒ EC = 6 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 3 cm, DB = 12 cm, and AE = 2 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 3 cm, DB = 12 cm और AE = 2 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "12 cm",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "options_hi": [
+      "12 cm",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 3/12 = 2/EC ⇒ EC = 8 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 3/12 = 2/EC ⇒ EC = 8 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 3 cm, DB = 6 cm, and AE = 3 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 3 cm, DB = 6 cm और AE = 3 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "6 cm (1)",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "options_hi": [
+      "6 cm (1)",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 3/6 = 3/EC ⇒ EC = 6 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 3/6 = 3/EC ⇒ EC = 6 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 3 cm, DB = 9 cm, and AE = 3 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 3 cm, DB = 9 cm और AE = 3 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "9 cm (1)",
+      "9 cm",
+      "10 cm",
+      "8 cm"
+    ],
+    "options_hi": [
+      "9 cm (1)",
+      "9 cm",
+      "10 cm",
+      "8 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 3/9 = 3/EC ⇒ EC = 9 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 3/9 = 3/EC ⇒ EC = 9 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 3 cm, DB = 12 cm, and AE = 3 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 3 cm, DB = 12 cm और AE = 3 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "13 cm",
+      "11 cm",
+      "12 cm (1)",
+      "12 cm"
+    ],
+    "options_hi": [
+      "13 cm",
+      "11 cm",
+      "12 cm (1)",
+      "12 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 3/12 = 3/EC ⇒ EC = 12 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 3/12 = 3/EC ⇒ EC = 12 cm.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 3 cm, DB = 6 cm, and AE = 4 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 3 cm, DB = 6 cm और AE = 4 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "6 cm",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "options_hi": [
+      "6 cm",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 3/6 = 4/EC ⇒ EC = 8 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 3/6 = 4/EC ⇒ EC = 8 cm.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 3 cm, DB = 9 cm, and AE = 4 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 3 cm, DB = 9 cm और AE = 4 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "13 cm",
+      "11 cm",
+      "9 cm",
+      "12 cm"
+    ],
+    "options_hi": [
+      "13 cm",
+      "11 cm",
+      "9 cm",
+      "12 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 3/9 = 4/EC ⇒ EC = 12 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 3/9 = 4/EC ⇒ EC = 12 cm.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 3 cm, DB = 12 cm, and AE = 4 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 3 cm, DB = 12 cm और AE = 4 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "15 cm",
+      "12 cm",
+      "16 cm",
+      "17 cm"
+    ],
+    "options_hi": [
+      "15 cm",
+      "12 cm",
+      "16 cm",
+      "17 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 3/12 = 4/EC ⇒ EC = 16 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 3/12 = 4/EC ⇒ EC = 16 cm.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 3 cm, DB = 6 cm, and AE = 5 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 3 cm, DB = 6 cm और AE = 5 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "6 cm",
+      "10 cm",
+      "11 cm",
+      "9 cm"
+    ],
+    "options_hi": [
+      "6 cm",
+      "10 cm",
+      "11 cm",
+      "9 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 3/6 = 5/EC ⇒ EC = 10 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 3/6 = 5/EC ⇒ EC = 10 cm.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 3 cm, DB = 9 cm, and AE = 5 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 3 cm, DB = 9 cm और AE = 5 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "9 cm",
+      "15 cm",
+      "16 cm",
+      "14 cm"
+    ],
+    "options_hi": [
+      "9 cm",
+      "15 cm",
+      "16 cm",
+      "14 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 3/9 = 5/EC ⇒ EC = 15 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 3/9 = 5/EC ⇒ EC = 15 cm.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 3 cm, DB = 12 cm, and AE = 5 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 3 cm, DB = 12 cm और AE = 5 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "12 cm",
+      "20 cm",
+      "21 cm",
+      "19 cm"
+    ],
+    "options_hi": [
+      "12 cm",
+      "20 cm",
+      "21 cm",
+      "19 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 3/12 = 5/EC ⇒ EC = 20 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 3/12 = 5/EC ⇒ EC = 20 cm.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 4 cm, DB = 8 cm, and AE = 2 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 4 cm, DB = 8 cm और AE = 2 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "3 cm",
+      "8 cm",
+      "4 cm",
+      "5 cm"
+    ],
+    "options_hi": [
+      "3 cm",
+      "8 cm",
+      "4 cm",
+      "5 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 4/8 = 2/EC ⇒ EC = 4 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 4/8 = 2/EC ⇒ EC = 4 cm.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 4 cm, DB = 12 cm, and AE = 2 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 4 cm, DB = 12 cm और AE = 2 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "12 cm",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "options_hi": [
+      "12 cm",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 4/12 = 2/EC ⇒ EC = 6 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 4/12 = 2/EC ⇒ EC = 6 cm.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 4 cm, DB = 16 cm, and AE = 2 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 4 cm, DB = 16 cm और AE = 2 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "16 cm",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "options_hi": [
+      "16 cm",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 4/16 = 2/EC ⇒ EC = 8 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 4/16 = 2/EC ⇒ EC = 8 cm.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 4 cm, DB = 8 cm, and AE = 3 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 4 cm, DB = 8 cm और AE = 3 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "8 cm",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "options_hi": [
+      "8 cm",
+      "6 cm",
+      "7 cm",
+      "5 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 4/8 = 3/EC ⇒ EC = 6 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 4/8 = 3/EC ⇒ EC = 6 cm.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 4 cm, DB = 12 cm, and AE = 3 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 4 cm, DB = 12 cm और AE = 3 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "12 cm",
+      "9 cm",
+      "10 cm",
+      "8 cm"
+    ],
+    "options_hi": [
+      "12 cm",
+      "9 cm",
+      "10 cm",
+      "8 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 4/12 = 3/EC ⇒ EC = 9 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 4/12 = 3/EC ⇒ EC = 9 cm.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 4 cm, DB = 16 cm, and AE = 3 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 4 cm, DB = 16 cm और AE = 3 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "13 cm",
+      "11 cm",
+      "16 cm",
+      "12 cm"
+    ],
+    "options_hi": [
+      "13 cm",
+      "11 cm",
+      "16 cm",
+      "12 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 4/16 = 3/EC ⇒ EC = 12 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 4/16 = 3/EC ⇒ EC = 12 cm.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 4 cm, DB = 8 cm, and AE = 4 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 4 cm, DB = 8 cm और AE = 4 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "8 cm (1)",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "options_hi": [
+      "8 cm (1)",
+      "8 cm",
+      "9 cm",
+      "7 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 4/8 = 4/EC ⇒ EC = 8 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 4/8 = 4/EC ⇒ EC = 8 cm.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 4 cm, DB = 12 cm, and AE = 4 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 4 cm, DB = 12 cm और AE = 4 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "13 cm",
+      "11 cm",
+      "12 cm (1)",
+      "12 cm"
+    ],
+    "options_hi": [
+      "13 cm",
+      "11 cm",
+      "12 cm (1)",
+      "12 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 4/12 = 4/EC ⇒ EC = 12 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 4/12 = 4/EC ⇒ EC = 12 cm.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In ΔABC, DE ∥ BC. If AD = 4 cm, DB = 16 cm, and AE = 4 cm, find EC.",
+    "question_hi": "ΔABC में DE ∥ BC है। यदि AD = 4 cm, DB = 16 cm और AE = 4 cm हो, तो EC ज्ञात कीजिए।",
+    "options_en": [
+      "15 cm",
+      "16 cm (1)",
+      "16 cm",
+      "17 cm"
+    ],
+    "options_hi": [
+      "15 cm",
+      "16 cm (1)",
+      "16 cm",
+      "17 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "By Thales' theorem, AD/DB = AE/EC ⇒ 4/16 = 4/EC ⇒ EC = 16 cm.",
+    "explanation_hi": "थेल्स प्रमेय से 4/16 = 4/EC ⇒ EC = 16 cm.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 1 : 2. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 1 : 2 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "1 : 4",
+      "1 : 2",
+      "4 : 1",
+      "2 : 4"
+    ],
+    "options_hi": [
+      "1 : 4",
+      "1 : 2",
+      "4 : 1",
+      "2 : 4"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Area ratio = (1/2)² = 1 : 4.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (1/2)² = 1 : 4.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 2 : 3. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 2 : 3 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "4 : 6",
+      "4 : 9",
+      "2 : 3",
+      "9 : 4"
+    ],
+    "options_hi": [
+      "4 : 6",
+      "4 : 9",
+      "2 : 3",
+      "9 : 4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Area ratio = (2/3)² = 4 : 9.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (2/3)² = 4 : 9.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 3 : 4. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 3 : 4 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "9 : 16",
+      "3 : 4",
+      "16 : 9",
+      "6 : 8"
+    ],
+    "options_hi": [
+      "9 : 16",
+      "3 : 4",
+      "16 : 9",
+      "6 : 8"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Area ratio = (3/4)² = 9 : 16.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (3/4)² = 9 : 16.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 3 : 5. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 3 : 5 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "25 : 9",
+      "6 : 10",
+      "9 : 25",
+      "3 : 5"
+    ],
+    "options_hi": [
+      "25 : 9",
+      "6 : 10",
+      "9 : 25",
+      "3 : 5"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Area ratio = (3/5)² = 9 : 25.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (3/5)² = 9 : 25.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 4 : 5. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 4 : 5 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "16 : 25",
+      "4 : 5",
+      "25 : 16",
+      "8 : 10"
+    ],
+    "options_hi": [
+      "16 : 25",
+      "4 : 5",
+      "25 : 16",
+      "8 : 10"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Area ratio = (4/5)² = 16 : 25.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (4/5)² = 16 : 25.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 2 : 5. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 2 : 5 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "2 : 5",
+      "25 : 4",
+      "4 : 10",
+      "4 : 25"
+    ],
+    "options_hi": [
+      "2 : 5",
+      "25 : 4",
+      "4 : 10",
+      "4 : 25"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Area ratio = (2/5)² = 4 : 25.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (2/5)² = 4 : 25.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 4 : 7. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 4 : 7 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "4 : 7",
+      "49 : 16",
+      "8 : 14",
+      "16 : 49"
+    ],
+    "options_hi": [
+      "4 : 7",
+      "49 : 16",
+      "8 : 14",
+      "16 : 49"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Area ratio = (4/7)² = 16 : 49.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (4/7)² = 16 : 49.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 5 : 7. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 5 : 7 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "25 : 49",
+      "5 : 7",
+      "49 : 25",
+      "10 : 14"
+    ],
+    "options_hi": [
+      "25 : 49",
+      "5 : 7",
+      "49 : 25",
+      "10 : 14"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Area ratio = (5/7)² = 25 : 49.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (5/7)² = 25 : 49.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 3 : 7. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 3 : 7 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "6 : 14",
+      "9 : 49",
+      "3 : 7",
+      "49 : 9"
+    ],
+    "options_hi": [
+      "6 : 14",
+      "9 : 49",
+      "3 : 7",
+      "49 : 9"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Area ratio = (3/7)² = 9 : 49.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (3/7)² = 9 : 49.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 5 : 8. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 5 : 8 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "25 : 64",
+      "5 : 8",
+      "64 : 25",
+      "10 : 16"
+    ],
+    "options_hi": [
+      "25 : 64",
+      "5 : 8",
+      "64 : 25",
+      "10 : 16"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Area ratio = (5/8)² = 25 : 64.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (5/8)² = 25 : 64.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 4 : 9. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 4 : 9 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "16 : 81",
+      "4 : 9",
+      "81 : 16",
+      "8 : 18"
+    ],
+    "options_hi": [
+      "16 : 81",
+      "4 : 9",
+      "81 : 16",
+      "8 : 18"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Area ratio = (4/9)² = 16 : 81.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (4/9)² = 16 : 81.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 5 : 9. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 5 : 9 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "25 : 81",
+      "5 : 9",
+      "81 : 25",
+      "10 : 18"
+    ],
+    "options_hi": [
+      "25 : 81",
+      "5 : 9",
+      "81 : 25",
+      "10 : 18"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Area ratio = (5/9)² = 25 : 81.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (5/9)² = 25 : 81.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 6 : 7. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 6 : 7 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "6 : 7",
+      "49 : 36",
+      "12 : 14",
+      "36 : 49"
+    ],
+    "options_hi": [
+      "6 : 7",
+      "49 : 36",
+      "12 : 14",
+      "36 : 49"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Area ratio = (6/7)² = 36 : 49.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (6/7)² = 36 : 49.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 7 : 8. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 7 : 8 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "64 : 49",
+      "14 : 16",
+      "49 : 64",
+      "7 : 8"
+    ],
+    "options_hi": [
+      "64 : 49",
+      "14 : 16",
+      "49 : 64",
+      "7 : 8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Area ratio = (7/8)² = 49 : 64.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (7/8)² = 49 : 64.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 7 : 9. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 7 : 9 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "49 : 81",
+      "7 : 9",
+      "81 : 49",
+      "14 : 18"
+    ],
+    "options_hi": [
+      "49 : 81",
+      "7 : 9",
+      "81 : 49",
+      "14 : 18"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Area ratio = (7/9)² = 49 : 81.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (7/9)² = 49 : 81.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 8 : 9. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 8 : 9 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "16 : 18",
+      "64 : 81",
+      "8 : 9",
+      "81 : 64"
+    ],
+    "options_hi": [
+      "16 : 18",
+      "64 : 81",
+      "8 : 9",
+      "81 : 64"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Area ratio = (8/9)² = 64 : 81.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (8/9)² = 64 : 81.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 2 : 7. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 2 : 7 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "49 : 4",
+      "4 : 14",
+      "4 : 49",
+      "2 : 7"
+    ],
+    "options_hi": [
+      "49 : 4",
+      "4 : 14",
+      "4 : 49",
+      "2 : 7"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Area ratio = (2/7)² = 4 : 49.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (2/7)² = 4 : 49.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 3 : 8. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 3 : 8 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "9 : 64",
+      "3 : 8",
+      "64 : 9",
+      "6 : 16"
+    ],
+    "options_hi": [
+      "9 : 64",
+      "3 : 8",
+      "64 : 9",
+      "6 : 16"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Area ratio = (3/8)² = 9 : 64.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (3/8)² = 9 : 64.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 5 : 6. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 5 : 6 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "10 : 12",
+      "25 : 36",
+      "5 : 6",
+      "36 : 25"
+    ],
+    "options_hi": [
+      "10 : 12",
+      "25 : 36",
+      "5 : 6",
+      "36 : 25"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Area ratio = (5/6)² = 25 : 36.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (5/6)² = 25 : 36.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 7 : 10. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 7 : 10 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "49 : 100",
+      "7 : 10",
+      "100 : 49",
+      "14 : 20"
+    ],
+    "options_hi": [
+      "49 : 100",
+      "7 : 10",
+      "100 : 49",
+      "14 : 20"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Area ratio = (7/10)² = 49 : 100.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (7/10)² = 49 : 100.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 9 : 10. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 9 : 10 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "100 : 81",
+      "18 : 20",
+      "81 : 100",
+      "9 : 10"
+    ],
+    "options_hi": [
+      "100 : 81",
+      "18 : 20",
+      "81 : 100",
+      "9 : 10"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Area ratio = (9/10)² = 81 : 100.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (9/10)² = 81 : 100.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 4 : 11. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 4 : 11 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "8 : 22",
+      "16 : 121",
+      "4 : 11",
+      "121 : 16"
+    ],
+    "options_hi": [
+      "8 : 22",
+      "16 : 121",
+      "4 : 11",
+      "121 : 16"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Area ratio = (4/11)² = 16 : 121.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (4/11)² = 16 : 121.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 5 : 11. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 5 : 11 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "10 : 22",
+      "25 : 121",
+      "5 : 11",
+      "121 : 25"
+    ],
+    "options_hi": [
+      "10 : 22",
+      "25 : 121",
+      "5 : 11",
+      "121 : 25"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Area ratio = (5/11)² = 25 : 121.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (5/11)² = 25 : 121.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 3 : 11. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 3 : 11 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "9 : 121",
+      "3 : 11",
+      "121 : 9",
+      "6 : 22"
+    ],
+    "options_hi": [
+      "9 : 121",
+      "3 : 11",
+      "121 : 9",
+      "6 : 22"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Area ratio = (3/11)² = 9 : 121.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (3/11)² = 9 : 121.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 2 : 9. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 2 : 9 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "81 : 4",
+      "4 : 18",
+      "4 : 81",
+      "2 : 9"
+    ],
+    "options_hi": [
+      "81 : 4",
+      "4 : 18",
+      "4 : 81",
+      "2 : 9"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Area ratio = (2/9)² = 4 : 81.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (2/9)² = 4 : 81.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 6 : 11. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 6 : 11 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "12 : 22",
+      "36 : 121",
+      "6 : 11",
+      "121 : 36"
+    ],
+    "options_hi": [
+      "12 : 22",
+      "36 : 121",
+      "6 : 11",
+      "121 : 36"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Area ratio = (6/11)² = 36 : 121.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (6/11)² = 36 : 121.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 7 : 12. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 7 : 12 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "49 : 144",
+      "7 : 12",
+      "144 : 49",
+      "14 : 24"
+    ],
+    "options_hi": [
+      "49 : 144",
+      "7 : 12",
+      "144 : 49",
+      "14 : 24"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Area ratio = (7/12)² = 49 : 144.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (7/12)² = 49 : 144.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 5 : 12. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 5 : 12 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "5 : 12",
+      "144 : 25",
+      "10 : 24",
+      "25 : 144"
+    ],
+    "options_hi": [
+      "5 : 12",
+      "144 : 25",
+      "10 : 24",
+      "25 : 144"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Area ratio = (5/12)² = 25 : 144.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (5/12)² = 25 : 144.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 8 : 11. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 8 : 11 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "121 : 64",
+      "16 : 22",
+      "64 : 121",
+      "8 : 11"
+    ],
+    "options_hi": [
+      "121 : 64",
+      "16 : 22",
+      "64 : 121",
+      "8 : 11"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Area ratio = (8/11)² = 64 : 121.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (8/11)² = 64 : 121.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 9 : 11. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 9 : 11 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "9 : 11",
+      "121 : 81",
+      "18 : 22",
+      "81 : 121"
+    ],
+    "options_hi": [
+      "9 : 11",
+      "121 : 81",
+      "18 : 22",
+      "81 : 121"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Area ratio = (9/11)² = 81 : 121.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (9/11)² = 81 : 121.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 3 : 10. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 3 : 10 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "9 : 100",
+      "3 : 10",
+      "100 : 9",
+      "6 : 20"
+    ],
+    "options_hi": [
+      "9 : 100",
+      "3 : 10",
+      "100 : 9",
+      "6 : 20"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Area ratio = (3/10)² = 9 : 100.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (3/10)² = 9 : 100.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 4 : 13. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 4 : 13 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "16 : 169",
+      "4 : 13",
+      "169 : 16",
+      "8 : 26"
+    ],
+    "options_hi": [
+      "16 : 169",
+      "4 : 13",
+      "169 : 16",
+      "8 : 26"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Area ratio = (4/13)² = 16 : 169.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (4/13)² = 16 : 169.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 5 : 13. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 5 : 13 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "10 : 26",
+      "25 : 169",
+      "5 : 13",
+      "169 : 25"
+    ],
+    "options_hi": [
+      "10 : 26",
+      "25 : 169",
+      "5 : 13",
+      "169 : 25"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Area ratio = (5/13)² = 25 : 169.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (5/13)² = 25 : 169.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 7 : 11. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 7 : 11 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "7 : 11",
+      "121 : 49",
+      "14 : 22",
+      "49 : 121"
+    ],
+    "options_hi": [
+      "7 : 11",
+      "121 : 49",
+      "14 : 22",
+      "49 : 121"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Area ratio = (7/11)² = 49 : 121.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (7/11)² = 49 : 121.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Sides of two similar triangles are in the ratio 9 : 13. What is the ratio of their areas?",
+    "question_hi": "दो समरूप त्रिभुजों की भुजाएँ 9 : 13 के अनुपात में हैं। इन त्रिभुजों के क्षेत्रफलों का अनुपात क्या होगा?",
+    "options_en": [
+      "81 : 169",
+      "9 : 13",
+      "169 : 81",
+      "18 : 26"
+    ],
+    "options_hi": [
+      "81 : 169",
+      "9 : 13",
+      "169 : 81",
+      "18 : 26"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Area ratio = (9/13)² = 81 : 169.",
+    "explanation_hi": "क्षेत्रफलों का अनुपात = (9/13)² = 81 : 169.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 1 : 4. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 1 : 4 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "2 : 1",
+      "2 : 3",
+      "1 : 2",
+      "1 : 4"
+    ],
+    "options_hi": [
+      "2 : 1",
+      "2 : 3",
+      "1 : 2",
+      "1 : 4"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Side ratio = √(1/4) = 1 : 2.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(1/4) = 1 : 2.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 4 : 9. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 4 : 9 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "2 : 3",
+      "4 : 9",
+      "3 : 2",
+      "3 : 4"
+    ],
+    "options_hi": [
+      "2 : 3",
+      "4 : 9",
+      "3 : 2",
+      "3 : 4"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Side ratio = √(4/9) = 2 : 3.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(4/9) = 2 : 3.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 9 : 16. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 9 : 16 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "3 : 4",
+      "9 : 16",
+      "4 : 3",
+      "4 : 5"
+    ],
+    "options_hi": [
+      "3 : 4",
+      "9 : 16",
+      "4 : 3",
+      "4 : 5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Side ratio = √(9/16) = 3 : 4.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(9/16) = 3 : 4.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 9 : 25. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 9 : 25 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "5 : 3",
+      "4 : 6",
+      "3 : 5",
+      "9 : 25"
+    ],
+    "options_hi": [
+      "5 : 3",
+      "4 : 6",
+      "3 : 5",
+      "9 : 25"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Side ratio = √(9/25) = 3 : 5.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(9/25) = 3 : 5.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 16 : 25. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 16 : 25 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "16 : 25",
+      "5 : 4",
+      "5 : 6",
+      "4 : 5"
+    ],
+    "options_hi": [
+      "16 : 25",
+      "5 : 4",
+      "5 : 6",
+      "4 : 5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Side ratio = √(16/25) = 4 : 5.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(16/25) = 4 : 5.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 4 : 25. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 4 : 25 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "2 : 5",
+      "4 : 25",
+      "5 : 2",
+      "3 : 6"
+    ],
+    "options_hi": [
+      "2 : 5",
+      "4 : 25",
+      "5 : 2",
+      "3 : 6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Side ratio = √(4/25) = 2 : 5.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(4/25) = 2 : 5.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 16 : 49. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 16 : 49 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "4 : 7",
+      "16 : 49",
+      "7 : 4",
+      "5 : 8"
+    ],
+    "options_hi": [
+      "4 : 7",
+      "16 : 49",
+      "7 : 4",
+      "5 : 8"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Side ratio = √(16/49) = 4 : 7.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(16/49) = 4 : 7.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 25 : 49. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 25 : 49 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "7 : 5",
+      "6 : 8",
+      "5 : 7",
+      "25 : 49"
+    ],
+    "options_hi": [
+      "7 : 5",
+      "6 : 8",
+      "5 : 7",
+      "25 : 49"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Side ratio = √(25/49) = 5 : 7.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(25/49) = 5 : 7.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 9 : 49. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 9 : 49 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "7 : 3",
+      "4 : 8",
+      "3 : 7",
+      "9 : 49"
+    ],
+    "options_hi": [
+      "7 : 3",
+      "4 : 8",
+      "3 : 7",
+      "9 : 49"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Side ratio = √(9/49) = 3 : 7.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(9/49) = 3 : 7.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 25 : 64. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 25 : 64 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "8 : 5",
+      "6 : 9",
+      "5 : 8",
+      "25 : 64"
+    ],
+    "options_hi": [
+      "8 : 5",
+      "6 : 9",
+      "5 : 8",
+      "25 : 64"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Side ratio = √(25/64) = 5 : 8.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(25/64) = 5 : 8.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 16 : 81. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 16 : 81 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "5 : 10",
+      "4 : 9",
+      "16 : 81",
+      "9 : 4"
+    ],
+    "options_hi": [
+      "5 : 10",
+      "4 : 9",
+      "16 : 81",
+      "9 : 4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Side ratio = √(16/81) = 4 : 9.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(16/81) = 4 : 9.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 25 : 81. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 25 : 81 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "5 : 9",
+      "25 : 81",
+      "9 : 5",
+      "6 : 10"
+    ],
+    "options_hi": [
+      "5 : 9",
+      "25 : 81",
+      "9 : 5",
+      "6 : 10"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Side ratio = √(25/81) = 5 : 9.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(25/81) = 5 : 9.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 36 : 49. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 36 : 49 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "7 : 8",
+      "6 : 7",
+      "36 : 49",
+      "7 : 6"
+    ],
+    "options_hi": [
+      "7 : 8",
+      "6 : 7",
+      "36 : 49",
+      "7 : 6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Side ratio = √(36/49) = 6 : 7.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(36/49) = 6 : 7.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 49 : 64. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 49 : 64 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "49 : 64",
+      "8 : 7",
+      "8 : 9",
+      "7 : 8"
+    ],
+    "options_hi": [
+      "49 : 64",
+      "8 : 7",
+      "8 : 9",
+      "7 : 8"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Side ratio = √(49/64) = 7 : 8.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(49/64) = 7 : 8.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 49 : 81. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 49 : 81 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "8 : 10",
+      "7 : 9",
+      "49 : 81",
+      "9 : 7"
+    ],
+    "options_hi": [
+      "8 : 10",
+      "7 : 9",
+      "49 : 81",
+      "9 : 7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Side ratio = √(49/81) = 7 : 9.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(49/81) = 7 : 9.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 64 : 81. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 64 : 81 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "8 : 9",
+      "64 : 81",
+      "9 : 8",
+      "9 : 10"
+    ],
+    "options_hi": [
+      "8 : 9",
+      "64 : 81",
+      "9 : 8",
+      "9 : 10"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Side ratio = √(64/81) = 8 : 9.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(64/81) = 8 : 9.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 4 : 49. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 4 : 49 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "2 : 7",
+      "4 : 49",
+      "7 : 2",
+      "3 : 8"
+    ],
+    "options_hi": [
+      "2 : 7",
+      "4 : 49",
+      "7 : 2",
+      "3 : 8"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Side ratio = √(4/49) = 2 : 7.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(4/49) = 2 : 7.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 9 : 64. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 9 : 64 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "9 : 64",
+      "8 : 3",
+      "4 : 9",
+      "3 : 8"
+    ],
+    "options_hi": [
+      "9 : 64",
+      "8 : 3",
+      "4 : 9",
+      "3 : 8"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Side ratio = √(9/64) = 3 : 8.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(9/64) = 3 : 8.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 25 : 36. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 25 : 36 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "25 : 36",
+      "6 : 5",
+      "6 : 7",
+      "5 : 6"
+    ],
+    "options_hi": [
+      "25 : 36",
+      "6 : 5",
+      "6 : 7",
+      "5 : 6"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Side ratio = √(25/36) = 5 : 6.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(25/36) = 5 : 6.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 49 : 100. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 49 : 100 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "49 : 100",
+      "10 : 7",
+      "8 : 11",
+      "7 : 10"
+    ],
+    "options_hi": [
+      "49 : 100",
+      "10 : 7",
+      "8 : 11",
+      "7 : 10"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Side ratio = √(49/100) = 7 : 10.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(49/100) = 7 : 10.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 81 : 100. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 81 : 100 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "10 : 11",
+      "9 : 10",
+      "81 : 100",
+      "10 : 9"
+    ],
+    "options_hi": [
+      "10 : 11",
+      "9 : 10",
+      "81 : 100",
+      "10 : 9"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Side ratio = √(81/100) = 9 : 10.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(81/100) = 9 : 10.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 16 : 121. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 16 : 121 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "16 : 121",
+      "11 : 4",
+      "5 : 12",
+      "4 : 11"
+    ],
+    "options_hi": [
+      "16 : 121",
+      "11 : 4",
+      "5 : 12",
+      "4 : 11"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Side ratio = √(16/121) = 4 : 11.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(16/121) = 4 : 11.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 25 : 121. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 25 : 121 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "5 : 11",
+      "25 : 121",
+      "11 : 5",
+      "6 : 12"
+    ],
+    "options_hi": [
+      "5 : 11",
+      "25 : 121",
+      "11 : 5",
+      "6 : 12"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Side ratio = √(25/121) = 5 : 11.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(25/121) = 5 : 11.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 9 : 121. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 9 : 121 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "4 : 12",
+      "3 : 11",
+      "9 : 121",
+      "11 : 3"
+    ],
+    "options_hi": [
+      "4 : 12",
+      "3 : 11",
+      "9 : 121",
+      "11 : 3"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Side ratio = √(9/121) = 3 : 11.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(9/121) = 3 : 11.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 4 : 81. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 4 : 81 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "4 : 81",
+      "9 : 2",
+      "3 : 10",
+      "2 : 9"
+    ],
+    "options_hi": [
+      "4 : 81",
+      "9 : 2",
+      "3 : 10",
+      "2 : 9"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Side ratio = √(4/81) = 2 : 9.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(4/81) = 2 : 9.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 36 : 121. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 36 : 121 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "11 : 6",
+      "7 : 12",
+      "6 : 11",
+      "36 : 121"
+    ],
+    "options_hi": [
+      "11 : 6",
+      "7 : 12",
+      "6 : 11",
+      "36 : 121"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Side ratio = √(36/121) = 6 : 11.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(36/121) = 6 : 11.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 49 : 144. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 49 : 144 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "8 : 13",
+      "7 : 12",
+      "49 : 144",
+      "12 : 7"
+    ],
+    "options_hi": [
+      "8 : 13",
+      "7 : 12",
+      "49 : 144",
+      "12 : 7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Side ratio = √(49/144) = 7 : 12.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(49/144) = 7 : 12.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 25 : 144. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 25 : 144 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "5 : 12",
+      "25 : 144",
+      "12 : 5",
+      "6 : 13"
+    ],
+    "options_hi": [
+      "5 : 12",
+      "25 : 144",
+      "12 : 5",
+      "6 : 13"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Side ratio = √(25/144) = 5 : 12.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(25/144) = 5 : 12.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 64 : 121. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 64 : 121 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "11 : 8",
+      "9 : 12",
+      "8 : 11",
+      "64 : 121"
+    ],
+    "options_hi": [
+      "11 : 8",
+      "9 : 12",
+      "8 : 11",
+      "64 : 121"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Side ratio = √(64/121) = 8 : 11.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(64/121) = 8 : 11.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The areas of two similar triangles are in the ratio 81 : 121. Find the ratio of their corresponding sides.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात 81 : 121 है। उनकी संगत भुजाओं का अनुपात क्या होगा?",
+    "options_en": [
+      "10 : 12",
+      "9 : 11",
+      "81 : 121",
+      "11 : 9"
+    ],
+    "options_hi": [
+      "10 : 12",
+      "9 : 11",
+      "81 : 121",
+      "11 : 9"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Side ratio = √(81/121) = 9 : 11.",
+    "explanation_hi": "संगत भुजाओं का अनुपात = √(81/121) = 9 : 11.",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 3 cm and BC = 4 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 3 cm तथा BC = 4 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "5 cm",
+      "7 cm",
+      "4 cm",
+      "5 cm (1)"
+    ],
+    "options_hi": [
+      "5 cm",
+      "7 cm",
+      "4 cm",
+      "5 cm (1)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "AC = √(3² + 4²) = √(25) = 5 cm.",
+    "explanation_hi": "AC = √(3² + 4²) = 5 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 5 cm and BC = 12 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 5 cm तथा BC = 12 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "12 cm",
+      "17 cm",
+      "13 cm",
+      "15 cm"
+    ],
+    "options_hi": [
+      "12 cm",
+      "17 cm",
+      "13 cm",
+      "15 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "AC = √(5² + 12²) = √(169) = 13 cm.",
+    "explanation_hi": "AC = √(5² + 12²) = 13 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 8 cm and BC = 15 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 8 cm तथा BC = 15 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "23 cm",
+      "17 cm",
+      "19 cm",
+      "16 cm"
+    ],
+    "options_hi": [
+      "23 cm",
+      "17 cm",
+      "19 cm",
+      "16 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "AC = √(8² + 15²) = √(289) = 17 cm.",
+    "explanation_hi": "AC = √(8² + 15²) = 17 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 7 cm and BC = 24 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 7 cm तथा BC = 24 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "25 cm",
+      "27 cm",
+      "24 cm",
+      "31 cm"
+    ],
+    "options_hi": [
+      "25 cm",
+      "27 cm",
+      "24 cm",
+      "31 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "AC = √(7² + 24²) = √(625) = 25 cm.",
+    "explanation_hi": "AC = √(7² + 24²) = 25 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 9 cm and BC = 40 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 9 cm तथा BC = 40 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "43 cm",
+      "40 cm",
+      "49 cm",
+      "41 cm"
+    ],
+    "options_hi": [
+      "43 cm",
+      "40 cm",
+      "49 cm",
+      "41 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "AC = √(9² + 40²) = √(1681) = 41 cm.",
+    "explanation_hi": "AC = √(9² + 40²) = 41 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 6 cm and BC = 8 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 6 cm तथा BC = 8 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "14 cm",
+      "10 cm",
+      "12 cm",
+      "9 cm"
+    ],
+    "options_hi": [
+      "14 cm",
+      "10 cm",
+      "12 cm",
+      "9 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "AC = √(6² + 8²) = √(100) = 10 cm.",
+    "explanation_hi": "AC = √(6² + 8²) = 10 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 9 cm and BC = 12 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 9 cm तथा BC = 12 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "21 cm",
+      "15 cm",
+      "17 cm",
+      "14 cm"
+    ],
+    "options_hi": [
+      "21 cm",
+      "15 cm",
+      "17 cm",
+      "14 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "AC = √(9² + 12²) = √(225) = 15 cm.",
+    "explanation_hi": "AC = √(9² + 12²) = 15 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 12 cm and BC = 16 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 12 cm तथा BC = 16 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "28 cm",
+      "20 cm",
+      "22 cm",
+      "19 cm"
+    ],
+    "options_hi": [
+      "28 cm",
+      "20 cm",
+      "22 cm",
+      "19 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "AC = √(12² + 16²) = √(400) = 20 cm.",
+    "explanation_hi": "AC = √(12² + 16²) = 20 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 15 cm and BC = 20 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 15 cm तथा BC = 20 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "25 cm",
+      "27 cm",
+      "24 cm",
+      "35 cm"
+    ],
+    "options_hi": [
+      "25 cm",
+      "27 cm",
+      "24 cm",
+      "35 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "AC = √(15² + 20²) = √(625) = 25 cm.",
+    "explanation_hi": "AC = √(15² + 20²) = 25 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 10 cm and BC = 24 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 10 cm तथा BC = 24 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "25 cm",
+      "34 cm",
+      "26 cm",
+      "28 cm"
+    ],
+    "options_hi": [
+      "25 cm",
+      "34 cm",
+      "26 cm",
+      "28 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "AC = √(10² + 24²) = √(676) = 26 cm.",
+    "explanation_hi": "AC = √(10² + 24²) = 26 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 15 cm and BC = 36 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 15 cm तथा BC = 36 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "39 cm",
+      "41 cm",
+      "38 cm",
+      "51 cm"
+    ],
+    "options_hi": [
+      "39 cm",
+      "41 cm",
+      "38 cm",
+      "51 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "AC = √(15² + 36²) = √(1521) = 39 cm.",
+    "explanation_hi": "AC = √(15² + 36²) = 39 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 12 cm and BC = 35 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 12 cm तथा BC = 35 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "37 cm",
+      "39 cm",
+      "36 cm",
+      "47 cm"
+    ],
+    "options_hi": [
+      "37 cm",
+      "39 cm",
+      "36 cm",
+      "47 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "AC = √(12² + 35²) = √(1369) = 37 cm.",
+    "explanation_hi": "AC = √(12² + 35²) = 37 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 16 cm and BC = 30 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 16 cm तथा BC = 30 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "34 cm",
+      "36 cm",
+      "33 cm",
+      "46 cm"
+    ],
+    "options_hi": [
+      "34 cm",
+      "36 cm",
+      "33 cm",
+      "46 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "AC = √(16² + 30²) = √(1156) = 34 cm.",
+    "explanation_hi": "AC = √(16² + 30²) = 34 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 20 cm and BC = 21 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 20 cm तथा BC = 21 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "29 cm",
+      "31 cm",
+      "28 cm",
+      "41 cm"
+    ],
+    "options_hi": [
+      "29 cm",
+      "31 cm",
+      "28 cm",
+      "41 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "AC = √(20² + 21²) = √(841) = 29 cm.",
+    "explanation_hi": "AC = √(20² + 21²) = 29 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 14 cm and BC = 48 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 14 cm तथा BC = 48 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "49 cm",
+      "62 cm",
+      "50 cm",
+      "52 cm"
+    ],
+    "options_hi": [
+      "49 cm",
+      "62 cm",
+      "50 cm",
+      "52 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "AC = √(14² + 48²) = √(2500) = 50 cm.",
+    "explanation_hi": "AC = √(14² + 48²) = 50 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 18 cm and BC = 24 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 18 cm तथा BC = 24 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "30 cm",
+      "32 cm",
+      "29 cm",
+      "42 cm"
+    ],
+    "options_hi": [
+      "30 cm",
+      "32 cm",
+      "29 cm",
+      "42 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "AC = √(18² + 24²) = √(900) = 30 cm.",
+    "explanation_hi": "AC = √(18² + 24²) = 30 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 21 cm and BC = 28 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 21 cm तथा BC = 28 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "49 cm",
+      "35 cm",
+      "37 cm",
+      "34 cm"
+    ],
+    "options_hi": [
+      "49 cm",
+      "35 cm",
+      "37 cm",
+      "34 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "AC = √(21² + 28²) = √(1225) = 35 cm.",
+    "explanation_hi": "AC = √(21² + 28²) = 35 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 24 cm and BC = 32 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 24 cm तथा BC = 32 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "56 cm",
+      "40 cm",
+      "42 cm",
+      "39 cm"
+    ],
+    "options_hi": [
+      "56 cm",
+      "40 cm",
+      "42 cm",
+      "39 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "AC = √(24² + 32²) = √(1600) = 40 cm.",
+    "explanation_hi": "AC = √(24² + 32²) = 40 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 27 cm and BC = 36 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 27 cm तथा BC = 36 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "63 cm",
+      "45 cm",
+      "47 cm",
+      "44 cm"
+    ],
+    "options_hi": [
+      "63 cm",
+      "45 cm",
+      "47 cm",
+      "44 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "AC = √(27² + 36²) = √(2025) = 45 cm.",
+    "explanation_hi": "AC = √(27² + 36²) = 45 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 30 cm and BC = 40 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 30 cm तथा BC = 40 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "49 cm",
+      "70 cm",
+      "50 cm",
+      "52 cm"
+    ],
+    "options_hi": [
+      "49 cm",
+      "70 cm",
+      "50 cm",
+      "52 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "AC = √(30² + 40²) = √(2500) = 50 cm.",
+    "explanation_hi": "AC = √(30² + 40²) = 50 cm.",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 12 cm and BC = 5 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 12 cm तथा BC = 5 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "12 cm",
+      "17 cm",
+      "13 cm",
+      "15 cm"
+    ],
+    "options_hi": [
+      "12 cm",
+      "17 cm",
+      "13 cm",
+      "15 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "AC = √(12² + 5²) = √(169) = 13 cm.",
+    "explanation_hi": "AC = √(12² + 5²) = 13 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 15 cm and BC = 8 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 15 cm तथा BC = 8 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "23 cm",
+      "17 cm",
+      "19 cm",
+      "16 cm"
+    ],
+    "options_hi": [
+      "23 cm",
+      "17 cm",
+      "19 cm",
+      "16 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "AC = √(15² + 8²) = √(289) = 17 cm.",
+    "explanation_hi": "AC = √(15² + 8²) = 17 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 24 cm and BC = 7 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 24 cm तथा BC = 7 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "25 cm",
+      "27 cm",
+      "24 cm",
+      "31 cm"
+    ],
+    "options_hi": [
+      "25 cm",
+      "27 cm",
+      "24 cm",
+      "31 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "AC = √(24² + 7²) = √(625) = 25 cm.",
+    "explanation_hi": "AC = √(24² + 7²) = 25 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 24 cm and BC = 10 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 24 cm तथा BC = 10 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "25 cm",
+      "34 cm",
+      "26 cm",
+      "28 cm"
+    ],
+    "options_hi": [
+      "25 cm",
+      "34 cm",
+      "26 cm",
+      "28 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "AC = √(24² + 10²) = √(676) = 26 cm.",
+    "explanation_hi": "AC = √(24² + 10²) = 26 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 35 cm and BC = 12 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 35 cm तथा BC = 12 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "37 cm",
+      "39 cm",
+      "36 cm",
+      "47 cm"
+    ],
+    "options_hi": [
+      "37 cm",
+      "39 cm",
+      "36 cm",
+      "47 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "AC = √(35² + 12²) = √(1369) = 37 cm.",
+    "explanation_hi": "AC = √(35² + 12²) = 37 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 21 cm and BC = 20 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 21 cm तथा BC = 20 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "29 cm",
+      "31 cm",
+      "28 cm",
+      "41 cm"
+    ],
+    "options_hi": [
+      "29 cm",
+      "31 cm",
+      "28 cm",
+      "41 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "AC = √(21² + 20²) = √(841) = 29 cm.",
+    "explanation_hi": "AC = √(21² + 20²) = 29 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 30 cm and BC = 16 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 30 cm तथा BC = 16 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "34 cm",
+      "36 cm",
+      "33 cm",
+      "46 cm"
+    ],
+    "options_hi": [
+      "34 cm",
+      "36 cm",
+      "33 cm",
+      "46 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "AC = √(30² + 16²) = √(1156) = 34 cm.",
+    "explanation_hi": "AC = √(30² + 16²) = 34 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 36 cm and BC = 15 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 36 cm तथा BC = 15 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "39 cm",
+      "41 cm",
+      "38 cm",
+      "51 cm"
+    ],
+    "options_hi": [
+      "39 cm",
+      "41 cm",
+      "38 cm",
+      "51 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "AC = √(36² + 15²) = √(1521) = 39 cm.",
+    "explanation_hi": "AC = √(36² + 15²) = 39 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 40 cm and BC = 9 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 40 cm तथा BC = 9 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "43 cm",
+      "40 cm",
+      "49 cm",
+      "41 cm"
+    ],
+    "options_hi": [
+      "43 cm",
+      "40 cm",
+      "49 cm",
+      "41 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "AC = √(40² + 9²) = √(1681) = 41 cm.",
+    "explanation_hi": "AC = √(40² + 9²) = 41 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔABC (∠B = 90°), if AB = 48 cm and BC = 14 cm, find hypotenuse AC.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में यदि AB = 48 cm तथा BC = 14 cm हो, तो कर्ण AC ज्ञात कीजिए।",
+    "options_en": [
+      "49 cm",
+      "62 cm",
+      "50 cm",
+      "52 cm"
+    ],
+    "options_hi": [
+      "49 cm",
+      "62 cm",
+      "50 cm",
+      "52 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "AC = √(48² + 14²) = √(2500) = 50 cm.",
+    "explanation_hi": "AC = √(48² + 14²) = 50 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 5 cm and PQ = 3 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 5 cm तथा PQ = 3 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "2 cm",
+      "4 cm (1)",
+      "4 cm",
+      "6 cm"
+    ],
+    "options_hi": [
+      "2 cm",
+      "4 cm (1)",
+      "4 cm",
+      "6 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "QR = √(5² - 3²) = √(16) = 4 cm.",
+    "explanation_hi": "QR = √(5² - 3²) = 4 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 13 cm and PQ = 5 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 13 cm तथा PQ = 5 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "14 cm",
+      "10 cm",
+      "8 cm",
+      "12 cm"
+    ],
+    "options_hi": [
+      "14 cm",
+      "10 cm",
+      "8 cm",
+      "12 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "QR = √(13² - 5²) = √(144) = 12 cm.",
+    "explanation_hi": "QR = √(13² - 5²) = 12 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 17 cm and PQ = 8 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 17 cm तथा PQ = 8 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "9 cm",
+      "15 cm",
+      "17 cm",
+      "13 cm"
+    ],
+    "options_hi": [
+      "9 cm",
+      "15 cm",
+      "17 cm",
+      "13 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "QR = √(17² - 8²) = √(225) = 15 cm.",
+    "explanation_hi": "QR = √(17² - 8²) = 15 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 25 cm and PQ = 7 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 25 cm तथा PQ = 7 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "18 cm",
+      "24 cm",
+      "26 cm",
+      "22 cm"
+    ],
+    "options_hi": [
+      "18 cm",
+      "24 cm",
+      "26 cm",
+      "22 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "QR = √(25² - 7²) = √(576) = 24 cm.",
+    "explanation_hi": "QR = √(25² - 7²) = 24 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 41 cm and PQ = 9 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 41 cm तथा PQ = 9 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "32 cm",
+      "40 cm",
+      "42 cm",
+      "38 cm"
+    ],
+    "options_hi": [
+      "32 cm",
+      "40 cm",
+      "42 cm",
+      "38 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "QR = √(41² - 9²) = √(1600) = 40 cm.",
+    "explanation_hi": "QR = √(41² - 9²) = 40 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 10 cm and PQ = 6 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 10 cm तथा PQ = 6 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "4 cm",
+      "8 cm",
+      "10 cm",
+      "6 cm"
+    ],
+    "options_hi": [
+      "4 cm",
+      "8 cm",
+      "10 cm",
+      "6 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "QR = √(10² - 6²) = √(64) = 8 cm.",
+    "explanation_hi": "QR = √(10² - 6²) = 8 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 15 cm and PQ = 9 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 15 cm तथा PQ = 9 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "14 cm",
+      "10 cm",
+      "6 cm",
+      "12 cm"
+    ],
+    "options_hi": [
+      "14 cm",
+      "10 cm",
+      "6 cm",
+      "12 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "QR = √(15² - 9²) = √(144) = 12 cm.",
+    "explanation_hi": "QR = √(15² - 9²) = 12 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 20 cm and PQ = 12 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 20 cm तथा PQ = 12 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "14 cm",
+      "8 cm",
+      "16 cm",
+      "18 cm"
+    ],
+    "options_hi": [
+      "14 cm",
+      "8 cm",
+      "16 cm",
+      "18 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "QR = √(20² - 12²) = √(256) = 16 cm.",
+    "explanation_hi": "QR = √(20² - 12²) = 16 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 25 cm and PQ = 15 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 25 cm तथा PQ = 15 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "10 cm",
+      "20 cm",
+      "22 cm",
+      "18 cm"
+    ],
+    "options_hi": [
+      "10 cm",
+      "20 cm",
+      "22 cm",
+      "18 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "QR = √(25² - 15²) = √(400) = 20 cm.",
+    "explanation_hi": "QR = √(25² - 15²) = 20 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 26 cm and PQ = 10 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 26 cm तथा PQ = 10 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "16 cm",
+      "24 cm",
+      "26 cm",
+      "22 cm"
+    ],
+    "options_hi": [
+      "16 cm",
+      "24 cm",
+      "26 cm",
+      "22 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "QR = √(26² - 10²) = √(576) = 24 cm.",
+    "explanation_hi": "QR = √(26² - 10²) = 24 cm.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 39 cm and PQ = 15 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 39 cm तथा PQ = 15 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "24 cm",
+      "36 cm",
+      "38 cm",
+      "34 cm"
+    ],
+    "options_hi": [
+      "24 cm",
+      "36 cm",
+      "38 cm",
+      "34 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "QR = √(39² - 15²) = √(1296) = 36 cm.",
+    "explanation_hi": "QR = √(39² - 15²) = 36 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 37 cm and PQ = 12 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 37 cm तथा PQ = 12 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "25 cm",
+      "35 cm",
+      "37 cm",
+      "33 cm"
+    ],
+    "options_hi": [
+      "25 cm",
+      "35 cm",
+      "37 cm",
+      "33 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "QR = √(37² - 12²) = √(1225) = 35 cm.",
+    "explanation_hi": "QR = √(37² - 12²) = 35 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 34 cm and PQ = 16 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 34 cm तथा PQ = 16 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "30 cm",
+      "32 cm",
+      "28 cm",
+      "18 cm"
+    ],
+    "options_hi": [
+      "30 cm",
+      "32 cm",
+      "28 cm",
+      "18 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "QR = √(34² - 16²) = √(900) = 30 cm.",
+    "explanation_hi": "QR = √(34² - 16²) = 30 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 29 cm and PQ = 20 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 29 cm तथा PQ = 20 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "23 cm",
+      "19 cm",
+      "9 cm",
+      "21 cm"
+    ],
+    "options_hi": [
+      "23 cm",
+      "19 cm",
+      "9 cm",
+      "21 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "QR = √(29² - 20²) = √(441) = 21 cm.",
+    "explanation_hi": "QR = √(29² - 20²) = 21 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 50 cm and PQ = 14 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 50 cm तथा PQ = 14 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "36 cm",
+      "48 cm",
+      "50 cm",
+      "46 cm"
+    ],
+    "options_hi": [
+      "36 cm",
+      "48 cm",
+      "50 cm",
+      "46 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "QR = √(50² - 14²) = √(2304) = 48 cm.",
+    "explanation_hi": "QR = √(50² - 14²) = 48 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 30 cm and PQ = 18 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 30 cm तथा PQ = 18 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "12 cm",
+      "24 cm",
+      "26 cm",
+      "22 cm"
+    ],
+    "options_hi": [
+      "12 cm",
+      "24 cm",
+      "26 cm",
+      "22 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "QR = √(30² - 18²) = √(576) = 24 cm.",
+    "explanation_hi": "QR = √(30² - 18²) = 24 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 35 cm and PQ = 21 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 35 cm तथा PQ = 21 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "30 cm",
+      "26 cm",
+      "14 cm",
+      "28 cm"
+    ],
+    "options_hi": [
+      "30 cm",
+      "26 cm",
+      "14 cm",
+      "28 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "QR = √(35² - 21²) = √(784) = 28 cm.",
+    "explanation_hi": "QR = √(35² - 21²) = 28 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 40 cm and PQ = 24 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 40 cm तथा PQ = 24 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "34 cm",
+      "30 cm",
+      "16 cm",
+      "32 cm"
+    ],
+    "options_hi": [
+      "34 cm",
+      "30 cm",
+      "16 cm",
+      "32 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "QR = √(40² - 24²) = √(1024) = 32 cm.",
+    "explanation_hi": "QR = √(40² - 24²) = 32 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 45 cm and PQ = 27 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 45 cm तथा PQ = 27 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "18 cm",
+      "36 cm",
+      "38 cm",
+      "34 cm"
+    ],
+    "options_hi": [
+      "18 cm",
+      "36 cm",
+      "38 cm",
+      "34 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "QR = √(45² - 27²) = √(1296) = 36 cm.",
+    "explanation_hi": "QR = √(45² - 27²) = 36 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 50 cm and PQ = 30 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 50 cm तथा PQ = 30 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "20 cm",
+      "40 cm",
+      "42 cm",
+      "38 cm"
+    ],
+    "options_hi": [
+      "20 cm",
+      "40 cm",
+      "42 cm",
+      "38 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "QR = √(50² - 30²) = √(1600) = 40 cm.",
+    "explanation_hi": "QR = √(50² - 30²) = 40 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 13 cm and PQ = 12 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 13 cm तथा PQ = 12 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "5 cm",
+      "7 cm",
+      "3 cm",
+      "1 cm"
+    ],
+    "options_hi": [
+      "5 cm",
+      "7 cm",
+      "3 cm",
+      "1 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "QR = √(13² - 12²) = √(25) = 5 cm.",
+    "explanation_hi": "QR = √(13² - 12²) = 5 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 17 cm and PQ = 15 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 17 cm तथा PQ = 15 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "2 cm",
+      "8 cm",
+      "10 cm",
+      "6 cm"
+    ],
+    "options_hi": [
+      "2 cm",
+      "8 cm",
+      "10 cm",
+      "6 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "QR = √(17² - 15²) = √(64) = 8 cm.",
+    "explanation_hi": "QR = √(17² - 15²) = 8 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 25 cm and PQ = 24 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 25 cm तथा PQ = 24 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "5 cm",
+      "1 cm",
+      "7 cm",
+      "9 cm"
+    ],
+    "options_hi": [
+      "5 cm",
+      "1 cm",
+      "7 cm",
+      "9 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "QR = √(25² - 24²) = √(49) = 7 cm.",
+    "explanation_hi": "QR = √(25² - 24²) = 7 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 26 cm and PQ = 24 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 26 cm तथा PQ = 24 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "2 cm",
+      "10 cm",
+      "12 cm",
+      "8 cm"
+    ],
+    "options_hi": [
+      "2 cm",
+      "10 cm",
+      "12 cm",
+      "8 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "QR = √(26² - 24²) = √(100) = 10 cm.",
+    "explanation_hi": "QR = √(26² - 24²) = 10 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In right-angled ΔPQR (∠Q = 90°), hypotenuse PR = 37 cm and PQ = 35 cm. Find QR.",
+    "question_hi": "समकोण ΔPQR (∠Q = 90°) में कर्ण PR = 37 cm तथा PQ = 35 cm है। QR की लंबाई क्या होगी?",
+    "options_en": [
+      "14 cm",
+      "10 cm",
+      "2 cm",
+      "12 cm"
+    ],
+    "options_hi": [
+      "14 cm",
+      "10 cm",
+      "2 cm",
+      "12 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "QR = √(37² - 35²) = √(144) = 12 cm.",
+    "explanation_hi": "QR = √(37² - 35²) = 12 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Find the altitude of an equilateral triangle of side 2 cm.",
+    "question_hi": "2 cm भुजा वाले एक समबाहु त्रिभुज का शीर्षलंब (ऊँचाई) ज्ञात कीजिए।",
+    "options_en": [
+      "1√3 cm",
+      "2√3 cm",
+      "1√2 cm",
+      "2 cm"
+    ],
+    "options_hi": [
+      "1√3 cm",
+      "2√3 cm",
+      "1√2 cm",
+      "2 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Altitude = (√3/2) × side = (√3/2) × 2 = 1√3 cm.",
+    "explanation_hi": "शीर्षलंब = (√3/2) × 2 = 1√3 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Find the altitude of an equilateral triangle of side 4 cm.",
+    "question_hi": "4 cm भुजा वाले एक समबाहु त्रिभुज का शीर्षलंब (ऊँचाई) ज्ञात कीजिए।",
+    "options_en": [
+      "2√2 cm",
+      "4 cm",
+      "2√3 cm",
+      "4√3 cm"
+    ],
+    "options_hi": [
+      "2√2 cm",
+      "4 cm",
+      "2√3 cm",
+      "4√3 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Altitude = (√3/2) × side = (√3/2) × 4 = 2√3 cm.",
+    "explanation_hi": "शीर्षलंब = (√3/2) × 4 = 2√3 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Find the altitude of an equilateral triangle of side 6 cm.",
+    "question_hi": "6 cm भुजा वाले एक समबाहु त्रिभुज का शीर्षलंब (ऊँचाई) ज्ञात कीजिए।",
+    "options_en": [
+      "3√3 cm",
+      "6√3 cm",
+      "3√2 cm",
+      "6 cm"
+    ],
+    "options_hi": [
+      "3√3 cm",
+      "6√3 cm",
+      "3√2 cm",
+      "6 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Altitude = (√3/2) × side = (√3/2) × 6 = 3√3 cm.",
+    "explanation_hi": "शीर्षलंब = (√3/2) × 6 = 3√3 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Find the altitude of an equilateral triangle of side 8 cm.",
+    "question_hi": "8 cm भुजा वाले एक समबाहु त्रिभुज का शीर्षलंब (ऊँचाई) ज्ञात कीजिए।",
+    "options_en": [
+      "8 cm",
+      "4√3 cm",
+      "8√3 cm",
+      "4√2 cm"
+    ],
+    "options_hi": [
+      "8 cm",
+      "4√3 cm",
+      "8√3 cm",
+      "4√2 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Altitude = (√3/2) × side = (√3/2) × 8 = 4√3 cm.",
+    "explanation_hi": "शीर्षलंब = (√3/2) × 8 = 4√3 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Find the altitude of an equilateral triangle of side 10 cm.",
+    "question_hi": "10 cm भुजा वाले एक समबाहु त्रिभुज का शीर्षलंब (ऊँचाई) ज्ञात कीजिए।",
+    "options_en": [
+      "10√3 cm",
+      "5√2 cm",
+      "10 cm",
+      "5√3 cm"
+    ],
+    "options_hi": [
+      "10√3 cm",
+      "5√2 cm",
+      "10 cm",
+      "5√3 cm"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Altitude = (√3/2) × side = (√3/2) × 10 = 5√3 cm.",
+    "explanation_hi": "शीर्षलंब = (√3/2) × 10 = 5√3 cm.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Find the altitude of an equilateral triangle of side 12 cm.",
+    "question_hi": "12 cm भुजा वाले एक समबाहु त्रिभुज का शीर्षलंब (ऊँचाई) ज्ञात कीजिए।",
+    "options_en": [
+      "6√2 cm",
+      "12 cm",
+      "6√3 cm",
+      "12√3 cm"
+    ],
+    "options_hi": [
+      "6√2 cm",
+      "12 cm",
+      "6√3 cm",
+      "12√3 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Altitude = (√3/2) × side = (√3/2) × 12 = 6√3 cm.",
+    "explanation_hi": "शीर्षलंब = (√3/2) × 12 = 6√3 cm.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Find the altitude of an equilateral triangle of side 14 cm.",
+    "question_hi": "14 cm भुजा वाले एक समबाहु त्रिभुज का शीर्षलंब (ऊँचाई) ज्ञात कीजिए।",
+    "options_en": [
+      "7√3 cm",
+      "14√3 cm",
+      "7√2 cm",
+      "14 cm"
+    ],
+    "options_hi": [
+      "7√3 cm",
+      "14√3 cm",
+      "7√2 cm",
+      "14 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Altitude = (√3/2) × side = (√3/2) × 14 = 7√3 cm.",
+    "explanation_hi": "शीर्षलंब = (√3/2) × 14 = 7√3 cm.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Find the altitude of an equilateral triangle of side 16 cm.",
+    "question_hi": "16 cm भुजा वाले एक समबाहु त्रिभुज का शीर्षलंब (ऊँचाई) ज्ञात कीजिए।",
+    "options_en": [
+      "8√3 cm",
+      "16√3 cm",
+      "8√2 cm",
+      "16 cm"
+    ],
+    "options_hi": [
+      "8√3 cm",
+      "16√3 cm",
+      "8√2 cm",
+      "16 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Altitude = (√3/2) × side = (√3/2) × 16 = 8√3 cm.",
+    "explanation_hi": "शीर्षलंब = (√3/2) × 16 = 8√3 cm.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Find the altitude of an equilateral triangle of side 18 cm.",
+    "question_hi": "18 cm भुजा वाले एक समबाहु त्रिभुज का शीर्षलंब (ऊँचाई) ज्ञात कीजिए।",
+    "options_en": [
+      "18 cm",
+      "9√3 cm",
+      "18√3 cm",
+      "9√2 cm"
+    ],
+    "options_hi": [
+      "18 cm",
+      "9√3 cm",
+      "18√3 cm",
+      "9√2 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Altitude = (√3/2) × side = (√3/2) × 18 = 9√3 cm.",
+    "explanation_hi": "शीर्षलंब = (√3/2) × 18 = 9√3 cm.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Find the altitude of an equilateral triangle of side 20 cm.",
+    "question_hi": "20 cm भुजा वाले एक समबाहु त्रिभुज का शीर्षलंब (ऊँचाई) ज्ञात कीजिए।",
+    "options_en": [
+      "10√3 cm",
+      "20√3 cm",
+      "10√2 cm",
+      "20 cm"
+    ],
+    "options_hi": [
+      "10√3 cm",
+      "20√3 cm",
+      "10√2 cm",
+      "20 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Altitude = (√3/2) × side = (√3/2) × 20 = 10√3 cm.",
+    "explanation_hi": "शीर्षलंब = (√3/2) × 20 = 10√3 cm.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "A ladder 10 m long reaches a window 8 m above the ground. Find the distance of the foot of the ladder from the wall.",
+    "question_hi": "10 m लंबी एक सीढ़ी जमीन से 8 m ऊँची खिड़की तक पहुँचती है। दीवार के आधार से सीढ़ी के निचले सिरे की दूरी है:",
+    "options_en": [
+      "6 m",
+      "2 m",
+      "18 m",
+      "4 m"
+    ],
+    "options_hi": [
+      "6 m",
+      "2 m",
+      "18 m",
+      "4 m"
+    ],
+    "correct_index": 0,
+    "explanation_en": "√(10² - 8²) = √36 = 6 m.",
+    "explanation_hi": "√(10² - 8²) = 6 m.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "A ladder 13 m long reaches a window 12 m high. Find the distance of its foot from the wall.",
+    "question_hi": "13 m लंबी सीढ़ी 12 m ऊँची खिड़की तक पहुँचती है। दीवार से सीढ़ी के पाद की दूरी है:",
+    "options_en": [
+      "9 m",
+      "5 m",
+      "1 m",
+      "7 m"
+    ],
+    "options_hi": [
+      "9 m",
+      "5 m",
+      "1 m",
+      "7 m"
+    ],
+    "correct_index": 1,
+    "explanation_en": "√(13² - 12²) = √25 = 5 m.",
+    "explanation_hi": "√(13² - 12²) = 5 m.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If the diagonals of a rhombus are 12 cm and 16 cm, find the side of the rhombus.",
+    "question_hi": "यदि किसी समचतुर्भुज के विकर्ण 12 cm और 16 cm हैं, तो उसकी प्रत्येक भुजा की लंबाई है:",
+    "options_en": [
+      "8 cm",
+      "10 cm",
+      "20 cm",
+      "14 cm"
+    ],
+    "options_hi": [
+      "8 cm",
+      "10 cm",
+      "20 cm",
+      "14 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Side = √((12/2)² + (16/2)²) = √(6² + 8²) = 10 cm.",
+    "explanation_hi": "भुजा = √(6² + 8²) = 10 cm.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If the diagonals of a rhombus are 24 cm and 10 cm, find its side.",
+    "question_hi": "यदि समचतुर्भुज के विकर्ण 24 cm और 10 cm हैं, तो भुजा ज्ञात कीजिए।",
+    "options_en": [
+      "12 cm",
+      "26 cm",
+      "13 cm",
+      "17 cm"
+    ],
+    "options_hi": [
+      "12 cm",
+      "26 cm",
+      "13 cm",
+      "17 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "√(12² + 5²) = √169 = 13 cm.",
+    "explanation_hi": "√(12² + 5²) = 13 cm.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Find the diagonal of a square of side 8 cm.",
+    "question_hi": "8 cm भुजा वाले वर्ग का विकर्ण ज्ञात कीजिए।",
+    "options_en": [
+      "16 cm",
+      "4√2 cm",
+      "8√2 cm",
+      "8 cm"
+    ],
+    "options_hi": [
+      "16 cm",
+      "4√2 cm",
+      "8√2 cm",
+      "8 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Diagonal = side × √2 = 8√2 cm.",
+    "explanation_hi": "वर्ग का विकर्ण = भुजा × √2 = 8√2 cm.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Find the diagonal of a rectangle with sides 12 cm and 5 cm.",
+    "question_hi": "12 cm और 5 cm भुजाओं वाले आयत का विकर्ण क्या होगा?",
+    "options_en": [
+      "7 cm",
+      "60 cm",
+      "13 cm",
+      "17 cm"
+    ],
+    "options_hi": [
+      "7 cm",
+      "60 cm",
+      "13 cm",
+      "17 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "√(12² + 5²) = 13 cm.",
+    "explanation_hi": "√(12² + 5²) = 13 cm.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In ΔABC ~ ΔPQR, if ∠A = 47° and ∠Q = 83°, find ∠C.",
+    "question_hi": "यदि ΔABC ~ ΔPQR में ∠A = 47° तथा ∠Q = 83° हो, तो ∠C का मान होगा:",
+    "options_en": [
+      "60°",
+      "50°",
+      "47°",
+      "83°"
+    ],
+    "options_hi": [
+      "60°",
+      "50°",
+      "47°",
+      "83°"
+    ],
+    "correct_index": 1,
+    "explanation_en": "∠B = ∠Q = 83°, so ∠C = 180° - (47° + 83°) = 50°.",
+    "explanation_hi": "∠B = ∠Q = 83°, अतः ∠C = 180° - 130° = 50°.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In ΔABC ~ ΔDEF, if ∠A = 55° and ∠E = 65°, find ∠C.",
+    "question_hi": "यदि ΔABC ~ ΔDEF में ∠A = 55° तथा ∠E = 65° हो, तो ∠C ज्ञात कीजिए।",
+    "options_en": [
+      "65°",
+      "70°",
+      "60°",
+      "55°"
+    ],
+    "options_hi": [
+      "65°",
+      "70°",
+      "60°",
+      "55°"
+    ],
+    "correct_index": 2,
+    "explanation_en": "∠B = ∠E = 65°, so ∠C = 180° - (55° + 65°) = 60°.",
+    "explanation_hi": "∠C = 180° - (55° + 65°) = 60°.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If ΔABC ~ ΔDEF, BC = 3 cm, EF = 4 cm, and ar(ΔABC) = 54 cm², find ar(ΔDEF).",
+    "question_hi": "ΔABC ~ ΔDEF में BC = 3 cm, EF = 4 cm और क्षेत्रफल(ΔABC) = 54 cm² है, तो क्षेत्रफल(ΔDEF) है:",
+    "options_en": [
+      "64 cm²",
+      "108 cm²",
+      "96 cm²",
+      "72 cm²"
+    ],
+    "options_hi": [
+      "64 cm²",
+      "108 cm²",
+      "96 cm²",
+      "72 cm²"
+    ],
+    "correct_index": 2,
+    "explanation_en": "54 / ar(DEF) = (3/4)² = 9/16 ⇒ ar(DEF) = 54 × 16 / 9 = 96 cm².",
+    "explanation_hi": "क्षेत्रफल(ΔDEF) = 54 × (16/9) = 96 cm².",
+    "batch_number": 10
+  },
+  {
+    "question_en": "A vertical pole 6 m long casts a shadow 4 m long. At the same time a tower casts a shadow 28 m long. Find the tower's height.",
+    "question_hi": "6 m ऊँचा ऊर्ध्वाधर स्तंभ 4 m लंबी छाया बनाता है। उसी समय एक मीनार 28 m लंबी छाया बनाती है। मीनार की ऊँचाई है:",
+    "options_en": [
+      "24 m",
+      "42 m",
+      "36 m",
+      "48 m"
+    ],
+    "options_hi": [
+      "24 m",
+      "42 m",
+      "36 m",
+      "48 m"
+    ],
+    "correct_index": 1,
+    "explanation_en": "h/28 = 6/4 ⇒ h = 42 m.",
+    "explanation_hi": "h/28 = 6/4 ⇒ h = 42 m.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In ΔABC, AB = 6√3 cm, AC = 12 cm, BC = 6 cm. Find ∠B.",
+    "question_hi": "ΔABC में AB = 6√3 cm, AC = 12 cm, BC = 6 cm है, तो ∠B का मान है:",
+    "options_en": [
+      "90°",
+      "60°",
+      "45°",
+      "30°"
+    ],
+    "options_hi": [
+      "90°",
+      "60°",
+      "45°",
+      "30°"
+    ],
+    "correct_index": 0,
+    "explanation_en": "AB² + BC² = 108 + 36 = 144 = AC², so ∠B = 90°.",
+    "explanation_hi": "AB² + BC² = 144 = AC², अतः ∠B = 90°.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In ΔABC, D and E are midpoints of AB and AC. If BC = 14 cm, find DE.",
+    "question_hi": "ΔABC में D और E क्रमशः AB और AC के मध्य बिंदु हैं। यदि BC = 14 cm है, तो DE की लंबाई है:",
+    "options_en": [
+      "28 cm",
+      "3.5 cm",
+      "7 cm",
+      "14 cm"
+    ],
+    "options_hi": [
+      "28 cm",
+      "3.5 cm",
+      "7 cm",
+      "14 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "By midpoint theorem, DE = BC/2 = 7 cm.",
+    "explanation_hi": "मध्य बिंदु प्रमेय से DE = BC/2 = 7 cm.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The areas of two similar triangles are 81 cm² and 49 cm². If altitude of first is 4.5 cm, find altitude of second.",
+    "question_hi": "दो समरूप त्रिभुजों के क्षेत्रफल 81 cm² और 49 cm² हैं। पहले की ऊँचाई 4.5 cm हो, तो दूसरे की ऊँचाई है:",
+    "options_en": [
+      "5.5 cm",
+      "3.5 cm",
+      "4.0 cm",
+      "2.7 cm"
+    ],
+    "options_hi": [
+      "5.5 cm",
+      "3.5 cm",
+      "4.0 cm",
+      "2.7 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "h₂/4.5 = √(49/81) = 7/9 ⇒ h₂ = 3.5 cm.",
+    "explanation_hi": "h₂ = 4.5 × (7/9) = 3.5 cm.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Two poles of heights 6 m and 11 m stand 12 m apart on a plane ground. Find distance between their tops.",
+    "question_hi": "समतल भूमि पर 6 m और 11 m ऊँचे दो खंभे 12 m की दूरी पर खड़े हैं। उनके शीर्षों के बीच की दूरी है:",
+    "options_en": [
+      "11 m",
+      "13 m",
+      "17 m",
+      "15 m"
+    ],
+    "options_hi": [
+      "11 m",
+      "13 m",
+      "17 m",
+      "15 m"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Vertical difference = 11 - 6 = 5 m; distance = √(12² + 5²) = 13 m.",
+    "explanation_hi": "दूरी = √(12² + 5²) = 13 m.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which of the following sides form a right-angled triangle?",
+    "question_hi": "निम्नलिखित में से कौन-सी भुजाएँ एक समकोण त्रिभुज बनाती हैं?",
+    "options_en": [
+      "7 cm, 24 cm, 25 cm",
+      "4 cm, 5 cm, 6 cm",
+      "5 cm, 7 cm, 9 cm",
+      "6 cm, 8 cm, 12 cm"
+    ],
+    "options_hi": [
+      "7 cm, 24 cm, 25 cm",
+      "4 cm, 5 cm, 6 cm",
+      "5 cm, 7 cm, 9 cm",
+      "6 cm, 8 cm, 12 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "7² + 24² = 49 + 576 = 625 = 25².",
+    "explanation_hi": "7² + 24² = 625 = 25².",
+    "batch_number": 10
+  }
+]
