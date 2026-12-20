@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
   },
   outputFileTracingIncludes: {
     "/api/papers/[paperId]/file": ["./storage/papers/**"],
+    "/api/**": ["./src/lib/seed-*.json"],
+    "/admin": ["./src/lib/seed-*.json"],
+    "/": ["./src/lib/seed-*.json"],
   },
   async rewrites() {
     return [

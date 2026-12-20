@@ -138,6 +138,43 @@ export function AppShell({
     document.documentElement.lang = lang === "hi" ? "hi" : "en";
   }, [lang]);
 
+  // Restore last active tab & chapter across page reloads
+  useEffect(() => {
+    if (!user || typeof window === "undefined") return;
+    try {
+      const saved = window.sessionStorage.getItem("jauhar_nav_state");
+      if (saved) {
+        const parsed = JSON.parse(saved) as { tab?: string; chapterId?: string | null };
+        if (
+          parsed.tab === "home" ||
+          parsed.tab === "subjects" ||
+          parsed.tab === "papers" ||
+          parsed.tab === "calendar" ||
+          parsed.tab === "doubt"
+        ) {
+          setActiveTab(parsed.tab);
+        }
+        if (typeof parsed.chapterId === "string" && parsed.chapterId) {
+          setActiveChapterId(parsed.chapterId);
+        }
+      }
+    } catch {
+      // ignore invalid storage
+    }
+  }, [user?.id]);
+
+  useEffect(() => {
+    if (!user || typeof window === "undefined") return;
+    try {
+      window.sessionStorage.setItem(
+        "jauhar_nav_state",
+        JSON.stringify({ tab: activeTab, chapterId: activeChapterId })
+      );
+    } catch {
+      // ignore quota errors
+    }
+  }, [user?.id, activeTab, activeChapterId]);
+
   async function refreshSessionAndDashboard() {
     const meRes = await fetch("/api/auth/me");
     const meData = await meRes.json();
@@ -245,6 +282,13 @@ export function AppShell({
   }
 
   async function handleLogout() {
+    if (typeof window !== "undefined") {
+      try {
+        window.sessionStorage.removeItem("jauhar_nav_state");
+      } catch {
+        // ignore
+      }
+    }
     await Promise.all([
       fetch("/api/auth/logout", { method: "POST" }),
       signOutFirebase(),

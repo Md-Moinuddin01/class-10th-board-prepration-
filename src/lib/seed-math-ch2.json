@@ -1,0 +1,4002 @@
+[
+  {
+    "question_en": "What is the maximum number of zeros of a quadratic polynomial?",
+    "question_hi": "एक द्विघात बहुपद के अधिकतम कितने शून्यक हो सकते हैं?",
+    "options_en": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A quadratic polynomial has degree 2, so it can have at most 2 real zeros.",
+    "explanation_hi": "द्विघात बहुपद की घात 2 होती है, इसलिए इसके अधिकतम 2 वास्तविक शून्यक हो सकते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the degree of a linear polynomial ax + b (a ≠ 0)?",
+    "question_hi": "रैखिक बहुपद ax + b (a ≠ 0) की घात क्या होती है?",
+    "options_en": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "options_hi": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The highest power of x in ax + b is 1, so its degree is 1.",
+    "explanation_hi": "ax + b में x की उच्चतम घात 1 है, इसलिए इसकी घात 1 होती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "The graph of a linear polynomial y = ax + b (a ≠ 0) is always a:",
+    "question_hi": "रैखिक बहुपद y = ax + b (a ≠ 0) का आलेख हमेशा होता है:",
+    "options_en": [
+      "Straight line",
+      "Parabola",
+      "Circle",
+      "Hyperbola"
+    ],
+    "options_hi": [
+      "सरल रेखा",
+      "परवलय",
+      "वृत्त",
+      "अतिपरवलय"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Every linear equation in two variables represents a straight line.",
+    "explanation_hi": "दो चरों वाला प्रत्येक रैखिक समीकरण एक सरल रेखा को दर्शाता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "The graph of a quadratic polynomial y = ax² + bx + c (a ≠ 0) is:",
+    "question_hi": "द्विघात बहुपद y = ax² + bx + c (a ≠ 0) का आलेख होता है:",
+    "options_en": [
+      "Straight line",
+      "Parabola",
+      "Ellipse",
+      "Polygon"
+    ],
+    "options_hi": [
+      "सरल रेखा",
+      "परवलय",
+      "दीर्घवृत्त",
+      "बहुभुज"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A quadratic polynomial always graphs as a U-shaped curve called a parabola.",
+    "explanation_hi": "द्विघात बहुपद का आलेख हमेशा U-आकार का वक्र होता है जिसे परवलय कहते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "When does the parabola y = ax² + bx + c open upwards?",
+    "question_hi": "परवलय y = ax² + bx + c का मुँह ऊपर की ओर कब खुलता है?",
+    "options_en": [
+      "a > 0",
+      "a < 0",
+      "a = 0",
+      "c > 0"
+    ],
+    "options_hi": [
+      "a > 0",
+      "a < 0",
+      "a = 0",
+      "c > 0"
+    ],
+    "correct_index": 0,
+    "explanation_en": "When the leading coefficient a > 0, the parabola opens upwards.",
+    "explanation_hi": "जब x² का गुणांक a > 0 होता है, तब परवलय ऊपर की ओर खुलता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "When does the parabola y = ax² + bx + c open downwards?",
+    "question_hi": "परवलय y = ax² + bx + c का मुँह नीचे की ओर कब खुलता है?",
+    "options_en": [
+      "a > 0",
+      "a < 0",
+      "b < 0",
+      "c < 0"
+    ],
+    "options_hi": [
+      "a > 0",
+      "a < 0",
+      "b < 0",
+      "c < 0"
+    ],
+    "correct_index": 1,
+    "explanation_en": "When a < 0, the parabola opens downwards.",
+    "explanation_hi": "जब a < 0 होता है, तब परवलय नीचे की ओर खुलता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "How many zeros does a cubic polynomial have at most?",
+    "question_hi": "एक त्रिघात बहुपद के अधिकतम कितने शून्यक हो सकते हैं?",
+    "options_en": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A cubic polynomial has degree 3, so it has at most 3 zeros.",
+    "explanation_hi": "त्रिघात बहुपद की घात 3 होती है, इसलिए इसके अधिकतम 3 शून्यक होते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the degree of a non-zero constant polynomial such as 7?",
+    "question_hi": "शून्येतर अचर बहुपद जैसे 7 की घात क्या होती है?",
+    "options_en": [
+      "0",
+      "1",
+      "7",
+      "Undefined"
+    ],
+    "options_hi": [
+      "0",
+      "1",
+      "7",
+      "अपरिभाषित"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A non-zero constant c = c·x⁰ has degree 0.",
+    "explanation_hi": "शून्येतर अचर बहुपद c = c·x⁰ की घात 0 होती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the degree of the zero polynomial 0?",
+    "question_hi": "शून्य बहुपद (0) की घात क्या होती है?",
+    "options_en": [
+      "0",
+      "1",
+      "-1",
+      "Not defined"
+    ],
+    "options_hi": [
+      "0",
+      "1",
+      "-1",
+      "अपरिभाषित"
+    ],
+    "correct_index": 3,
+    "explanation_en": "By convention, the degree of the zero polynomial is not defined.",
+    "explanation_hi": "गणित में शून्य बहुपद की घात अपरिभाषित (Not defined) मानी जाती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In the division algorithm p(x) = g(x)q(x) + r(x) with g(x) ≠ 0, which condition holds for r(x)?",
+    "question_hi": "विभाजन एल्गोरिथ्म p(x) = g(x)q(x) + r(x), g(x) ≠ 0 में r(x) के लिए कौन-सी शर्त सत्य है?",
+    "options_en": [
+      "r(x) = 0 or deg r(x) < deg g(x)",
+      "deg r(x) > deg g(x)",
+      "deg r(x) = deg g(x)",
+      "r(x) is always 1"
+    ],
+    "options_hi": [
+      "r(x) = 0 या घात r(x) < घात g(x)",
+      "घात r(x) > घात g(x)",
+      "घात r(x) = घात g(x)",
+      "r(x) हमेशा 1 होता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Either remainder r(x) is 0 or its degree is strictly less than the degree of divisor g(x).",
+    "explanation_hi": "शेषफल r(x) या तो 0 होता है या उसकी घात भाजक g(x) की घात से कम होती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "If the graph of y = p(x) intersects the x-axis at 3 distinct points, how many real zeros does p(x) have?",
+    "question_hi": "यदि y = p(x) का आलेख x-अक्ष को 3 भिन्न बिंदुओं पर काटता है, तो p(x) के कितने वास्तविक शून्यक होंगे?",
+    "options_en": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Each x-intercept of y = p(x) corresponds to a real zero of p(x).",
+    "explanation_hi": "y = p(x) का आलेख x-अक्ष को जितने बिंदुओं पर काटता है, उतने ही वास्तविक शून्यक होते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "If the graph of y = p(x) does not intersect or touch the x-axis at all, the number of real zeros of p(x) is:",
+    "question_hi": "यदि y = p(x) का आलेख x-अक्ष को कहीं भी नहीं काटता या स्पर्श करता, तो p(x) के वास्तविक शून्यकों की संख्या है:",
+    "options_en": [
+      "0",
+      "1",
+      "2",
+      "Infinite"
+    ],
+    "options_hi": [
+      "0",
+      "1",
+      "2",
+      "अनंत"
+    ],
+    "correct_index": 0,
+    "explanation_en": "No x-axis intersection means p(x) has 0 real zeros.",
+    "explanation_hi": "x-अक्ष से कोई प्रतिच्छेदन न होने का अर्थ है 0 वास्तविक शून्यक।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following algebraic expressions is NOT a polynomial?",
+    "question_hi": "निम्नलिखित में से कौन-सा बीजीय व्यंजक एक बहुपद नहीं है?",
+    "options_en": [
+      "x² + 3x + 1",
+      "x + 1/x",
+      "2x³ - 5",
+      "√2 x + 7"
+    ],
+    "options_hi": [
+      "x² + 3x + 1",
+      "x + 1/x",
+      "2x³ - 5",
+      "√2 x + 7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In x + 1/x = x + x⁻¹, the exponent of x is -1, which is not a whole number.",
+    "explanation_hi": "x + 1/x = x + x⁻¹ में x का घातांक -1 है, जो पूर्ण संख्या नहीं है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is NOT a polynomial?",
+    "question_hi": "निम्नलिखित में से कौन बहुपद नहीं है?",
+    "options_en": [
+      "x² - 4x + 4",
+      "3x + 5",
+      "√x + 3",
+      "x³ + 1"
+    ],
+    "options_hi": [
+      "x² - 4x + 4",
+      "3x + 5",
+      "√x + 3",
+      "x³ + 1"
+    ],
+    "correct_index": 2,
+    "explanation_en": "√x = x^(1/2) has a fractional exponent, so √x + 3 is not a polynomial.",
+    "explanation_hi": "√x = x^(1/2) में चर का घातांक भिन्न (1/2) है, इसलिए यह बहुपद नहीं है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "If x - a is a factor of polynomial p(x), then p(a) equals:",
+    "question_hi": "यदि (x - a) बहुपद p(x) का एक गुणनखंड है, तो p(a) का मान होगा:",
+    "options_en": [
+      "a",
+      "1",
+      "0",
+      "-a"
+    ],
+    "options_hi": [
+      "a",
+      "1",
+      "0",
+      "-a"
+    ],
+    "correct_index": 2,
+    "explanation_en": "By the Factor Theorem, (x - a) is a factor of p(x) if and only if p(a) = 0.",
+    "explanation_hi": "गुणनखंड प्रमेय के अनुसार (x - a), p(x) का गुणनखंड तभी होता है जब p(a) = 0 हो।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "For a cubic polynomial ax³ + bx² + cx + d (a ≠ 0) with zeros α, β, γ, the sum α + β + γ is:",
+    "question_hi": "त्रिघात बहुपद ax³ + bx² + cx + d (a ≠ 0) के शून्यकों α, β, γ का योग (α + β + γ) होता है:",
+    "options_en": [
+      "-b/a",
+      "b/a",
+      "c/a",
+      "-d/a"
+    ],
+    "options_hi": [
+      "-b/a",
+      "b/a",
+      "c/a",
+      "-d/a"
+    ],
+    "correct_index": 0,
+    "explanation_en": "For a cubic polynomial, α + β + γ = -(coefficient of x²)/(coefficient of x³) = -b/a.",
+    "explanation_hi": "त्रिघात बहुपद के लिए α + β + γ = -b/a होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "For a cubic polynomial ax³ + bx² + cx + d (a ≠ 0) with zeros α, β, γ, αβ + βγ + γα equals:",
+    "question_hi": "त्रिघात बहुपद ax³ + bx² + cx + d (a ≠ 0) के शून्यकों α, β, γ के लिए αβ + βγ + γα का मान है:",
+    "options_en": [
+      "-b/a",
+      "c/a",
+      "-c/a",
+      "-d/a"
+    ],
+    "options_hi": [
+      "-b/a",
+      "c/a",
+      "-c/a",
+      "-d/a"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The sum of products of zeros taken two at a time is c/a.",
+    "explanation_hi": "दो-दो शून्यकों के गुणनफलों का योग c/a होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "For a cubic polynomial ax³ + bx² + cx + d (a ≠ 0) with zeros α, β, γ, the product αβγ is:",
+    "question_hi": "त्रिघात बहुपद ax³ + bx² + cx + d (a ≠ 0) के शून्यकों का गुणनफल αβγ होता है:",
+    "options_en": [
+      "d/a",
+      "-d/a",
+      "c/a",
+      "-b/a"
+    ],
+    "options_hi": [
+      "d/a",
+      "-d/a",
+      "c/a",
+      "-b/a"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The product of all three zeros of ax³ + bx² + cx + d is -d/a.",
+    "explanation_hi": "त्रिघात बहुपद के तीनों शून्यकों का गुणनफल -d/a होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "A quadratic polynomial whose sum of zeros is S and product of zeros is P can be written as:",
+    "question_hi": "वह द्विघात बहुपद जिसके शून्यकों का योग S तथा गुणनफल P है, लिखा जा सकता है:",
+    "options_en": [
+      "x² + Sx + P",
+      "x² - Sx + P",
+      "x² - Px + S",
+      "x² + Px - S"
+    ],
+    "options_hi": [
+      "x² + Sx + P",
+      "x² - Sx + P",
+      "x² - Px + S",
+      "x² + Px - S"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The standard quadratic polynomial with sum S and product P is k(x² - Sx + P).",
+    "explanation_hi": "शून्यकों के योग S और गुणनफल P वाला द्विघात बहुपद k(x² - Sx + P) होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "When p(x) is divided by (x - 1) and leaves remainder 0, then x = 1 is a:",
+    "question_hi": "जब p(x) को (x - 1) से भाग देने पर शेषफल 0 प्राप्त होता है, तो x = 1 बहुपद का है:",
+    "options_en": [
+      "Zero of p(x)",
+      "Degree of p(x)",
+      "Coefficient",
+      "Constant term"
+    ],
+    "options_hi": [
+      "p(x) का शून्यक",
+      "p(x) की घात",
+      "गुणांक",
+      "अचर पद"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Zero remainder means p(1) = 0, so 1 is a zero of p(x).",
+    "explanation_hi": "शेषफल 0 होने का अर्थ p(1) = 0 है, इसलिए 1 बहुपद p(x) का शून्यक है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = x² + 5x + 6.",
+    "question_hi": "द्विघात बहुपद p(x) = x² + 5x + 6 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "5",
+      "6",
+      "-6",
+      "-5"
+    ],
+    "options_hi": [
+      "5",
+      "6",
+      "-6",
+      "-5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(5)/1 = -5.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(5)/1 = -5.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = x² - 7x + 12.",
+    "question_hi": "द्विघात बहुपद p(x) = x² - 7x + 12 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "-7",
+      "12",
+      "-12",
+      "7"
+    ],
+    "options_hi": [
+      "-7",
+      "12",
+      "-12",
+      "7"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(-7)/1 = 7.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(-7)/1 = 7.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = x² + 3x - 10.",
+    "question_hi": "द्विघात बहुपद p(x) = x² + 3x - 10 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "-10",
+      "10",
+      "-3",
+      "3"
+    ],
+    "options_hi": [
+      "-10",
+      "10",
+      "-3",
+      "3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(3)/1 = -3.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(3)/1 = -3.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 2x² - 8x + 6.",
+    "question_hi": "द्विघात बहुपद p(x) = 2x² - 8x + 6 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "-4",
+      "3",
+      "-3"
+    ],
+    "options_hi": [
+      "4",
+      "-4",
+      "3",
+      "-3"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(-8)/2 = 4.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(-8)/2 = 4.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 3x² - 6x + 2.",
+    "question_hi": "द्विघात बहुपद p(x) = 3x² - 6x + 2 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "2",
+      "-2",
+      "0.6666666666666666",
+      "-0.6666666666666666"
+    ],
+    "options_hi": [
+      "2",
+      "-2",
+      "0.6666666666666666",
+      "-0.6666666666666666"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(-6)/3 = 2.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(-6)/3 = 2.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 2x² + 5x - 3.",
+    "question_hi": "द्विघात बहुपद p(x) = 2x² + 5x - 3 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "-1.5",
+      "1.5",
+      "-2.5",
+      "2.5"
+    ],
+    "options_hi": [
+      "-1.5",
+      "1.5",
+      "-2.5",
+      "2.5"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(5)/2 = -2.5.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(5)/2 = -2.5.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 4x² - 12x + 5.",
+    "question_hi": "द्विघात बहुपद p(x) = 4x² - 12x + 5 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "3",
+      "-3",
+      "1.25",
+      "-1.25"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "1.25",
+      "-1.25"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(-12)/4 = 3.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(-12)/4 = 3.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 5x² + 15x + 2.",
+    "question_hi": "द्विघात बहुपद p(x) = 5x² + 15x + 2 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "0.4",
+      "-0.4",
+      "-3",
+      "3"
+    ],
+    "options_hi": [
+      "0.4",
+      "-0.4",
+      "-3",
+      "3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(15)/5 = -3.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(15)/5 = -3.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = x² - 9x + 14.",
+    "question_hi": "द्विघात बहुपद p(x) = x² - 9x + 14 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "-14",
+      "9",
+      "-9",
+      "14"
+    ],
+    "options_hi": [
+      "-14",
+      "9",
+      "-9",
+      "14"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(-9)/1 = 9.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(-9)/1 = 9.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 2x² - 10x + 7.",
+    "question_hi": "द्विघात बहुपद p(x) = 2x² - 10x + 7 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "-3.5",
+      "5",
+      "-5",
+      "3.5"
+    ],
+    "options_hi": [
+      "-3.5",
+      "5",
+      "-5",
+      "3.5"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(-10)/2 = 5.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(-10)/2 = 5.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 3x² + 9x - 4.",
+    "question_hi": "द्विघात बहुपद p(x) = 3x² + 9x - 4 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "-1.3333333333333333",
+      "1.3333333333333333",
+      "-3",
+      "3"
+    ],
+    "options_hi": [
+      "-1.3333333333333333",
+      "1.3333333333333333",
+      "-3",
+      "3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(9)/3 = -3.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(9)/3 = -3.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 4x² + 8x - 1.",
+    "question_hi": "द्विघात बहुपद p(x) = 4x² + 8x - 1 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "2",
+      "-0.25",
+      "0.25",
+      "-2"
+    ],
+    "options_hi": [
+      "2",
+      "-0.25",
+      "0.25",
+      "-2"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(8)/4 = -2.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(8)/4 = -2.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = x² + 11x + 24.",
+    "question_hi": "द्विघात बहुपद p(x) = x² + 11x + 24 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "24",
+      "-24",
+      "-11",
+      "11"
+    ],
+    "options_hi": [
+      "24",
+      "-24",
+      "-11",
+      "11"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(11)/1 = -11.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(11)/1 = -11.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 6x² - 18x + 5.",
+    "question_hi": "द्विघात बहुपद p(x) = 6x² - 18x + 5 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "3",
+      "-3",
+      "0.8333333333333334",
+      "-0.8333333333333334"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "0.8333333333333334",
+      "-0.8333333333333334"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(-18)/6 = 3.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(-18)/6 = 3.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 2x² + 14x + 9.",
+    "question_hi": "द्विघात बहुपद p(x) = 2x² + 14x + 9 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "-4.5",
+      "-7",
+      "7",
+      "4.5"
+    ],
+    "options_hi": [
+      "-4.5",
+      "-7",
+      "7",
+      "4.5"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(14)/2 = -7.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(14)/2 = -7.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 5x² - 20x + 3.",
+    "question_hi": "द्विघात बहुपद p(x) = 5x² - 20x + 3 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "-4",
+      "0.6",
+      "-0.6"
+    ],
+    "options_hi": [
+      "4",
+      "-4",
+      "0.6",
+      "-0.6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(-20)/5 = 4.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(-20)/5 = 4.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 3x² + 12x + 7.",
+    "question_hi": "द्विघात बहुपद p(x) = 3x² + 12x + 7 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "-2.3333333333333335",
+      "-4",
+      "4",
+      "2.3333333333333335"
+    ],
+    "options_hi": [
+      "-2.3333333333333335",
+      "-4",
+      "4",
+      "2.3333333333333335"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(12)/3 = -4.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(12)/3 = -4.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = x² - 13x + 30.",
+    "question_hi": "द्विघात बहुपद p(x) = x² - 13x + 30 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "-13",
+      "30",
+      "-30",
+      "13"
+    ],
+    "options_hi": [
+      "-13",
+      "30",
+      "-30",
+      "13"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(-13)/1 = 13.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(-13)/1 = 13.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 7x² - 21x + 4.",
+    "question_hi": "द्विघात बहुपद p(x) = 7x² - 21x + 4 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "3",
+      "-3",
+      "0.5714285714285714",
+      "-0.5714285714285714"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "0.5714285714285714",
+      "-0.5714285714285714"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(-21)/7 = 3.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(-21)/7 = 3.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 2x² - 16x + 11.",
+    "question_hi": "द्विघात बहुपद p(x) = 2x² - 16x + 11 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "5.5",
+      "-5.5",
+      "8",
+      "-8"
+    ],
+    "options_hi": [
+      "5.5",
+      "-5.5",
+      "8",
+      "-8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(-16)/2 = 8.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(-16)/2 = 8.",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 4x² + 16x + 3.",
+    "question_hi": "द्विघात बहुपद p(x) = 4x² + 16x + 3 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "-0.75",
+      "-4",
+      "4",
+      "0.75"
+    ],
+    "options_hi": [
+      "-0.75",
+      "-4",
+      "4",
+      "0.75"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(16)/4 = -4.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(16)/4 = -4.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = x² + 8x + 15.",
+    "question_hi": "द्विघात बहुपद p(x) = x² + 8x + 15 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "-15",
+      "-8",
+      "8",
+      "15"
+    ],
+    "options_hi": [
+      "-15",
+      "-8",
+      "8",
+      "15"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(8)/1 = -8.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(8)/1 = -8.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 3x² - 15x + 8.",
+    "question_hi": "द्विघात बहुपद p(x) = 3x² - 15x + 8 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "-2.6666666666666665",
+      "5",
+      "-5",
+      "2.6666666666666665"
+    ],
+    "options_hi": [
+      "-2.6666666666666665",
+      "5",
+      "-5",
+      "2.6666666666666665"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(-15)/3 = 5.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(-15)/3 = 5.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 5x² + 25x + 6.",
+    "question_hi": "द्विघात बहुपद p(x) = 5x² + 25x + 6 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "5",
+      "1.2",
+      "-1.2",
+      "-5"
+    ],
+    "options_hi": [
+      "5",
+      "1.2",
+      "-1.2",
+      "-5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(25)/5 = -5.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(25)/5 = -5.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the sum of zeros (α + β) of the quadratic polynomial p(x) = 2x² + 12x + 5.",
+    "question_hi": "द्विघात बहुपद p(x) = 2x² + 12x + 5 के शून्यकों का योग (α + β) ज्ञात कीजिए।",
+    "options_en": [
+      "-6",
+      "6",
+      "2.5",
+      "-2.5"
+    ],
+    "options_hi": [
+      "-6",
+      "6",
+      "2.5",
+      "-2.5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sum of zeros α + β = -b/a = -(12)/2 = -6.",
+    "explanation_hi": "शून्यकों का योग α + β = -b/a = -(12)/2 = -6.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = x² + 4x + 3.",
+    "question_hi": "बहुपद p(x) = x² + 4x + 3 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "3",
+      "-3",
+      "-4",
+      "4"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "-4",
+      "4"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Product of zeros αβ = c/a = 3/1 = 3.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = 3/1 = 3.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = x² - 5x - 6.",
+    "question_hi": "बहुपद p(x) = x² - 5x - 6 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "-6",
+      "6",
+      "5",
+      "-5"
+    ],
+    "options_hi": [
+      "-6",
+      "6",
+      "5",
+      "-5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Product of zeros αβ = c/a = -6/1 = -6.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = -6/1 = -6.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 2x² + 7x + 6.",
+    "question_hi": "बहुपद p(x) = 2x² + 7x + 6 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "3",
+      "-3",
+      "-3.5",
+      "3.5"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "-3.5",
+      "3.5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Product of zeros αβ = c/a = 6/2 = 3.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = 6/2 = 3.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 3x² - 5x + 9.",
+    "question_hi": "बहुपद p(x) = 3x² - 5x + 9 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "3",
+      "-3",
+      "1.6666666666666667",
+      "-1.6666666666666667"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "1.6666666666666667",
+      "-1.6666666666666667"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Product of zeros αβ = c/a = 9/3 = 3.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = 9/3 = 3.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 4x² + 3x - 8.",
+    "question_hi": "बहुपद p(x) = 4x² + 3x - 8 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "2",
+      "-0.75",
+      "0.75",
+      "-2"
+    ],
+    "options_hi": [
+      "2",
+      "-0.75",
+      "0.75",
+      "-2"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Product of zeros αβ = c/a = -8/4 = -2.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = -8/4 = -2.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 5x² - 2x + 15.",
+    "question_hi": "बहुपद p(x) = 5x² - 2x + 15 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "3",
+      "-3",
+      "0.4",
+      "-0.4"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "0.4",
+      "-0.4"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Product of zeros αβ = c/a = 15/5 = 3.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = 15/5 = 3.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 2x² - 9x - 10.",
+    "question_hi": "बहुपद p(x) = 2x² - 9x - 10 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "5",
+      "4.5",
+      "-4.5",
+      "-5"
+    ],
+    "options_hi": [
+      "5",
+      "4.5",
+      "-4.5",
+      "-5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Product of zeros αβ = c/a = -10/2 = -5.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = -10/2 = -5.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 3x² + 4x - 12.",
+    "question_hi": "बहुपद p(x) = 3x² + 4x - 12 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "1.3333333333333333",
+      "-4",
+      "4",
+      "-1.3333333333333333"
+    ],
+    "options_hi": [
+      "1.3333333333333333",
+      "-4",
+      "4",
+      "-1.3333333333333333"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Product of zeros αβ = c/a = -12/3 = -4.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = -12/3 = -4.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = x² + 6x + 8.",
+    "question_hi": "बहुपद p(x) = x² + 6x + 8 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "-6",
+      "6",
+      "8",
+      "-8"
+    ],
+    "options_hi": [
+      "-6",
+      "6",
+      "8",
+      "-8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Product of zeros αβ = c/a = 8/1 = 8.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = 8/1 = 8.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 6x² - 7x + 12.",
+    "question_hi": "बहुपद p(x) = 6x² - 7x + 12 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "2",
+      "-2",
+      "1.1666666666666667",
+      "-1.1666666666666667"
+    ],
+    "options_hi": [
+      "2",
+      "-2",
+      "1.1666666666666667",
+      "-1.1666666666666667"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Product of zeros αβ = c/a = 12/6 = 2.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = 12/6 = 2.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 2x² + 3x + 14.",
+    "question_hi": "बहुपद p(x) = 2x² + 3x + 14 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "-7",
+      "-1.5",
+      "1.5",
+      "7"
+    ],
+    "options_hi": [
+      "-7",
+      "-1.5",
+      "1.5",
+      "7"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Product of zeros αβ = c/a = 14/2 = 7.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = 14/2 = 7.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 4x² - 5x + 20.",
+    "question_hi": "बहुपद p(x) = 4x² - 5x + 20 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "-1.25",
+      "5",
+      "-5",
+      "1.25"
+    ],
+    "options_hi": [
+      "-1.25",
+      "5",
+      "-5",
+      "1.25"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Product of zeros αβ = c/a = 20/4 = 5.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = 20/4 = 5.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 3x² + 8x + 18.",
+    "question_hi": "बहुपद p(x) = 3x² + 8x + 18 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "2.6666666666666665",
+      "6",
+      "-6",
+      "-2.6666666666666665"
+    ],
+    "options_hi": [
+      "2.6666666666666665",
+      "6",
+      "-6",
+      "-2.6666666666666665"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Product of zeros αβ = c/a = 18/3 = 6.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = 18/3 = 6.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 5x² + 6x - 25.",
+    "question_hi": "बहुपद p(x) = 5x² + 6x - 25 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "5",
+      "-1.2",
+      "1.2",
+      "-5"
+    ],
+    "options_hi": [
+      "5",
+      "-1.2",
+      "1.2",
+      "-5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Product of zeros αβ = c/a = -25/5 = -5.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = -25/5 = -5.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 2x² - x - 16.",
+    "question_hi": "बहुपद p(x) = 2x² - x - 16 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "-0.5",
+      "-8",
+      "8",
+      "0.5"
+    ],
+    "options_hi": [
+      "-0.5",
+      "-8",
+      "8",
+      "0.5"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Product of zeros αβ = c/a = -16/2 = -8.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = -16/2 = -8.",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = x² - 8x + 12.",
+    "question_hi": "बहुपद p(x) = x² - 8x + 12 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "8",
+      "-8",
+      "12",
+      "-12"
+    ],
+    "options_hi": [
+      "8",
+      "-8",
+      "12",
+      "-12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Product of zeros αβ = c/a = 12/1 = 12.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = 12/1 = 12.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 7x² - 3x + 14.",
+    "question_hi": "बहुपद p(x) = 7x² - 3x + 14 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "2",
+      "-2",
+      "0.42857142857142855",
+      "-0.42857142857142855"
+    ],
+    "options_hi": [
+      "2",
+      "-2",
+      "0.42857142857142855",
+      "-0.42857142857142855"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Product of zeros αβ = c/a = 14/7 = 2.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = 14/7 = 2.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 4x² + 9x - 16.",
+    "question_hi": "बहुपद p(x) = 4x² + 9x - 16 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "2.25",
+      "-4",
+      "4",
+      "-2.25"
+    ],
+    "options_hi": [
+      "2.25",
+      "-4",
+      "4",
+      "-2.25"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Product of zeros αβ = c/a = -16/4 = -4.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = -16/4 = -4.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 3x² - 11x + 21.",
+    "question_hi": "बहुपद p(x) = 3x² - 11x + 21 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "-7",
+      "3.6666666666666665",
+      "-3.6666666666666665",
+      "7"
+    ],
+    "options_hi": [
+      "-7",
+      "3.6666666666666665",
+      "-3.6666666666666665",
+      "7"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Product of zeros αβ = c/a = 21/3 = 7.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = 21/3 = 7.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 5x² + x + 30.",
+    "question_hi": "बहुपद p(x) = 5x² + x + 30 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "0.2",
+      "6",
+      "-6",
+      "-0.2"
+    ],
+    "options_hi": [
+      "0.2",
+      "6",
+      "-6",
+      "-0.2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Product of zeros αβ = c/a = 30/5 = 6.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = 30/5 = 6.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 6x² + 5x - 24.",
+    "question_hi": "बहुपद p(x) = 6x² + 5x - 24 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "0.8333333333333334",
+      "-4",
+      "4",
+      "-0.8333333333333334"
+    ],
+    "options_hi": [
+      "0.8333333333333334",
+      "-4",
+      "4",
+      "-0.8333333333333334"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Product of zeros αβ = c/a = -24/6 = -4.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = -24/6 = -4.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 2x² + 11x + 22.",
+    "question_hi": "बहुपद p(x) = 2x² + 11x + 22 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "11",
+      "-11",
+      "-5.5",
+      "5.5"
+    ],
+    "options_hi": [
+      "11",
+      "-11",
+      "-5.5",
+      "5.5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Product of zeros αβ = c/a = 22/2 = 11.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = 22/2 = 11.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = x² + 10x - 24.",
+    "question_hi": "बहुपद p(x) = x² + 10x - 24 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "-10",
+      "10",
+      "-24",
+      "24"
+    ],
+    "options_hi": [
+      "-10",
+      "10",
+      "-24",
+      "24"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Product of zeros αβ = c/a = -24/1 = -24.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = -24/1 = -24.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 8x² - 5x + 32.",
+    "question_hi": "बहुपद p(x) = 8x² - 5x + 32 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "4",
+      "-4",
+      "0.625",
+      "-0.625"
+    ],
+    "options_hi": [
+      "4",
+      "-4",
+      "0.625",
+      "-0.625"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Product of zeros αβ = c/a = 32/8 = 4.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = 32/8 = 4.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Find the product of zeros (αβ) of the polynomial p(x) = 3x² + 2x - 27.",
+    "question_hi": "बहुपद p(x) = 3x² + 2x - 27 के शून्यकों का गुणनफल (αβ) क्या होगा?",
+    "options_en": [
+      "-9",
+      "9",
+      "-0.6666666666666666",
+      "0.6666666666666666"
+    ],
+    "options_hi": [
+      "-9",
+      "9",
+      "-0.6666666666666666",
+      "0.6666666666666666"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Product of zeros αβ = c/a = -27/3 = -9.",
+    "explanation_hi": "शून्यकों का गुणनफल αβ = c/a = -27/3 = -9.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If p(x) = x² - 3x + 2, find the value of p(2).",
+    "question_hi": "यदि p(x) = x² - 3x + 2 है, तो p(2) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "options_hi": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "p(2) = 1(2)² + (-3)(2) + (2) = 4 + (-6) + (2) = 0.",
+    "explanation_hi": "p(2) = 1(2)² + (-3)(2) + (2) = 0.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If p(x) = x² + 2x - 5, find the value of p(3).",
+    "question_hi": "यदि p(x) = x² + 2x - 5 है, तो p(3) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "10",
+      "12",
+      "8",
+      "-10"
+    ],
+    "options_hi": [
+      "10",
+      "12",
+      "8",
+      "-10"
+    ],
+    "correct_index": 0,
+    "explanation_en": "p(3) = 1(3)² + (2)(3) + (-5) = 9 + (6) + (-5) = 10.",
+    "explanation_hi": "p(3) = 1(3)² + (2)(3) + (-5) = 10.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If p(x) = 2x² - x + 4, find the value of p(-1).",
+    "question_hi": "यदि p(x) = 2x² - x + 4 है, तो p(-1) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "9",
+      "5",
+      "-7",
+      "7"
+    ],
+    "options_hi": [
+      "9",
+      "5",
+      "-7",
+      "7"
+    ],
+    "correct_index": 3,
+    "explanation_en": "p(-1) = 2(-1)² + (-1)(-1) + (4) = 2 + (1) + (4) = 7.",
+    "explanation_hi": "p(-1) = 2(-1)² + (-1)(-1) + (4) = 7.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If p(x) = x² + 4x + 4, find the value of p(-2).",
+    "question_hi": "यदि p(x) = x² + 4x + 4 है, तो p(-2) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "options_hi": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "p(-2) = 1(-2)² + (4)(-2) + (4) = 4 + (-8) + (4) = 0.",
+    "explanation_hi": "p(-2) = 1(-2)² + (4)(-2) + (4) = 0.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If p(x) = 3x² - 2x + 1, find the value of p(2).",
+    "question_hi": "यदि p(x) = 3x² - 2x + 1 है, तो p(2) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "-9",
+      "9",
+      "11",
+      "7"
+    ],
+    "options_hi": [
+      "-9",
+      "9",
+      "11",
+      "7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "p(2) = 3(2)² + (-2)(2) + (1) = 12 + (-4) + (1) = 9.",
+    "explanation_hi": "p(2) = 3(2)² + (-2)(2) + (1) = 9.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If p(x) = x² - 5x + 6, find the value of p(4).",
+    "question_hi": "यदि p(x) = x² - 5x + 6 है, तो p(4) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "2",
+      "4",
+      "0",
+      "-2"
+    ],
+    "options_hi": [
+      "2",
+      "4",
+      "0",
+      "-2"
+    ],
+    "correct_index": 0,
+    "explanation_en": "p(4) = 1(4)² + (-5)(4) + (6) = 16 + (-20) + (6) = 2.",
+    "explanation_hi": "p(4) = 1(4)² + (-5)(4) + (6) = 2.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If p(x) = 2x² + 3x - 7, find the value of p(2).",
+    "question_hi": "यदि p(x) = 2x² + 3x - 7 है, तो p(2) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "9",
+      "5",
+      "-7",
+      "7"
+    ],
+    "options_hi": [
+      "9",
+      "5",
+      "-7",
+      "7"
+    ],
+    "correct_index": 3,
+    "explanation_en": "p(2) = 2(2)² + (3)(2) + (-7) = 8 + (6) + (-7) = 7.",
+    "explanation_hi": "p(2) = 2(2)² + (3)(2) + (-7) = 7.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If p(x) = x² + x - 12, find the value of p(3).",
+    "question_hi": "यदि p(x) = x² + x - 12 है, तो p(3) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "options_hi": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "p(3) = 1(3)² + (1)(3) + (-12) = 9 + (3) + (-12) = 0.",
+    "explanation_hi": "p(3) = 1(3)² + (1)(3) + (-12) = 0.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If p(x) = 4x² - 3x + 2, find the value of p(-1).",
+    "question_hi": "यदि p(x) = 4x² - 3x + 2 है, तो p(-1) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "-9",
+      "9",
+      "11",
+      "7"
+    ],
+    "options_hi": [
+      "-9",
+      "9",
+      "11",
+      "7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "p(-1) = 4(-1)² + (-3)(-1) + (2) = 4 + (3) + (2) = 9.",
+    "explanation_hi": "p(-1) = 4(-1)² + (-3)(-1) + (2) = 9.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If p(x) = 2x² - 5x + 3, find the value of p(3).",
+    "question_hi": "यदि p(x) = 2x² - 5x + 3 है, तो p(3) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "-6",
+      "6",
+      "8",
+      "4"
+    ],
+    "options_hi": [
+      "-6",
+      "6",
+      "8",
+      "4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "p(3) = 2(3)² + (-5)(3) + (3) = 18 + (-15) + (3) = 6.",
+    "explanation_hi": "p(3) = 2(3)² + (-5)(3) + (3) = 6.",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If p(x) = x² + 6x + 5, find the value of p(-3).",
+    "question_hi": "यदि p(x) = x² + 6x + 5 है, तो p(-3) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "-4",
+      "-2",
+      "-6"
+    ],
+    "options_hi": [
+      "4",
+      "-4",
+      "-2",
+      "-6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "p(-3) = 1(-3)² + (6)(-3) + (5) = 9 + (-18) + (5) = -4.",
+    "explanation_hi": "p(-3) = 1(-3)² + (6)(-3) + (5) = -4.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If p(x) = 3x² + x - 4, find the value of p(2).",
+    "question_hi": "यदि p(x) = 3x² + x - 4 है, तो p(2) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "10",
+      "12",
+      "8",
+      "-10"
+    ],
+    "options_hi": [
+      "10",
+      "12",
+      "8",
+      "-10"
+    ],
+    "correct_index": 0,
+    "explanation_en": "p(2) = 3(2)² + (1)(2) + (-4) = 12 + (2) + (-4) = 10.",
+    "explanation_hi": "p(2) = 3(2)² + (1)(2) + (-4) = 10.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If p(x) = x² - 7x + 10, find the value of p(5).",
+    "question_hi": "यदि p(x) = x² - 7x + 10 है, तो p(5) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "options_hi": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "p(5) = 1(5)² + (-7)(5) + (10) = 25 + (-35) + (10) = 0.",
+    "explanation_hi": "p(5) = 1(5)² + (-7)(5) + (10) = 0.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If p(x) = 2x² + 4x + 1, find the value of p(-2).",
+    "question_hi": "यदि p(x) = 2x² + 4x + 1 है, तो p(-2) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "-1",
+      "5",
+      "1",
+      "3"
+    ],
+    "options_hi": [
+      "-1",
+      "5",
+      "1",
+      "3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "p(-2) = 2(-2)² + (4)(-2) + (1) = 8 + (-8) + (1) = 1.",
+    "explanation_hi": "p(-2) = 2(-2)² + (4)(-2) + (1) = 1.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If p(x) = 5x² - 3x - 2, find the value of p(1).",
+    "question_hi": "यदि p(x) = 5x² - 3x - 2 है, तो p(1) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "options_hi": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "p(1) = 5(1)² + (-3)(1) + (-2) = 5 + (-3) + (-2) = 0.",
+    "explanation_hi": "p(1) = 5(1)² + (-3)(1) + (-2) = 0.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If p(x) = x² - 2x - 8, find the value of p(4).",
+    "question_hi": "यदि p(x) = x² - 2x - 8 है, तो p(4) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "options_hi": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "p(4) = 1(4)² + (-2)(4) + (-8) = 16 + (-8) + (-8) = 0.",
+    "explanation_hi": "p(4) = 1(4)² + (-2)(4) + (-8) = 0.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If p(x) = 3x² - 4x + 5, find the value of p(-1).",
+    "question_hi": "यदि p(x) = 3x² - 4x + 5 है, तो p(-1) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "10",
+      "-12",
+      "12",
+      "14"
+    ],
+    "options_hi": [
+      "10",
+      "-12",
+      "12",
+      "14"
+    ],
+    "correct_index": 2,
+    "explanation_en": "p(-1) = 3(-1)² + (-4)(-1) + (5) = 3 + (4) + (5) = 12.",
+    "explanation_hi": "p(-1) = 3(-1)² + (-4)(-1) + (5) = 12.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If p(x) = 2x² + x - 6, find the value of p(3).",
+    "question_hi": "यदि p(x) = 2x² + x - 6 है, तो p(3) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "-15",
+      "15",
+      "17",
+      "13"
+    ],
+    "options_hi": [
+      "-15",
+      "15",
+      "17",
+      "13"
+    ],
+    "correct_index": 1,
+    "explanation_en": "p(3) = 2(3)² + (1)(3) + (-6) = 18 + (3) + (-6) = 15.",
+    "explanation_hi": "p(3) = 2(3)² + (1)(3) + (-6) = 15.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If p(x) = x² + 5x + 6, find the value of p(-1).",
+    "question_hi": "यदि p(x) = x² + 5x + 6 है, तो p(-1) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "2",
+      "4",
+      "0",
+      "-2"
+    ],
+    "options_hi": [
+      "2",
+      "4",
+      "0",
+      "-2"
+    ],
+    "correct_index": 0,
+    "explanation_en": "p(-1) = 1(-1)² + (5)(-1) + (6) = 1 + (-5) + (6) = 2.",
+    "explanation_hi": "p(-1) = 1(-1)² + (5)(-1) + (6) = 2.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If p(x) = 4x² + 2x - 3, find the value of p(2).",
+    "question_hi": "यदि p(x) = 4x² + 2x - 3 है, तो p(2) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "17",
+      "19",
+      "15",
+      "-17"
+    ],
+    "options_hi": [
+      "17",
+      "19",
+      "15",
+      "-17"
+    ],
+    "correct_index": 0,
+    "explanation_en": "p(2) = 4(2)² + (2)(2) + (-3) = 16 + (4) + (-3) = 17.",
+    "explanation_hi": "p(2) = 4(2)² + (2)(2) + (-3) = 17.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If p(x) = x² - 6x + 9, find the value of p(3).",
+    "question_hi": "यदि p(x) = x² - 6x + 9 है, तो p(3) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "options_hi": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "p(3) = 1(3)² + (-6)(3) + (9) = 9 + (-18) + (9) = 0.",
+    "explanation_hi": "p(3) = 1(3)² + (-6)(3) + (9) = 0.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If p(x) = 2x² - 3x + 7, find the value of p(-2).",
+    "question_hi": "यदि p(x) = 2x² - 3x + 7 है, तो p(-2) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "19",
+      "-21",
+      "21",
+      "23"
+    ],
+    "options_hi": [
+      "19",
+      "-21",
+      "21",
+      "23"
+    ],
+    "correct_index": 2,
+    "explanation_en": "p(-2) = 2(-2)² + (-3)(-2) + (7) = 8 + (6) + (7) = 21.",
+    "explanation_hi": "p(-2) = 2(-2)² + (-3)(-2) + (7) = 21.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If p(x) = 3x² + 5x + 2, find the value of p(-1).",
+    "question_hi": "यदि p(x) = 3x² + 5x + 2 है, तो p(-1) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "options_hi": [
+      "4",
+      "0",
+      "2",
+      "-2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "p(-1) = 3(-1)² + (5)(-1) + (2) = 3 + (-5) + (2) = 0.",
+    "explanation_hi": "p(-1) = 3(-1)² + (5)(-1) + (2) = 0.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If p(x) = x² + 3x - 4, find the value of p(4).",
+    "question_hi": "यदि p(x) = x² + 3x - 4 है, तो p(4) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "26",
+      "22",
+      "-24",
+      "24"
+    ],
+    "options_hi": [
+      "26",
+      "22",
+      "-24",
+      "24"
+    ],
+    "correct_index": 3,
+    "explanation_en": "p(4) = 1(4)² + (3)(4) + (-4) = 16 + (12) + (-4) = 24.",
+    "explanation_hi": "p(4) = 1(4)² + (3)(4) + (-4) = 24.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If p(x) = 5x² - 10x + 3, find the value of p(2).",
+    "question_hi": "यदि p(x) = 5x² - 10x + 3 है, तो p(2) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "3",
+      "5",
+      "1",
+      "-3"
+    ],
+    "options_hi": [
+      "3",
+      "5",
+      "1",
+      "-3"
+    ],
+    "correct_index": 0,
+    "explanation_en": "p(2) = 5(2)² + (-10)(2) + (3) = 20 + (-20) + (3) = 3.",
+    "explanation_hi": "p(2) = 5(2)² + (-10)(2) + (3) = 3.",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² - 5x + 6?",
+    "question_hi": "द्विघात बहुपद x² - 5x + 6 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "2, 3",
+      "-2, -3",
+      "2, -3",
+      "-2, 3"
+    ],
+    "options_hi": [
+      "2, 3",
+      "-2, -3",
+      "2, -3",
+      "-2, 3"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factorizing x² - 5x + 6 gives (x - (2))(x - (3)) = 0, so the zeros are 2 and 3.",
+    "explanation_hi": "x² - 5x + 6 के गुणनखंड करने पर शून्यक 2 और 3 प्राप्त होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² - 3x - 10?",
+    "question_hi": "द्विघात बहुपद x² - 3x - 10 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "-2, -5",
+      "2, 5",
+      "-2, 5",
+      "2, -5"
+    ],
+    "options_hi": [
+      "-2, -5",
+      "2, 5",
+      "-2, 5",
+      "2, -5"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factorizing x² - 3x - 10 gives (x - (-2))(x - (5)) = 0, so the zeros are -2 and 5.",
+    "explanation_hi": "x² - 3x - 10 के गुणनखंड करने पर शून्यक -2 और 5 प्राप्त होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² + 3x - 4?",
+    "question_hi": "द्विघात बहुपद x² + 3x - 4 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "1, -4",
+      "-1, 4",
+      "1, 4",
+      "-1, -4"
+    ],
+    "options_hi": [
+      "1, -4",
+      "-1, 4",
+      "1, 4",
+      "-1, -4"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factorizing x² + 3x - 4 gives (x - (1))(x - (-4)) = 0, so the zeros are 1 and -4.",
+    "explanation_hi": "x² + 3x - 4 के गुणनखंड करने पर शून्यक 1 और -4 प्राप्त होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² + 7x + 12?",
+    "question_hi": "द्विघात बहुपद x² + 7x + 12 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "-3, 4",
+      "3, -4",
+      "-3, -4",
+      "3, 4"
+    ],
+    "options_hi": [
+      "-3, 4",
+      "3, -4",
+      "-3, -4",
+      "3, 4"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factorizing x² + 7x + 12 gives (x - (-3))(x - (-4)) = 0, so the zeros are -3 and -4.",
+    "explanation_hi": "x² + 7x + 12 के गुणनखंड करने पर शून्यक -3 और -4 प्राप्त होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² - 9x + 20?",
+    "question_hi": "द्विघात बहुपद x² - 9x + 20 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "-4, -5",
+      "4, -5",
+      "-4, 5",
+      "4, 5"
+    ],
+    "options_hi": [
+      "-4, -5",
+      "4, -5",
+      "-4, 5",
+      "4, 5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Factorizing x² - 9x + 20 gives (x - (4))(x - (5)) = 0, so the zeros are 4 and 5.",
+    "explanation_hi": "x² - 9x + 20 के गुणनखंड करने पर शून्यक 4 और 5 प्राप्त होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² - 7x + 6?",
+    "question_hi": "द्विघात बहुपद x² - 7x + 6 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "1, 6",
+      "-1, -6",
+      "1, -6",
+      "-1, 6"
+    ],
+    "options_hi": [
+      "1, 6",
+      "-1, -6",
+      "1, -6",
+      "-1, 6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factorizing x² - 7x + 6 gives (x - (1))(x - (6)) = 0, so the zeros are 1 and 6.",
+    "explanation_hi": "x² - 7x + 6 के गुणनखंड करने पर शून्यक 1 और 6 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² - 6x - 7?",
+    "question_hi": "द्विघात बहुपद x² - 6x - 7 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "1, 7",
+      "-1, 7",
+      "1, -7",
+      "-1, -7"
+    ],
+    "options_hi": [
+      "1, 7",
+      "-1, 7",
+      "1, -7",
+      "-1, -7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factorizing x² - 6x - 7 gives (x - (-1))(x - (7)) = 0, so the zeros are -1 and 7.",
+    "explanation_hi": "x² - 6x - 7 के गुणनखंड करने पर शून्यक -1 और 7 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² + 3x - 10?",
+    "question_hi": "द्विघात बहुपद x² + 3x - 10 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "-2, 5",
+      "2, 5",
+      "-2, -5",
+      "2, -5"
+    ],
+    "options_hi": [
+      "-2, 5",
+      "2, 5",
+      "-2, -5",
+      "2, -5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Factorizing x² + 3x - 10 gives (x - (2))(x - (-5)) = 0, so the zeros are 2 and -5.",
+    "explanation_hi": "x² + 3x - 10 के गुणनखंड करने पर शून्यक 2 और -5 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² + 8x + 12?",
+    "question_hi": "द्विघात बहुपद x² + 8x + 12 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "2, -6",
+      "-2, -6",
+      "2, 6",
+      "-2, 6"
+    ],
+    "options_hi": [
+      "2, -6",
+      "-2, -6",
+      "2, 6",
+      "-2, 6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factorizing x² + 8x + 12 gives (x - (-2))(x - (-6)) = 0, so the zeros are -2 and -6.",
+    "explanation_hi": "x² + 8x + 12 के गुणनखंड करने पर शून्यक -2 और -6 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² - 10x + 21?",
+    "question_hi": "द्विघात बहुपद x² - 10x + 21 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "3, 7",
+      "-3, -7",
+      "3, -7",
+      "-3, 7"
+    ],
+    "options_hi": [
+      "3, 7",
+      "-3, -7",
+      "3, -7",
+      "-3, 7"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factorizing x² - 10x + 21 gives (x - (3))(x - (7)) = 0, so the zeros are 3 and 7.",
+    "explanation_hi": "x² - 10x + 21 के गुणनखंड करने पर शून्यक 3 और 7 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² - 2x - 24?",
+    "question_hi": "द्विघात बहुपद x² - 2x - 24 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "-4, 6",
+      "4, -6",
+      "-4, -6",
+      "4, 6"
+    ],
+    "options_hi": [
+      "-4, 6",
+      "4, -6",
+      "-4, -6",
+      "4, 6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factorizing x² - 2x - 24 gives (x - (-4))(x - (6)) = 0, so the zeros are -4 and 6.",
+    "explanation_hi": "x² - 2x - 24 के गुणनखंड करने पर शून्यक -4 और 6 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² - 2x - 15?",
+    "question_hi": "द्विघात बहुपद x² - 2x - 15 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "5, 3",
+      "-5, -3",
+      "5, -3",
+      "-5, 3"
+    ],
+    "options_hi": [
+      "5, 3",
+      "-5, -3",
+      "5, -3",
+      "-5, 3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factorizing x² - 2x - 15 gives (x - (5))(x - (-3)) = 0, so the zeros are 5 and -3.",
+    "explanation_hi": "x² - 2x - 15 के गुणनखंड करने पर शून्यक 5 और -3 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² + 9x + 8?",
+    "question_hi": "द्विघात बहुपद x² + 9x + 8 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "1, 8",
+      "-1, 8",
+      "1, -8",
+      "-1, -8"
+    ],
+    "options_hi": [
+      "1, 8",
+      "-1, 8",
+      "1, -8",
+      "-1, -8"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Factorizing x² + 9x + 8 gives (x - (-1))(x - (-8)) = 0, so the zeros are -1 and -8.",
+    "explanation_hi": "x² + 9x + 8 के गुणनखंड करने पर शून्यक -1 और -8 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² - 10x + 16?",
+    "question_hi": "द्विघात बहुपद x² - 10x + 16 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "2, 8",
+      "-2, -8",
+      "2, -8",
+      "-2, 8"
+    ],
+    "options_hi": [
+      "2, 8",
+      "-2, -8",
+      "2, -8",
+      "-2, 8"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factorizing x² - 10x + 16 gives (x - (2))(x - (8)) = 0, so the zeros are 2 and 8.",
+    "explanation_hi": "x² - 10x + 16 के गुणनखंड करने पर शून्यक 2 और 8 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² - 6x - 27?",
+    "question_hi": "द्विघात बहुपद x² - 6x - 27 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "-3, 9",
+      "3, -9",
+      "-3, -9",
+      "3, 9"
+    ],
+    "options_hi": [
+      "-3, 9",
+      "3, -9",
+      "-3, -9",
+      "3, 9"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factorizing x² - 6x - 27 gives (x - (-3))(x - (9)) = 0, so the zeros are -3 and 9.",
+    "explanation_hi": "x² - 6x - 27 के गुणनखंड करने पर शून्यक -3 और 9 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² + 3x - 28?",
+    "question_hi": "द्विघात बहुपद x² + 3x - 28 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "4, 7",
+      "-4, -7",
+      "4, -7",
+      "-4, 7"
+    ],
+    "options_hi": [
+      "4, 7",
+      "-4, -7",
+      "4, -7",
+      "-4, 7"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factorizing x² + 3x - 28 gives (x - (4))(x - (-7)) = 0, so the zeros are 4 and -7.",
+    "explanation_hi": "x² + 3x - 28 के गुणनखंड करने पर शून्यक 4 और -7 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² + 7x + 10?",
+    "question_hi": "द्विघात बहुपद x² + 7x + 10 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "-5, -2",
+      "5, 2",
+      "-5, 2",
+      "5, -2"
+    ],
+    "options_hi": [
+      "-5, -2",
+      "5, 2",
+      "-5, 2",
+      "5, -2"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factorizing x² + 7x + 10 gives (x - (-5))(x - (-2)) = 0, so the zeros are -5 and -2.",
+    "explanation_hi": "x² + 7x + 10 के गुणनखंड करने पर शून्यक -5 और -2 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² - 13x + 42?",
+    "question_hi": "द्विघात बहुपद x² - 13x + 42 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "6, 7",
+      "-6, -7",
+      "6, -7",
+      "-6, 7"
+    ],
+    "options_hi": [
+      "6, 7",
+      "-6, -7",
+      "6, -7",
+      "-6, 7"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factorizing x² - 13x + 42 gives (x - (6))(x - (7)) = 0, so the zeros are 6 and 7.",
+    "explanation_hi": "x² - 13x + 42 के गुणनखंड करने पर शून्यक 6 और 7 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² + 2x - 24?",
+    "question_hi": "द्विघात बहुपद x² + 2x - 24 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "-6, 4",
+      "6, -4",
+      "-6, -4",
+      "6, 4"
+    ],
+    "options_hi": [
+      "-6, 4",
+      "6, -4",
+      "-6, -4",
+      "6, 4"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factorizing x² + 2x - 24 gives (x - (-6))(x - (4)) = 0, so the zeros are -6 and 4.",
+    "explanation_hi": "x² + 2x - 24 के गुणनखंड करने पर शून्यक -6 और 4 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² - 10x + 9?",
+    "question_hi": "द्विघात बहुपद x² - 10x + 9 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "1, 9",
+      "-1, -9",
+      "1, -9",
+      "-1, 9"
+    ],
+    "options_hi": [
+      "1, 9",
+      "-1, -9",
+      "1, -9",
+      "-1, 9"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Factorizing x² - 10x + 9 gives (x - (1))(x - (9)) = 0, so the zeros are 1 and 9.",
+    "explanation_hi": "x² - 10x + 9 के गुणनखंड करने पर शून्यक 1 और 9 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² + 4x - 21?",
+    "question_hi": "द्विघात बहुपद x² + 4x - 21 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "-7, -3",
+      "7, 3",
+      "-7, 3",
+      "7, -3"
+    ],
+    "options_hi": [
+      "-7, -3",
+      "7, 3",
+      "-7, 3",
+      "7, -3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factorizing x² + 4x - 21 gives (x - (-7))(x - (3)) = 0, so the zeros are -7 and 3.",
+    "explanation_hi": "x² + 4x - 21 के गुणनखंड करने पर शून्यक -7 और 3 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² + 5x - 24?",
+    "question_hi": "द्विघात बहुपद x² + 5x - 24 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "3, 8",
+      "-3, -8",
+      "3, -8",
+      "-3, 8"
+    ],
+    "options_hi": [
+      "3, 8",
+      "-3, -8",
+      "3, -8",
+      "-3, 8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factorizing x² + 5x - 24 gives (x - (3))(x - (-8)) = 0, so the zeros are 3 and -8.",
+    "explanation_hi": "x² + 5x - 24 के गुणनखंड करने पर शून्यक 3 और -8 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² + 9x + 20?",
+    "question_hi": "द्विघात बहुपद x² + 9x + 20 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "4, -5",
+      "-4, -5",
+      "4, 5",
+      "-4, 5"
+    ],
+    "options_hi": [
+      "4, -5",
+      "-4, -5",
+      "4, 5",
+      "-4, 5"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Factorizing x² + 9x + 20 gives (x - (-4))(x - (-5)) = 0, so the zeros are -4 and -5.",
+    "explanation_hi": "x² + 9x + 20 के गुणनखंड करने पर शून्यक -4 और -5 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² - 13x + 40?",
+    "question_hi": "द्विघात बहुपद x² - 13x + 40 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "5, -8",
+      "-5, 8",
+      "5, 8",
+      "-5, -8"
+    ],
+    "options_hi": [
+      "5, -8",
+      "-5, 8",
+      "5, 8",
+      "-5, -8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Factorizing x² - 13x + 40 gives (x - (5))(x - (8)) = 0, so the zeros are 5 and 8.",
+    "explanation_hi": "x² - 13x + 40 के गुणनखंड करने पर शून्यक 5 और 8 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the zeros of the quadratic polynomial x² - 7x - 18?",
+    "question_hi": "द्विघात बहुपद x² - 7x - 18 के शून्यक कौन-कौन से हैं?",
+    "options_en": [
+      "2, -9",
+      "-2, -9",
+      "2, 9",
+      "-2, 9"
+    ],
+    "options_hi": [
+      "2, -9",
+      "-2, -9",
+      "2, 9",
+      "-2, 9"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Factorizing x² - 7x - 18 gives (x - (-2))(x - (9)) = 0, so the zeros are -2 and 9.",
+    "explanation_hi": "x² - 7x - 18 के गुणनखंड करने पर शून्यक -2 और 9 प्राप्त होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are 4 and 1 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग 4 तथा गुणनफल 1 है।",
+    "options_en": [
+      "x² - 4x + 1",
+      "x² + 4x + 1",
+      "x² - 4x - 1",
+      "x² + 4x - 1"
+    ],
+    "options_hi": [
+      "x² - 4x + 1",
+      "x² + 4x + 1",
+      "x² - 4x - 1",
+      "x² + 4x - 1"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (4)x + (1) = x² - 4x + 1.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² - 4x + 1 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are 1 and 1 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग 1 तथा गुणनफल 1 है।",
+    "options_en": [
+      "x² - x - 1",
+      "x² + x - 1",
+      "x² - x + 1",
+      "x² + x + 1"
+    ],
+    "options_hi": [
+      "x² - x - 1",
+      "x² + x - 1",
+      "x² - x + 1",
+      "x² + x + 1"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (1)x + (1) = x² - x + 1.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² - x + 1 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are 0 and -5 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग 0 तथा गुणनफल -5 है।",
+    "options_en": [
+      "x² - 5 (1)",
+      "x² - 5",
+      "x² + 5",
+      "x² + 5x"
+    ],
+    "options_hi": [
+      "x² - 5 (1)",
+      "x² - 5",
+      "x² + 5",
+      "x² + 5x"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (0)x + (-5) = x² - 5.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² - 5 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are -3 and 2 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग -3 तथा गुणनफल 2 है।",
+    "options_en": [
+      "x² + 3x + 2",
+      "x² - 3x + 2",
+      "x² + 3x - 2",
+      "x² - 3x - 2"
+    ],
+    "options_hi": [
+      "x² + 3x + 2",
+      "x² - 3x + 2",
+      "x² + 3x - 2",
+      "x² - 3x - 2"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (-3)x + (2) = x² + 3x + 2.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² + 3x + 2 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are 5 and 6 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग 5 तथा गुणनफल 6 है।",
+    "options_en": [
+      "x² - 5x - 6",
+      "x² + 5x - 6",
+      "x² - 5x + 6",
+      "x² + 5x + 6"
+    ],
+    "options_hi": [
+      "x² - 5x - 6",
+      "x² + 5x - 6",
+      "x² - 5x + 6",
+      "x² + 5x + 6"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (5)x + (6) = x² - 5x + 6.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² - 5x + 6 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are -7 and 10 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग -7 तथा गुणनफल 10 है।",
+    "options_en": [
+      "x² + 7x - 10",
+      "x² - 7x - 10",
+      "x² + 7x + 10",
+      "x² - 7x + 10"
+    ],
+    "options_hi": [
+      "x² + 7x - 10",
+      "x² - 7x - 10",
+      "x² + 7x + 10",
+      "x² - 7x + 10"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (-7)x + (10) = x² + 7x + 10.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² + 7x + 10 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are 6 and 8 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग 6 तथा गुणनफल 8 है।",
+    "options_en": [
+      "x² + 6x + 8",
+      "x² - 6x - 8",
+      "x² + 6x - 8",
+      "x² - 6x + 8"
+    ],
+    "options_hi": [
+      "x² + 6x + 8",
+      "x² - 6x - 8",
+      "x² + 6x - 8",
+      "x² - 6x + 8"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (6)x + (8) = x² - 6x + 8.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² - 6x + 8 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are -1 and -6 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग -1 तथा गुणनफल -6 है।",
+    "options_en": [
+      "x² + x + 6",
+      "x² - x + 6",
+      "x² + x - 6",
+      "x² - x - 6"
+    ],
+    "options_hi": [
+      "x² + x + 6",
+      "x² - x + 6",
+      "x² + x - 6",
+      "x² - x - 6"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (-1)x + (-6) = x² + x - 6.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² + x - 6 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are 2 and -15 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग 2 तथा गुणनफल -15 है।",
+    "options_en": [
+      "x² + 2x - 15",
+      "x² - 2x + 15",
+      "x² + 2x + 15",
+      "x² - 2x - 15"
+    ],
+    "options_hi": [
+      "x² + 2x - 15",
+      "x² - 2x + 15",
+      "x² + 2x + 15",
+      "x² - 2x - 15"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (2)x + (-15) = x² - 2x - 15.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² - 2x - 15 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are 7 and 12 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग 7 तथा गुणनफल 12 है।",
+    "options_en": [
+      "x² - 7x - 12",
+      "x² + 7x - 12",
+      "x² - 7x + 12",
+      "x² + 7x + 12"
+    ],
+    "options_hi": [
+      "x² - 7x - 12",
+      "x² + 7x - 12",
+      "x² - 7x + 12",
+      "x² + 7x + 12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (7)x + (12) = x² - 7x + 12.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² - 7x + 12 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are -5 and 4 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग -5 तथा गुणनफल 4 है।",
+    "options_en": [
+      "x² + 5x - 4",
+      "x² - 5x - 4",
+      "x² + 5x + 4",
+      "x² - 5x + 4"
+    ],
+    "options_hi": [
+      "x² + 5x - 4",
+      "x² - 5x - 4",
+      "x² + 5x + 4",
+      "x² - 5x + 4"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (-5)x + (4) = x² + 5x + 4.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² + 5x + 4 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are 3 and -10 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग 3 तथा गुणनफल -10 है।",
+    "options_en": [
+      "x² - 3x + 10",
+      "x² + 3x + 10",
+      "x² - 3x - 10",
+      "x² + 3x - 10"
+    ],
+    "options_hi": [
+      "x² - 3x + 10",
+      "x² + 3x + 10",
+      "x² - 3x - 10",
+      "x² + 3x - 10"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (3)x + (-10) = x² - 3x - 10.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² - 3x - 10 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are 8 and 15 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग 8 तथा गुणनफल 15 है।",
+    "options_en": [
+      "x² - 8x - 15",
+      "x² + 8x - 15",
+      "x² - 8x + 15",
+      "x² + 8x + 15"
+    ],
+    "options_hi": [
+      "x² - 8x - 15",
+      "x² + 8x - 15",
+      "x² - 8x + 15",
+      "x² + 8x + 15"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (8)x + (15) = x² - 8x + 15.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² - 8x + 15 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are -4 and -12 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग -4 तथा गुणनफल -12 है।",
+    "options_en": [
+      "x² - 4x + 12",
+      "x² + 4x - 12",
+      "x² - 4x - 12",
+      "x² + 4x + 12"
+    ],
+    "options_hi": [
+      "x² - 4x + 12",
+      "x² + 4x - 12",
+      "x² - 4x - 12",
+      "x² + 4x + 12"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (-4)x + (-12) = x² + 4x - 12.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² + 4x - 12 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are 9 and 14 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग 9 तथा गुणनफल 14 है।",
+    "options_en": [
+      "x² - 9x + 14",
+      "x² + 9x + 14",
+      "x² - 9x - 14",
+      "x² + 9x - 14"
+    ],
+    "options_hi": [
+      "x² - 9x + 14",
+      "x² + 9x + 14",
+      "x² - 9x - 14",
+      "x² + 9x - 14"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (9)x + (14) = x² - 9x + 14.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² - 9x + 14 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are -2 and -8 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग -2 तथा गुणनफल -8 है।",
+    "options_en": [
+      "x² - 2x + 8",
+      "x² + 2x - 8",
+      "x² - 2x - 8",
+      "x² + 2x + 8"
+    ],
+    "options_hi": [
+      "x² - 2x + 8",
+      "x² + 2x - 8",
+      "x² - 2x - 8",
+      "x² + 2x + 8"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (-2)x + (-8) = x² + 2x - 8.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² + 2x - 8 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are 10 and 21 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग 10 तथा गुणनफल 21 है।",
+    "options_en": [
+      "x² + 10x - 21",
+      "x² - 10x + 21",
+      "x² + 10x + 21",
+      "x² - 10x - 21"
+    ],
+    "options_hi": [
+      "x² + 10x - 21",
+      "x² - 10x + 21",
+      "x² + 10x + 21",
+      "x² - 10x - 21"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (10)x + (21) = x² - 10x + 21.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² - 10x + 21 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are -6 and 9 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग -6 तथा गुणनफल 9 है।",
+    "options_en": [
+      "x² + 6x - 9",
+      "x² - 6x - 9",
+      "x² + 6x + 9",
+      "x² - 6x + 9"
+    ],
+    "options_hi": [
+      "x² + 6x - 9",
+      "x² - 6x - 9",
+      "x² + 6x + 9",
+      "x² - 6x + 9"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (-6)x + (9) = x² + 6x + 9.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² + 6x + 9 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are 3 and 2 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग 3 तथा गुणनफल 2 है।",
+    "options_en": [
+      "x² - 3x + 2",
+      "x² + 3x + 2",
+      "x² - 3x - 2",
+      "x² + 3x - 2"
+    ],
+    "options_hi": [
+      "x² - 3x + 2",
+      "x² + 3x + 2",
+      "x² - 3x - 2",
+      "x² + 3x - 2"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (3)x + (2) = x² - 3x + 2.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² - 3x + 2 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Find a quadratic polynomial whose sum and product of zeros are -8 and 12 respectively.",
+    "question_hi": "वह द्विघात बहुपद ज्ञात कीजिए जिसके शून्यकों का योग -8 तथा गुणनफल 12 है।",
+    "options_en": [
+      "x² - 8x - 12",
+      "x² + 8x + 12",
+      "x² - 8x + 12",
+      "x² + 8x - 12"
+    ],
+    "options_hi": [
+      "x² - 8x - 12",
+      "x² + 8x + 12",
+      "x² - 8x + 12",
+      "x² + 8x - 12"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Using x² - (sum)x + (product), we get x² - (-8)x + (12) = x² + 8x + 12.",
+    "explanation_hi": "सूत्र x² - (योग)x + (गुणनफल) से बहुपद x² + 8x + 12 प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 5x + 1, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद x² - 5x + 1 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "7",
+      "5",
+      "-5",
+      "1"
+    ],
+    "options_hi": [
+      "7",
+      "5",
+      "-5",
+      "1"
+    ],
+    "correct_index": 1,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(-5)/1 = 5.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(-5)/1 = 5.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of x² + 6x + 2, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद x² + 6x + 2 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "-6",
+      "2",
+      "-3",
+      "3"
+    ],
+    "options_hi": [
+      "-6",
+      "2",
+      "-3",
+      "3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(6)/2 = -3.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(6)/2 = -3.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of 2x² - 8x + 2, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद 2x² - 8x + 2 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "4",
+      "-4",
+      "1",
+      "6"
+    ],
+    "options_hi": [
+      "4",
+      "-4",
+      "1",
+      "6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(-8)/2 = 4.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(-8)/2 = 4.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 9x + 3, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद x² - 9x + 3 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "3",
+      "-3",
+      "9",
+      "5"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "9",
+      "5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(-9)/3 = 3.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(-9)/3 = 3.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of 3x² + 12x + 4, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद 3x² + 12x + 4 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "-4",
+      "1.3333333333333333",
+      "-3",
+      "3"
+    ],
+    "options_hi": [
+      "-4",
+      "1.3333333333333333",
+      "-3",
+      "3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(12)/4 = -3.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(12)/4 = -3.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of x² + 10x + 5, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद x² + 10x + 5 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "2",
+      "-10",
+      "5",
+      "-2"
+    ],
+    "options_hi": [
+      "2",
+      "-10",
+      "5",
+      "-2"
+    ],
+    "correct_index": 3,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(10)/5 = -2.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(10)/5 = -2.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of 2x² - 14x + 7, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद 2x² - 14x + 7 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "2",
+      "-2",
+      "7",
+      "3.5"
+    ],
+    "options_hi": [
+      "2",
+      "-2",
+      "7",
+      "3.5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(-14)/7 = 2.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(-14)/7 = 2.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 12x + 4, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद x² - 12x + 4 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "3",
+      "-3",
+      "12",
+      "4"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "12",
+      "4"
+    ],
+    "correct_index": 0,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(-12)/4 = 3.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(-12)/4 = 3.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of 4x² + 15x + 3, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद 4x² + 15x + 3 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "5",
+      "-3.75",
+      "0.75",
+      "-5"
+    ],
+    "options_hi": [
+      "5",
+      "-3.75",
+      "0.75",
+      "-5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(15)/3 = -5.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(15)/3 = -5.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 8x - 2, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद x² - 8x - 2 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "-2",
+      "-4",
+      "4",
+      "8"
+    ],
+    "options_hi": [
+      "-2",
+      "-4",
+      "4",
+      "8"
+    ],
+    "correct_index": 1,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(-8)/-2 = -4.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(-8)/-2 = -4.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of 2x² + 18x - 3, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद 2x² + 18x - 3 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "-1.5",
+      "6",
+      "-6",
+      "-9"
+    ],
+    "options_hi": [
+      "-1.5",
+      "6",
+      "-6",
+      "-9"
+    ],
+    "correct_index": 1,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(18)/-3 = 6.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(18)/-3 = 6.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of x² + 14x + 7, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद x² + 14x + 7 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "2",
+      "-14",
+      "7",
+      "-2"
+    ],
+    "options_hi": [
+      "2",
+      "-14",
+      "7",
+      "-2"
+    ],
+    "correct_index": 3,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(14)/7 = -2.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(14)/7 = -2.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of 3x² - 20x + 5, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद 3x² - 20x + 5 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "4",
+      "-4",
+      "6.666666666666667",
+      "1.6666666666666667"
+    ],
+    "options_hi": [
+      "4",
+      "-4",
+      "6.666666666666667",
+      "1.6666666666666667"
+    ],
+    "correct_index": 0,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(-20)/5 = 4.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(-20)/5 = 4.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 16x + 4, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद x² - 16x + 4 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "4",
+      "-4",
+      "16",
+      "6"
+    ],
+    "options_hi": [
+      "4",
+      "-4",
+      "16",
+      "6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(-16)/4 = 4.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(-16)/4 = 4.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of 5x² + 24x + 6, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद 5x² + 24x + 6 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "1.2",
+      "-4",
+      "4",
+      "-4.8"
+    ],
+    "options_hi": [
+      "1.2",
+      "-4",
+      "4",
+      "-4.8"
+    ],
+    "correct_index": 1,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(24)/6 = -4.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(24)/6 = -4.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of 2x² - 12x - 4, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद 2x² - 12x - 4 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "6",
+      "-2",
+      "-3",
+      "3"
+    ],
+    "options_hi": [
+      "6",
+      "-2",
+      "-3",
+      "3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(-12)/-4 = -3.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(-12)/-4 = -3.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of x² + 15x - 5, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद x² + 15x - 5 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "3",
+      "-3",
+      "-15",
+      "-5"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "-15",
+      "-5"
+    ],
+    "correct_index": 0,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(15)/-5 = 3.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(15)/-5 = 3.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of 3x² - 18x + 9, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद 3x² - 18x + 9 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "2",
+      "-2",
+      "6",
+      "3"
+    ],
+    "options_hi": [
+      "2",
+      "-2",
+      "6",
+      "3"
+    ],
+    "correct_index": 0,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(-18)/9 = 2.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(-18)/9 = 2.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 21x + 7, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद x² - 21x + 7 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "3",
+      "-3",
+      "21",
+      "7"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "21",
+      "7"
+    ],
+    "correct_index": 0,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(-21)/7 = 3.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(-21)/7 = 3.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of 2x² + 20x + 5, find the value of 1/α + 1/β.",
+    "question_hi": "यदि α और β बहुपद 2x² + 20x + 5 के शून्यक हैं, तो 1/α + 1/β का मान क्या होगा?",
+    "options_en": [
+      "2.5",
+      "-4",
+      "4",
+      "-10"
+    ],
+    "options_hi": [
+      "2.5",
+      "-4",
+      "4",
+      "-10"
+    ],
+    "correct_index": 1,
+    "explanation_en": "1/α + 1/β = (α + β)/(αβ) = (-b/a)/(c/a) = -b/c = -(20)/5 = -4.",
+    "explanation_hi": "1/α + 1/β = (α + β)/αβ = -b/c = -(20)/5 = -4.",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 5x + 6, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² - 5x + 6 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "37",
+      "19",
+      "16",
+      "13"
+    ],
+    "options_hi": [
+      "37",
+      "19",
+      "16",
+      "13"
+    ],
+    "correct_index": 3,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (5)² - 2(6) = 25 - 12 = 13.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (5)² - 2(6) = 13.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 7x + 10, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² - 7x + 10 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "69",
+      "39",
+      "32",
+      "29"
+    ],
+    "options_hi": [
+      "69",
+      "39",
+      "32",
+      "29"
+    ],
+    "correct_index": 3,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (7)² - 2(10) = 49 - 20 = 29.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (7)² - 2(10) = 29.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 4x + 3, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² - 4x + 3 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "10",
+      "22",
+      "13",
+      "8"
+    ],
+    "options_hi": [
+      "10",
+      "22",
+      "13",
+      "8"
+    ],
+    "correct_index": 0,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (4)² - 2(3) = 16 - 6 = 10.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (4)² - 2(3) = 10.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² + 5x + 4, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² + 5x + 4 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "17",
+      "33",
+      "21",
+      "20"
+    ],
+    "options_hi": [
+      "17",
+      "33",
+      "21",
+      "20"
+    ],
+    "correct_index": 0,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (-5)² - 2(4) = 25 - 8 = 17.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (-5)² - 2(4) = 17.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 6x + 8, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² - 6x + 8 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "28",
+      "23",
+      "20",
+      "52"
+    ],
+    "options_hi": [
+      "28",
+      "23",
+      "20",
+      "52"
+    ],
+    "correct_index": 2,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (6)² - 2(8) = 36 - 16 = 20.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (6)² - 2(8) = 20.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² + 7x + 12, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² + 7x + 12 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "37",
+      "28",
+      "25",
+      "73"
+    ],
+    "options_hi": [
+      "37",
+      "28",
+      "25",
+      "73"
+    ],
+    "correct_index": 2,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (-7)² - 2(12) = 49 - 24 = 25.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (-7)² - 2(12) = 25.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 8x + 15, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² - 8x + 15 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "34",
+      "94",
+      "49",
+      "37"
+    ],
+    "options_hi": [
+      "34",
+      "94",
+      "49",
+      "37"
+    ],
+    "correct_index": 0,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (8)² - 2(15) = 64 - 30 = 34.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (8)² - 2(15) = 34.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 3x + 2, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² - 3x + 2 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "8",
+      "5",
+      "13",
+      "7"
+    ],
+    "options_hi": [
+      "8",
+      "5",
+      "13",
+      "7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (3)² - 2(2) = 9 - 4 = 5.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (3)² - 2(2) = 5.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² + 6x + 5, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² + 6x + 5 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "29",
+      "26",
+      "46",
+      "31"
+    ],
+    "options_hi": [
+      "29",
+      "26",
+      "46",
+      "31"
+    ],
+    "correct_index": 1,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (-6)² - 2(5) = 36 - 10 = 26.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (-6)² - 2(5) = 26.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 9x + 14, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² - 9x + 14 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "67",
+      "56",
+      "53",
+      "109"
+    ],
+    "options_hi": [
+      "67",
+      "56",
+      "53",
+      "109"
+    ],
+    "correct_index": 2,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (9)² - 2(14) = 81 - 28 = 53.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (9)² - 2(14) = 53.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² + 8x + 7, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² + 8x + 7 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "53",
+      "50",
+      "78",
+      "57"
+    ],
+    "options_hi": [
+      "53",
+      "50",
+      "78",
+      "57"
+    ],
+    "correct_index": 1,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (-8)² - 2(7) = 64 - 14 = 50.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (-8)² - 2(7) = 50.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 10x + 21, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² - 10x + 21 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "79",
+      "61",
+      "58",
+      "142"
+    ],
+    "options_hi": [
+      "79",
+      "61",
+      "58",
+      "142"
+    ],
+    "correct_index": 2,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (10)² - 2(21) = 100 - 42 = 58.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (10)² - 2(21) = 58.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 5x + 4, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² - 5x + 4 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "17",
+      "33",
+      "21",
+      "20"
+    ],
+    "options_hi": [
+      "17",
+      "33",
+      "21",
+      "20"
+    ],
+    "correct_index": 0,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (5)² - 2(4) = 25 - 8 = 17.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (5)² - 2(4) = 17.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² + 9x + 20, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² + 9x + 20 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "121",
+      "61",
+      "44",
+      "41"
+    ],
+    "options_hi": [
+      "121",
+      "61",
+      "44",
+      "41"
+    ],
+    "correct_index": 3,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (-9)² - 2(20) = 81 - 40 = 41.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (-9)² - 2(20) = 41.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 11x + 24, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² - 11x + 24 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "76",
+      "73",
+      "169",
+      "97"
+    ],
+    "options_hi": [
+      "76",
+      "73",
+      "169",
+      "97"
+    ],
+    "correct_index": 1,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (11)² - 2(24) = 121 - 48 = 73.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (11)² - 2(24) = 73.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² + 4x - 5, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² + 4x - 5 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "29",
+      "26",
+      "6",
+      "21"
+    ],
+    "options_hi": [
+      "29",
+      "26",
+      "6",
+      "21"
+    ],
+    "correct_index": 1,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (-4)² - 2(-5) = 16 - -10 = 26.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (-4)² - 2(-5) = 26.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² - 2x - 8, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² - 2x - 8 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "12",
+      "23",
+      "20",
+      "-12"
+    ],
+    "options_hi": [
+      "12",
+      "23",
+      "20",
+      "-12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (2)² - 2(-8) = 4 - -16 = 20.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (2)² - 2(-8) = 20.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² + 3x - 10, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² + 3x - 10 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "-11",
+      "19",
+      "32",
+      "29"
+    ],
+    "options_hi": [
+      "-11",
+      "19",
+      "32",
+      "29"
+    ],
+    "correct_index": 3,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (-3)² - 2(-10) = 9 - -20 = 29.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (-3)² - 2(-10) = 29.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² - x - 6, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² - x - 6 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "-11",
+      "7",
+      "16",
+      "13"
+    ],
+    "options_hi": [
+      "-11",
+      "7",
+      "16",
+      "13"
+    ],
+    "correct_index": 3,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (1)² - 2(-6) = 1 - -12 = 13.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (1)² - 2(-6) = 13.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If α and β are zeros of x² + 2x - 15, find the value of α² + β².",
+    "question_hi": "यदि α और β बहुपद x² + 2x - 15 के शून्यक हैं, तो α² + β² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "34",
+      "-26",
+      "19",
+      "37"
+    ],
+    "options_hi": [
+      "34",
+      "-26",
+      "19",
+      "37"
+    ],
+    "correct_index": 0,
+    "explanation_en": "α² + β² = (α + β)² - 2αβ = (-2)² - 2(-15) = 4 - -30 = 34.",
+    "explanation_hi": "α² + β² = (α + β)² - 2αβ = (-2)² - 2(-15) = 34.",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If 2 is a zero of the polynomial x² + 3x + k, find the value of k.",
+    "question_hi": "यदि 2 बहुपद x² + 3x + k का एक शून्यक है, तो k का मान ज्ञात कीजिए।",
+    "options_en": [
+      "10",
+      "-8",
+      "-12",
+      "-10"
+    ],
+    "options_hi": [
+      "10",
+      "-8",
+      "-12",
+      "-10"
+    ],
+    "correct_index": 3,
+    "explanation_en": "p(2) = 4 + 6 + k = 0 ⇒ k = -10",
+    "explanation_hi": "p(2) = 4 + 6 + k = 0 ⇒ k = -10",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If -1 is a zero of the polynomial x² - 5x + k, find the value of k.",
+    "question_hi": "यदि -1 बहुपद x² - 5x + k का एक शून्यक है, तो k का मान ज्ञात कीजिए।",
+    "options_en": [
+      "-6",
+      "6",
+      "-4",
+      "-8"
+    ],
+    "options_hi": [
+      "-6",
+      "6",
+      "-4",
+      "-8"
+    ],
+    "correct_index": 0,
+    "explanation_en": "p(-1) = 1 + 5 + k = 0 ⇒ k = -6",
+    "explanation_hi": "p(-1) = 1 + 5 + k = 0 ⇒ k = -6",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If 2 is a zero of the polynomial 2x² + x + k, find the value of k.",
+    "question_hi": "यदि 2 बहुपद 2x² + x + k का एक शून्यक है, तो k का मान ज्ञात कीजिए।",
+    "options_en": [
+      "10",
+      "-8",
+      "-12",
+      "-10"
+    ],
+    "options_hi": [
+      "10",
+      "-8",
+      "-12",
+      "-10"
+    ],
+    "correct_index": 3,
+    "explanation_en": "p(2) = 8 + 2 + k = 0 ⇒ k = -10",
+    "explanation_hi": "p(2) = 8 + 2 + k = 0 ⇒ k = -10",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If 3 is a zero of the polynomial x² - 4x + k, find the value of k.",
+    "question_hi": "यदि 3 बहुपद x² - 4x + k का एक शून्यक है, तो k का मान ज्ञात कीजिए।",
+    "options_en": [
+      "3",
+      "-3",
+      "5",
+      "1"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "5",
+      "1"
+    ],
+    "correct_index": 0,
+    "explanation_en": "p(3) = 9 - 12 + k = 0 ⇒ k = 3",
+    "explanation_hi": "p(3) = 9 - 12 + k = 0 ⇒ k = 3",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If -2 is a zero of the polynomial 3x² - 2x + k, find the value of k.",
+    "question_hi": "यदि -2 बहुपद 3x² - 2x + k का एक शून्यक है, तो k का मान ज्ञात कीजिए।",
+    "options_en": [
+      "-16",
+      "16",
+      "-14",
+      "-18"
+    ],
+    "options_hi": [
+      "-16",
+      "16",
+      "-14",
+      "-18"
+    ],
+    "correct_index": 0,
+    "explanation_en": "p(-2) = 12 + 4 + k = 0 ⇒ k = -16",
+    "explanation_hi": "p(-2) = 12 + 4 + k = 0 ⇒ k = -16",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If -3 is a zero of the polynomial x² + 7x + k, find the value of k.",
+    "question_hi": "यदि -3 बहुपद x² + 7x + k का एक शून्यक है, तो k का मान ज्ञात कीजिए।",
+    "options_en": [
+      "14",
+      "10",
+      "12",
+      "-12"
+    ],
+    "options_hi": [
+      "14",
+      "10",
+      "12",
+      "-12"
+    ],
+    "correct_index": 2,
+    "explanation_en": "p(-3) = 9 - 21 + k = 0 ⇒ k = 12",
+    "explanation_hi": "p(-3) = 9 - 21 + k = 0 ⇒ k = 12",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If 1 is a zero of the polynomial 2x² - 7x + k, find the value of k.",
+    "question_hi": "यदि 1 बहुपद 2x² - 7x + k का एक शून्यक है, तो k का मान ज्ञात कीजिए।",
+    "options_en": [
+      "3",
+      "5",
+      "-5",
+      "7"
+    ],
+    "options_hi": [
+      "3",
+      "5",
+      "-5",
+      "7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "p(1) = 2 - 7 + k = 0 ⇒ k = 5",
+    "explanation_hi": "p(1) = 2 - 7 + k = 0 ⇒ k = 5",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If 4 is a zero of the polynomial x² - 6x + k, find the value of k.",
+    "question_hi": "यदि 4 बहुपद x² - 6x + k का एक शून्यक है, तो k का मान ज्ञात कीजिए।",
+    "options_en": [
+      "10",
+      "6",
+      "8",
+      "-8"
+    ],
+    "options_hi": [
+      "10",
+      "6",
+      "8",
+      "-8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "p(4) = 16 - 24 + k = 0 ⇒ k = 8",
+    "explanation_hi": "p(4) = 16 - 24 + k = 0 ⇒ k = 8",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If -1 is a zero of the polynomial 2x² + 5x + k, find the value of k.",
+    "question_hi": "यदि -1 बहुपद 2x² + 5x + k का एक शून्यक है, तो k का मान ज्ञात कीजिए।",
+    "options_en": [
+      "3",
+      "-3",
+      "5",
+      "1"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "5",
+      "1"
+    ],
+    "correct_index": 0,
+    "explanation_en": "p(-1) = 2 - 5 + k = 0 ⇒ k = 3",
+    "explanation_hi": "p(-1) = 2 - 5 + k = 0 ⇒ k = 3",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If 5 is a zero of the polynomial x² - 8x + k, find the value of k.",
+    "question_hi": "यदि 5 बहुपद x² - 8x + k का एक शून्यक है, तो k का मान ज्ञात कीजिए।",
+    "options_en": [
+      "13",
+      "15",
+      "-15",
+      "17"
+    ],
+    "options_hi": [
+      "13",
+      "15",
+      "-15",
+      "17"
+    ],
+    "correct_index": 1,
+    "explanation_en": "p(5) = 25 - 40 + k = 0 ⇒ k = 15",
+    "explanation_hi": "p(5) = 25 - 40 + k = 0 ⇒ k = 15",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If one zero of p(x) = (k - 1)x² + kx + 1 is -3, find the value of k.",
+    "question_hi": "यदि बहुपद p(x) = (k - 1)x² + kx + 1 का एक शून्यक -3 है, तो k का मान होगा:",
+    "options_en": [
+      "4/3",
+      "-4/3",
+      "2/3",
+      "-2/3"
+    ],
+    "options_hi": [
+      "4/3",
+      "-4/3",
+      "2/3",
+      "-2/3"
+    ],
+    "correct_index": 0,
+    "explanation_en": "p(-3) = 9(k - 1) - 3k + 1 = 6k - 8 = 0 ⇒ k = 4/3.",
+    "explanation_hi": "p(-3) = 9(k - 1) - 3k + 1 = 6k - 8 = 0 ⇒ k = 4/3.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If zeros of 3x² + 5x + k are reciprocals of each other, find k.",
+    "question_hi": "यदि बहुपद 3x² + 5x + k के शून्यक एक-दूसरे के व्युत्क्रम हैं, तो k का मान है:",
+    "options_en": [
+      "3",
+      "5",
+      "-3",
+      "1/3"
+    ],
+    "options_hi": [
+      "3",
+      "5",
+      "-3",
+      "1/3"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Reciprocal zeros satisfy α·(1/α) = 1 = c/a = k/3 ⇒ k = 3.",
+    "explanation_hi": "व्युत्क्रम शून्यकों का गुणनफल 1 होता है, अतः k/3 = 1 ⇒ k = 3.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If zeros of 5x² - 7x + k are reciprocals of each other, find k.",
+    "question_hi": "यदि बहुपद 5x² - 7x + k के शून्यक एक-दूसरे के व्युत्क्रम हैं, तो k का मान है:",
+    "options_en": [
+      "-7",
+      "5",
+      "-5",
+      "7"
+    ],
+    "options_hi": [
+      "-7",
+      "5",
+      "-5",
+      "7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Product of reciprocal zeros is 1, so k/5 = 1 ⇒ k = 5.",
+    "explanation_hi": "व्युत्क्रम शून्यकों का गुणनफल k/5 = 1 ⇒ k = 5.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If zeros of x² + (k - 4)x - 9 are equal in magnitude and opposite in sign, find k.",
+    "question_hi": "यदि बहुपद x² + (k - 4)x - 9 के शून्यक परिमाण में समान और चिह्न में विपरीत हैं, तो k का मान है:",
+    "options_en": [
+      "4",
+      "-4",
+      "9",
+      "0"
+    ],
+    "options_hi": [
+      "4",
+      "-4",
+      "9",
+      "0"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Opposite zeros give sum = 0 ⇒ -(k - 4) = 0 ⇒ k = 4.",
+    "explanation_hi": "विपरीत शून्यकों का योग 0 होता है ⇒ -(k - 4) = 0 ⇒ k = 4.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If zeros of 2x² - (k + 6)x + 7 are equal in magnitude and opposite in sign, find k.",
+    "question_hi": "यदि बहुपद 2x² - (k + 6)x + 7 के शून्यक परिमाण में समान और चिह्न में विपरीत हैं, तो k का मान है:",
+    "options_en": [
+      "-6",
+      "6",
+      "7",
+      "0"
+    ],
+    "options_hi": [
+      "-6",
+      "6",
+      "7",
+      "0"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sum of zeros = (k + 6)/2 = 0 ⇒ k = -6.",
+    "explanation_hi": "शून्यकों का योग (k + 6)/2 = 0 ⇒ k = -6.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the degree of the polynomial (x² + 1)(x³ - 2)?",
+    "question_hi": "बहुपद (x² + 1)(x³ - 2) की घात क्या है?",
+    "options_en": [
+      "2",
+      "5",
+      "6",
+      "3"
+    ],
+    "options_hi": [
+      "2",
+      "5",
+      "6",
+      "3"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The highest power term is x² · x³ = x⁵, so degree is 5.",
+    "explanation_hi": "उच्चतम घात वाला पद x² · x³ = x⁵ है, अतः घात 5 है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the degree of the polynomial (x + 2)(x² - 3x + 4)?",
+    "question_hi": "बहुपद (x + 2)(x² - 3x + 4) की घात क्या है?",
+    "options_en": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "options_hi": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The highest power term is x · x² = x³, so the degree is 3.",
+    "explanation_hi": "उच्चतम घात पद x · x² = x³ है, अतः घात 3 है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If the sum of zeros of kx² - 3x + 5 is 1, find k.",
+    "question_hi": "यदि बहुपद kx² - 3x + 5 के शून्यकों का योग 1 है, तो k का मान ज्ञात कीजिए।",
+    "options_en": [
+      "3",
+      "-3",
+      "5",
+      "1"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "5",
+      "1"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sum = 3/k = 1 ⇒ k = 3.",
+    "explanation_hi": "शून्यकों का योग = 3/k = 1 ⇒ k = 3.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If the product of zeros of kx² + 4x - 12 is -3, find k.",
+    "question_hi": "यदि बहुपद kx² + 4x - 12 के शून्यकों का गुणनफल -3 है, तो k का मान है:",
+    "options_en": [
+      "4",
+      "-4",
+      "3",
+      "12"
+    ],
+    "options_hi": [
+      "4",
+      "-4",
+      "3",
+      "12"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Product = -12/k = -3 ⇒ k = 4.",
+    "explanation_hi": "शून्यकों का गुणनफल = -12/k = -3 ⇒ k = 4.",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Find the remainder when p(x) = x³ - 3x² + 4x + 2 is divided by (x - 1).",
+    "question_hi": "p(x) = x³ - 3x² + 4x + 2 को (x - 1) से भाग देने पर शेषफल क्या होगा?",
+    "options_en": [
+      "4",
+      "0",
+      "2",
+      "6"
+    ],
+    "options_hi": [
+      "4",
+      "0",
+      "2",
+      "6"
+    ],
+    "correct_index": 0,
+    "explanation_en": "By Remainder Theorem, remainder = p(1) = 1 - 3 + 4 + 2 = 4.",
+    "explanation_hi": "शेषफल प्रमेय से शेषफल = p(1) = 1 - 3 + 4 + 2 = 4.",
+    "batch_number": 10
+  }
+]

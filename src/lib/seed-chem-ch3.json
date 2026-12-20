@@ -1,0 +1,4002 @@
+[
+  {
+    "question_en": "Which of the following metals exists in the liquid state at room temperature?",
+    "question_hi": "निम्नलिखित में से कौन-सी धातु कमरे के ताप पर द्रव अवस्था में पाई जाती है?",
+    "options_en": [
+      "Mercury",
+      "Sodium",
+      "Gallium",
+      "Aluminium"
+    ],
+    "options_hi": [
+      "पारा (मर्करी)",
+      "सोडियम",
+      "गैलियम",
+      "ऐलुमिनियम"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Mercury (Hg) is the only metal that is liquid at standard room temperature (around 25 °C).",
+    "explanation_hi": "पारा (Hg) एकमात्र धातु है जो सामान्य कमरे के ताप (लगभग 25 °C) पर द्रव अवस्था में रहती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which non-metal is found in the liquid state at room temperature?",
+    "question_hi": "कौन-सी अधातु कमरे के ताप पर द्रव अवस्था में पाई जाती है?",
+    "options_en": [
+      "Iodine",
+      "Bromine",
+      "Chlorine",
+      "Phosphorus"
+    ],
+    "options_hi": [
+      "आयोडीन",
+      "ब्रोमीन",
+      "क्लोरीन",
+      "फॉस्फोरस"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Bromine (Br2) is the only non-metal that exists as a liquid at room temperature.",
+    "explanation_hi": "ब्रोमीन (Br2) एकमात्र अधातु है जो कमरे के ताप पर द्रव अवस्था में होती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which pair of metals has such a low melting point that they melt when kept on the palm of a hand?",
+    "question_hi": "किन दो धातुओं का गलनांक इतना कम होता है कि वे हथेली पर रखने से पिघल जाती हैं?",
+    "options_en": [
+      "Sodium and Potassium",
+      "Magnesium and Calcium",
+      "Gallium and Caesium",
+      "Lead and Tin"
+    ],
+    "options_hi": [
+      "सोडियम और पोटैशियम",
+      "मैग्नीशियम और कैल्सियम",
+      "गैलियम और सीज़ियम",
+      "सीसा और टिन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Gallium (m.p. ~29.8 °C) and Caesium (m.p. ~28.5 °C) have very low melting points and melt on the palm (body temp ~37 °C).",
+    "explanation_hi": "गैलियम (गलनांक ~29.8 °C) और सीज़ियम (गलनांक ~28.5 °C) का गलनांक बहुत कम होता है, इसलिए ये हथेली पर रखते ही पिघल जाती हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which non-metal possesses metallic lustre?",
+    "question_hi": "निम्नलिखित में से किस अधातु में धात्विक चमक होती है?",
+    "options_en": [
+      "Sulphur",
+      "Carbon (coal)",
+      "Nitrogen",
+      "Iodine"
+    ],
+    "options_hi": [
+      "सल्फर (गंधक)",
+      "कार्बन (कोयला)",
+      "नाइट्रोजन",
+      "आयोडीन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Although non-metals are generally non-lustrous, iodine is an exception and has a shiny appearance.",
+    "explanation_hi": "सामान्यतः अधातुएँ चमकहीन होती हैं, परंतु आयोडीन इसका अपवाद है और इसमें धात्विक चमक होती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which allotrope of carbon is the hardest natural substance known and has a very high melting point?",
+    "question_hi": "कार्बन का कौन-सा अपरूप सबसे कठोर प्राकृतिक पदार्थ है और जिसका गलनांक बहुत अधिक होता है?",
+    "options_en": [
+      "Diamond",
+      "Graphite",
+      "Fullerene",
+      "Charcoal"
+    ],
+    "options_hi": [
+      "हीरा",
+      "ग्रेफाइट",
+      "फुलेरीन",
+      "चारकोल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Diamond, an allotrope of carbon, has a rigid three-dimensional covalent network, making it the hardest natural substance with a very high melting point.",
+    "explanation_hi": "कार्बन का अपरूप हीरा त्रिविमीय सहसंयोजक जाल के कारण सबसे कठोर प्राकृतिक पदार्थ है और इसका गलनांक अत्यंत उच्च होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which non-metal is a good conductor of electricity?",
+    "question_hi": "निम्नलिखित में से कौन-सी अधातु विद्युत की सुचालक है?",
+    "options_en": [
+      "Diamond",
+      "Graphite",
+      "Sulphur",
+      "White phosphorus"
+    ],
+    "options_hi": [
+      "हीरा",
+      "ग्रेफाइट",
+      "सल्फर",
+      "श्वेत फॉस्फोरस"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Graphite, an allotrope of carbon, conducts electricity due to the presence of delocalised free electrons between its hexagonal layers.",
+    "explanation_hi": "कार्बन का अपरूप ग्रेफाइट अपनी परतों के बीच मुक्त इलेक्ट्रॉनों की उपस्थिति के कारण विद्युत का सुचालक होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following metals are so soft that they can easily be cut with a knife?",
+    "question_hi": "निम्नलिखित में से कौन-सी धातुएँ इतनी मुलायम होती हैं कि उन्हें चाकू से आसानी से काटा जा सकता है?",
+    "options_en": [
+      "Iron and Copper",
+      "Zinc and Aluminium",
+      "Sodium and Potassium",
+      "Calcium and Magnesium"
+    ],
+    "options_hi": [
+      "लोहा और ताँबा",
+      "जस्ता और ऐलुमिनियम",
+      "सोडियम और पोटैशियम",
+      "कैल्सियम और मैग्नीशियम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Alkali metals like lithium, sodium, and potassium are very soft and have low densities, so they can be cut with a knife.",
+    "explanation_hi": "क्षारीय धातुएँ जैसे लिथियम, सोडियम और पोटैशियम बहुत मुलायम होती हैं तथा उनका घनत्व कम होता है, अतः उन्हें चाकू से काटा जा सकता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which metal is the most ductile, such that a wire of about 2 km length can be drawn from 1 gram of it?",
+    "question_hi": "सबसे अधिक तन्य धातु कौन-सी है, जिसके 1 ग्राम से लगभग 2 किलोमीटर लंबा तार बनाया जा सकता है?",
+    "options_en": [
+      "Silver",
+      "Copper",
+      "Platinum",
+      "Gold"
+    ],
+    "options_hi": [
+      "चाँदी",
+      "ताँबा",
+      "प्लैटिनम",
+      "सोना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Gold (Au) is the most ductile metal; 1 gram of gold can be drawn into a wire about 2 km long.",
+    "explanation_hi": "सोना (Au) सबसे अधिक तन्य धातु है; 1 ग्राम सोने से लगभग 2 km लंबा तार खींचा जा सकता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which two metals are the best conductors of heat?",
+    "question_hi": "ऊष्मा की सबसे अच्छी चालक कौन-सी दो धातुएँ हैं?",
+    "options_en": [
+      "Silver and Copper",
+      "Lead and Mercury",
+      "Iron and Zinc",
+      "Sodium and Potassium"
+    ],
+    "options_hi": [
+      "चाँदी और ताँबा",
+      "सीसा और पारा",
+      "लोहा और जस्ता",
+      "सोडियम और पोटैशियम"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Silver and copper are the best conductors of heat and electricity among metals.",
+    "explanation_hi": "धातुओं में चाँदी और ताँबा ऊष्मा तथा विद्युत के सर्वोत्तम चालक हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which pair of metals are comparatively poor conductors of heat?",
+    "question_hi": "निम्नलिखित में से कौन-सी दो धातुएँ ऊष्मा की तुलनात्मक रूप से कुचालक हैं?",
+    "options_en": [
+      "Copper and Aluminium",
+      "Lead and Mercury",
+      "Silver and Gold",
+      "Iron and Magnesium"
+    ],
+    "options_hi": [
+      "ताँबा और ऐलुमिनियम",
+      "सीसा (लेड) और पारा (मर्करी)",
+      "चाँदी और सोना",
+      "लोहा और मैग्नीशियम"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Lead (Pb) and mercury (Hg) are metals that are poor conductors of heat compared to other metals.",
+    "explanation_hi": "सीसा (Pb) और पारा (Hg) ऐसी धातुएँ हैं जो अन्य धातुओं की तुलना में ऊष्मा की कमजोर चालक (कुचालक) होती हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "The ability of metals to be beaten into thin sheets is called:",
+    "question_hi": "धातुओं को पीटकर पतली चादर बनाने के गुण को क्या कहते हैं?",
+    "options_en": [
+      "Ductility",
+      "Sonority",
+      "Malleability",
+      "Lustre"
+    ],
+    "options_hi": [
+      "तन्यता",
+      "ध्वानिकता (सोनोरस)",
+      "आघातवर्ध्यता",
+      "धात्विक चमक"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Malleability is the property by which metals can be hammered into thin sheets; gold and silver are the most malleable.",
+    "explanation_hi": "आघातवर्ध्यता वह गुण है जिससे धातुओं को पीटकर पतली चादरों में बदला जा सकता है; सोना और चाँदी सर्वाधिक आघातवर्ध्य हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why are school bells made of metals rather than wood or plastic?",
+    "question_hi": "स्कूल की घंटी लकड़ी या प्लास्टिक के बजाय धातु की क्यों बनाई जाती है?",
+    "options_en": [
+      "Metals are ductile",
+      "Metals have high density",
+      "Metals are malleable",
+      "Metals are sonorous"
+    ],
+    "options_hi": [
+      "धातुएँ तन्य होती हैं",
+      "धातुओं का घनत्व अधिक होता है",
+      "धातुएँ आघातवर्ध्य होती हैं",
+      "धातुएँ ध्वानिक (सोनोरस) होती हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Metals produce a ringing sound when struck against a hard surface; this property is called sonority.",
+    "explanation_hi": "धातुएँ कठोर सतह से टकराने पर गूँजती हुई ध्वनि उत्पन्न करती हैं, जिसे ध्वानिकता (Sonority) कहते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why are electrical wires generally coated with PVC (polyvinyl chloride) or a rubber-like material?",
+    "question_hi": "विद्युत तारों पर सामान्यतः पीवीसी (PVC) या रबर जैसी सामग्री की परत क्यों चढ़ाई जाती है?",
+    "options_en": [
+      "To provide electrical insulation and prevent electric shock",
+      "To increase electrical conductivity",
+      "To increase the melting point of the wire",
+      "To make the wire shiny"
+    ],
+    "options_hi": [
+      "विद्युत रोधन प्रदान करने और करंट से बचाने के लिए",
+      "विद्युत चालकता बढ़ाने के लिए",
+      "तार का गलनांक बढ़ाने के लिए",
+      "तार को चमकदार बनाने के लिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Metals like copper conduct electricity well, so an insulating coating such as PVC prevents accidental electric shocks.",
+    "explanation_hi": "ताँबे जैसी धातुएँ विद्युत की सुचालक होती हैं, इसलिए विद्युत झटकों से बचाव के लिए उन पर पीवीसी जैसे कुचालक की परत चढ़ाई जाती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is a metalloid (shows properties of both metals and non-metals)?",
+    "question_hi": "निम्नलिखित में से कौन-सा एक उपधातु (Metalloid) है?",
+    "options_en": [
+      "Sodium",
+      "Silicon",
+      "Bromine",
+      "Sulphur"
+    ],
+    "options_hi": [
+      "सोडियम",
+      "सिलिकॉन",
+      "ब्रोमीन",
+      "सल्फर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Silicon (Si), along with boron, germanium, and arsenic, is a metalloid showing intermediate properties between metals and non-metals.",
+    "explanation_hi": "सिलिकॉन (Si), बोरॉन, जर्मेनियम और आर्सेनिक के साथ एक उपधातु है जो धातु और अधातु दोनों के गुण दर्शाता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following statements about non-metals is generally TRUE?",
+    "question_hi": "अधातुओं के बारे में निम्नलिखित में से कौन-सा कथन सामान्यतः सत्य है?",
+    "options_en": [
+      "They are always liquids at room temperature",
+      "They are highly malleable and ductile",
+      "They are brittle in solid state and poor conductors of heat and electricity",
+      "They always form positive ions in chemical reactions"
+    ],
+    "options_hi": [
+      "वे कमरे के ताप पर हमेशा द्रव होती हैं",
+      "वे अत्यधिक आघातवर्ध्य और तन्य होती हैं",
+      "वे ठोस अवस्था में भंगुर तथा ऊष्मा व विद्युत की कुचालक होती हैं",
+      "वे अभिक्रियाओं में हमेशा धनायन बनाती हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Solid non-metals like sulphur and phosphorus are brittle (break on hammering) and generally poor conductors of heat and electricity (except graphite).",
+    "explanation_hi": "ठोस अधातुएँ जैसे सल्फर और फॉस्फोरस भंगुर होती हैं (पीटने पर टूट जाती हैं) और सामान्यतः ऊष्मा तथा विद्युत की कुचालक होती हैं (ग्रेफाइट अपवाद है)।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which metal is used as thin foil for wrapping food items and medicines due to its high malleability and non-toxicity?",
+    "question_hi": "अत्यधिक आघातवर्ध्यता के कारण खाद्य पदार्थों और दवाओं को लपेटने के लिए किस धातु की पतली पन्नी (फॉयल) का उपयोग होता है?",
+    "options_en": [
+      "Lead",
+      "Iron",
+      "Sodium",
+      "Aluminium"
+    ],
+    "options_hi": [
+      "सीसा",
+      "लोहा",
+      "सोडियम",
+      "ऐलुमिनियम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Aluminium can be beaten into very thin sheets (aluminium foil) and forms a protective oxide layer, making it safe for food wrapping.",
+    "explanation_hi": "ऐलुमिनियम को पीटकर बहुत पतली पन्नी बनाई जा सकती है और यह सुरक्षित ऑक्साइड परत बनाता है, इसलिए इसका उपयोग खाद्य पैकिंग में होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following non-metals exists as a solid, a liquid, and gases across the halogen family at room temperature? Specifically, which one is a solid at room temperature?",
+    "question_hi": "निम्नलिखित में से कौन-सी अधातु कमरे के ताप पर ठोस अवस्था में पाई जाती है?",
+    "options_en": [
+      "Iodine",
+      "Oxygen",
+      "Hydrogen",
+      "Chlorine"
+    ],
+    "options_hi": [
+      "आयोडीन",
+      "ऑक्सीजन",
+      "हाइड्रोजन",
+      "क्लोरीन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "At room temperature, iodine is a solid non-metal, bromine is a liquid, and oxygen, hydrogen, and chlorine are gases.",
+    "explanation_hi": "कमरे के ताप पर आयोडीन ठोस अधातु है, ब्रोमीन द्रव है, तथा ऑक्सीजन, हाइड्रोजन और क्लोरीन गैसें हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following metals has the lowest density among lithium, iron, copper, and gold?",
+    "question_hi": "लिथियम, लोहा, ताँबा और सोना में से किस धातु का घनत्व सबसे कम है?",
+    "options_en": [
+      "Iron",
+      "Lithium",
+      "Copper",
+      "Gold"
+    ],
+    "options_hi": [
+      "लोहा",
+      "लिथियम",
+      "ताँबा",
+      "सोना"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Lithium is an alkali metal with a very low density (~0.53 g/cm³), lower than water.",
+    "explanation_hi": "लिथियम एक क्षारीय धातु है जिसका घनत्व बहुत कम (~0.53 g/cm³) होता है, जो जल से भी कम है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Tungsten is used for making filaments of incandescent electric bulbs mainly because it has:",
+    "question_hi": "विद्युत बल्ब का तंतु (फिलामेंट) टंगस्टन का क्यों बनाया जाता है?",
+    "options_en": [
+      "Very low melting point",
+      "Low electrical resistance",
+      "Extremely high melting point",
+      "Liquid state at room temperature"
+    ],
+    "options_hi": [
+      "अत्यंत कम गलनांक के कारण",
+      "कम विद्युत प्रतिरोध के कारण",
+      "अत्यंत उच्च गलनांक के कारण",
+      "कमरे के ताप पर द्रव होने के कारण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Tungsten has an extremely high melting point (~3380 °C), so it does not melt even when glowing white-hot.",
+    "explanation_hi": "टंगस्टन का गलनांक अत्यंत उच्च (~3380 °C) होता है, जिससे यह अत्यधिक गर्म होने पर भी नहीं पिघलता।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which element is NOT a metal despite its name ending in '-ium'?",
+    "question_hi": "निम्नलिखित में से कौन-सा तत्व धातु नहीं है?",
+    "options_en": [
+      "Magnesium",
+      "Potassium",
+      "Calcium",
+      "Helium"
+    ],
+    "options_hi": [
+      "मैग्नीशियम",
+      "पोटैशियम",
+      "कैल्सियम",
+      "हीलियम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Helium (He) is a noble gas (non-metal), whereas magnesium, potassium, and calcium are metals.",
+    "explanation_hi": "हीलियम (He) एक अक्रिय गैस (अधातु) है, जबकि मैग्नीशियम, पोटैशियम और कैल्सियम धातुएँ हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why are sodium and potassium metals kept immersed in kerosene oil?",
+    "question_hi": "सोडियम और पोटैशियम धातुओं को किरोसिन तेल में डुबोकर क्यों रखा जाता है?",
+    "options_en": [
+      "They react vigorously with oxygen and moisture in air and may catch fire",
+      "They evaporate quickly in air",
+      "They react with glass containers",
+      "Kerosene increases their shine"
+    ],
+    "options_hi": [
+      "ये हवा की ऑक्सीजन और नमी से तीव्र अभिक्रिया करके आग पकड़ सकती हैं",
+      "ये हवा में जल्दी वाष्पित हो जाती हैं",
+      "ये काँच के बर्तन से अभिक्रिया करती हैं",
+      "किरोसिन इनकी चमक बढ़ाता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sodium and potassium are highly reactive; they react vigorously with atmospheric oxygen and water/moisture to catch fire, so they are stored under kerosene.",
+    "explanation_hi": "सोडियम और पोटैशियम अत्यंत क्रियाशील हैं; खुली हवा में ऑक्सीजन और नमी से तीव्र अभिक्रिया करके ये आग पकड़ लेती हैं, इसलिए इन्हें किरोसिन में रखा जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the colour and chemical formula of the product formed when copper powder is heated strongly in air?",
+    "question_hi": "ताँबे (कॉपर) के चूर्ण को हवा में गर्म करने पर बनने वाले उत्पाद का रंग और रासायनिक सूत्र क्या होता है?",
+    "options_en": [
+      "White, Cu2O",
+      "Black, CuO",
+      "Green, CuCO3",
+      "Red, Cu2O"
+    ],
+    "options_hi": [
+      "सफेद, Cu2O",
+      "काला, CuO",
+      "हरा, CuCO3",
+      "लाल, Cu2O"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Copper reacts with oxygen upon heating to form a black layer of copper(II) oxide (CuO): 2Cu + O2 -> 2CuO.",
+    "explanation_hi": "ताँबे को हवा में गर्म करने पर ऑक्सीजन से अभिक्रिया करके कॉपर (II) ऑक्साइड (CuO) की काली परत बनती है: 2Cu + O2 -> 2CuO।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Metal oxides which react with both acids as well as bases to produce salts and water are known as:",
+    "question_hi": "वे धातु ऑक्साइड जो अम्ल तथा क्षारक दोनों से अभिक्रिया करके लवण और जल बनाते हैं, क्या कहलाते हैं?",
+    "options_en": [
+      "Neutral oxides",
+      "Acidic oxides",
+      "Amphoteric oxides",
+      "Basic oxides"
+    ],
+    "options_hi": [
+      "उदासीन ऑक्साइड",
+      "अम्लीय ऑक्साइड",
+      "उभयधर्मी ऑक्साइड",
+      "क्षारीय ऑक्साइड"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Amphoteric oxides show both acidic and basic behaviour by reacting with both acids and bases to form salt and water.",
+    "explanation_hi": "उभयधर्मी ऑक्साइड अम्लीय और क्षारीय दोनों गुण प्रदर्शित करते हैं तथा अम्ल और क्षारक दोनों से अभिक्रिया करके लवण व जल बनाते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which pair of oxides are amphoteric in nature?",
+    "question_hi": "निम्नलिखित में से ऑक्साइडों का कौन-सा युग्म उभयधर्मी (Amphoteric) है?",
+    "options_en": [
+      "Na2O and K2O",
+      "CaO and MgO",
+      "CO2 and SO2",
+      "Al2O3 and ZnO"
+    ],
+    "options_hi": [
+      "Na2O और K2O",
+      "CaO और MgO",
+      "CO2 और SO2",
+      "Al2O3 और ZnO"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Aluminium oxide (Al2O3) and zinc oxide (ZnO) are classic examples of amphoteric oxides.",
+    "explanation_hi": "ऐलुमिनियम ऑक्साइड (Al2O3) और जिंक ऑक्साइड (ZnO) उभयधर्मी ऑक्साइड के प्रमुख उदाहरण हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "When aluminium oxide (Al2O3) reacts with sodium hydroxide (NaOH), the salt formed is:",
+    "question_hi": "जब ऐलुमिनियम ऑक्साइड (Al2O3) सोडियम हाइड्रॉक्साइड (NaOH) से अभिक्रिया करता है, तो कौन-सा लवण बनता है?",
+    "options_en": [
+      "Sodium aluminate (NaAlO2)",
+      "Aluminium hydroxide (Al(OH)3)",
+      "Sodium oxide (Na2O)",
+      "Aluminium carbonate (Al2(CO3)3)"
+    ],
+    "options_hi": [
+      "सोडियम ऐलुमिनेट (NaAlO2)",
+      "ऐलुमिनियम हाइड्रॉक्साइड (Al(OH)3)",
+      "सोडियम ऑक्साइड (Na2O)",
+      "ऐलुमिनियम कार्बोनेट (Al2(CO3)3)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Al2O3 + 2NaOH -> 2NaAlO2 + H2O. Here aluminium oxide behaves as an acidic oxide to form sodium aluminate and water.",
+    "explanation_hi": "Al2O3 + 2NaOH -> 2NaAlO2 + H2O। इसमें Al2O3 अम्लीय ऑक्साइड की तरह व्यवहार कर सोडियम ऐलुमिनेट और जल बनाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the product formed when zinc oxide (ZnO) reacts with hot concentrated NaOH solution?",
+    "question_hi": "जिंक ऑक्साइड (ZnO) की सोडियम हाइड्रॉक्साइड (NaOH) से अभिक्रिया होने पर कौन-सा लवण बनता है?",
+    "options_en": [
+      "Zinc hydroxide",
+      "Sodium zincate (Na2ZnO2)",
+      "Zinc carbonate",
+      "Sodium peroxide"
+    ],
+    "options_hi": [
+      "जिंक हाइड्रॉक्साइड",
+      "सोडियम जिंकेट (Na2ZnO2)",
+      "जिंक कार्बोनेट",
+      "सोडियम परॉक्साइड"
+    ],
+    "correct_index": 1,
+    "explanation_en": "ZnO + 2NaOH -> Na2ZnO2 + H2O. ZnO reacts with NaOH to give sodium zincate and water.",
+    "explanation_hi": "ZnO + 2NaOH -> Na2ZnO2 + H2O। ZnO, NaOH से अभिक्रिया करके सोडियम जिंकेट और जल देता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In the process of anodising, a thick oxide layer is formed on which metal?",
+    "question_hi": "ऐनोडीकरण (Anodising) प्रक्रिया में किस धातु पर मोटी ऑक्साइड की परत बनाई जाती है?",
+    "options_en": [
+      "Iron",
+      "Copper",
+      "Aluminium",
+      "Silver"
+    ],
+    "options_hi": [
+      "लोहा",
+      "ताँबा",
+      "ऐलुमिनियम",
+      "चाँदी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Anodising is the process of forming a thick protective oxide layer on aluminium to increase its resistance to corrosion.",
+    "explanation_hi": "ऐनोडीकरण (Anodising) ऐलुमिनियम पर ऑक्साइड की एक मोटी सुरक्षात्मक परत बनाने की प्रक्रिया है, जो इसे संक्षारण से बचाती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "During anodising of aluminium, a clean aluminium article is made the _____ and electrolysed with dilute _____.",
+    "question_hi": "ऐलुमिनियम के ऐनोडीकरण के दौरान साफ ऐलुमिनियम की वस्तु को _____ बनाकर तनु _____ के साथ विद्युत अपघटन किया जाता है।",
+    "options_en": [
+      "Cathode, HCl",
+      "Anode, HNO3",
+      "Cathode, H2SO4",
+      "Anode, H2SO4"
+    ],
+    "options_hi": [
+      "कैथोड, HCl",
+      "ऐनोड, HNO3",
+      "कैथोड, H2SO4",
+      "ऐनोड, H2SO4"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In anodising, the aluminium article is made the anode and electrolysed in dilute sulphuric acid (H2SO4); oxygen evolved at the anode forms a thick Al2O3 layer.",
+    "explanation_hi": "ऐनोडीकरण में ऐलुमिनियम को ऐनोड बनाकर तनु सल्फ्यूरिक अम्ल (H2SO4) के साथ विद्युत अपघटन किया जाता है; ऐनोड पर मुक्त ऑक्सीजन Al2O3 की मोटी परत बनाती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which of the following metal oxides dissolves in water to form an alkali?",
+    "question_hi": "निम्नलिखित में से कौन-सा धातु ऑक्साइड जल में घुलकर क्षार (Alkali) बनाता है?",
+    "options_en": [
+      "Na2O",
+      "CuO",
+      "Fe2O3",
+      "Al2O3"
+    ],
+    "options_hi": [
+      "Na2O",
+      "CuO",
+      "Fe2O3",
+      "Al2O3"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Most metal oxides are insoluble in water, but alkali metal oxides like Na2O and K2O dissolve in water to form alkalis (NaOH, KOH).",
+    "explanation_hi": "अधिकांश धातु ऑक्साइड जल में अघुलनशील होते हैं, परंतु Na2O और K2O जैसे ऑक्साइड जल में घुलकर क्षार (NaOH, KOH) बनाते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the general nature of metallic oxides and non-metallic oxides respectively?",
+    "question_hi": "धातु के ऑक्साइड और अधातु के ऑक्साइड की प्रकृति क्रमशः कैसी होती है?",
+    "options_en": [
+      "Acidic and Basic",
+      "Basic and Acidic",
+      "Both Neutral",
+      "Amphoteric and Basic"
+    ],
+    "options_hi": [
+      "अम्लीय और क्षारीय",
+      "क्षारीय और अम्लीय",
+      "दोनों उदासीन",
+      "उभयधर्मी और क्षारीय"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Metallic oxides are generally basic in nature, whereas non-metallic oxides are generally acidic (a few like CO, H2O, N2O are neutral).",
+    "explanation_hi": "धातु के ऑक्साइड सामान्यतः क्षारीय प्रकृति के होते हैं, जबकि अधातु के ऑक्साइड सामान्यतः अम्लीय होते हैं (कुछ उदासीन भी होते हैं)।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which pair of metals do NOT react with oxygen even at high temperatures?",
+    "question_hi": "निम्नलिखित में से कौन-सी धातुएँ उच्च ताप पर भी ऑक्सीजन से अभिक्रिया नहीं करती हैं?",
+    "options_en": [
+      "Magnesium and Aluminium",
+      "Zinc and Iron",
+      "Silver and Gold",
+      "Sodium and Calcium"
+    ],
+    "options_hi": [
+      "मैग्नीशियम और ऐलुमिनियम",
+      "जस्ता और लोहा",
+      "चाँदी और सोना",
+      "सोडियम और कैल्सियम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Silver (Ag) and Gold (Au) are at the bottom of the reactivity series and do not react with oxygen even at high temperatures.",
+    "explanation_hi": "चाँदी (Ag) और सोना (Au) सक्रियता श्रेणी में सबसे नीचे हैं और उच्च ताप पर भी ऑक्सीजन से अभिक्रिया नहीं करती हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "When a magnesium ribbon burns in air, what is the colour of the flame and the product formed?",
+    "question_hi": "जब मैग्नीशियम रिबन हवा में जलता है, तो लौ का रंग और बनने वाला उत्पाद क्या होता है?",
+    "options_en": [
+      "Blue flame, Mg(OH)2",
+      "Yellow flame, MgCO3",
+      "Red flame, Mg3N2",
+      "Dazzling white flame, MgO"
+    ],
+    "options_hi": [
+      "नीली लौ, Mg(OH)2",
+      "पीली लौ, MgCO3",
+      "लाल लौ, Mg3N2",
+      "चमकदार श्वेत लौ, MgO"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Magnesium burns with a dazzling white flame in oxygen to form white powder of magnesium oxide (2Mg + O2 -> 2MgO).",
+    "explanation_hi": "मैग्नीशियम ऑक्सीजन में चमकदार श्वेत लौ के साथ जलकर मैग्नीशियम ऑक्साइड (MgO) का श्वेत चूर्ण बनाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which observation is correct when iron is heated in a burner flame?",
+    "question_hi": "बर्नर की लौ में लोहे को गर्म करने पर कौन-सा अवलोकन सही है?",
+    "options_en": [
+      "Iron metal does not burn on heating, but iron filings burn vigorously when sprinkled in the flame",
+      "Iron catches fire immediately at room temperature",
+      "Iron melts into a blue liquid before burning",
+      "Iron forms a soluble hydroxide with oxygen"
+    ],
+    "options_hi": [
+      "लोहा गर्म करने पर नहीं जलता, लेकिन लोहे का चूर्ण (बुरादा) लौ में छिड़कने पर तेजी से जलता है",
+      "लोहा कमरे के ताप पर तुरंत आग पकड़ लेता है",
+      "लोहा जलने से पहले नीले द्रव में बदल जाता है",
+      "लोहा ऑक्सीजन से घुलनशील हाइड्रॉक्साइड बनाता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Iron does not burn on heating as a solid piece, but iron filings have a large surface area and burn vigorously when sprinkled into a flame.",
+    "explanation_hi": "लोहे का टुकड़ा गर्म करने पर नहीं जलता, परंतु लौह चूर्ण का पृष्ठीय क्षेत्रफल अधिक होने के कारण यह बर्नर की ज्वाला में तेजी से जलने लगता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which of the following metals forms a thin, protective oxide layer at ordinary temperature that prevents further oxidation?",
+    "question_hi": "सामान्य ताप पर निम्नलिखित में से किस धातु की सतह पर ऑक्साइड की पतली सुरक्षात्मक परत बन जाती है जो आगे के ऑक्सीकरण को रोकती है?",
+    "options_en": [
+      "Potassium",
+      "Aluminium",
+      "Gold",
+      "Sodium"
+    ],
+    "options_hi": [
+      "पोटैशियम",
+      "ऐलुमिनियम",
+      "सोना",
+      "सोडियम"
+    ],
+    "correct_index": 1,
+    "explanation_en": "At ordinary temperature, surfaces of metals such as Mg, Al, Zn, and Pb get covered with a thin oxide layer that prevents further oxidation.",
+    "explanation_hi": "सामान्य ताप पर Mg, Al, Zn और Pb जैसी धातुओं की सतह पर ऑक्साइड की पतली परत चढ़ जाती है जो उन्हें पुनः ऑक्सीकरण से सुरक्षित रखती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which of the following is an example of a neutral non-metal oxide?",
+    "question_hi": "निम्नलिखित में से कौन-सा एक उदासीन अधातु ऑक्साइड है?",
+    "options_en": [
+      "SO2",
+      "CO2",
+      "CO",
+      "NO2"
+    ],
+    "options_hi": [
+      "SO2",
+      "CO2",
+      "CO",
+      "NO2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Carbon monoxide (CO), water (H2O), and nitrous oxide (N2O) are neutral oxides, whereas SO2, CO2, and NO2 are acidic oxides.",
+    "explanation_hi": "कार्बन मोनोऑक्साइड (CO), जल (H2O) और नाइट्रस ऑक्साइड (N2O) उदासीन ऑक्साइड हैं, जबकि SO2, CO2 और NO2 अम्लीय ऑक्साइड हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "When potassium oxide (K2O) dissolves in water, the resulting solution turns red litmus paper:",
+    "question_hi": "जब पोटैशियम ऑक्साइड (K2O) को जल में घोला जाता है, तो प्राप्त विलयन लाल लिटमस पत्र को कैसा कर देता है?",
+    "options_en": [
+      "Colourless",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "options_hi": [
+      "रंगहीन",
+      "पीला",
+      "हरा",
+      "नीला"
+    ],
+    "correct_index": 3,
+    "explanation_en": "K2O + H2O -> 2KOH. Potassium hydroxide is a strong base (alkali), so it turns red litmus paper blue.",
+    "explanation_hi": "K2O + H2O -> 2KOH। पोटैशियम हाइड्रॉक्साइड एक प्रबल क्षार है, इसलिए यह लाल लिटमस को नीला कर देता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "When sulphur burns in oxygen, the gas formed is dissolved in water. What is the nature of the resulting solution?",
+    "question_hi": "सल्फर को ऑक्सीजन में जलाने पर प्राप्त गैस को जल में घोलने से बनने वाले विलयन की प्रकृति क्या होती है?",
+    "options_en": [
+      "Acidic",
+      "Basic",
+      "Neutral",
+      "Amphoteric"
+    ],
+    "options_hi": [
+      "अम्लीय",
+      "क्षारीय",
+      "उदासीन",
+      "उभयधर्मी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sulphur burns to form SO2, which dissolves in water to give sulphurous acid (H2SO3), an acidic solution turning blue litmus red.",
+    "explanation_hi": "सल्फर के दहन से SO2 गैस बनती है, जो जल में घुलकर सल्फ्यूरस अम्ल (H2SO3) बनाती है; इसकी प्रकृति अम्लीय होती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why does anodising allow aluminium articles to be dyed in attractive colours?",
+    "question_hi": "ऐनोडीकरण द्वारा ऐलुमिनियम की वस्तुओं को आकर्षक रंगों में क्यों रंगा जा सकता है?",
+    "options_en": [
+      "Because aluminium melts during anodising",
+      "Because the freshly formed porous Al2O3 oxide layer absorbs dyes easily",
+      "Because sulphuric acid adds colour directly",
+      "Because aluminium converts into copper"
+    ],
+    "options_hi": [
+      "क्योंकि ऐनोडीकरण में ऐलुमिनियम पिघल जाता है",
+      "क्योंकि नई बनी सरंध्र Al2O3 परत रंगों को आसानी से अवशोषित कर लेती है",
+      "क्योंकि सल्फ्यूरिक अम्ल सीधे रंग देता है",
+      "क्योंकि ऐलुमिनियम ताँबे में बदल जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The freshly formed oxide layer on anodised aluminium is slightly porous before sealing and can be dyed easily to give an attractive finish.",
+    "explanation_hi": "ऐनोडीकरण से बनी Al2O3 परत प्रारंभ में सरंध्र होती है, जिसे आसानी से आकर्षक रंगों में रंगा जा सकता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which non-metal is stored under water because it catches fire spontaneously when exposed to air?",
+    "question_hi": "किस अधातु को हवा के संपर्क में आने पर स्वतः आग लगने से बचाने के लिए जल में डुबोकर रखा जाता है?",
+    "options_en": [
+      "Sulphur",
+      "Iodine",
+      "White phosphorus",
+      "Graphite"
+    ],
+    "options_hi": [
+      "सल्फर",
+      "आयोडीन",
+      "श्वेत फॉस्फोरस",
+      "ग्रेफाइट"
+    ],
+    "correct_index": 2,
+    "explanation_en": "White phosphorus has a very low ignition temperature (~30 °C) and catches fire in air, while it does not react with water; hence it is stored under water.",
+    "explanation_hi": "श्वेत फॉस्फोरस का ज्वलन ताप बहुत कम (~30 °C) होता है और यह हवा में स्वतः जल उठता है, परंतु जल से अभिक्रिया नहीं करता, इसलिए इसे जल में रखा जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which of the following equations correctly represents the reaction of aluminium oxide with hydrochloric acid?",
+    "question_hi": "निम्नलिखित में से कौन-सा समीकरण ऐलुमिनियम ऑक्साइड की हाइड्रोक्लोरिक अम्ल से अभिक्रिया को सही दर्शाता है?",
+    "options_en": [
+      "Al2O3 + 2HCl -> 2AlCl + H2O",
+      "Al2O3 + 3HCl -> AlCl3 + 3H2",
+      "Al2O3 + 6HCl -> 2Al(OH)3 + 3Cl2",
+      "Al2O3 + 6HCl -> 2AlCl3 + 3H2O"
+    ],
+    "options_hi": [
+      "Al2O3 + 2HCl -> 2AlCl + H2O",
+      "Al2O3 + 3HCl -> AlCl3 + 3H2",
+      "Al2O3 + 6HCl -> 2Al(OH)3 + 3Cl2",
+      "Al2O3 + 6HCl -> 2AlCl3 + 3H2O"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Al2O3 acts as a base with HCl to produce aluminium chloride and water: Al2O3 + 6HCl -> 2AlCl3 + 3H2O.",
+    "explanation_hi": "Al2O3, HCl के साथ क्षारक की तरह अभिक्रिया कर ऐलुमिनियम क्लोराइड और जल बनाता है: Al2O3 + 6HCl -> 2AlCl3 + 3H2O।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which metal reacts violently with cold water, producing so much heat that the evolved hydrogen gas immediately catches fire?",
+    "question_hi": "कौन-सी धातु ठंडे जल से इतनी तीव्र अभिक्रिया करती है कि उत्पन्न ऊष्मा से हाइड्रोजन गैस तुरंत जल उठती है?",
+    "options_en": [
+      "Sodium",
+      "Magnesium",
+      "Calcium",
+      "Iron"
+    ],
+    "options_hi": [
+      "सोडियम",
+      "मैग्नीशियम",
+      "कैल्सियम",
+      "लोहा"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sodium and potassium react violently with cold water in a highly exothermic reaction, igniting the evolved H2 gas.",
+    "explanation_hi": "सोडियम और पोटैशियम ठंडे जल से अत्यंत तीव्र ऊष्माक्षेपी अभिक्रिया करते हैं, जिससे निकली हाइड्रोजन गैस तुरंत आग पकड़ लेती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why does calcium start floating when it reacts with cold water?",
+    "question_hi": "ठंडे जल के साथ अभिक्रिया करने पर कैल्सियम जल की सतह पर तैरने क्यों लगता है?",
+    "options_en": [
+      "Calcium oxide formed is lighter than air",
+      "Bubbles of hydrogen gas formed stick to the surface of calcium",
+      "Calcium melts into oil droplets",
+      "Water becomes denser than calcium"
+    ],
+    "options_hi": [
+      "बना कैल्सियम ऑक्साइड हवा से हल्का होता है",
+      "अभिक्रिया में बनी हाइड्रोजन गैस के बुलबुले कैल्सियम की सतह से चिपक जाते हैं",
+      "कैल्सियम तेल की बूंदों में बदल जाता है",
+      "जल का घनत्व कैल्सियम से अधिक हो जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In Ca + 2H2O -> Ca(OH)2 + H2, the reaction is less violent (H2 does not catch fire), and H2 bubbles stick to the metal surface causing it to float.",
+    "explanation_hi": "Ca + 2H2O -> Ca(OH)2 + H2 में उत्पन्न हाइड्रोजन गैस के बुलबुले कैल्सियम धातु की सतह से चिपक जाते हैं, जिससे वह तैरने लगता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which metal does NOT react with cold water, reacts with hot water to form hydroxide and hydrogen, and starts floating?",
+    "question_hi": "निम्नलिखित में से कौन-सी धातु ठंडे जल से अभिक्रिया नहीं करती, परंतु गर्म जल से अभिक्रिया कर हाइड्रॉक्साइड व हाइड्रोजन बनाती है और तैरने लगती है?",
+    "options_en": [
+      "Sodium",
+      "Zinc",
+      "Magnesium",
+      "Copper"
+    ],
+    "options_hi": [
+      "सोडियम",
+      "जस्ता",
+      "मैग्नीशियम",
+      "ताँबा"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Magnesium does not react with cold water; it reacts with hot water to form Mg(OH)2 and H2 gas, and floats as H2 bubbles adhere to it.",
+    "explanation_hi": "मैग्नीशियम ठंडे जल से अभिक्रिया नहीं करता, बल्कि गर्म जल से अभिक्रिया कर Mg(OH)2 और H2 बनाता है तथा गैस के बुलबुलों के चिपकने से तैरता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which group of metals reacts neither with cold water nor with hot water, but reacts with steam to form metal oxide and hydrogen?",
+    "question_hi": "धातुओं का कौन-सा समूह न तो ठंडे और न ही गर्म जल से अभिक्रिया करता है, बल्कि भाप (Steam) से अभिक्रिया करके धातु ऑक्साइड और हाइड्रोजन बनाता है?",
+    "options_en": [
+      "Na, K, Ca",
+      "Cu, Ag, Au",
+      "Li, Na, Mg",
+      "Al, Fe, Zn"
+    ],
+    "options_hi": [
+      "Na, K, Ca",
+      "Cu, Ag, Au",
+      "Li, Na, Mg",
+      "Al, Fe, Zn"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Metals like aluminium (Al), iron (Fe), and zinc (Zn) react only with steam to produce metal oxides and hydrogen gas.",
+    "explanation_hi": "ऐलुमिनियम (Al), लोहा (Fe) और जस्ता (Zn) जैसी धातुएँ केवल भाप से अभिक्रिया करके धातु ऑक्साइड और हाइड्रोजन गैस बनाती हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the balanced chemical equation for the reaction of red-hot iron with steam?",
+    "question_hi": "रक्त-तप्त लोहे की भाप के साथ अभिक्रिया का संतुलित रासायनिक समीकरण क्या है?",
+    "options_en": [
+      "3Fe(s) + 4H2O(g) -> Fe3O4(s) + 4H2(g)",
+      "Fe(s) + H2O(g) -> FeO(s) + H2(g)",
+      "2Fe(s) + 3H2O(g) -> Fe2O3(s) + 3H2(g)",
+      "2Fe(s) + 2H2O(g) -> 2Fe(OH)2 + H2(g)"
+    ],
+    "options_hi": [
+      "3Fe(s) + 4H2O(g) -> Fe3O4(s) + 4H2(g)",
+      "Fe(s) + H2O(g) -> FeO(s) + H2(g)",
+      "2Fe(s) + 3H2O(g) -> Fe2O3(s) + 3H2(g)",
+      "2Fe(s) + 2H2O(g) -> 2Fe(OH)2 + H2(g)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Iron reacts with steam to form ferrosoferric oxide (Fe3O4) and hydrogen gas: 3Fe + 4H2O -> Fe3O4 + 4H2.",
+    "explanation_hi": "लोहा भाप से अभिक्रिया करके फेरस-फेरिक ऑक्साइड (Fe3O4) और हाइड्रोजन गैस बनाता है: 3Fe + 4H2O -> Fe3O4 + 4H2।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which of the following metals do NOT react with water at all (neither cold, hot, nor steam)?",
+    "question_hi": "निम्नलिखित में से कौन-सी धातु जल (ठंडा, गर्म या भाप) से बिल्कुल अभिक्रिया नहीं करती?",
+    "options_en": [
+      "Zinc",
+      "Copper",
+      "Magnesium",
+      "Aluminium"
+    ],
+    "options_hi": [
+      "जस्ता",
+      "ताँबा",
+      "मैग्नीशियम",
+      "ऐलुमिनियम"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Metals such as lead (Pb), copper (Cu), silver (Ag), and gold (Au) do not react with water at all.",
+    "explanation_hi": "सीसा (Pb), ताँबा (Cu), चाँदी (Ag) और सोना (Au) जैसी धातुएँ जल के साथ बिल्कुल अभिक्रिया नहीं करती हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the correct decreasing order of rate of hydrogen gas bubble formation when Mg, Al, Zn, and Fe react with dilute HCl?",
+    "question_hi": "तनु HCl के साथ Mg, Al, Zn और Fe की अभिक्रिया में हाइड्रोजन गैस के बुलबुले बनने की दर का सही घटता क्रम क्या है?",
+    "options_en": [
+      "Fe > Zn > Al > Mg",
+      "Al > Mg > Zn > Fe",
+      "Mg > Al > Zn > Fe",
+      "Mg > Zn > Al > Fe"
+    ],
+    "options_hi": [
+      "Fe > Zn > Al > Mg",
+      "Al > Mg > Zn > Fe",
+      "Mg > Al > Zn > Fe",
+      "Mg > Zn > Al > Fe"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The reactivity with dilute HCl decreases in the order Mg > Al > Zn > Fe, with magnesium reacting most rapidly and exothermically.",
+    "explanation_hi": "तनु HCl के साथ अभिक्रियाशीलता का घटता क्रम Mg > Al > Zn > Fe है; इसमें मैग्नीशियम सबसे तेजी से बुलबुले बनाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What happens when copper metal is placed in dilute hydrochloric acid (HCl)?",
+    "question_hi": "ताँबे (कॉपर) को तनु हाइड्रोक्लोरिक अम्ल (HCl) में डालने पर क्या होता है?",
+    "options_en": [
+      "Hydrogen gas is evolved rapidly",
+      "Copper dissolves forming a blue solution",
+      "Chlorine gas is evolved",
+      "No reaction occurs and no bubbles are seen"
+    ],
+    "options_hi": [
+      "तेजी से हाइड्रोजन गैस निकलती है",
+      "ताँबा घुलकर नीला विलयन बनाता है",
+      "क्लोरीन गैस निकलती है",
+      "कोई अभिक्रिया नहीं होती और कोई बुलबुले नहीं दिखते"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Copper lies below hydrogen in the reactivity series, so it cannot displace hydrogen from dilute HCl; no reaction takes place.",
+    "explanation_hi": "ताँबा सक्रियता श्रेणी में हाइड्रोजन से नीचे स्थित है, इसलिए यह तनु HCl से हाइड्रोजन को विस्थापित नहीं कर पाता और कोई अभिक्रिया नहीं होती।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why is hydrogen gas generally NOT evolved when a metal reacts with nitric acid (HNO3)?",
+    "question_hi": "जब कोई धातु नाइट्रिक अम्ल (HNO3) से अभिक्रिया करती है, तो सामान्यतः हाइड्रोजन गैस क्यों नहीं निकलती?",
+    "options_en": [
+      "HNO3 is a strong oxidising agent that oxidises H2 to water and gets reduced to nitrogen oxides",
+      "HNO3 is too weak an acid to react with metals",
+      "Metals do not dissolve in HNO3",
+      "HNO3 reacts only with non-metals"
+    ],
+    "options_hi": [
+      "HNO3 एक प्रबल ऑक्सीकारक है जो उत्पन्न H2 को जल में ऑक्सीकृत कर देता है और स्वयं नाइट्रोजन के ऑक्साइड में अपचयित हो जाता है",
+      "HNO3 धातुओं से अभिक्रिया करने के लिए बहुत दुर्बल अम्ल है",
+      "धातुएँ HNO3 में नहीं घुलतीं",
+      "HNO3 केवल अधातुओं से अभिक्रिया करता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Nitric acid is a strong oxidising agent; it oxidises any H2 produced to H2O and reduces itself to N2O, NO, or NO2.",
+    "explanation_hi": "HNO3 एक प्रबल ऑक्सीकारक है; यह उत्पन्न H2 को H2O में ऑक्सीकृत कर देता है और स्वयं N2O, NO या NO2 में अपचयित हो जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which two metals react with very dilute nitric acid (HNO3) to evolve hydrogen gas (H2)?",
+    "question_hi": "कौन-सी दो धातुएँ अति तनु नाइट्रिक अम्ल (HNO3) से अभिक्रिया करके हाइड्रोजन गैस (H2) उत्पन्न करती हैं?",
+    "options_en": [
+      "Copper and Silver",
+      "Magnesium and Manganese",
+      "Iron and Lead",
+      "Zinc and Copper"
+    ],
+    "options_hi": [
+      "ताँबा और चाँदी",
+      "मैग्नीशियम और मैंगनीज",
+      "लोहा और सीसा",
+      "जस्ता और ताँबा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Magnesium (Mg) and manganese (Mn) are exceptions that react with very dilute HNO3 to evolve H2 gas.",
+    "explanation_hi": "मैग्नीशियम (Mg) और मैंगनीज (Mn) अपवाद हैं जो अति तनु HNO3 के साथ अभिक्रिया करके H2 गैस मुक्त करते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the composition of Aqua Regia (Royal Water)?",
+    "question_hi": "अम्लराज (Aqua Regia) का सही संघटन क्या है?",
+    "options_en": [
+      "Conc. HCl and conc. HNO3 in 1:3 ratio",
+      "Conc. H2SO4 and conc. HNO3 in 3:1 ratio",
+      "Conc. HCl and conc. HNO3 in 3:1 ratio",
+      "Conc. HCl and conc. H2SO4 in 3:1 ratio"
+    ],
+    "options_hi": [
+      "सांद्र HCl और सांद्र HNO3 का 1:3 अनुपात",
+      "सांद्र H2SO4 और सांद्र HNO3 का 3:1 अनुपात",
+      "सांद्र HCl और सांद्र HNO3 का 3:1 अनुपात",
+      "सांद्र HCl और सांद्र H2SO4 का 3:1 अनुपात"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Aqua regia is a freshly prepared mixture of concentrated hydrochloric acid (HCl) and concentrated nitric acid (HNO3) in the ratio of 3:1 by volume.",
+    "explanation_hi": "अम्लराज (Aqua Regia) सांद्र हाइड्रोक्लोरिक अम्ल (HCl) और सांद्र नाइट्रिक अम्ल (HNO3) का आयतन के अनुसार 3:1 का ताजा मिश्रण होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which noble metals can be dissolved by Aqua Regia even though neither HCl nor HNO3 alone can dissolve them?",
+    "question_hi": "अम्लराज (Aqua Regia) किन उत्कृष्ट धातुओं को गलाने (घोलने) की क्षमता रखता है?",
+    "options_en": [
+      "Only sodium and potassium",
+      "Only iron and zinc",
+      "Only copper and lead",
+      "Gold and platinum"
+    ],
+    "options_hi": [
+      "केवल सोडियम और पोटैशियम",
+      "केवल लोहा और जस्ता",
+      "केवल ताँबा और सीसा",
+      "सोना (गोल्ड) और प्लैटिनम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Aqua regia is highly corrosive and fuming, capable of dissolving gold and platinum.",
+    "explanation_hi": "अम्लराज अत्यधिक संक्षारक एवं भभकता द्रव है, जो सोना और प्लैटिनम जैसी उत्कृष्ट धातुओं को भी गला सकता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which gas is produced when zinc granules react with dilute sulphuric acid?",
+    "question_hi": "जस्ते (जिंक) के दानों की तनु सल्फ्यूरिक अम्ल से अभिक्रिया होने पर कौन-सी गैस निकलती है?",
+    "options_en": [
+      "Hydrogen",
+      "Sulphur dioxide",
+      "Oxygen",
+      "Hydrogen sulphide"
+    ],
+    "options_hi": [
+      "हाइड्रोजन",
+      "सल्फर डाइऑक्साइड",
+      "ऑक्सीजन",
+      "हाइड्रोजन सल्फाइड"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Zn(s) + H2SO4(aq) -> ZnSO4(aq) + H2(g). Active metals displace hydrogen gas from dilute sulphuric acid.",
+    "explanation_hi": "Zn + H2SO4 -> ZnSO4 + H2। सक्रिय धातुएँ तनु सल्फ्यूरिक अम्ल से हाइड्रोजन गैस विस्थापित करती हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How is the gas evolved during the reaction of a reactive metal with dilute HCl identified in the laboratory?",
+    "question_hi": "तनु HCl के साथ सक्रिय धातु की अभिक्रिया में निकलने वाली गैस की पहचान प्रयोगशाला में कैसे की जाती है?",
+    "options_en": [
+      "It turns lime water milky",
+      "It burns with a 'pop' sound when a burning matchstick is brought near it",
+      "It extinguishes a glowing splinter without sound",
+      "It turns moist litmus paper red"
+    ],
+    "options_hi": [
+      "यह चूने के पानी को दूधिया कर देती है",
+      "जलती हुई माचिस की तीली पास लाने पर 'पॉप' (फट-फट) ध्वनि के साथ जलती है",
+      "यह बिना ध्वनि के जलती तीली को बुझा देती है",
+      "यह गीले लिटमस को लाल कर देती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Hydrogen gas is colourless, odourless, and burns with a characteristic 'pop' sound when a flame is brought near the mouth of the test tube.",
+    "explanation_hi": "हाइड्रोजन गैस रंगहीन और गंधहीन होती है तथा परखनली के मुँह के पास जलती तीली ले जाने पर 'पॉप' की ध्वनि के साथ जलती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which reaction correctly represents aluminium reacting with steam?",
+    "question_hi": "भाप के साथ ऐलुमिनियम की अभिक्रिया को कौन-सा समीकरण सही दर्शाता है?",
+    "options_en": [
+      "Al + H2O -> AlOH + H2",
+      "2Al + 6H2O -> 2Al(OH)3 + 3H2",
+      "2Al + 3H2O(g) -> Al2O3 + 3H2",
+      "Al + 2H2O -> AlO2 + 2H2"
+    ],
+    "options_hi": [
+      "Al + H2O -> AlOH + H2",
+      "2Al + 6H2O -> 2Al(OH)3 + 3H2",
+      "2Al + 3H2O(g) -> Al2O3 + 3H2",
+      "Al + 2H2O -> AlO2 + 2H2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Aluminium reacts with steam to form aluminium oxide (Al2O3) and hydrogen gas: 2Al(s) + 3H2O(g) -> Al2O3(s) + 3H2(g).",
+    "explanation_hi": "ऐलुमिनियम भाप के साथ अभिक्रिया कर ऐलुमिनियम ऑक्साइड (Al2O3) और हाइड्रोजन गैस बनाता है: 2Al + 3H2O(g) -> Al2O3 + 3H2।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "When potassium reacts with cold water, the resulting aqueous solution is:",
+    "question_hi": "पोटैशियम की ठंडे जल से अभिक्रिया के फलस्वरूप प्राप्त जलीय विलयन कैसा होता है?",
+    "options_en": [
+      "Acidic",
+      "Neutral",
+      "Amphoteric",
+      "Strongly alkaline (basic)"
+    ],
+    "options_hi": [
+      "अम्लीय",
+      "उदासीन",
+      "उभयधर्मी",
+      "प्रबल क्षारीय"
+    ],
+    "correct_index": 3,
+    "explanation_en": "2K + 2H2O -> 2KOH + H2 + heat. Potassium hydroxide (KOH) is a strong alkali.",
+    "explanation_hi": "2K + 2H2O -> 2KOH + H2 + ऊष्मा। प्राप्त पोटैशियम हाइड्रॉक्साइड (KOH) एक प्रबल क्षार है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why should curd and sour substances not be kept in brass and copper vessels?",
+    "question_hi": "दही एवं खट्टे पदार्थों को पीतल एवं ताँबे के बर्तनों में क्यों नहीं रखना चाहिए?",
+    "options_en": [
+      "Acids in sour foods react with copper/brass to form toxic metallic salts",
+      "The vessels melt in sour food",
+      "Hydrogen gas makes the food sweet",
+      "Curd freezes quickly in metal vessels"
+    ],
+    "options_hi": [
+      "खट्टे पदार्थों में मौजूद अम्ल धातु से अभिक्रिया कर विषैले धात्विक लवण बनाते हैं",
+      "खट्टे भोजन में बर्तन पिघल जाते हैं",
+      "हाइड्रोजन गैस भोजन को मीठा कर देती है",
+      "धातु के बर्तन में दही जल्दी जम जाता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Curd and sour foods contain acids (like lactic acid) which react with copper and brass (an alloy of Cu and Zn) to form harmful salts.",
+    "explanation_hi": "दही और खट्टे पदार्थों में अम्ल होते हैं, जो ताँबे और पीतल से अभिक्रिया करके हानिकारक और विषैले लवण बना देते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which of the following pairs of reactants will show the fastest exothermic reaction with dilute HCl, accompanied by highest temperature rise?",
+    "question_hi": "तनु HCl के साथ निम्नलिखित में से किस धातु की अभिक्रिया सबसे तीव्र और सर्वाधिक ऊष्माक्षेपी होगी?",
+    "options_en": [
+      "Iron",
+      "Magnesium",
+      "Zinc",
+      "Copper"
+    ],
+    "options_hi": [
+      "लोहा",
+      "मैग्नीशियम",
+      "जस्ता",
+      "ताँबा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Among Mg, Zn, Fe, and Cu, magnesium is highest in the reactivity series, so it shows the fastest bubble formation and highest temperature rise with dilute HCl.",
+    "explanation_hi": "Mg, Zn, Fe और Cu में मैग्नीशियम सबसे अधिक क्रियाशील है, अतः तनु HCl के साथ यह सबसे तेज अभिक्रिया और सर्वाधिक ताप वृद्धि दर्शाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "If a small piece of sodium is dropped into a beaker containing ethanol (C2H5OH) instead of water, what gas is evolved?",
+    "question_hi": "जल के स्थान पर एथेनॉल (C2H5OH) में सोडियम का छोटा टुकड़ा डालने पर कौन-सी गैस निकलती है?",
+    "options_en": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Hydrogen",
+      "Methane"
+    ],
+    "options_hi": [
+      "कार्बन डाइऑक्साइड",
+      "ऑक्सीजन",
+      "हाइड्रोजन",
+      "मीथेन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Sodium reacts with ethanol to form sodium ethoxide and hydrogen gas: 2Na + 2C2H5OH -> 2C2H5ONa + H2.",
+    "explanation_hi": "सोडियम एथेनॉल से अभिक्रिया करके सोडियम एथॉक्साइड और हाइड्रोजन गैस बनाता है: 2Na + 2C2H5OH -> 2C2H5ONa + H2।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which of the following metals reacts with dilute NaOH solution as well as dilute HCl to produce hydrogen gas?",
+    "question_hi": "निम्नलिखित में से कौन-सी धातु तनु HCl के साथ-साथ NaOH विलयन से भी अभिक्रिया करके हाइड्रोजन गैस बनाती है?",
+    "options_en": [
+      "Copper",
+      "Iron",
+      "Silver",
+      "Zinc"
+    ],
+    "options_hi": [
+      "ताँबा",
+      "लोहा",
+      "चाँदी",
+      "जस्ता (जिंक)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Amphoteric metals like zinc and aluminium react with both acids (HCl) and strong bases (NaOH) to liberate H2 gas (Zn + 2NaOH -> Na2ZnO2 + H2).",
+    "explanation_hi": "जस्ता (जिंक) और ऐलुमिनियम जैसी उभयधर्मी धातुएँ अम्ल (HCl) और प्रबल क्षार (NaOH) दोनों से अभिक्रिया कर H2 गैस मुक्त करती हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which metal is placed at the top of the reactivity series among the following?",
+    "question_hi": "निम्नलिखित में से कौन-सी धातु सक्रियता श्रेणी में सबसे ऊपर स्थित है?",
+    "options_en": [
+      "Potassium (K)",
+      "Sodium (Na)",
+      "Calcium (Ca)",
+      "Magnesium (Mg)"
+    ],
+    "options_hi": [
+      "पोटैशियम (K)",
+      "सोडियम (Na)",
+      "कैल्सियम (Ca)",
+      "मैग्नीशियम (Mg)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In the standard reactivity series (K > Na > Ca > Mg > Al > Zn > Fe > Pb > H > Cu > Hg > Ag > Au), potassium is at the very top.",
+    "explanation_hi": "मानक सक्रियता श्रेणी (K > Na > Ca > Mg > Al > Zn > Fe > Pb > H > Cu > Hg > Ag > Au) में पोटैशियम सबसे ऊपर है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which of the following is the correct decreasing order of reactivity of metals?",
+    "question_hi": "धातुओं की अभिक्रियाशीलता का सही घटता क्रम निम्नलिखित में से कौन-सा है?",
+    "options_en": [
+      "Fe > Zn > Al > Mg",
+      "Mg > Al > Zn > Fe",
+      "Al > Mg > Fe > Zn",
+      "Zn > Fe > Mg > Al"
+    ],
+    "options_hi": [
+      "Fe > Zn > Al > Mg",
+      "Mg > Al > Zn > Fe",
+      "Al > Mg > Fe > Zn",
+      "Zn > Fe > Mg > Al"
+    ],
+    "correct_index": 1,
+    "explanation_en": "According to the reactivity series, magnesium is more reactive than aluminium, which is more reactive than zinc, which is more reactive than iron (Mg > Al > Zn > Fe).",
+    "explanation_hi": "सक्रियता श्रेणी के अनुसार अभिक्रियाशीलता का घटता क्रम Mg > Al > Zn > Fe है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What happens when a clean iron nail is dipped in a blue copper sulphate (CuSO4) solution?",
+    "question_hi": "जब एक साफ लोहे की कील को नीले रंग के कॉपर सल्फेट (CuSO4) विलयन में डुबोया जाता है, तो क्या होता है?",
+    "options_en": [
+      "No change takes place",
+      "The solution turns colourless and silver deposits",
+      "The blue colour fades to pale green and a reddish-brown coating of copper forms on the nail",
+      "A white precipitate of iron sulphate is formed"
+    ],
+    "options_hi": [
+      "कोई परिवर्तन नहीं होता",
+      "विलयन रंगहीन हो जाता है और चाँदी जमती है",
+      "नीला रंग हल्का हरा हो जाता है और कील पर ताँबे की लाल-भूरी परत चढ़ जाती है",
+      "आयरन सल्फेट का सफेद अवक्षेप बनता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Iron is more reactive than copper, so it displaces copper: Fe(s) + CuSO4(aq) -> FeSO4(aq) (pale green) + Cu(s) (reddish-brown deposit).",
+    "explanation_hi": "लोहा ताँबे से अधिक क्रियाशील है, अतः यह CuSO4 से ताँबे को विस्थापित कर FeSO4 (हल्का हरा विलयन) और लाल-भूरा ताँबा बनाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which of the following pairs will undergo a displacement reaction?",
+    "question_hi": "निम्नलिखित में से कौन-सा युग्म विस्थापन अभिक्रिया करेगा?",
+    "options_en": [
+      "NaCl solution and copper metal",
+      "MgCl2 solution and aluminium metal",
+      "FeSO4 solution and silver metal",
+      "AgNO3 solution and copper metal"
+    ],
+    "options_hi": [
+      "NaCl विलयन और कॉपर धातु",
+      "MgCl2 विलयन और ऐलुमिनियम धातु",
+      "FeSO4 विलयन और सिल्वर धातु",
+      "AgNO3 विलयन और कॉपर धातु"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Copper is more reactive than silver, so copper displaces silver from AgNO3 solution: Cu + 2AgNO3 -> Cu(NO3)2 + 2Ag.",
+    "explanation_hi": "ताँबा (कॉपर) चाँदी से अधिक क्रियाशील है, इसलिए यह AgNO3 विलयन से चाँदी को विस्थापित कर देता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "When a zinc strip is placed in copper sulphate solution, the colour of the solution changes from blue to:",
+    "question_hi": "कॉपर सल्फेट के विलयन में जिंक की पट्टी डालने पर विलयन का रंग नीले से बदलकर कैसा हो जाता है?",
+    "options_en": [
+      "Colourless",
+      "Dark red",
+      "Deep blue",
+      "Black"
+    ],
+    "options_hi": [
+      "रंगहीन",
+      "गहरा लाल",
+      "गहरा नीला",
+      "काला"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Zn(s) + CuSO4(aq) -> ZnSO4(aq) + Cu(s). Zinc sulphate solution is colourless.",
+    "explanation_hi": "Zn + CuSO4 -> ZnSO4 + Cu। जिंक सल्फेट (ZnSO4) का विलयन रंगहीन होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why does NO reaction occur when a copper wire is dipped in ferrous sulphate (FeSO4) solution?",
+    "question_hi": "फेरस सल्फेट (FeSO4) के विलयन में ताँबे का तार डालने पर कोई अभिक्रिया क्यों नहीं होती?",
+    "options_en": [
+      "Copper is insoluble in water",
+      "Copper is less reactive than iron and cannot displace it",
+      "Iron sulphate is a solid",
+      "Copper reacts only with bases"
+    ],
+    "options_hi": [
+      "ताँबा जल में अघुलनशील है",
+      "ताँबा लोहे से कम क्रियाशील है और उसे विस्थापित नहीं कर सकता",
+      "आयरन सल्फेट ठोस होता है",
+      "ताँबा केवल क्षारकों से अभिक्रिया करता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Since copper lies below iron in the reactivity series, it is less reactive than iron and cannot displace Fe from FeSO4.",
+    "explanation_hi": "सक्रियता श्रेणी में ताँबा लोहे से नीचे है, इसलिए यह लोहे से कम क्रियाशील है और FeSO4 से लोहे को विस्थापित नहीं कर सकता।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which non-metallic element is included in the metal reactivity series as a reference point for reactions with acids?",
+    "question_hi": "अम्लों के साथ अभिक्रिया की तुलना के लिए धातु सक्रियता श्रेणी में किस अधातु तत्व को संदर्भ के रूप में रखा गया है?",
+    "options_en": [
+      "Carbon",
+      "Oxygen",
+      "Hydrogen",
+      "Nitrogen"
+    ],
+    "options_hi": [
+      "कार्बन",
+      "ऑक्सीजन",
+      "हाइड्रोजन",
+      "नाइट्रोजन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Hydrogen (H) is placed between lead (Pb) and copper (Cu) in the reactivity series; metals above H displace hydrogen from dilute acids, while metals below H do not.",
+    "explanation_hi": "सक्रियता श्रेणी में हाइड्रोजन (H) को Pb और Cu के बीच रखा गया है; H से ऊपर की धातुएँ तनु अम्लों से H2 विस्थापित करती हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which of the following metals lies ABOVE hydrogen in the reactivity series?",
+    "question_hi": "निम्नलिखित में से कौन-सी धातु सक्रियता श्रेणी में हाइड्रोजन से ऊपर स्थित है?",
+    "options_en": [
+      "Copper (Cu)",
+      "Mercury (Hg)",
+      "Silver (Ag)",
+      "Lead (Pb)"
+    ],
+    "options_hi": [
+      "ताँबा (Cu)",
+      "पारा (Hg)",
+      "चाँदी (Ag)",
+      "सीसा (Pb)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Lead (Pb) is positioned just above hydrogen, whereas copper, mercury, silver, and gold lie below hydrogen.",
+    "explanation_hi": "सीसा (Pb) हाइड्रोजन से ठीक ऊपर स्थित है, जबकि ताँबा, पारा, चाँदी और सोना हाइड्रोजन से नीचे हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "A student puts four metals P, Q, R, and S into separate salt solutions. P displaces Q and R; R displaces Q; S displaces P. Which metal is the MOST reactive?",
+    "question_hi": "चार धातुओं P, Q, R और S में से P, Q और R को विस्थापित करता है; R, Q को विस्थापित करता है; तथा S, P को विस्थापित करता है। सबसे अधिक क्रियाशील धातु कौन-सी है?",
+    "options_en": [
+      "S",
+      "P",
+      "R",
+      "Q"
+    ],
+    "options_hi": [
+      "S",
+      "P",
+      "R",
+      "Q"
+    ],
+    "correct_index": 0,
+    "explanation_en": "S displaces P, P displaces R, and R displaces Q, giving the reactivity order S > P > R > Q. Hence S is the most reactive.",
+    "explanation_hi": "S ने P को, P ने R को और R ने Q को विस्थापित किया, इसलिए क्रम S > P > R > Q है। अतः S सबसे अधिक क्रियाशील है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which of the following metals is the LEAST reactive among copper, mercury, silver, and gold?",
+    "question_hi": "ताँबा, पारा, चाँदी और सोना में सबसे कम क्रियाशील धातु कौन-सी है?",
+    "options_en": [
+      "Copper",
+      "Gold",
+      "Mercury",
+      "Silver"
+    ],
+    "options_hi": [
+      "ताँबा",
+      "सोना",
+      "पारा",
+      "चाँदी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Among Cu, Hg, Ag, and Au, the reactivity decreases as Cu > Hg > Ag > Au, so gold (Au) is the least reactive.",
+    "explanation_hi": "Cu > Hg > Ag > Au के क्रम में सोना (Au) सबसे कम क्रियाशील धातु है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What happens when a copper coin is immersed in a colourless silver nitrate (AgNO3) solution for some time?",
+    "question_hi": "रंगहीन सिल्वर नाइट्रेट (AgNO3) विलयन में ताँबे का सिक्का कुछ देर रखने पर क्या होता है?",
+    "options_en": [
+      "The solution remains colourless",
+      "A black precipitate of CuO settles down",
+      "The solution turns blue and shiny silver deposits on the coin",
+      "The copper coin dissolves releasing H2 gas"
+    ],
+    "options_hi": [
+      "विलयन रंगहीन बना रहता है",
+      "CuO का काला अवक्षेप बनता है",
+      "विलयन नीला हो जाता है और सिक्के पर चमकीली चाँदी जम जाती है",
+      "सिक्का घुलकर H2 गैस निकालता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Copper displaces Ag+ to form blue Cu(NO3)2 solution while metallic silver deposits on the copper coin.",
+    "explanation_hi": "ताँबा Ag+ को विस्थापित करके नीला Cu(NO3)2 विलयन बनाता है और सिक्के पर चाँदी की परत जम जाती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If metal X displaces metal Y from its oxide, then X is:",
+    "question_hi": "यदि धातु X, धातु Y को उसके ऑक्साइड से विस्थापित कर देती है, तो X:",
+    "options_en": [
+      "Less reactive than Y",
+      "Equally reactive as Y",
+      "A non-metal",
+      "More reactive than Y"
+    ],
+    "options_hi": [
+      "Y से कम क्रियाशील है",
+      "Y के समान क्रियाशील है",
+      "एक अधातु है",
+      "Y से अधिक क्रियाशील है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A more reactive metal can displace a less reactive metal from its compound in solution or molten form.",
+    "explanation_hi": "एक अधिक अभिक्रियाशील धातु अपने से कम अभिक्रियाशील धातु को उसके यौगिक से विस्थापित कर सकती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which solution CANNOT be safely stored in a zinc container?",
+    "question_hi": "निम्नलिखित में से किस विलयन को जिंक (जस्ते) के पात्र में सुरक्षित रूप से संग्रहीत नहीं किया जा सकता?",
+    "options_en": [
+      "CuSO4 solution",
+      "ZnSO4 solution",
+      "MgSO4 solution",
+      "NaCl solution"
+    ],
+    "options_hi": [
+      "CuSO4 विलयन",
+      "ZnSO4 विलयन",
+      "MgSO4 विलयन",
+      "NaCl विलयन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Zinc is more reactive than copper, so Zn reacts with CuSO4 solution and corrodes the container; it cannot displace Na or Mg.",
+    "explanation_hi": "जिंक ताँबे से अधिक क्रियाशील है, अतः वह CuSO4 से अभिक्रिया करके पात्र को गला देगा; वह Na या Mg को विस्थापित नहीं कर सकता।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which metal can displace hydrogen from cold water, hot water, as well as dilute acids?",
+    "question_hi": "कौन-सी धातु ठंडे जल, गर्म जल तथा तनु अम्लों—तीनों से हाइड्रोजन विस्थापित कर सकती है?",
+    "options_en": [
+      "Iron",
+      "Calcium",
+      "Copper",
+      "Lead"
+    ],
+    "options_hi": [
+      "लोहा",
+      "कैल्सियम",
+      "ताँबा",
+      "सीसा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Calcium (high in reactivity series) reacts with cold water, hot water, and dilute acids to liberate H2 gas.",
+    "explanation_hi": "कैल्सियम अत्यधिक क्रियाशील होने के कारण ठंडे जल, गर्म जल और तनु अम्लों से हाइड्रोजन गैस विस्थापित करता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Among Zn, Fe, Cu, and Al, which metal can displace all the other three from their aqueous salt solutions?",
+    "question_hi": "Zn, Fe, Cu और Al में से कौन-सी धातु अन्य तीनों को उनके लवण के जलीय विलयनों से विस्थापित कर सकती है?",
+    "options_en": [
+      "Zn",
+      "Fe",
+      "Al",
+      "Cu"
+    ],
+    "options_hi": [
+      "Zn",
+      "Fe",
+      "Al",
+      "Cu"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The reactivity order is Al > Zn > Fe > Cu. Therefore, aluminium (Al) can displace Zn, Fe, and Cu from their salt solutions.",
+    "explanation_hi": "सक्रियता क्रम Al > Zn > Fe > Cu है, इसलिए ऐलुमिनियम (Al) शेष तीनों को उनके विलयनों से विस्थापित कर सकता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which of the following reactions will NOT take place?",
+    "question_hi": "निम्नलिखित में से कौन-सी अभिक्रिया नहीं होगी?",
+    "options_en": [
+      "Mg + CuSO4 -> MgSO4 + Cu",
+      "Zn + FeSO4 -> ZnSO4 + Fe",
+      "Fe + CuSO4 -> FeSO4 + Cu",
+      "Pb + ZnSO4 -> PbSO4 + Zn"
+    ],
+    "options_hi": [
+      "Mg + CuSO4 -> MgSO4 + Cu",
+      "Zn + FeSO4 -> ZnSO4 + Fe",
+      "Fe + CuSO4 -> FeSO4 + Cu",
+      "Pb + ZnSO4 -> PbSO4 + Zn"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Lead (Pb) is less reactive than zinc (Zn), so Pb cannot displace Zn from ZnSO4 solution.",
+    "explanation_hi": "सीसा (Pb) जस्ते (Zn) से कम क्रियाशील है, इसलिए Pb, ZnSO4 से Zn को विस्थापित नहीं कर सकता।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the correct sequence of metals in the reactivity series between aluminium and copper?",
+    "question_hi": "सक्रियता श्रेणी में ऐलुमिनियम (Al) और ताँबे (Cu) के बीच धातुओं का सही क्रम क्या है?",
+    "options_en": [
+      "Zn > Fe > Pb",
+      "Fe > Zn > Pb",
+      "Pb > Fe > Zn",
+      "Zn > Pb > Fe"
+    ],
+    "options_hi": [
+      "Zn > Fe > Pb",
+      "Fe > Zn > Pb",
+      "Pb > Fe > Zn",
+      "Zn > Pb > Fe"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Between Al and Cu, the reactivity order is Al > Zn > Fe > Pb > [H] > Cu.",
+    "explanation_hi": "सक्रियता श्रेणी में Al और Cu के बीच क्रम Zn > Fe > Pb है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "A green solution of FeSO4 turns colourless when strips of metal M are added to it. Metal M could be:",
+    "question_hi": "FeSO4 के हरे विलयन में धातु M की पट्टियाँ डालने पर विलयन रंगहीन हो जाता है। धातु M कौन-सी हो सकती है?",
+    "options_en": [
+      "Copper",
+      "Zinc",
+      "Silver",
+      "Lead"
+    ],
+    "options_hi": [
+      "ताँबा",
+      "जस्ता (जिंक)",
+      "चाँदी",
+      "सीसा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Zinc is more reactive than iron and displaces Fe from FeSO4 to form colourless ZnSO4 solution. Copper, silver, and lead are less reactive than iron.",
+    "explanation_hi": "जिंक लोहे से अधिक क्रियाशील है और FeSO4 से लोहे को विस्थापित कर रंगहीन ZnSO4 विलयन बनाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which metal is stored in paraffin wax or kerosene because it sits right at the top of the reactivity series and reacts explosively even with moisture?",
+    "question_hi": "सक्रियता श्रेणी में सबसे ऊपर स्थित किस धातु को नमी से विस्फोटक अभिक्रिया रोकने के लिए किरोसिन या पैराफिन मोम में रखा जाता है?",
+    "options_en": [
+      "Zinc",
+      "Lead",
+      "Potassium",
+      "Copper"
+    ],
+    "options_hi": [
+      "जस्ता",
+      "सीसा",
+      "पोटैशियम",
+      "ताँबा"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Potassium is at the top of the reactivity series and reacts explosively with air/water, requiring storage under kerosene or paraffin.",
+    "explanation_hi": "पोटैशियम सक्रियता श्रेणी में शीर्ष पर है और हवा व नमी से विस्फोटक अभिक्रिया करता है, इसलिए इसे किरोसिन में रखा जाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If metal A displaces metal B from its salt solution, and metal B displaces metal C from its salt solution, which statement is correct?",
+    "question_hi": "यदि धातु A धातु B को उसके लवण विलयन से विस्थापित करती है, और धातु B धातु C को विस्थापित करती है, तो कौन-सा कथन सही है?",
+    "options_en": [
+      "C can displace A from its salt solution",
+      "B is the most reactive metal",
+      "A is less reactive than C",
+      "A is more reactive than both B and C"
+    ],
+    "options_hi": [
+      "C, A को उसके विलयन से विस्थापित कर सकती है",
+      "B सबसे अधिक क्रियाशील है",
+      "A, C से कम क्रियाशील है",
+      "A, B और C दोनों से अधिक क्रियाशील है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A > B and B > C implies A > B > C, so A is more reactive than both B and C.",
+    "explanation_hi": "A > B और B > C का अर्थ है A > B > C, अतः A, B और C दोनों से अधिक क्रियाशील है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the electronic configuration of a sodium atom (atomic number 11) and the ion it forms?",
+    "question_hi": "सोडियम परमाणु (परमाणु संख्या 11) और उससे बनने वाले आयन का इलेक्ट्रॉनिक विन्यास क्या होता है?",
+    "options_en": [
+      "Atom: 2, 8, 1; Ion (Na+): 2, 8",
+      "Atom: 2, 8, 1; Ion (Na-): 2, 8, 2",
+      "Atom: 2, 7, 2; Ion (Na+): 2, 7",
+      "Atom: 2, 8, 2; Ion (Na2+): 2, 8"
+    ],
+    "options_hi": [
+      "परमाणु: 2, 8, 1; आयन (Na+): 2, 8",
+      "परमाणु: 2, 8, 1; आयन (Na-): 2, 8, 2",
+      "परमाणु: 2, 7, 2; आयन (Na+): 2, 7",
+      "परमाणु: 2, 8, 2; आयन (Na2+): 2, 8"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sodium (Z = 11) has electronic configuration 2, 8, 1. It loses 1 valence electron from its M shell to attain the stable neon configuration 2, 8 as Na+.",
+    "explanation_hi": "सोडियम (Z = 11) का विन्यास 2, 8, 1 है। यह बाहरी कक्षा से 1 इलेक्ट्रॉन त्यागकर Na+ आयन (2, 8) का स्थायी अष्टक प्राप्त करता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How many electrons does a chlorine atom (Z = 17) gain to achieve a stable octet?",
+    "question_hi": "क्लोरीन परमाणु (परमाणु संख्या 17) स्थायी अष्टक प्राप्त करने के लिए कितने इलेक्ट्रॉन ग्रहण करता है?",
+    "options_en": [
+      "2",
+      "1",
+      "3",
+      "7"
+    ],
+    "options_hi": [
+      "2",
+      "1",
+      "3",
+      "7"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Chlorine (2, 8, 7) has 7 valence electrons in its M shell and needs 1 more electron to complete its octet (2, 8, 8) forming Cl-.",
+    "explanation_hi": "क्लोरीन (2, 8, 7) के बाहरी कोश में 7 इलेक्ट्रॉन हैं; अष्टक पूरा करने (2, 8, 8) के लिए यह 1 इलेक्ट्रॉन ग्रहण कर Cl- बनाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What type of chemical bond is formed by the complete transfer of electrons from a metal atom to a non-metal atom?",
+    "question_hi": "धातु परमाणु से अधातु परमाणु में इलेक्ट्रॉनों के पूर्ण स्थानांतरण से कौन-सा रासायनिक आबंध बनता है?",
+    "options_en": [
+      "Covalent bond",
+      "Hydrogen bond",
+      "Ionic (electrovalent) bond",
+      "Metallic bond"
+    ],
+    "options_hi": [
+      "सहसंयोजक आबंध",
+      "हाइड्रोजन आबंध",
+      "आयनिक (वैद्युत संयोजक) आबंध",
+      "धात्विक आबंध"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Compounds formed by the transfer of electrons from a metal to a non-metal are known as ionic compounds or electrovalent compounds.",
+    "explanation_hi": "धातु से अधातु में इलेक्ट्रॉनों के स्थानांतरण से बने आबंध को आयनिक या वैद्युत संयोजक आबंध कहते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In the formation of magnesium chloride (MgCl2), how many electrons does one magnesium atom (Z = 12) transfer, and to how many chlorine atoms?",
+    "question_hi": "मैग्नीशियम क्लोराइड (MgCl2) के निर्माण में एक मैग्नीशियम परमाणु (Z = 12) कितने इलेक्ट्रॉन और कितने क्लोरीन परमाणुओं को स्थानांतरित करता है?",
+    "options_en": [
+      "1 electron to 1 Cl atom",
+      "2 electrons to 1 Cl atom",
+      "1 electron each to 3 Cl atoms",
+      "2 electrons (1 each to 2 Cl atoms)"
+    ],
+    "options_hi": [
+      "1 Cl परमाणु को 1 इलेक्ट्रॉन",
+      "1 Cl परमाणु को 2 इलेक्ट्रॉन",
+      "3 Cl परमाणुओं को 1-1 इलेक्ट्रॉन",
+      "2 Cl परमाणुओं को 1-1 (कुल 2) इलेक्ट्रॉन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Mg (2, 8, 2) loses 2 electrons to form Mg2+, and two Cl atoms (2, 8, 7) each accept 1 electron to form two Cl- ions, giving MgCl2.",
+    "explanation_hi": "Mg (2, 8, 2) दो इलेक्ट्रॉन त्यागकर Mg2+ बनाता है और दो Cl परमाणु 1-1 इलेक्ट्रॉन ग्रहण करके दो Cl- आयन बनाते हैं, जिससे MgCl2 बनता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the formula of the ionic compound formed between calcium (Z = 20) and oxygen (Z = 8)?",
+    "question_hi": "कैल्सियम (Z = 20) और ऑक्सीजन (Z = 8) के संयोग से बनने वाले आयनिक यौगिक का सूत्र क्या है?",
+    "options_en": [
+      "CaO",
+      "Ca2O",
+      "CaO2",
+      "Ca2O3"
+    ],
+    "options_hi": [
+      "CaO",
+      "Ca2O",
+      "CaO2",
+      "Ca2O3"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Ca (2, 8, 8, 2) loses 2 electrons to form Ca2+ and O (2, 6) gains 2 electrons to form O2-. Together they form CaO.",
+    "explanation_hi": "Ca (2, 8, 8, 2) दो इलेक्ट्रॉन खोकर Ca2+ और O (2, 6) दो इलेक्ट्रॉन लेकर O2- बनाता है, जिससे CaO प्राप्त होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In the electron-dot structure of sodium oxide (Na2O), how are the ions represented?",
+    "question_hi": "सोडियम ऑक्साइड (Na2O) की इलेक्ट्रॉन-बिंदु संरचना में आयनों को कैसे दर्शाया जाता है?",
+    "options_en": [
+      "[Na+]2 [:O:]2-",
+      "2[Na]+ [:O:]2- (with 8 valence dots around O)",
+      "[Na2]2+ [O]-",
+      "Na : O : Na (shared pairs)"
+    ],
+    "options_hi": [
+      "[Na+]2 [:O:]2-",
+      "2[Na]+ [:O:]2- (O के चारों ओर 8 बिंदु)",
+      "[Na2]2+ [O]-",
+      "Na : O : Na (साझा इलेक्ट्रॉन)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Two Na atoms each lose 1 electron to form two Na+ cations, while one O atom (6 valence electrons) gains 2 electrons to have 8 valence dots as O2-.",
+    "explanation_hi": "दो Na परमाणु 1-1 इलेक्ट्रॉन त्यागकर दो Na+ धनायन बनाते हैं और एक ऑक्सीजन परमाणु 2 इलेक्ट्रॉन लेकर 8 संयोजी इलेक्ट्रॉनों वाला O2- ऋणायन बनाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why do noble gases like neon (2, 8) and argon (2, 8, 8) show little chemical reactivity?",
+    "question_hi": "नियॉन (2, 8) और आर्गन (2, 8, 8) जैसी उत्कृष्ट गैसें बहुत कम रासायनिक अभिक्रियाशीलता क्यों दर्शाती हैं?",
+    "options_en": [
+      "They have no protons",
+      "They are solids at room temperature",
+      "They have a completely filled valence shell (stable octet)",
+      "They have too many valence electrons to count"
+    ],
+    "options_hi": [
+      "उनमें प्रोटॉन नहीं होते",
+      "वे कमरे के ताप पर ठोस होती हैं",
+      "उनका संयोजी कोश पूर्णतः भरा (स्थायी अष्टक) होता है",
+      "उनमें इलेक्ट्रॉनों की संख्या विषम होती है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Noble gases have completely filled outermost shells (2 for He, 8 for others), giving them stable electronic configurations.",
+    "explanation_hi": "उत्कृष्ट गैसों का बाह्यतम कोश पूर्णतः भरा होता है (He में 2, अन्य में 8), जिससे उनका इलेक्ट्रॉनिक विन्यास स्थायी होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How many valence electrons are present in an oxygen atom (atomic number 8)?",
+    "question_hi": "ऑक्सीजन परमाणु (परमाणु संख्या 8) में कितने संयोजी इलेक्ट्रॉन होते हैं?",
+    "options_en": [
+      "2",
+      "4",
+      "8",
+      "6"
+    ],
+    "options_hi": [
+      "2",
+      "4",
+      "8",
+      "6"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Oxygen (Z = 8) has configuration K=2, L=6, so it has 6 valence electrons in its outermost shell.",
+    "explanation_hi": "ऑक्सीजन (Z = 8) का विन्यास K=2, L=6 है, इसलिए इसके बाह्यतम कोश में 6 संयोजी इलेक्ट्रॉन होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which ion is formed when an aluminium atom (Z = 13) attains the noble gas configuration of neon?",
+    "question_hi": "जब ऐलुमिनियम परमाणु (Z = 13) नियॉन का स्थायी विन्यास प्राप्त करता है, तो कौन-सा आयन बनता है?",
+    "options_en": [
+      "Al3+",
+      "Al3-",
+      "Al+",
+      "Al2+"
+    ],
+    "options_hi": [
+      "Al3+",
+      "Al3-",
+      "Al+",
+      "Al2+"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Aluminium (2, 8, 3) loses 3 electrons from its M shell to form the trivalent cation Al3+ (2, 8).",
+    "explanation_hi": "ऐलुमिनियम (2, 8, 3) बाहरी कोश के 3 इलेक्ट्रॉन त्यागकर Al3+ धनायन (2, 8) बनाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which force holds the Na+ and Cl- ions together in a crystal of sodium chloride?",
+    "question_hi": "सोडियम क्लोराइड क्रिस्टल में Na+ और Cl- आयनों को कौन-सा बल एक साथ बाँधे रखता है?",
+    "options_en": [
+      "Weak van der Waals force",
+      "Strong electrostatic force of attraction",
+      "Gravitational force",
+      "Magnetic force"
+    ],
+    "options_hi": [
+      "दुर्बल वांडरवाल्स बल",
+      "प्रबल स्थिरवैद्युत आकर्षण बल",
+      "गुरुत्वाकर्षण बल",
+      "चुंबकीय बल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Oppositely charged ions (Na+ and Cl-) attract each other and are held together by strong electrostatic forces of attraction.",
+    "explanation_hi": "विपरीत आवेशित आयन (Na+ और Cl-) प्रबल स्थिरवैद्युत आकर्षण बल द्वारा एक-दूसरे से मजबूती से जुड़े रहते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which of the following statements about sodium chloride (NaCl) is TRUE?",
+    "question_hi": "सोडियम क्लोराइड (NaCl) के संबंध में निम्नलिखित में से कौन-सा कथन सत्य है?",
+    "options_en": [
+      "It exists as discrete diatomic NaCl molecules in the solid state",
+      "It is formed by equal sharing of electrons",
+      "It exists as an aggregate of oppositely charged Na+ and Cl- ions",
+      "It is formed between two non-metals"
+    ],
+    "options_hi": [
+      "यह ठोस अवस्था में स्वतंत्र NaCl अणु के रूप में रहता है",
+      "यह इलेक्ट्रॉनों की बराबर साझेदारी से बनता है",
+      "यह विपरीत आवेशित Na+ और Cl- आयनों के समुच्चय (समूह) के रूप में रहता है",
+      "यह दो अधातुओं के बीच बनता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Ionic compounds like NaCl do not exist as discrete molecules; they are three-dimensional aggregates of oppositely charged ions.",
+    "explanation_hi": "NaCl जैसे आयनिक यौगिक स्वतंत्र अणुओं के रूप में नहीं रहते, बल्कि विपरीत आवेशित आयनों के समूह (क्रिस्टल जालक) के रूप में होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "An element X has atomic number 12 and element Y has atomic number 8. What is the formula and nature of the compound formed between X and Y?",
+    "question_hi": "तत्व X की परमाणु संख्या 12 तथा तत्व Y की परमाणु संख्या 8 है। X और Y के बीच बने यौगिक का सूत्र और प्रकृति क्या होगी?",
+    "options_en": [
+      "XY2, covalent",
+      "X2Y, ionic",
+      "XY2, ionic",
+      "XY, ionic"
+    ],
+    "options_hi": [
+      "XY2, सहसंयोजक",
+      "X2Y, आयनिक",
+      "XY2, आयनिक",
+      "XY, आयनिक"
+    ],
+    "correct_index": 3,
+    "explanation_en": "X (Z = 12, Mg: 2,8,2) forms X2+ and Y (Z = 8, O: 2,6) forms Y2-. By electron transfer they form the ionic compound XY (MgO).",
+    "explanation_hi": "X (Z = 12: 2,8,2) X2+ बनाता है और Y (Z = 8: 2,6) Y2- बनाता है। इलेक्ट्रॉन स्थानांतरण से आयनिक यौगिक XY (MgO) बनता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which of the following is NOT an ionic compound?",
+    "question_hi": "निम्नलिखित में से कौन-सा एक आयनिक यौगिक नहीं है?",
+    "options_en": [
+      "HCl (gas)",
+      "NaCl",
+      "MgCl2",
+      "CaO"
+    ],
+    "options_hi": [
+      "HCl (गैस)",
+      "NaCl",
+      "MgCl2",
+      "CaO"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Hydrogen chloride (HCl) is formed between two non-metals (H and Cl) by sharing of electrons (covalent compound), while NaCl, MgCl2, and CaO are ionic.",
+    "explanation_hi": "HCl दो अधातुओं (H और Cl) के बीच इलेक्ट्रॉनों की साझेदारी से बना सहसंयोजक यौगिक है, जबकि NaCl, MgCl2 और CaO आयनिक यौगिक हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In a magnesium cation (Mg2+), how many electrons are present in its outermost shell?",
+    "question_hi": "मैग्नीशियम धनायन (Mg2+) के बाह्यतम कोश में कितने इलेक्ट्रॉन होते हैं?",
+    "options_en": [
+      "2",
+      "8",
+      "10",
+      "12"
+    ],
+    "options_hi": [
+      "2",
+      "8",
+      "10",
+      "12"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Magnesium atom (2, 8, 2) loses its 2 M-shell electrons to become Mg2+ with configuration 2, 8; thus its outermost L shell has 8 electrons.",
+    "explanation_hi": "Mg परमाणु (2, 8, 2) अपने बाहरी 2 इलेक्ट्रॉन खोकर Mg2+ (2, 8) बनाता है, जिसके बाह्यतम कोश में 8 इलेक्ट्रॉन होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the charge on a sulphide ion formed when sulphur (Z = 16) reacts with a metal like sodium?",
+    "question_hi": "जब सल्फर (Z = 16) सोडियम जैसी धातु से अभिक्रिया करता है, तो बनने वाले सल्फाइड आयन पर कितना आवेश होता है?",
+    "options_en": [
+      "+2",
+      "-1",
+      "-2",
+      "+6"
+    ],
+    "options_hi": [
+      "+2",
+      "-1",
+      "-2",
+      "+6"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Sulphur (2, 8, 6) has 6 valence electrons and gains 2 electrons to complete its octet, forming S2- (charge -2).",
+    "explanation_hi": "सल्फर (2, 8, 6) अष्टक पूरा करने के लिए 2 इलेक्ट्रॉन ग्रहण करता है और -2 आवेश वाला S2- आयन बनाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which pair of elements will combine to form an electrovalent (ionic) compound?",
+    "question_hi": "निम्नलिखित में से तत्वों का कौन-सा युग्म वैद्युत संयोजक (आयनिक) यौगिक बनाएगा?",
+    "options_en": [
+      "Carbon and Hydrogen",
+      "Nitrogen and Oxygen",
+      "Sulphur and Chlorine",
+      "Potassium and Fluorine"
+    ],
+    "options_hi": [
+      "कार्बन और हाइड्रोजन",
+      "नाइट्रोजन और ऑक्सीजन",
+      "सल्फर और क्लोरीन",
+      "पोटैशियम और फ्लोरीन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Potassium (a reactive metal) transfers 1 electron to fluorine (a reactive non-metal) to form the ionic compound KF.",
+    "explanation_hi": "पोटैशियम (धातु) फ्लोरीन (अधातु) को 1 इलेक्ट्रॉन स्थानांतरित करके आयनिक यौगिक KF बनाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How many total electrons are transferred from two aluminium atoms to three oxygen atoms in the formation of Al2O3?",
+    "question_hi": "Al2O3 के निर्माण में दो ऐलुमिनियम परमाणुओं से तीन ऑक्सीजन परमाणुओं को कुल कितने इलेक्ट्रॉन स्थानांतरित किए जाते हैं?",
+    "options_en": [
+      "6 electrons",
+      "2 electrons",
+      "3 electrons",
+      "12 electrons"
+    ],
+    "options_hi": [
+      "6 इलेक्ट्रॉन",
+      "2 इलेक्ट्रॉन",
+      "3 इलेक्ट्रॉन",
+      "12 इलेक्ट्रॉन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Each Al atom loses 3 electrons (2 × 3 = 6 electrons), and each O atom gains 2 electrons (3 × 2 = 6 electrons).",
+    "explanation_hi": "प्रत्येक Al परमाणु 3 इलेक्ट्रॉन त्यागता है (2 × 3 = 6 इलेक्ट्रॉन) और प्रत्येक O परमाणु 2 इलेक्ट्रॉन ग्रहण करता है (3 × 2 = 6 इलेक्ट्रॉन)।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "A metal M forms an oxide with formula M2O3. What is the valency of metal M and the formula of its chloride?",
+    "question_hi": "एक धातु M का ऑक्साइड M2O3 है। धातु M की संयोजकता और उसके क्लोराइड का सूत्र क्या होगा?",
+    "options_en": [
+      "Valency 2, MCl2",
+      "Valency 3, MCl3",
+      "Valency 1, MCl",
+      "Valency 3, M2Cl3"
+    ],
+    "options_hi": [
+      "संयोजकता 2, MCl2",
+      "संयोजकता 3, MCl3",
+      "संयोजकता 1, MCl",
+      "संयोजकता 3, M2Cl3"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Since oxide has valency 2, M in M2O3 has valency 3 (M3+). Combining M3+ with Cl- gives MCl3.",
+    "explanation_hi": "M2O3 में ऑक्सीजन की संयोजकता 2 है, अतः M की संयोजकता 3 (M3+) है। Cl- के साथ यह MCl3 बनाएगा।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which ion has the electronic configuration 2, 8, 8?",
+    "question_hi": "निम्नलिखित में से किस आयन का इलेक्ट्रॉनिक विन्यास 2, 8, 8 है?",
+    "options_en": [
+      "Na+ (Z = 11)",
+      "Mg2+ (Z = 12)",
+      "Ca2+ (Z = 20)",
+      "O2- (Z = 8)"
+    ],
+    "options_hi": [
+      "Na+ (Z = 11)",
+      "Mg2+ (Z = 12)",
+      "Ca2+ (Z = 20)",
+      "O2- (Z = 8)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Calcium (Z = 20: 2, 8, 8, 2) loses 2 valence electrons to form Ca2+ with 18 electrons (2, 8, 8).",
+    "explanation_hi": "कैल्सियम (Z = 20: 2, 8, 8, 2) 2 इलेक्ट्रॉन त्यागकर 18 इलेक्ट्रॉनों वाला Ca2+ आयन (2, 8, 8) बनाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why do metals tend to form cations whereas non-metals tend to form anions?",
+    "question_hi": "धातुएँ धनायन और अधातुएँ ऋणायन बनाने की प्रवृत्ति क्यों रखती हैं?",
+    "options_en": [
+      "Metals have 5 to 7 valence electrons",
+      "Non-metals have low electronegativity",
+      "Metals gain protons easily",
+      "Metals have 1–3 valence electrons which they lose, while non-metals have 4–7 valence electrons and tend to gain electrons"
+    ],
+    "options_hi": [
+      "धातुओं में 5 से 7 संयोजी इलेक्ट्रॉन होते हैं",
+      "अधातुओं की विद्युत ऋणात्मकता कम होती है",
+      "धातुएँ आसानी से प्रोटॉन ग्रहण करती हैं",
+      "धातुओं में 1–3 संयोजी इलेक्ट्रॉन होते हैं जिन्हें वे त्यागती हैं, जबकि अधातुएँ इलेक्ट्रॉन ग्रहण करती हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Metal atoms usually have 1, 2, or 3 valence electrons and lose them to form positive ions; non-metal atoms gain electrons to complete their octet and form negative ions.",
+    "explanation_hi": "धातुओं के बाह्यतम कोश में प्रायः 1, 2 या 3 इलेक्ट्रॉन होते हैं जिन्हें त्यागकर वे धनायन बनाती हैं, जबकि अधातुएँ अष्टक पूरा करने के लिए इलेक्ट्रॉन ग्रहण कर ऋणायन बनाती हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why are ionic compounds generally solids and hard at room temperature?",
+    "question_hi": "आयनिक यौगिक सामान्यतः कमरे के ताप पर ठोस एवं कठोर क्यों होते हैं?",
+    "options_en": [
+      "Due to the strong force of attraction between positive and negative ions",
+      "Due to weak intermolecular forces",
+      "Due to the presence of free electrons",
+      "Due to sharing of electron pairs"
+    ],
+    "options_hi": [
+      "धन और ऋण आयनों के बीच प्रबल आकर्षण बल के कारण",
+      "दुर्बल अंतरा-आण्विक बलों के कारण",
+      "मुक्त इलेक्ट्रॉनों की उपस्थिति के कारण",
+      "इलेक्ट्रॉन युग्मों की साझेदारी के कारण"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Ionic compounds are solids and somewhat hard because of the strong electrostatic forces of attraction between oppositely charged ions.",
+    "explanation_hi": "विपरीत आवेशित आयनों के बीच प्रबल स्थिरवैद्युत आकर्षण बल होने के कारण आयनिक यौगिक ठोस और कठोर होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What happens when external pressure is applied to a crystal of an ionic compound like NaCl?",
+    "question_hi": "NaCl जैसे आयनिक यौगिक के क्रिस्टल पर दाब डालने पर क्या होता है?",
+    "options_en": [
+      "It flattens into a thin sheet",
+      "It breaks into pieces because it is brittle",
+      "It stretches into a wire",
+      "It melts immediately"
+    ],
+    "options_hi": [
+      "यह पतली चादर में बदल जाता है",
+      "यह भंगुर होने के कारण टुकड़ों में टूट जाता है",
+      "यह तार के रूप में खिंच जाता है",
+      "यह तुरंत पिघल जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Ionic compounds are brittle; applying pressure shifts ion layers so like-charged ions align and repel each other, causing the crystal to shatter.",
+    "explanation_hi": "आयनिक यौगिक भंगुर होते हैं; दाब डालने पर समान आवेश वाले आयन आमने-सामने आ जाते हैं और प्रतिकर्षण के कारण क्रिस्टल टूट जाता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why do ionic compounds have high melting and boiling points?",
+    "question_hi": "आयनिक यौगिकों के गलनांक और क्वथनांक उच्च क्यों होते हैं?",
+    "options_en": [
+      "They are soluble in kerosene",
+      "They contain covalent double bonds",
+      "A considerable amount of energy is required to break the strong inter-ionic attraction",
+      "They have low molecular mass"
+    ],
+    "options_hi": [
+      "ये किरोसिन में घुलनशील होते हैं",
+      "इनमें सहसंयोजक द्वि-आबंध होते हैं",
+      "मजबूत अंतर-आयनिक आकर्षण को तोड़ने के लिए पर्याप्त ऊर्जा की आवश्यकता होती है",
+      "इनका आण्विक द्रव्यमान कम होता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Breaking the strong electrostatic attraction between positive and negative ions requires a large amount of thermal energy, resulting in high melting and boiling points.",
+    "explanation_hi": "आयनिक यौगिकों में प्रबल अंतर-आयनिक आकर्षण बल को तोड़ने के लिए बहुत अधिक ऊष्मा ऊर्जा की आवश्यकता होती है, अतः इनके गलनांक और क्वथनांक उच्च होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which statement correctly describes the solubility of electrovalent (ionic) compounds?",
+    "question_hi": "वैद्युत संयोजक (आयनिक) यौगिकों की घुलनशीलता के बारे में कौन-सा कथन सही है?",
+    "options_en": [
+      "Soluble in petrol, insoluble in water",
+      "Insoluble in both water and petrol",
+      "Soluble in kerosene and benzene",
+      "Generally soluble in water and insoluble in solvents like kerosene and petrol"
+    ],
+    "options_hi": [
+      "पेट्रोल में घुलनशील, जल में अघुलनशील",
+      "जल और पेट्रोल दोनों में अघुलनशील",
+      "किरोसिन और बेंजीन में घुलनशील",
+      "सामान्यतः जल में घुलनशील तथा किरोसिन व पेट्रोल जैसे विलायकों में अघुलनशील"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Ionic compounds are generally soluble in polar solvents like water and insoluble in organic non-polar solvents such as kerosene and petrol.",
+    "explanation_hi": "आयनिक यौगिक सामान्यतः जल जैसे ध्रुवीय विलायक में घुलनशील होते हैं और किरोसिन तथा पेट्रोल जैसे कार्बनिक विलायकों में अघुलनशील होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why do ionic compounds NOT conduct electricity in the solid state?",
+    "question_hi": "आयनिक यौगिक ठोस अवस्था में विद्युत का चालन क्यों नहीं करते हैं?",
+    "options_en": [
+      "Movement of ions is not possible due to their rigid structure",
+      "Ions do not exist in the solid state",
+      "Solid ionic compounds have no charges",
+      "Electrons are absorbed by the container"
+    ],
+    "options_hi": [
+      "दृढ़ संरचना के कारण आयनों की गति संभव नहीं होती",
+      "ठोस अवस्था में आयन नहीं होते",
+      "ठोस आयनिक यौगिकों पर कोई आवेश नहीं होता",
+      "इलेक्ट्रॉन पात्र द्वारा अवशोषित कर लिए जाते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Conduction of electricity requires movement of charged particles. In solid ionic compounds, ions are locked in a rigid lattice and cannot move.",
+    "explanation_hi": "विद्युत चालन के लिए आवेशित कणों की गति आवश्यक है। ठोस अवस्था में दृढ़ क्रिस्टल संरचना के कारण आयन गति नहीं कर सकते।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In which states do ionic compounds conduct electricity?",
+    "question_hi": "आयनिक यौगिक किन अवस्थाओं में विद्युत का चालन करते हैं?",
+    "options_en": [
+      "Only in solid state",
+      "In aqueous solution and in molten (fused) state",
+      "Only in gaseous state",
+      "When dissolved in kerosene"
+    ],
+    "options_hi": [
+      "केवल ठोस अवस्था में",
+      "जलीय विलयन में तथा गलित (पिघली) अवस्था में",
+      "केवल गैसीय अवस्था में",
+      "किरोसिन में घोलने पर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Ionic compounds conduct electricity in molten state (heat overcomes electrostatic attraction) and in aqueous solution (ions become free to move).",
+    "explanation_hi": "आयनिक यौगिक गलित अवस्था और जलीय विलयन में विद्युत का चालन करते हैं क्योंकि इन अवस्थाओं में आयन स्वतंत्र रूप से गति कर सकते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "When an aqueous solution of NaCl is electrolysed, towards which electrode do Na+ and Cl- ions move respectively?",
+    "question_hi": "NaCl के जलीय विलयन से विद्युत धारा प्रवाहित करने पर Na+ और Cl- आयन क्रमशः किस इलेक्ट्रोड की ओर गति करते हैं?",
+    "options_en": [
+      "Na+ to anode, Cl- to cathode",
+      "Both move to the cathode",
+      "Na+ to cathode, Cl- to anode",
+      "Neither ion moves"
+    ],
+    "options_hi": [
+      "Na+ ऐनोड की ओर, Cl- कैथोड की ओर",
+      "दोनों कैथोड की ओर",
+      "Na+ कैथोड की ओर, Cl- ऐनोड की ओर",
+      "कोई भी आयन गति नहीं करता"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Positively charged Na+ ions (cations) migrate to the negatively charged cathode, and negatively charged Cl- ions (anions) migrate to the positively charged anode.",
+    "explanation_hi": "धनावेशित Na+ आयन ऋणात्मक कैथोड की ओर तथा ऋणावेशित Cl- आयन धनात्मक ऐनोड की ओर गति करते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the melting point of common salt (NaCl) in Kelvin?",
+    "question_hi": "साधारण नमक (NaCl) का गलनांक केल्विन (K) में कितना होता है?",
+    "options_en": [
+      "273 K",
+      "373 K",
+      "887 K",
+      "1074 K"
+    ],
+    "options_hi": [
+      "273 K",
+      "373 K",
+      "887 K",
+      "1074 K"
+    ],
+    "correct_index": 3,
+    "explanation_en": "According to NCERT Class 10 data, NaCl has a melting point of 1074 K and a boiling point of 1686 K.",
+    "explanation_hi": "NCERT कक्षा 10 के अनुसार, NaCl का गलनांक 1074 K और क्वथनांक 1686 K होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Among NaCl, LiCl, CaCl2, and CaO, which ionic compound has the highest melting point (2850 K)?",
+    "question_hi": "NaCl, LiCl, CaCl2 और CaO में किस आयनिक यौगिक का गलनांक सर्वाधिक (2850 K) होता है?",
+    "options_en": [
+      "CaO",
+      "LiCl",
+      "NaCl",
+      "CaCl2"
+    ],
+    "options_hi": [
+      "CaO",
+      "LiCl",
+      "NaCl",
+      "CaCl2"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Calcium oxide (CaO) has doubly charged ions (Ca2+ and O2-) causing much stronger electrostatic attraction and a melting point of 2850 K.",
+    "explanation_hi": "कैल्सियम ऑक्साइड (CaO) में द्वि-आवेशित आयनों (Ca2+ और O2-) के बीच अत्यंत प्रबल आकर्षण होता है, जिससे इसका गलनांक 2850 K होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If you test the electrical conductivity of salt solution, distilled water, and sugar solution using a bulb circuit, which one will make the bulb glow brightly?",
+    "question_hi": "यदि बल्ब परिपथ से नमक विलयन, आसुत जल और चीनी विलयन की चालकता की जाँच की जाए, तो किसमें बल्ब चमकीला जलेगा?",
+    "options_en": [
+      "Distilled water",
+      "Salt (NaCl) solution",
+      "Sugar solution",
+      "None of them"
+    ],
+    "options_hi": [
+      "आसुत जल",
+      "नमक (NaCl) का विलयन",
+      "चीनी का विलयन",
+      "इनमें से कोई नहीं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "NaCl dissociates into free mobile Na+ and Cl- ions in water, conducting electricity so the bulb glows. Sugar is covalent and distilled water lacks sufficient ions.",
+    "explanation_hi": "नमक जल में Na+ और Cl- मुक्त आयनों में टूटकर विद्युत चालन करता है, जिससे बल्ब जलता है। चीनी सहसंयोजक है और आसुत जल में आयन नहीं होते।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why does molten magnesium chloride (MgCl2) conduct electricity while solid MgCl2 does not?",
+    "question_hi": "गलित मैग्नीशियम क्लोराइड (MgCl2) विद्युत का चालन करता है जबकि ठोस MgCl2 नहीं, क्यों?",
+    "options_en": [
+      "MgCl2 becomes a metal when melted",
+      "Heat creates protons in molten MgCl2",
+      "Heat overcomes the electrostatic forces of attraction, making Mg2+ and Cl- ions free to move",
+      "Solid MgCl2 has no ions"
+    ],
+    "options_hi": [
+      "पिघलने पर MgCl2 धातु बन जाता है",
+      "ऊष्मा गलित MgCl2 में प्रोटॉन बनाती है",
+      "ऊष्मा स्थिरवैद्युत आकर्षण बल को कम कर देती है जिससे Mg2+ और Cl- आयन स्वतंत्र रूप से गति करने लगते हैं",
+      "ठोस MgCl2 में आयन नहीं होते"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In the molten state, the electrostatic forces of attraction between the oppositely charged ions are overcome due to heat, allowing the ions to move freely.",
+    "explanation_hi": "गलित अवस्था में ऊष्मा के कारण विपरीत आवेशित आयनों के बीच का आकर्षण बल कमजोर पड़ जाता है और आयन स्वतंत्र होकर गति करते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "A compound X is a solid with a melting point of 981 K, soluble in water, insoluble in petrol, and conducts electricity in aqueous solution. X is most likely:",
+    "question_hi": "एक यौगिक X ठोस है, जिसका गलनांक 981 K है, यह जल में घुलनशील तथा पेट्रोल में अघुलनशील है और जलीय विलयन में विद्युत चालन करता है। X संभवतः क्या है?",
+    "options_en": [
+      "Naphthalene",
+      "Glucose",
+      "Wax",
+      "Magnesium chloride (MgCl2)"
+    ],
+    "options_hi": [
+      "नैफ्थलीन",
+      "ग्लूकोज",
+      "मोम",
+      "मैग्नीशियम क्लोराइड (MgCl2)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "High melting point (981 K), water solubility, insolubility in organic solvents, and aqueous conductivity are characteristic of ionic compounds like MgCl2.",
+    "explanation_hi": "उच्च गलनांक (981 K), जल में विलेयता, पेट्रोल में अविलेयता और जलीय चालकता MgCl2 जैसे आयनिक यौगिकों के लक्षण हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which of the following properties is NOT typical of an ionic compound?",
+    "question_hi": "निम्नलिखित में से कौन-सा गुण आयनिक यौगिकों का सामान्य गुण नहीं है?",
+    "options_en": [
+      "Low melting and boiling points",
+      "Crystalline solid at room temperature",
+      "Conducts electricity in molten state",
+      "Brittle when hammered"
+    ],
+    "options_hi": [
+      "कम गलनांक और क्वथनांक",
+      "कमरे के ताप पर क्रिस्टलीय ठोस",
+      "गलित अवस्था में विद्युत चालकता",
+      "हथौड़े से मारने पर भंगुर होना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Ionic compounds typically have HIGH melting and boiling points, not low.",
+    "explanation_hi": "आयनिक यौगिकों के गलनांक और क्वथनांक सामान्यतः उच्च होते हैं, कम नहीं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What happens when a small amount of sodium chloride is heated strongly on a metal spatula over a burner flame?",
+    "question_hi": "धातु के स्पैचुला पर थोड़ा-सा सोडियम क्लोराइड रखकर बर्नर की लौ में गर्म करने पर क्या दिखाई देता है?",
+    "options_en": [
+      "It melts immediately like wax",
+      "It does not melt easily and imparts a golden-yellow colour to the flame",
+      "It catches fire and turns into carbon",
+      "It sublimes completely at low temperature"
+    ],
+    "options_hi": [
+      "यह मोम की तरह तुरंत पिघल जाता है",
+      "यह आसानी से नहीं पिघलता और लौ को सुनहरा-पीला रंग देता है",
+      "यह जलकर कार्बन में बदल जाता है",
+      "यह कम ताप पर पूर्णतः ऊर्ध्वपातित हो जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "NaCl has a very high melting point (1074 K), so it does not melt easily on a burner, and sodium ions impart a golden-yellow colour to the flame.",
+    "explanation_hi": "NaCl का गलनांक बहुत अधिक (1074 K) होता है, अतः यह आसानी से नहीं पिघलता और सोडियम आयन लौ को सुनहरा-पीला रंग प्रदान करते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why do covalent compounds like glucose or alcohol dissolve in water yet fail to conduct electricity?",
+    "question_hi": "ग्लूकोज या ऐल्कोहॉल जैसे यौगिक जल में घुलने के बावजूद विद्युत का चालन क्यों नहीं करते?",
+    "options_en": [
+      "They react with electrodes",
+      "They evaporate immediately",
+      "They do not dissociate into ions in water",
+      "They are solid crystals"
+    ],
+    "options_hi": [
+      "वे इलेक्ट्रोड से अभिक्रिया करते हैं",
+      "वे तुरंत वाष्पित हो जाते हैं",
+      "वे जल में आयनों में वियोजित नहीं होते",
+      "वे ठोस क्रिस्टल होते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Unlike ionic compounds, covalent compounds like glucose and alcohol dissolve as neutral molecules and do not produce free ions.",
+    "explanation_hi": "आयनिक यौगिकों के विपरीत, ग्लूकोज और ऐल्कोहॉल जैसे सहसंयोजक यौगिक जल में घुलने पर आयन नहीं बनाते।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the correct order of melting points of CaO, NaCl, and LiCl?",
+    "question_hi": "CaO, NaCl और LiCl के गलनांकों का सही घटता क्रम क्या है?",
+    "options_en": [
+      "LiCl > NaCl > CaO",
+      "NaCl > CaO > LiCl",
+      "CaO > LiCl > NaCl",
+      "CaO > NaCl > LiCl"
+    ],
+    "options_hi": [
+      "LiCl > NaCl > CaO",
+      "NaCl > CaO > LiCl",
+      "CaO > LiCl > NaCl",
+      "CaO > NaCl > LiCl"
+    ],
+    "correct_index": 3,
+    "explanation_en": "According to NCERT Table 3.1: CaO (2850 K) > NaCl (1074 K) > LiCl (887 K).",
+    "explanation_hi": "NCERT सारणी 3.1 के अनुसार गलनांक: CaO (2850 K) > NaCl (1074 K) > LiCl (887 K)।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In an ionic crystal, why does shifting one layer of ions slightly cause the crystal to fracture?",
+    "question_hi": "आयनिक क्रिस्टल में आयनों की एक परत के थोड़ा-सा खिसकने पर क्रिस्टल क्यों टूट जाता है?",
+    "options_en": [
+      "Like-charged ions come facing each other and strongly repel",
+      "Oppositely charged ions attract more strongly",
+      "Ions turn into neutral atoms",
+      "Water enters the crystal instantly"
+    ],
+    "options_hi": [
+      "समान आवेश वाले आयन एक-दूसरे के सामने आ जाते हैं और प्रबल प्रतिकर्षण करते हैं",
+      "विपरीत आवेशित आयन और अधिक आकर्षित होते हैं",
+      "आयन उदासीन परमाणुओं में बदल जाते हैं",
+      "क्रिस्टल में तुरंत पानी भर जाता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "When stress shifts the lattice planes, cations face cations and anions face anions; strong electrostatic repulsion splits the crystal.",
+    "explanation_hi": "दाब पड़ने से जब आयनों की परत खिसकती है, तो धनायन के सामने धनायन और ऋणायन के सामने ऋणायन आ जाते हैं, जिससे प्रतिकर्षण के कारण क्रिस्टल टूट जाता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which solvent is suitable for testing the insolubility of an ionic salt like CaCl2 or NaCl in the laboratory?",
+    "question_hi": "प्रयोगशाला में NaCl या CaCl2 जैसे आयनिक लवण की अविलेयता जाँचने के लिए कौन-सा विलायक उपयुक्त है?",
+    "options_en": [
+      "Distilled water",
+      "Kerosene or petrol",
+      "Dilute hydrochloric acid",
+      "Vinegar"
+    ],
+    "options_hi": [
+      "आसुत जल",
+      "किरोसिन या पेट्रोल",
+      "तनु हाइड्रोक्लोरिक अम्ल",
+      "सिरका"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Ionic compounds do not dissolve in non-polar organic solvents such as kerosene or petrol.",
+    "explanation_hi": "आयनिक यौगिक किरोसिन या पेट्रोल जैसे अध्रुवीय कार्बनिक विलायकों में अघुलनशील होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which of the following is true regarding the boiling point of sodium chloride (1686 K) compared to chloroform (334 K)?",
+    "question_hi": "क्लोरोफॉर्म (334 K) की तुलना में सोडियम क्लोराइड (1686 K) का क्वथनांक बहुत अधिक होने का मुख्य कारण क्या है?",
+    "options_en": [
+      "Chloroform is an ionic solid",
+      "NaCl has weaker forces than chloroform",
+      "NaCl has strong electrostatic inter-ionic forces while chloroform has weak intermolecular forces",
+      "Chloroform has metallic bonding"
+    ],
+    "options_hi": [
+      "क्लोरोफॉर्म एक आयनिक ठोस है",
+      "NaCl में क्लोरोफॉर्म से कमजोर बल होते हैं",
+      "NaCl में प्रबल अंतर-आयनिक स्थिरवैद्युत बल होते हैं जबकि क्लोरोफॉर्म में दुर्बल अंतरा-आण्विक बल होते हैं",
+      "क्लोरोफॉर्म में धात्विक आबंध होते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "NaCl is an ionic compound with strong electrostatic forces, whereas chloroform (CHCl3) is a covalent molecule with weak intermolecular forces.",
+    "explanation_hi": "NaCl में प्रबल अंतर-आयनिक बल होते हैं, जबकि क्लोरोफॉर्म (CHCl3) एक सहसंयोजक यौगिक है जिसमें दुर्बल अंतरा-आण्विक बल होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which pair of substances will both conduct electricity when tested in the state mentioned?",
+    "question_hi": "निम्नलिखित में से किस युग्म के दोनों पदार्थ दी गई अवस्था में विद्युत का चालन करेंगे?",
+    "options_en": [
+      "Solid NaCl and Solid CaO",
+      "Aqueous sugar and Solid KCl",
+      "Molten wax and Solid MgCl2",
+      "Molten NaCl and Aqueous MgCl2"
+    ],
+    "options_hi": [
+      "ठोस NaCl और ठोस CaO",
+      "चीनी का जलीय विलयन और ठोस KCl",
+      "पिघला मोम और ठोस MgCl2",
+      "गलित NaCl और MgCl2 का जलीय विलयन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both molten NaCl and aqueous MgCl2 contain free mobile ions that conduct electricity.",
+    "explanation_hi": "गलित NaCl और MgCl2 का जलीय विलयन दोनों में स्वतंत्र आयन होते हैं जो विद्युत का चालन करते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Naturally occurring elements or compounds in the Earth's crust are called:",
+    "question_hi": "पृथ्वी की भूपर्पटी में प्राकृतिक रूप से पाए जाने वाले तत्वों या यौगिकों को क्या कहते हैं?",
+    "options_en": [
+      "Minerals",
+      "Alloys",
+      "Amalgams",
+      "Slags"
+    ],
+    "options_hi": [
+      "खनिज (Minerals)",
+      "मिश्रधातु (Alloys)",
+      "अमलगम",
+      "धातुमल (Slag)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The elements or compounds which occur naturally in the Earth's crust are known as minerals.",
+    "explanation_hi": "पृथ्वी की भूपर्पटी में प्राकृतिक रूप से पाए जाने वाले तत्वों या यौगिकों को खनिज कहते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "A mineral from which a metal can be extracted profitably and conveniently is called:",
+    "question_hi": "वह खनिज जिससे धातु का निष्कर्षण लाभदायक एवं सुविधाजनक ढंग से किया जा सके, क्या कहलाता है?",
+    "options_en": [
+      "Gangue",
+      "Ore",
+      "Flux",
+      "Slag"
+    ],
+    "options_hi": [
+      "गैंग (अधात्री)",
+      "अयस्क (Ore)",
+      "फ्लक्स (द्रावक)",
+      "धातुमल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Minerals containing a very high percentage of a particular metal from which it can be profitably extracted are called ores.",
+    "explanation_hi": "जिन खनिजों में किसी विशेष धातु का प्रतिशत बहुत अधिक होता है और जिससे धातु निकालना लाभकारी होता है, उन्हें अयस्क कहते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "The unwanted impurities such as soil, sand, and rocky material present in mined ores are known as:",
+    "question_hi": "खनिज अयस्कों में मौजूद मिट्टी, रेत और कंकड़ जैसी अशुद्धियों को क्या कहा जाता है?",
+    "options_en": [
+      "Alloy",
+      "Anode mud",
+      "Gangue",
+      "Catalyst"
+    ],
+    "options_hi": [
+      "मिश्रधातु",
+      "ऐनोड पंक",
+      "गैंग (अधात्री)",
+      "उत्प्रेरक"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Ores mined from the Earth are usually contaminated with large amounts of impurities such as soil and sand, called gangue.",
+    "explanation_hi": "पृथ्वी से खनित अयस्कों में मिट्टी, रेत आदि जैसी कई अशुद्धियाँ मिली होती हैं, जिन्हें गैंग (Gangue) कहते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which of the following statements about minerals and ores is ALWAYS true?",
+    "question_hi": "खनिज और अयस्क के बारे में निम्नलिखित में से कौन-सा कथन हमेशा सत्य है?",
+    "options_en": [
+      "Every mineral is an ore",
+      "Ores do not contain any impurities",
+      "Metals are only obtained from seawater",
+      "Every ore is a mineral, but every mineral is not an ore"
+    ],
+    "options_hi": [
+      "प्रत्येक खनिज एक अयस्क होता है",
+      "अयस्कों में कोई अशुद्धि नहीं होती",
+      "धातुएँ केवल समुद्र के जल से प्राप्त होती हैं",
+      "प्रत्येक अयस्क एक खनिज होता है, परंतु प्रत्येक खनिज अयस्क नहीं होता"
+    ],
+    "correct_index": 3,
+    "explanation_en": "All ores are minerals, but only those minerals from which metals can be extracted economically are called ores.",
+    "explanation_hi": "सभी अयस्क खनिज होते हैं, लेकिन केवल वही खनिज अयस्क कहलाते हैं जिनसे धातु का लाभदायक निष्कर्षण संभव हो।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which metals are found in the Earth's crust in the free (native) state due to their very low reactivity?",
+    "question_hi": "अत्यंत कम क्रियाशील होने के कारण कौन-सी धातुएँ पृथ्वी की भूपर्पटी में स्वतंत्र (मुक्त) अवस्था में पाई जाती हैं?",
+    "options_en": [
+      "Gold and Platinum",
+      "Sodium and Potassium",
+      "Calcium and Magnesium",
+      "Zinc and Aluminium"
+    ],
+    "options_hi": [
+      "सोना और प्लैटिनम",
+      "सोडियम और पोटैशियम",
+      "कैल्सियम और मैग्नीशियम",
+      "जस्ता और ऐलुमिनियम"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Metals at the bottom of the activity series (like gold, silver, platinum, and sometimes copper) are the least reactive and often found in the free state.",
+    "explanation_hi": "सक्रियता श्रेणी में सबसे नीचे स्थित धातुएँ (जैसे सोना, प्लैटिनम, चाँदी) अत्यंत कम क्रियाशील होती हैं और स्वतंत्र अवस्था में पाई जाती हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Cinnabar is an important ore of which metal, and what is its chemical formula?",
+    "question_hi": "सिनेबार किस धातु का प्रमुख अयस्क है और इसका रासायनिक सूत्र क्या है?",
+    "options_en": [
+      "Copper, Cu2S",
+      "Mercury, HgS",
+      "Zinc, ZnS",
+      "Lead, PbS"
+    ],
+    "options_hi": [
+      "ताँबा, Cu2S",
+      "पारा (मर्करी), HgS",
+      "जस्ता, ZnS",
+      "सीसा, PbS"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Cinnabar is mercury(II) sulphide (HgS), the principal ore of mercury.",
+    "explanation_hi": "सिनेबार पारे (मर्करी) का प्रमुख अयस्क है और इसका रासायनिक सूत्र HgS (मरक्यूरिक सल्फाइड) है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Bauxite is the chief ore of which metal?",
+    "question_hi": "बॉक्साइट किस धातु का प्रमुख अयस्क है?",
+    "options_en": [
+      "Iron",
+      "Copper",
+      "Aluminium",
+      "Zinc"
+    ],
+    "options_hi": [
+      "लोहा",
+      "ताँबा",
+      "ऐलुमिनियम",
+      "जस्ता"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Bauxite (hydrated aluminium oxide, Al2O3·2H2O) is the chief ore from which aluminium is extracted.",
+    "explanation_hi": "बॉक्साइट (Al2O3·2H2O) ऐलुमिनियम धातु का प्रमुख अयस्क है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Haematite (Fe2O3) is an important ore of which metal?",
+    "question_hi": "हेमेटाइट (Fe2O3) किस धातु का एक प्रमुख अयस्क है?",
+    "options_en": [
+      "Copper",
+      "Aluminium",
+      "Magnesium",
+      "Iron"
+    ],
+    "options_hi": [
+      "ताँबा",
+      "ऐलुमिनियम",
+      "मैग्नीशियम",
+      "लोहा (आयरन)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Haematite (Fe2O3) and magnetite (Fe3O4) are important oxide ores of iron.",
+    "explanation_hi": "हेमेटाइट (Fe2O3) और मैग्नेटाइट (Fe3O4) लोहे के प्रमुख ऑक्साइड अयस्क हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What are the chemical formulas of zinc blende and calamine, the two common ores of zinc?",
+    "question_hi": "जिंक के दो प्रमुख अयस्कों—जिंक ब्लेंड और कैलामाइन—के रासायनिक सूत्र क्या हैं?",
+    "options_en": [
+      "ZnS and ZnCO3",
+      "ZnO and ZnSO4",
+      "ZnCO3 and ZnS",
+      "ZnCl2 and ZnO"
+    ],
+    "options_hi": [
+      "ZnS और ZnCO3",
+      "ZnO और ZnSO4",
+      "ZnCO3 और ZnS",
+      "ZnCl2 और ZnO"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Zinc blende is zinc sulphide (ZnS) and calamine is zinc carbonate (ZnCO3).",
+    "explanation_hi": "जिंक ब्लेंड जिंक सल्फाइड (ZnS) है तथा कैलामाइन जिंक कार्बोनेट (ZnCO3) है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Copper glance is a sulphide ore of copper with the chemical formula:",
+    "question_hi": "कॉपर ग्लांस ताँबे का एक सल्फाइड अयस्क है, जिसका रासायनिक सूत्र है:",
+    "options_en": [
+      "CuO",
+      "Cu2S",
+      "CuCO3",
+      "CuSO4"
+    ],
+    "options_hi": [
+      "CuO",
+      "Cu2S",
+      "CuCO3",
+      "CuSO4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Copper glance is cuprous sulphide with the formula Cu2S.",
+    "explanation_hi": "कॉपर ग्लांस क्यूप्रस सल्फाइड है, जिसका रासायनिक सूत्र Cu2S होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why are the ores of many metals found in nature as oxides?",
+    "question_hi": "प्रकृति में अनेक धातुओं के अयस्क मुख्यतः ऑक्साइड के रूप में क्यों पाए जाते हैं?",
+    "options_en": [
+      "Because oxygen is rare in the atmosphere",
+      "Because metal oxides have zero reactivity",
+      "Because oxygen is a very reactive element and is very abundant on Earth",
+      "Because metals cannot combine with sulphur"
+    ],
+    "options_hi": [
+      "क्योंकि वायुमंडल में ऑक्सीजन दुर्लभ है",
+      "क्योंकि धातु ऑक्साइडों की क्रियाशीलता शून्य होती है",
+      "क्योंकि ऑक्सीजन अत्यधिक क्रियाशील तत्व है और पृथ्वी पर प्रचुर मात्रा में उपलब्ध है",
+      "क्योंकि धातुएँ सल्फर से संयोग नहीं कर सकतीं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Oxygen is very reactive and abundant in the Earth's crust and atmosphere, so many metals occur as oxide ores.",
+    "explanation_hi": "ऑक्सीजन अत्यंत क्रियाशील तत्व है और पृथ्वी पर प्रचुर मात्रा में पाया जाता है, इसलिए कई धातुएँ ऑक्साइड अयस्कों के रूप में मिलती हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which metals are NEVER found in nature as free elements because of their very high reactivity?",
+    "question_hi": "अत्यधिक अभिक्रियाशील होने के कारण कौन-सी धातुएँ प्रकृति में कभी भी स्वतंत्र तत्व के रूप में नहीं पाई जाती हैं?",
+    "options_en": [
+      "Silver and Copper",
+      "Copper and Mercury",
+      "Gold and Silver",
+      "Potassium, Sodium, Calcium, Magnesium, and Aluminium"
+    ],
+    "options_hi": [
+      "चाँदी और ताँबा",
+      "ताँबा और पारा",
+      "सोना और चाँदी",
+      "पोटैशियम, सोडियम, कैल्सियम, मैग्नीशियम और ऐलुमिनियम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Metals at the top of the reactivity series (K, Na, Ca, Mg, Al) are so reactive that they are always found in combined state.",
+    "explanation_hi": "सक्रियता श्रेणी में सबसे ऊपर की धातुएँ (K, Na, Ca, Mg, Al) इतनी क्रियाशील होती हैं कि वे प्रकृति में हमेशा संयुक्त अवस्था में ही पाई जाती हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which soluble salts are found in large quantities in seawater?",
+    "question_hi": "समुद्री जल में कौन-से विलेय लवण प्रचुर मात्रा में पाए जाते हैं?",
+    "options_en": [
+      "Sodium chloride and Magnesium chloride",
+      "Calcium carbonate and Zinc sulphide",
+      "Mercury sulphide and Lead sulphide",
+      "Copper oxide and Iron oxide"
+    ],
+    "options_hi": [
+      "सोडियम क्लोराइड और मैग्नीशियम क्लोराइड",
+      "कैल्सियम कार्बोनेट और जिंक सल्फाइड",
+      "मरक्यूरिक सल्फाइड और लेड सल्फाइड",
+      "कॉपर ऑक्साइड और आयरन ऑक्साइड"
+    ],
+    "correct_index": 0,
+    "explanation_en": "While Earth's crust is the major source of metals, seawater contains soluble salts such as sodium chloride (NaCl) and magnesium chloride (MgCl2).",
+    "explanation_hi": "समुद्री जल में सोडियम क्लोराइड (NaCl) और मैग्नीशियम क्लोराइड (MgCl2) जैसे अनेक विलेय लवण उपस्थित रहते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Metals in the middle of the reactivity series (Zn, Fe, Pb) are commonly found in the Earth's crust mainly as:",
+    "question_hi": "सक्रियता श्रेणी के मध्य में स्थित धातुएँ (Zn, Fe, Pb) पृथ्वी की भूपर्पटी में मुख्यतः किस रूप में पाई जाती हैं?",
+    "options_en": [
+      "Only free native metals",
+      "Oxides, sulphides, or carbonates",
+      "Only nitrates",
+      "Pure hydroxides"
+    ],
+    "options_hi": [
+      "केवल स्वतंत्र अवस्था में",
+      "ऑक्साइड, सल्फाइड या कार्बोनेट के रूप में",
+      "केवल नाइट्रेट के रूप में",
+      "शुद्ध हाइड्रॉक्साइड के रूप में"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Moderately reactive metals (Zn, Fe, Pb, etc.) occur mainly as oxides, sulphides, or carbonates.",
+    "explanation_hi": "मध्यम अभिक्रियाशील धातुएँ (Zn, Fe, Pb आदि) मुख्यतः ऑक्साइड, सल्फाइड या कार्बोनेट अयस्कों के रूप में पाई जाती हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the process of removing gangue from an ore before metal extraction called?",
+    "question_hi": "धातु के निष्कर्षण से पहले अयस्क से गैंग (अशुद्धियों) को हटाने की प्रक्रिया क्या कहलाती है?",
+    "options_en": [
+      "Alloying",
+      "Galvanisation",
+      "Enrichment (concentration) of ores",
+      "Refining of metals"
+    ],
+    "options_hi": [
+      "मिश्रधातु बनाना",
+      "यशदलेपन",
+      "अयस्क का समृद्धिकरण (सांद्रण)",
+      "धातु का परिष्करण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Removing soil, sand, and rocky gangue from mined ore prior to extraction is called enrichment or concentration of ores.",
+    "explanation_hi": "निष्कर्षण से पहले अयस्क से रेत, मिट्टी आदि गैंग को अलग करने को अयस्क का समृद्धिकरण या सांद्रण कहते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which concentration method is especially used for sulphide ores like ZnS, PbS, and Cu2S based on difference in wetting properties?",
+    "question_hi": "ZnS, PbS और Cu2S जैसे सल्फाइड अयस्कों के सांद्रण के लिए गीला होने के गुण में अंतर पर आधारित किस विधि का उपयोग किया जाता है?",
+    "options_en": [
+      "Magnetic separation",
+      "Hand picking",
+      "Liquation",
+      "Froth floatation process"
+    ],
+    "options_hi": [
+      "चुंबकीय पृथक्करण",
+      "हाथ से चुनना",
+      "द्रवण विधि",
+      "फेन प्लवन विधि (Froth floatation)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Sulphide ores are preferentially wetted by pine oil while gangue particles are wetted by water, making froth floatation ideal for concentrating sulphide ores.",
+    "explanation_hi": "फेन प्लवन विधि में सल्फाइड अयस्क के कण चीड़ के तेल से और गैंग के कण जल से भीगते हैं, अतः यह सल्फाइड अयस्कों के सांद्रण की प्रमुख विधि है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Galena (PbS) is the chief ore of which metal?",
+    "question_hi": "गैलेना (PbS) किस धातु का प्रमुख अयस्क है?",
+    "options_en": [
+      "Lead",
+      "Tin",
+      "Zinc",
+      "Silver"
+    ],
+    "options_hi": [
+      "सीसा (लेड)",
+      "टिन",
+      "जस्ता",
+      "चाँदी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Galena is lead(II) sulphide (PbS), the primary ore of lead.",
+    "explanation_hi": "गैलेना लेड (II) सल्फाइड (PbS) है, जो सीसा (लेड) धातु का मुख्य अयस्क है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which two metals occur in both the free state and the combined state (as sulphide or oxide ores)?",
+    "question_hi": "निम्नलिखित में से कौन-सी दो धातुएँ प्रकृति में स्वतंत्र अवस्था के साथ-साथ संयुक्त अवस्था (सल्फाइड या ऑक्साइड अयस्क) में भी पाई जाती हैं?",
+    "options_en": [
+      "Sodium and Potassium",
+      "Copper and Silver",
+      "Calcium and Aluminium",
+      "Magnesium and Zinc"
+    ],
+    "options_hi": [
+      "सोडियम और पोटैशियम",
+      "ताँबा (कॉपर) और चाँदी (सिल्वर)",
+      "कैल्सियम और ऐलुमिनियम",
+      "मैग्नीशियम और जस्ता"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Copper and silver are found in the free state as well as in the combined state as their sulphide or oxide ores.",
+    "explanation_hi": "ताँबा और चाँदी स्वतंत्र अवस्था के अतिरिक्त अपने सल्फाइड या ऑक्साइड अयस्कों के रूप में संयुक्त अवस्था में भी पाए जाते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "On what principle are techniques for enriching ores (removing gangue) based?",
+    "question_hi": "अयस्कों के समृद्धिकरण (गैंग हटाने) की विभिन्न तकनीकें किस आधार पर चुनी जाती हैं?",
+    "options_en": [
+      "Colour of the metal",
+      "Boiling point of water",
+      "Differences between physical or chemical properties of the gangue and the ore",
+      "Size of the furnace"
+    ],
+    "options_hi": [
+      "धातु के रंग पर",
+      "जल के क्वथनांक पर",
+      "गैंग तथा अयस्क के भौतिक या रासायनिक गुणधर्मों में अंतर पर",
+      "भट्ठी के आकार पर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Separation techniques rely on differences in physical or chemical properties (density, magnetic nature, wetting, solubility) between the ore and the gangue.",
+    "explanation_hi": "गैंग और अयस्क के भौतिक या रासायनिक गुणों (जैसे घनत्व, चुंबकत्व, विलेयता) के बीच अंतर के आधार पर पृथक्करण तकनीकें अपनाई जाती हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which pair correctly matches the metal with its ore?",
+    "question_hi": "निम्नलिखित में से कौन-सा युग्म धातु और उसके अयस्क का सही मिलान दर्शाता है?",
+    "options_en": [
+      "Aluminium — Cinnabar",
+      "Mercury — Bauxite",
+      "Iron — Calamine",
+      "Zinc — Calamine"
+    ],
+    "options_hi": [
+      "ऐलुमिनियम — सिनेबार",
+      "पारा — बॉक्साइट",
+      "लोहा — कैलामाइन",
+      "जस्ता — कैलामाइन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Calamine (ZnCO3) is an ore of zinc; cinnabar is mercury's ore, bauxite is aluminium's ore, and haematite is iron's ore.",
+    "explanation_hi": "कैलामाइन (ZnCO3) जस्ते का अयस्क है, सिनेबार पारे का, बॉक्साइट ऐलुमिनियम का तथा हेमेटाइट लोहे का अयस्क है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "How is mercury extracted from its sulphide ore, cinnabar (HgS)?",
+    "question_hi": "पारे को उसके सल्फाइड अयस्क सिनेबार (HgS) से कैसे निष्कर्षित किया जाता है?",
+    "options_en": [
+      "By heating cinnabar in air to form HgO, then heating HgO strongly to decompose it into Hg",
+      "By electrolysis of aqueous HgCl2",
+      "By reduction with carbon in a blast furnace",
+      "By reacting HgS with dilute HCl"
+    ],
+    "options_hi": [
+      "सिनेबार को वायु में गर्म कर HgO बनाकर, फिर HgO को अधिक गर्म करके Hg में अपघटित कर",
+      "जलीय HgCl2 के विद्युत अपघटन द्वारा",
+      "वात्या भट्ठी में कार्बन द्वारा अपचयन से",
+      "HgS की तनु HCl से अभिक्रिया द्वारा"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Metals low in reactivity like Hg can be obtained by heating alone: 2HgS + 3O2 -> 2HgO + 2SO2, followed by 2HgO -> 2Hg + O2.",
+    "explanation_hi": "कम क्रियाशील पारे को केवल गर्म करके प्राप्त किया जाता है: पहले 2HgS + 3O2 -> 2HgO + 2SO2, फिर 2HgO -> 2Hg + O2।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "When copper glance (Cu2S) is partially roasted in air to form Cu2O, how is metallic copper finally obtained from the mixture?",
+    "question_hi": "जब कॉपर ग्लांस (Cu2S) को वायु में आंशिक रूप से गर्म कर Cu2O बनाया जाता है, तो मिश्रण से शुद्ध ताँबा अंतिम चरण में कैसे प्राप्त होता है?",
+    "options_en": [
+      "By electrolysis of Cu2O in water",
+      "By heating Cu2O with remaining Cu2S (auto-reduction): 2Cu2O + Cu2S -> 6Cu + SO2",
+      "By adding dilute H2SO4",
+      "By reacting Cu2O with NaCl"
+    ],
+    "options_hi": [
+      "जल में Cu2O के विद्युत अपघटन द्वारा",
+      "बचे हुए Cu2S के साथ Cu2O को गर्म करके (स्वतः अपचयन): 2Cu2O + Cu2S -> 6Cu + SO2",
+      "तनु H2SO4 मिलाकर",
+      "Cu2O की NaCl से अभिक्रिया द्वारा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "2Cu2S + 3O2 -> 2Cu2O + 2SO2, and then on further heating 2Cu2O + Cu2S -> 6Cu + SO2.",
+    "explanation_hi": "2Cu2S + 3O2 -> 2Cu2O + 2SO2 के बाद पुनः गर्म करने पर 2Cu2O + Cu2S -> 6Cu + SO2 द्वारा ताँबा प्राप्त होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the process of heating a sulphide ore strongly in the presence of excess air to convert it into its oxide called?",
+    "question_hi": "सल्फाइड अयस्क को वायु की अधिकता में तीव्र ताप पर गर्म करके ऑक्साइड में परिवर्तित करने की प्रक्रिया क्या कहलाती है?",
+    "options_en": [
+      "Calcination",
+      "Smelting",
+      "Roasting",
+      "Electrolytic refining"
+    ],
+    "options_hi": [
+      "निस्तापन (Calcination)",
+      "प्रगलन (Smelting)",
+      "भर्जन (Roasting)",
+      "वैद्युत अपघटनी परिष्करण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Roasting (भर्जन) involves heating sulphide ores strongly in excess air, e.g., 2ZnS + 3O2 -> 2ZnO + 2SO2.",
+    "explanation_hi": "सल्फाइड अयस्क को वायु की उपस्थिति में अधिक ताप पर गर्म करके ऑक्साइड में बदलने को भर्जन (Roasting) कहते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which gas is evolved when a carbonate ore like calamine (ZnCO3) undergoes calcination?",
+    "question_hi": "कैलामाइन (ZnCO3) जैसे कार्बोनेट अयस्क के निस्तापन (Calcination) में कौन-सी गैस निकलती है?",
+    "options_en": [
+      "Sulphur dioxide (SO2)",
+      "Hydrogen (H2)",
+      "Oxygen (O2)",
+      "Carbon dioxide (CO2)"
+    ],
+    "options_hi": [
+      "सल्फर डाइऑक्साइड (SO2)",
+      "हाइड्रोजन (H2)",
+      "ऑक्सीजन (O2)",
+      "कार्बन डाइऑक्साइड (CO2)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In calcination, carbonate ores are heated strongly in limited air: ZnCO3(s) -> ZnO(s) + CO2(g).",
+    "explanation_hi": "निस्तापन में कार्बोनेट अयस्क को सीमित वायु में गर्म किया जाता है, जिससे CO2 गैस निकलती है: ZnCO3 -> ZnO + CO2।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the key difference between roasting and calcination?",
+    "question_hi": "भर्जन (Roasting) और निस्तापन (Calcination) में मुख्य अंतर क्या है?",
+    "options_en": [
+      "Roasting is for sulphide ores in excess air; calcination is for carbonate ores in limited air",
+      "Roasting is for carbonate ores; calcination is for sulphide ores",
+      "Roasting uses electricity; calcination uses water",
+      "Roasting produces CO2; calcination produces SO2"
+    ],
+    "options_hi": [
+      "भर्जन सल्फाइड अयस्कों के लिए वायु की अधिकता में होता है; निस्तापन कार्बोनेट अयस्कों के लिए सीमित वायु में होता है",
+      "भर्जन कार्बोनेट अयस्कों के लिए और निस्तापन सल्फाइड अयस्कों के लिए होता है",
+      "भर्जन में विद्युत और निस्तापन में जल का उपयोग होता है",
+      "भर्जन में CO2 और निस्तापन में SO2 निकलती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Roasting heats sulphide ores in excess air (releasing SO2), while calcination heats carbonate ores in limited/absent air (releasing CO2).",
+    "explanation_hi": "भर्जन सल्फाइड अयस्कों का वायु की अधिकता में तापन है (SO2 निकलती है), जबकि निस्तापन कार्बोनेट अयस्कों का सीमित वायु में तापन है (CO2 निकलती है)।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why are metal sulphides and carbonates converted into metal oxides prior to reduction?",
+    "question_hi": "धातुओं के सल्फाइड और कार्बोनेट अयस्कों को अपचयन से पहले धातु ऑक्साइड में क्यों बदला जाता है?",
+    "options_en": [
+      "Metal oxides are liquids at room temperature",
+      "It is much easier to obtain a metal from its oxide than from its sulphide or carbonate",
+      "Metal oxides are lighter than sulphides",
+      "Carbon reacts only with carbonates"
+    ],
+    "options_hi": [
+      "धातु ऑक्साइड कमरे के ताप पर द्रव होते हैं",
+      "धातु को उसके सल्फाइड या कार्बोनेट की तुलना में ऑक्साइड से प्राप्त करना अधिक आसान होता है",
+      "धातु ऑक्साइड सल्फाइड से हल्के होते हैं",
+      "कार्बन केवल कार्बोनेट से अभिक्रिया करता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Reducing a metal oxide to metal (e.g., using carbon or reactive metals) is thermodynamically and practically easier than reducing sulphides or carbonates directly.",
+    "explanation_hi": "सल्फाइड या कार्बोनेट की तुलना में धातु के ऑक्साइड का अपचयन कर धातु प्राप्त करना अधिक सरल और सुगम होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "When zinc oxide (ZnO) is heated with carbon (coke), what are the products formed?",
+    "question_hi": "जिंक ऑक्साइड (ZnO) को कार्बन (कोक) के साथ गर्म करने पर कौन-से उत्पाद बनते हैं?",
+    "options_en": [
+      "ZnCO3 and H2",
+      "ZnC2 and O2",
+      "Zn and CO",
+      "Zn(OH)2 and CO2"
+    ],
+    "options_hi": [
+      "ZnCO3 और H2",
+      "ZnC2 और O2",
+      "Zn और CO",
+      "Zn(OH)2 और CO2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Carbon reduces zinc oxide to metallic zinc and carbon monoxide: ZnO(s) + C(s) -> Zn(s) + CO(g).",
+    "explanation_hi": "कार्बन जिंक ऑक्साइड को अपचयित कर जिंक धातु और कार्बन मोनोऑक्साइड बनाता है: ZnO + C -> Zn + CO।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the thermit reaction used to join cracked railway tracks or broken machine parts?",
+    "question_hi": "रेल की पटरी या मशीनी पुर्जों की दरारों को जोड़ने के लिए उपयोग की जाने वाली थर्मिट अभिक्रिया क्या है?",
+    "options_en": [
+      "ZnO + C -> Zn + CO",
+      "2HgO -> 2Hg + O2",
+      "3MnO2 + 4Al -> 3Mn + 2Al2O3",
+      "Fe2O3(s) + 2Al(s) -> 2Fe(l) + Al2O3(s) + Heat"
+    ],
+    "options_hi": [
+      "ZnO + C -> Zn + CO",
+      "2HgO -> 2Hg + O2",
+      "3MnO2 + 4Al -> 3Mn + 2Al2O3",
+      "Fe2O3(s) + 2Al(s) -> 2Fe(l) + Al2O3(s) + ऊष्मा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In the thermit reaction, iron(III) oxide reacts with aluminium powder in a highly exothermic displacement reaction producing molten iron to weld railway tracks.",
+    "explanation_hi": "थर्मिट अभिक्रिया में आयरन (III) ऑक्साइड (Fe2O3) ऐलुमिनियम चूर्ण से अत्यधिक ऊष्माक्षेपी अभिक्रिया कर गलित लोहा बनाता है, जिससे रेल की पटरियाँ जोड़ी जाती हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In the reaction 3MnO2(s) + 4Al(s) -> 3Mn(l) + 2Al2O3(s) + Heat, which substance acts as the reducing agent?",
+    "question_hi": "अभिक्रिया 3MnO2 + 4Al -> 3Mn + 2Al2O3 + ऊष्मा में कौन-सा पदार्थ अपचायक (Reducing agent) के रूप में कार्य करता है?",
+    "options_en": [
+      "Aluminium (Al)",
+      "Manganese dioxide (MnO2)",
+      "Manganese (Mn)",
+      "Aluminium oxide (Al2O3)"
+    ],
+    "options_hi": [
+      "ऐलुमिनियम (Al)",
+      "मैंगनीज डाइऑक्साइड (MnO2)",
+      "मैंगनीज (Mn)",
+      "ऐलुमिनियम ऑक्साइड (Al2O3)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Aluminium gets oxidised to Al2O3 and reduces MnO2 to molten manganese; hence Al acts as the reducing agent.",
+    "explanation_hi": "ऐलुमिनियम स्वयं Al2O3 में ऑक्सीकृत होकर MnO2 को Mn में अपचयित करता है, इसलिए Al अपचायक है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why can highly reactive metals like sodium, magnesium, calcium, and aluminium NOT be obtained by reducing their oxides with carbon?",
+    "question_hi": "सोडियम, मैग्नीशियम, कैल्सियम और ऐलुमिनियम जैसी उच्च अभिक्रियाशील धातुओं को उनके ऑक्साइडों का कार्बन से अपचयन करके क्यों नहीं प्राप्त किया जा सकता?",
+    "options_en": [
+      "Carbon is insoluble in water",
+      "These metals have more affinity for oxygen than carbon has",
+      "Carbon melts at room temperature",
+      "These metals are gases at high temperature"
+    ],
+    "options_hi": [
+      "कार्बन जल में अघुलनशील है",
+      "इन धातुओं की ऑक्सीजन के प्रति बंधुता कार्बन की तुलना में अधिक होती है",
+      "कार्बन कमरे के ताप पर पिघल जाता है",
+      "ये धातुएँ उच्च ताप पर गैस होती हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Metals high in the reactivity series (K, Na, Ca, Mg, Al) have greater affinity for oxygen than carbon, so carbon cannot reduce their oxides.",
+    "explanation_hi": "उच्च क्रियाशील धातुओं की ऑक्सीजन के प्रति आकर्षण (बंधुता) कार्बन से अधिक होती है, इसलिए कार्बन उनके ऑक्साइडों का अपचयन नहीं कर सकता।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "By which method are metals at the top of the reactivity series (Na, Mg, Ca, Al) extracted from their compounds?",
+    "question_hi": "सक्रियता श्रेणी में सबसे ऊपर स्थित धातुओं (Na, Mg, Ca, Al) को उनके यौगिकों से किस विधि द्वारा प्राप्त किया जाता है?",
+    "options_en": [
+      "Roasting in air",
+      "Reduction with coke",
+      "Electrolytic reduction of their molten chlorides or oxides",
+      "Heating with hydrogen gas"
+    ],
+    "options_hi": [
+      "वायु में भर्जन द्वारा",
+      "कोक द्वारा अपचयन से",
+      "उनके गलित क्लोराइड या ऑक्साइड के वैद्युत अपघटनी अपचयन द्वारा",
+      "हाइड्रोजन गैस के साथ गर्म करके"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Highly reactive metals are extracted by electrolytic reduction; for example, sodium, magnesium, and calcium are obtained by electrolysis of their molten chlorides, and aluminium from molten Al2O3.",
+    "explanation_hi": "अत्यधिक क्रियाशील धातुएँ उनके गलित क्लोराइड या ऑक्साइड के वैद्युत अपघटनी अपचयन द्वारा प्राप्त की जाती हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "During the electrolytic reduction of molten sodium chloride (NaCl), where are sodium metal and chlorine gas liberated respectively?",
+    "question_hi": "गलित सोडियम क्लोराइड (NaCl) के वैद्युत अपघटन में सोडियम धातु और क्लोरीन गैस क्रमशः किस इलेक्ट्रोड पर मुक्त होते हैं?",
+    "options_en": [
+      "Sodium at anode, Chlorine at cathode",
+      "Both at cathode",
+      "Both at anode",
+      "Sodium at cathode, Chlorine at anode"
+    ],
+    "options_hi": [
+      "सोडियम ऐनोड पर, क्लोरीन कैथोड पर",
+      "दोनों कैथोड पर",
+      "दोनों ऐनोड पर",
+      "सोडियम कैथोड पर, क्लोरीन ऐनोड पर"
+    ],
+    "correct_index": 3,
+    "explanation_en": "At cathode (reduction): Na+ + e- -> Na. At anode (oxidation): 2Cl- -> Cl2 + 2e-.",
+    "explanation_hi": "कैथोड पर Na+ + e- -> Na (सोडियम जमा होता है) तथा ऐनोड पर 2Cl- -> Cl2 + 2e- (क्लोरीन गैस निकलती है)।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why is molten NaCl used instead of aqueous NaCl solution to extract sodium metal by electrolysis?",
+    "question_hi": "सोडियम धातु प्राप्त करने के लिए वैद्युत अपघटन में जलीय NaCl के बजाय गलित NaCl का उपयोग क्यों किया जाता है?",
+    "options_en": [
+      "In aqueous NaCl, H+ ions are reduced at the cathode to give H2 gas instead of Na metal (and Na reacts with water)",
+      "Aqueous NaCl does not conduct electricity",
+      "Molten NaCl contains no chloride ions",
+      "Water evaporates only in molten NaCl"
+    ],
+    "options_hi": [
+      "जलीय NaCl में कैथोड पर Na के स्थान पर H2 गैस मुक्त होती है (तथा Na जल से तुरंत अभिक्रिया कर लेता है)",
+      "जलीय NaCl विद्युत का चालन नहीं करता",
+      "गलित NaCl में क्लोराइड आयन नहीं होते",
+      "गलित NaCl में पानी नहीं उबलता"
+    ],
+    "correct_index": 0,
+    "explanation_en": "If aqueous NaCl is electrolysed, hydrogen gas is liberated at the cathode instead of sodium, and any sodium formed would react violently with water.",
+    "explanation_hi": "जलीय NaCl के वैद्युत अपघटन में कैथोड पर सोडियम के बजाय हाइड्रोजन गैस बनती है और सोडियम जल से तुरंत अभिक्रिया कर लेता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which equation correctly represents the roasting of zinc blende (ZnS)?",
+    "question_hi": "जिंक ब्लेंड (ZnS) के भर्जन को कौन-सा रासायनिक समीकरण सही दर्शाता है?",
+    "options_en": [
+      "ZnS -> Zn + S",
+      "2ZnS + 3O2 -> 2ZnO + 2SO2",
+      "ZnS + CO2 -> ZnCO3 + S",
+      "ZnS + H2O -> ZnO + H2S"
+    ],
+    "options_hi": [
+      "ZnS -> Zn + S",
+      "2ZnS + 3O2 -> 2ZnO + 2SO2",
+      "ZnS + CO2 -> ZnCO3 + S",
+      "ZnS + H2O -> ZnO + H2S"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Roasting converts ZnS into ZnO and SO2 gas when heated strongly in excess air: 2ZnS + 3O2 -> 2ZnO + 2SO2.",
+    "explanation_hi": "वायु की अधिकता में गर्म करने पर ZnS का भर्जन होता है: 2ZnS + 3O2 -> 2ZnO + 2SO2।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which equation correctly represents the calcination of calamine ore?",
+    "question_hi": "कैलामाइन अयस्क के निस्तापन (Calcination) को कौन-सा समीकरण सही दर्शाता है?",
+    "options_en": [
+      "ZnCO3 + O2 -> ZnO + CO3",
+      "2ZnCO3 -> 2Zn + 2CO2 + O2",
+      "ZnCO3 -> ZnO + CO2",
+      "ZnCO3 + C -> Zn + 2CO"
+    ],
+    "options_hi": [
+      "ZnCO3 + O2 -> ZnO + CO3",
+      "2ZnCO3 -> 2Zn + 2CO2 + O2",
+      "ZnCO3 -> ZnO + CO2",
+      "ZnCO3 + C -> Zn + 2CO"
+    ],
+    "correct_index": 2,
+    "explanation_en": "On heating calamine (ZnCO3) in limited air, it decomposes into zinc oxide and carbon dioxide: ZnCO3 -> ZnO + CO2.",
+    "explanation_hi": "सीमित वायु में गर्म करने पर कैलामाइन (ZnCO3) अपघटित होकर ZnO और CO2 देता है: ZnCO3 -> ZnO + CO2।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why is the iron produced in the thermit reaction obtained in the molten (liquid) state?",
+    "question_hi": "थर्मिट अभिक्रिया में प्राप्त लोहा गलित (द्रव) अवस्था में क्यों होता है?",
+    "options_en": [
+      "Because iron melts at room temperature",
+      "Because aluminium lowers the melting point of iron to 50 °C",
+      "Because water is added to the reaction mixture",
+      "Because the amount of heat evolved is so large that the metal is produced in the molten state"
+    ],
+    "options_hi": [
+      "क्योंकि लोहा कमरे के ताप पर द्रव होता है",
+      "क्योंकि ऐलुमिनियम लोहे का गलनांक 50 °C कर देता है",
+      "क्योंकि मिश्रण में पानी मिलाया जाता है",
+      "क्योंकि अभिक्रिया में इतनी अधिक ऊष्मा उत्पन्न होती है कि धातु गलित अवस्था में प्राप्त होती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Displacement reactions between reactive metals like Al and Fe2O3 are highly exothermic, releasing enough heat to melt the iron produced.",
+    "explanation_hi": "Fe2O3 और Al के बीच विस्थापन अभिक्रिया इतनी अधिक ऊष्माक्षेपी होती है कि उत्पन्न ऊष्मा से लोहा पिघली अवस्था में प्राप्त होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which metal is obtained by electrolytic reduction of its molten oxide (Al2O3)?",
+    "question_hi": "निम्नलिखित में से कौन-सी धातु अपने गलित ऑक्साइड (Al2O3) के वैद्युत अपघटनी अपचयन से प्राप्त की जाती है?",
+    "options_en": [
+      "Aluminium",
+      "Iron",
+      "Copper",
+      "Mercury"
+    ],
+    "options_hi": [
+      "ऐलुमिनियम",
+      "लोहा",
+      "ताँबा",
+      "पारा"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Aluminium is extracted by electrolytic reduction of molten alumina (Al2O3), typically dissolved in molten cryolite.",
+    "explanation_hi": "ऐलुमिनियम को उसके गलित ऑक्साइड (Al2O3) के वैद्युत अपघटनी अपचयन द्वारा प्राप्त किया जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which of the following metals CANNOT be used as a reducing agent to displace iron from Fe2O3?",
+    "question_hi": "निम्नलिखित में से किस धातु का उपयोग Fe2O3 से लोहे को विस्थापित करने के लिए अपचायक के रूप में नहीं किया जा सकता?",
+    "options_en": [
+      "Aluminium",
+      "Copper",
+      "Magnesium",
+      "Sodium"
+    ],
+    "options_hi": [
+      "ऐलुमिनियम",
+      "ताँबा (कॉपर)",
+      "मैग्नीशियम",
+      "सोडियम"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Copper is less reactive than iron, so it cannot displace iron from iron(III) oxide, unlike Al, Mg, and Na.",
+    "explanation_hi": "ताँबा लोहे से कम क्रियाशील है, इसलिए यह Fe2O3 से लोहे को विस्थापित नहीं कर सकता, जबकि Al, Mg और Na कर सकते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In the extraction of zinc from zinc blende (ZnS), what is the correct sequence of chemical steps?",
+    "question_hi": "जिंक ब्लेंड (ZnS) से जस्ता प्राप्त करने की रासायनिक प्रक्रिया का सही क्रम क्या है?",
+    "options_en": [
+      "Calcination -> Electrolytic reduction",
+      "Heating alone -> Refining",
+      "Roasting -> Reduction with carbon",
+      "Reaction with HCl -> Roasting"
+    ],
+    "options_hi": [
+      "निस्तापन -> वैद्युत अपघटन",
+      "केवल गर्म करना -> परिष्करण",
+      "भर्जन -> कार्बन से अपचयन",
+      "HCl से अभिक्रिया -> भर्जन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "First ZnS is roasted in excess air to form ZnO, and then ZnO is reduced with carbon (coke) to obtain Zn.",
+    "explanation_hi": "पहले ZnS का भर्जन करके ZnO बनाया जाता है, फिर कार्बन (कोक) से ZnO का अपचयन करके जस्ता प्राप्त किया जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which metal is reduced from its ore simply by heating its oxide without adding any external reducing agent like carbon?",
+    "question_hi": "निम्नलिखित में से किस धातु के ऑक्साइड को बिना किसी बाहरी अपचायक (जैसे कार्बन) के केवल गर्म करके धातु में अपचयित किया जा सकता है?",
+    "options_en": [
+      "Zinc",
+      "Iron",
+      "Aluminium",
+      "Mercury"
+    ],
+    "options_hi": [
+      "जस्ता",
+      "लोहा",
+      "ऐलुमिनियम",
+      "पारा (मर्करी)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Mercury is very low in the reactivity series, so mercuric oxide (HgO) decomposes on heating alone to give mercury and oxygen.",
+    "explanation_hi": "पारा बहुत कम क्रियाशील धातु है, अतः HgO केवल गर्म करने पर ही पारे और ऑक्सीजन में अपघटित हो जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In the electrolytic refining of an impure metal (such as copper), what are the anode, cathode, and electrolyte respectively?",
+    "question_hi": "अशुद्ध धातु (जैसे ताँबे) के वैद्युत अपघटनी परिष्करण में ऐनोड, कैथोड और विद्युत अपघट्य क्रमशः क्या होते हैं?",
+    "options_en": [
+      "Anode: impure metal; Cathode: pure metal strip; Electrolyte: metal salt solution",
+      "Anode: pure metal strip; Cathode: impure metal; Electrolyte: distilled water",
+      "Anode: graphite; Cathode: impure metal; Electrolyte: dilute NaOH",
+      "Anode: impure metal; Cathode: copper oxide; Electrolyte: kerosene"
+    ],
+    "options_hi": [
+      "ऐनोड: अशुद्ध धातु; कैथोड: शुद्ध धातु की पतली पट्टी; विद्युत अपघट्य: धातु लवण का विलयन",
+      "ऐनोड: शुद्ध धातु; कैथोड: अशुद्ध धातु; विद्युत अपघट्य: आसुत जल",
+      "ऐनोड: ग्रेफाइट; कैथोड: अशुद्ध धातु; विद्युत अपघट्य: तनु NaOH",
+      "ऐनोड: अशुद्ध धातु; कैथोड: कॉपर ऑक्साइड; विद्युत अपघट्य: किरोसिन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In electrolytic refining, the impure metal block is made the anode, a thin strip of pure metal is made the cathode, and an aqueous solution of the metal salt (e.g., acidified CuSO4) serves as the electrolyte.",
+    "explanation_hi": "वैद्युत अपघटनी परिष्करण में अशुद्ध धातु को ऐनोड, शुद्ध धातु की पतली पट्टी को कैथोड तथा उसी धातु के लवण के विलयन (जैसे अम्लीकृत CuSO4) को विद्युत अपघट्य बनाया जाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "During electrolytic refining of copper, where do the insoluble impurities settle down?",
+    "question_hi": "ताँबे के वैद्युत अपघटनी परिष्करण के दौरान अघुलनशील अशुद्धियाँ कहाँ एकत्रित होती हैं?",
+    "options_en": [
+      "On the cathode as cathode mud",
+      "At the bottom below the anode as anode mud",
+      "Floating on the surface of the electrolyte",
+      "They escape as hydrogen gas"
+    ],
+    "options_hi": [
+      "कैथोड पर कैथोड पंक के रूप में",
+      "ऐनोड के नीचे तली में ऐनोड पंक (Anode mud) के रूप में",
+      "विद्युत अपघट्य की सतह पर तैरते हुए",
+      "हाइड्रोजन गैस के रूप में बाहर निकल जाती हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "During electrolysis, soluble impurities dissolve into the solution, whereas insoluble impurities (often containing Ag, Au, etc.) settle below the anode as anode mud.",
+    "explanation_hi": "वैद्युत अपघटन के दौरान घुलनशील अशुद्धियाँ विलयन में चली जाती हैं जबकि अघुलनशील अशुद्धियाँ ऐनोड के नीचे तली में 'ऐनोड पंक' के रूप में बैठ जाती हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In the electrolytic refining of copper, as electric current passes through acidified CuSO4 solution, what happens to the masses of the anode and cathode?",
+    "question_hi": "ताँबे के वैद्युत अपघटनी परिष्करण में विद्युत धारा प्रवाहित करने पर ऐनोड और कैथोड के द्रव्यमान में क्या परिवर्तन होता है?",
+    "options_en": [
+      "Anode gains mass, cathode loses mass",
+      "Both gain mass equally",
+      "Anode loses mass as copper dissolves, and cathode gains mass as pure copper deposits",
+      "Neither electrode changes in mass"
+    ],
+    "options_hi": [
+      "ऐनोड का द्रव्यमान बढ़ता है, कैथोड का घटता है",
+      "दोनों का द्रव्यमान समान रूप से बढ़ता है",
+      "ताँबा घुलने से ऐनोड का द्रव्यमान घटता है तथा शुद्ध ताँबा जमने से कैथोड का द्रव्यमान बढ़ता है",
+      "किसी भी इलेक्ट्रोड का द्रव्यमान नहीं बदलता"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Pure metal from the impure anode dissolves into the electrolyte (Cu -> Cu2+ + 2e-), and an equivalent amount of pure metal deposits onto the cathode (Cu2+ + 2e- -> Cu).",
+    "explanation_hi": "अशुद्ध ऐनोड से शुद्ध धातु विलयन में घुलती है (जिससे ऐनोड पतला होता है) और उतनी ही मात्रा में शुद्ध धातु कैथोड पर जमा होती है (जिससे कैथोड मोटा होता है)।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following metals is NOT commonly refined by the electrolytic refining method described in NCERT Class 10?",
+    "question_hi": "निम्नलिखित में से किस धातु का परिष्करण सामान्यतः वैद्युत अपघटनी विधि से नहीं किया जाता है?",
+    "options_en": [
+      "Copper",
+      "Zinc",
+      "Silver",
+      "Sodium"
+    ],
+    "options_hi": [
+      "ताँबा",
+      "जस्ता",
+      "चाँदी",
+      "सोडियम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Electrolytic refining is widely used for metals such as Cu, Zn, Sn, Ni, Ag, and Au, whereas sodium is extracted by electrolysis of molten NaCl (aqueous electrolyte cannot be used).",
+    "explanation_hi": "Cu, Zn, Sn, Ni, Ag और Au का परिष्करण वैद्युत अपघटनी परिष्करण से होता है, जबकि सोडियम का जलीय विलयन में यह संभव नहीं है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why do silver articles become black after some time when exposed to air?",
+    "question_hi": "वायु में कुछ दिन खुला छोड़ने पर चाँदी की वस्तुएँ काली क्यों पड़ जाती हैं?",
+    "options_en": [
+      "Silver reacts with sulphur (H2S) in air to form a black coating of silver sulphide (Ag2S)",
+      "Silver reacts with oxygen to form silver oxide",
+      "Silver reacts with CO2 to form silver carbonate",
+      "Silver absorbs dust particles only"
+    ],
+    "options_hi": [
+      "चाँदी हवा में मौजूद सल्फर (H2S) से अभिक्रिया कर सिल्वर सल्फाइड (Ag2S) की काली परत बनाती है",
+      "चाँदी ऑक्सीजन से सिल्वर ऑक्साइड बनाती है",
+      "चाँदी CO2 से सिल्वर कार्बोनेट बनाती है",
+      "चाँदी केवल धूल के कण सोखती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Silver reacts with hydrogen sulphide / sulphur compounds present in air to form a black coating of silver sulphide (Ag2S).",
+    "explanation_hi": "चाँदी वायु में उपस्थित सल्फर (हाइड्रोजन सल्फाइड) के साथ अभिक्रिया करके सिल्वर सल्फाइड (Ag2S) की काली परत बनाती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "When copper vessels are exposed to moist air for a long time, they develop a green coating. What is this green substance chemically?",
+    "question_hi": "नम वायु के संपर्क में लंबे समय तक रहने पर ताँबे के बर्तनों पर हरी परत जम जाती है। यह हरा पदार्थ रासायनिक रूप से क्या है?",
+    "options_en": [
+      "Copper(II) oxide (CuO)",
+      "Basic copper carbonate (CuCO3·Cu(OH)2)",
+      "Copper sulphide (CuS)",
+      "Copper nitrate (Cu(NO3)2)"
+    ],
+    "options_hi": [
+      "कॉपर (II) ऑक्साइड (CuO)",
+      "क्षारकीय कॉपर कार्बोनेट (CuCO3·Cu(OH)2)",
+      "कॉपर सल्फाइड (CuS)",
+      "कॉपर नाइट्रेट (Cu(NO3)2)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Copper reacts with moist carbon dioxide in the air and slowly loses its shiny brown surface, gaining a green coat of basic copper carbonate: CuCO3·Cu(OH)2.",
+    "explanation_hi": "ताँबा वायु में उपस्थित आर्द्र कार्बन डाइऑक्साइड (CO2) और नमी से अभिक्रिया कर क्षारकीय कॉपर कार्बोनेट (CuCO3·Cu(OH)2) की हरी परत बनाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the chemical composition of rust formed on iron when exposed to moist air?",
+    "question_hi": "नम हवा के संपर्क में आने पर लोहे पर लगने वाले जंग (Rust) का रासायनिक संघटन क्या होता है?",
+    "options_en": [
+      "Iron(II) sulphide (FeS)",
+      "Ferrous hydroxide (Fe(OH)2)",
+      "Hydrated iron(III) oxide (Fe2O3·xH2O)",
+      "Iron(II) carbonate (FeCO3)"
+    ],
+    "options_hi": [
+      "आयरन (II) सल्फाइड (FeS)",
+      "फेरस हाइड्रॉक्साइड (Fe(OH)2)",
+      "जलयोजित आयरन (III) ऑक्साइड (Fe2O3·xH2O)",
+      "आयरन (II) कार्बोनेट (FeCO3)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Rust is a reddish-brown flaky substance consisting of hydrated ferric oxide (Fe2O3·xH2O).",
+    "explanation_hi": "जंग भूरे रंग का पपड़ीदार पदार्थ है जो रासायनिक रूप से जलयोजित फेरिक ऑक्साइड (Fe2O3·xH2O) होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which conditions are essential for the rusting of iron to take place?",
+    "question_hi": "लोहे में जंग लगने के लिए कौन-सी परिस्थितियाँ आवश्यक हैं?",
+    "options_en": [
+      "Only dry air (oxygen)",
+      "Only pure water without dissolved air",
+      "Carbon dioxide and sunlight",
+      "Presence of both air (oxygen) and water (moisture)"
+    ],
+    "options_hi": [
+      "केवल शुष्क वायु (ऑक्सीजन)",
+      "केवल वायु-रहित शुद्ध जल",
+      "कार्बन डाइऑक्साइड और सूर्य का प्रकाश",
+      "वायु (ऑक्सीजन) और जल (नमी) दोनों की उपस्थिति"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both oxygen (air) and water (moisture) are necessary for iron to rust; if either is absent, rusting does not occur.",
+    "explanation_hi": "लोहे में जंग लगने के लिए ऑक्सीजन (वायु) और नमी (जल) दोनों की उपस्थिति अनिवार्य है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In the NCERT three-test-tube experiment to investigate rusting of iron nails, why is a layer of oil poured over boiled distilled water in test tube B?",
+    "question_hi": "लोहे की कील में जंग लगने की जाँच वाले तीन परखनली प्रयोग में, परखनली B में उबले हुए आसुत जल के ऊपर तेल की परत क्यों डाली जाती है?",
+    "options_en": [
+      "To prevent atmospheric air (oxygen) from dissolving in the water",
+      "To lubricate the iron nail",
+      "To increase the rate of rusting",
+      "To absorb moisture from the test tube"
+    ],
+    "options_hi": [
+      "वायुमंडलीय वायु (ऑक्सीजन) को जल में घुलने से रोकने के लिए",
+      "लोहे की कील को चिकना करने के लिए",
+      "जंग लगने की दर बढ़ाने के लिए",
+      "परखनली से नमी सोखने के लिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Boiling removes dissolved air from the water, and the floating oil layer prevents fresh air from entering and dissolving into the water, so the nail gets water without air and does not rust.",
+    "explanation_hi": "जल को उबालने से उसमें घुली हवा निकल जाती है और ऊपर तेल की परत हवा को पुनः पानी में घुलने से रोकती है, जिससे कील में जंग नहीं लगता।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In test tube C of the rusting experiment, anhydrous calcium chloride (CaCl2) is placed with the iron nail. What is the role of anhydrous CaCl2?",
+    "question_hi": "जंग लगने के प्रयोग में परखनली C में लोहे की कील के साथ निर्जल कैल्सियम क्लोराइड (CaCl2) क्यों रखा जाता है?",
+    "options_en": [
+      "It supplies oxygen to the iron nail",
+      "It acts as a drying agent to absorb any moisture from the air",
+      "It converts iron into steel",
+      "It releases water vapour inside the tube"
+    ],
+    "options_hi": [
+      "यह कील को ऑक्सीजन प्रदान करता है",
+      "यह शुष्कक (Drying agent) के रूप में हवा की नमी को अवशोषित कर लेता है",
+      "यह लोहे को इस्पात में बदल देता है",
+      "यह परखनली के भीतर जलवाष्प छोड़ता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Anhydrous CaCl2 absorbs moisture, leaving dry air in test tube C. Since moisture is absent, the nail does not rust.",
+    "explanation_hi": "निर्जल CaCl2 नमी को सोख लेता है, जिससे परखनली C में केवल शुष्क हवा रहती है और नमी के अभाव में कील में जंग नहीं लगता।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the three test tubes in the NCERT iron-nail rusting activity shows rusting?",
+    "question_hi": "NCERT की लोहे की कील में जंग लगने वाली गतिविधि में किन परखनलियों में जंग लगता है?",
+    "options_en": [
+      "Only test tube B (boiled water + oil)",
+      "Only test tube C (dry air + CaCl2)",
+      "Only test tube A (containing both water and air)",
+      "All three test tubes A, B, and C"
+    ],
+    "options_hi": [
+      "केवल परखनली B (उबला जल + तेल)",
+      "केवल परखनली C (शुष्क वायु + CaCl2)",
+      "केवल परखनली A (जिसमें जल और वायु दोनों हैं)",
+      "तीनों परखनलियाँ A, B और C"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Only test tube A has both air and water in contact with the iron nail, so rusting occurs only in test tube A.",
+    "explanation_hi": "केवल परखनली A में लोहे की कील जल और वायु दोनों के संपर्क में रहती है, अतः जंग केवल परखनली A में ही लगता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which gas in moist air reacts with copper to form the green basic copper carbonate coating?",
+    "question_hi": "नम वायु में मौजूद कौन-सी गैस ताँबे से अभिक्रिया करके हरे रंग के क्षारकीय कॉपर कार्बोनेट की परत बनाती है?",
+    "options_en": [
+      "Nitrogen",
+      "Hydrogen",
+      "Sulphur dioxide",
+      "Carbon dioxide"
+    ],
+    "options_hi": [
+      "नाइट्रोजन",
+      "हाइड्रोजन",
+      "सल्फर डाइऑक्साइड",
+      "कार्बन डाइऑक्साइड (CO2)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Copper reacts with moist carbon dioxide (CO2, O2, and H2O) in air to form green CuCO3·Cu(OH)2.",
+    "explanation_hi": "ताँबा वायु की नमी, ऑक्सीजन और कार्बन डाइऑक्साइड (CO2) से अभिक्रिया करके हरे रंग का क्षारकीय कॉपर कार्बोनेट बनाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why does tamarind juice or lemon juice effectively clean tarnished copper vessels?",
+    "question_hi": "इमली या नींबू का रस मलिन (हरी परत वाले) ताँबे के बर्तनों को साफ करने में प्रभावी क्यों होता है?",
+    "options_en": [
+      "The weak acids dissolve the basic copper carbonate/oxide layer without harming copper",
+      "Lemon juice oxidises copper to copper oxide",
+      "Tamarind forms a protective plastic coat",
+      "It converts copper into silver"
+    ],
+    "options_hi": [
+      "इनके दुर्बल अम्ल ताँबे को नुकसान पहुँचाए बिना क्षारकीय कॉपर कार्बोनेट/ऑक्साइड परत को घोल देते हैं",
+      "नींबू का रस ताँबे को ऑक्सीकृत करता है",
+      "इमली प्लास्टिक की परत बना देती है",
+      "यह ताँबे को चाँदी में बदल देता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Basic copper carbonate and copper oxide are basic in nature, so mild acids (citric/tartaric acid) in lemon or tamarind react with and dissolve the tarnish.",
+    "explanation_hi": "ताँबे पर जमी कॉपर ऑक्साइड या क्षारकीय कॉपर कार्बोनेट की परत क्षारीय होती है, जो नींबू या इमली के अम्ल से अभिक्रिया कर घुल जाती है और बर्तन चमकने लगता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which statement correctly explains why aluminium does not corrode as rapidly as iron even though aluminium is more reactive than iron?",
+    "question_hi": "ऐलुमिनियम लोहे से अधिक क्रियाशील होने के बावजूद लोहे की तरह तेजी से संक्षारित (जंगग्रस्त) क्यों नहीं होता?",
+    "options_en": [
+      "Aluminium does not react with oxygen",
+      "Aluminium forms a tough, non-porous, adhering layer of Al2O3 that prevents further corrosion",
+      "Aluminium is a liquid at high altitude",
+      "Aluminium repels water molecules completely"
+    ],
+    "options_hi": [
+      "ऐलुमिनियम ऑक्सीजन से अभिक्रिया नहीं करता",
+      "ऐलुमिनियम अपने ऊपर Al2O3 की एक मजबूत, अपारगम्य परत बना लेता है जो आगे के संक्षारण को रोकती है",
+      "ऐलुमिनियम ऊँचाई पर द्रव बन जाता है",
+      "ऐलुमिनियम जल के अणुओं को पूरी तरह प्रतिकर्षित करता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unlike flaky rust on iron that peels off and exposes fresh iron, Al2O3 forms a dense, firmly adhering passive layer protecting the underlying aluminium.",
+    "explanation_hi": "लोहे के जंग की पपड़ी झड़ती रहती है जिससे नया लोहा हवा के संपर्क में आता रहता है, जबकि Al2O3 की परत ऐलुमिनियम पर दृढ़ता से चिपकी रहकर भीतर की धातु को सुरक्षित रखती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What happens at the anode during the electrolytic refining of impure copper?",
+    "question_hi": "अशुद्ध ताँबे के वैद्युत अपघटनी परिष्करण में ऐनोड पर कौन-सी प्रक्रिया होती है?",
+    "options_en": [
+      "Reduction of Cu2+ ions to Cu",
+      "Evolution of hydrogen gas",
+      "Oxidation of copper atoms from the impure anode into Cu2+ ions in solution",
+      "Deposition of pure copper"
+    ],
+    "options_hi": [
+      "Cu2+ आयनों का Cu में अपचयन",
+      "हाइड्रोजन गैस का निकलना",
+      "अशुद्ध ऐनोड से ताँबे के परमाणुओं का Cu2+ आयनों के रूप में विलयन में ऑक्सीकरण",
+      "शुद्ध ताँबे का निक्षेपण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "At the positive anode, copper atoms lose electrons (oxidation): Cu(s) -> Cu2+(aq) + 2e- and enter the electrolyte.",
+    "explanation_hi": "धनात्मक ऐनोड पर ताँबे के परमाणु इलेक्ट्रॉन त्यागकर (ऑक्सीकरण) Cu2+ आयन बनकर विलयन में घुलते हैं: Cu -> Cu2+ + 2e-।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the reaction occurring at the cathode during the electrolytic refining of copper?",
+    "question_hi": "ताँबे के वैद्युत अपघटनी परिष्करण के दौरान कैथोड पर कौन-सी अभिक्रिया होती है?",
+    "options_en": [
+      "Cu -> Cu2+ + 2e-",
+      "2H2O -> O2 + 4H+ + 4e-",
+      "SO4(2-) -> SO2 + O2",
+      "Cu2+(aq) + 2e- -> Cu(s)"
+    ],
+    "options_hi": [
+      "Cu -> Cu2+ + 2e-",
+      "2H2O -> O2 + 4H+ + 4e-",
+      "SO4(2-) -> SO2 + O2",
+      "Cu2+(aq) + 2e- -> Cu(s)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "At the negative cathode, Cu2+ ions from the electrolyte gain 2 electrons (reduction) and deposit as pure copper metal.",
+    "explanation_hi": "ऋणात्मक कैथोड पर विलयन के Cu2+ आयन 2 इलेक्ट्रॉन ग्रहण कर (अपचयन) शुद्ध ताँबे के रूप में जमा होते हैं: Cu2+ + 2e- -> Cu।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which precious metals are often recovered from the anode mud obtained during the electrolytic refining of copper?",
+    "question_hi": "ताँबे के वैद्युत अपघटनी परिष्करण में प्राप्त ऐनोड पंक से प्रायः कौन-सी बहुमूल्य धातुएँ प्राप्त होती हैं?",
+    "options_en": [
+      "Silver and Gold",
+      "Sodium and Potassium",
+      "Calcium and Magnesium",
+      "Iron and Zinc"
+    ],
+    "options_hi": [
+      "चाँदी और सोना",
+      "सोडियम और पोटैशियम",
+      "कैल्सियम और मैग्नीशियम",
+      "लोहा और जस्ता"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Less reactive noble metal impurities like silver, gold, and platinum do not oxidise at the anode and settle down as valuable anode mud.",
+    "explanation_hi": "चाँदी, सोना और प्लैटिनम जैसी कम क्रियाशील अशुद्धियाँ ऐनोड पर ऑक्सीकृत नहीं होतीं और ऐनोड पंक के रूप में नीचे बैठ जाती हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Corrosion of metals is essentially a process of:",
+    "question_hi": "धातुओं का संक्षारण (Corrosion) मूल रूप से किस प्रकार की रासायनिक प्रक्रिया है?",
+    "options_en": [
+      "Reduction of the metal by hydrogen",
+      "Slow oxidation of the metal surface by atmospheric gases and moisture",
+      "Sublimation of the metal",
+      "Melting of the metal"
+    ],
+    "options_hi": [
+      "हाइड्रोजन द्वारा धातु का अपचयन",
+      "वायुमंडलीय गैसों और नमी द्वारा धातु की सतह का मंद ऑक्सीकरण",
+      "धातु का ऊर्ध्वपातन",
+      "धातु का पिघलना"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Corrosion is the gradual deterioration of metals caused by slow oxidation reactions with oxygen, moisture, CO2, or H2S in the environment.",
+    "explanation_hi": "संक्षारण वातावरण की ऑक्सीजन, नमी, CO2 या H2S के साथ धातु की सतह के मंद ऑक्सीकरण से होने वाला क्षरण है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why is rusting of iron faster in coastal areas or during the rainy season compared to dry desert regions?",
+    "question_hi": "शुष्क मरुस्थलीय क्षेत्रों की तुलना में तटीय क्षेत्रों या वर्षा ऋतु में लोहे में जंग अधिक तेजी से क्यों लगता है?",
+    "options_en": [
+      "Desert air has more oxygen",
+      "Rainwater removes iron from steel",
+      "Coastal and rainy air has high humidity (moisture) and dissolved salts that accelerate rusting",
+      "Sunlight prevents rusting in coastal areas"
+    ],
+    "options_hi": [
+      "मरुस्थलीय हवा में अधिक ऑक्सीजन होती है",
+      "वर्षा का जल स्टील से लोहा हटा देता है",
+      "तटीय और वर्षा की हवा में अधिक नमी तथा घुले लवण होते हैं जो जंग लगने की गति बढ़ाते हैं",
+      "सूर्य का प्रकाश तटीय क्षेत्रों में जंग को रोकता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "High moisture content in coastal/rainy air and salt ions act as an electrolyte, speeding up the electrochemical rusting of iron.",
+    "explanation_hi": "तटीय और वर्षा ऋतु की हवा में उच्च आर्द्रता तथा लवण की उपस्थिति विद्युत-रासायनिक जंग लगने की प्रक्रिया को तेज कर देती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the purpose of adding a small amount of dilute sulphuric acid to the CuSO4 solution during electrolytic refining of copper?",
+    "question_hi": "ताँबे के वैद्युत अपघटनी परिष्करण में CuSO4 विलयन में थोड़ी मात्रा में तनु सल्फ्यूरिक अम्ल क्यों मिलाया जाता है?",
+    "options_en": [
+      "To precipitate copper as Cu(OH)2",
+      "To dissolve the cathode",
+      "To prevent copper from depositing",
+      "To increase the electrical conductivity of the electrolyte and prevent hydrolysis of CuSO4"
+    ],
+    "options_hi": [
+      "ताँबे को Cu(OH)2 के रूप में अवक्षेपित करने के लिए",
+      "कैथोड को घोलने के लिए",
+      "ताँबे के जमाव को रोकने के लिए",
+      "विद्युत अपघट्य की चालकता बढ़ाने तथा CuSO4 के जल-अपघटन को रोकने के लिए"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Acidifying the CuSO4 electrolyte improves ionic conductivity and prevents hydrolysis of copper sulphate.",
+    "explanation_hi": "CuSO4 विलयन में तनु H2SO4 मिलाने से विलयन की आयनिक चालकता बढ़ती है और कॉपर सल्फेट का जल-अपघटन रुकता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is galvanisation?",
+    "question_hi": "गैल्वनीकरण (यशदलेपन) क्या है?",
+    "options_en": [
+      "Coating steel and iron with a thin layer of zinc to protect from rusting",
+      "Coating iron with a layer of copper",
+      "Mixing iron with carbon and chromium",
+      "Heating iron ore with coke"
+    ],
+    "options_hi": [
+      "जंग से बचाने के लिए लोहे और इस्पात पर जस्ते (जिंक) की पतली परत चढ़ाना",
+      "लोहे पर ताँबे की परत चढ़ाना",
+      "लोहे को कार्बन और क्रोमियम के साथ मिलाना",
+      "लौह अयस्क को कोक के साथ गर्म करना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Galvanisation is a method of protecting steel and iron from rusting by coating them with a thin layer of zinc (Zn).",
+    "explanation_hi": "लोहे एवं इस्पात को जंग से सुरक्षित रखने के लिए उन पर जस्ते (जिंक) की पतली परत चढ़ाने की विधि को यशदलेपन या गैल्वनीकरण कहते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why does a galvanised iron article remain protected against rusting even if the zinc coating is scratched or broken?",
+    "question_hi": "यदि यशदलेपित (गैल्वनीकृत) लोहे पर जस्ते की परत टूट या खुरच भी जाए, तब भी वह जंग से सुरक्षित क्यों रहता है?",
+    "options_en": [
+      "Zinc melts and seals the crack automatically",
+      "Zinc is more reactive than iron, so zinc gets oxidised preferentially instead of iron",
+      "Iron becomes unreactive after touching zinc",
+      "Zinc turns into chromium on exposure to air"
+    ],
+    "options_hi": [
+      "जिंक पिघलकर दरार को स्वतः भर देता है",
+      "जिंक लोहे से अधिक क्रियाशील है, इसलिए लोहे के बजाय जिंक का पहले ऑक्सीकरण होता है",
+      "जिंक के संपर्क से लोहा अक्रिय हो जाता है",
+      "हवा में आने पर जिंक क्रोमियम में बदल जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Because zinc is more reactive than iron, it acts as a sacrificial anode and corrodes preferentially, protecting the exposed iron.",
+    "explanation_hi": "जिंक लोहे से अधिक क्रियाशील होने के कारण स्वयं ऑक्सीकृत होकर लोहे को जंग लगने से बचाए रखता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What are the constituent elements of Brass (पीतल)?",
+    "question_hi": "पीतल (Brass) किन धातुओं की मिश्रधातु है?",
+    "options_en": [
+      "Copper and Tin (Cu + Sn)",
+      "Lead and Tin (Pb + Sn)",
+      "Copper and Zinc (Cu + Zn)",
+      "Iron, Nickel, and Chromium"
+    ],
+    "options_hi": [
+      "ताँबा और टिन (Cu + Sn)",
+      "सीसा और टिन (Pb + Sn)",
+      "ताँबा और जस्ता (Cu + Zn)",
+      "लोहा, निकेल और क्रोमियम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Brass is an alloy of copper (Cu) and zinc (Zn).",
+    "explanation_hi": "पीतल (Brass) ताँबा (Cu) और जस्ता (Zn) की एक मिश्रधातु है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Bronze (काँसा) is an alloy composed of:",
+    "question_hi": "काँसा (Bronze) किसकी मिश्रधातु है?",
+    "options_en": [
+      "Copper and Zinc",
+      "Lead and Tin",
+      "Iron and Carbon",
+      "Copper and Tin"
+    ],
+    "options_hi": [
+      "ताँबा और जस्ता",
+      "सीसा और टिन",
+      "लोहा और कार्बन",
+      "ताँबा और टिन (Cu + Sn)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Bronze is an alloy of copper (Cu) and tin (Sn), known for hardness and corrosion resistance.",
+    "explanation_hi": "काँसा (Bronze) ताँबा (Cu) और टिन (Sn) की मिश्रधातु है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which alloy of lead and tin (Pb + Sn) has a low melting point and is used for welding electrical wires together?",
+    "question_hi": "सीसा और टिन (Pb + Sn) की कौन-सी मिश्रधातु कम गलनांक वाली होती है और विद्युत तारों की परस्पर वेल्डिंग (टांका लगाने) के लिए उपयोग की जाती है?",
+    "options_en": [
+      "Solder",
+      "Brass",
+      "Bronze",
+      "Stainless steel"
+    ],
+    "options_hi": [
+      "सोल्डर (टांका)",
+      "पीतल",
+      "काँसा",
+      "स्टेनलेस स्टील"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Solder is an alloy of lead (Pb) and tin (Sn) with a low melting point, used for soldering/welding electrical wires.",
+    "explanation_hi": "सोल्डर (टांका) सीसा (Pb) और टिन (Sn) की मिश्रधातु है जिसका गलनांक कम होता है और इसका उपयोग विद्युत तारों को जोड़ने में होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Stainless steel is obtained by mixing iron with which two elements so that it becomes hard and does not rust?",
+    "question_hi": "लोहे में किन दो तत्वों को मिलाकर स्टेनलेस स्टील (जंगरोधी इस्पात) बनाया जाता है जो कठोर होता है और जिसमें जंग नहीं लगता?",
+    "options_en": [
+      "Copper and Zinc",
+      "Nickel and Chromium",
+      "Lead and Tin",
+      "Mercury and Silver"
+    ],
+    "options_hi": [
+      "ताँबा और जस्ता",
+      "निकेल और क्रोमियम (Ni और Cr)",
+      "सीसा और टिन",
+      "पारा और चाँदी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "When iron is mixed with nickel (Ni) and chromium (Cr) (along with a little carbon), we get stainless steel, which is hard and corrosion-resistant.",
+    "explanation_hi": "लोहे में निकेल (Ni) और क्रोमियम (Cr) मिलाने पर स्टेनलेस स्टील प्राप्त होता है, जो कठोर होता है और उसमें जंग नहीं लगता।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is an amalgam?",
+    "question_hi": "अमलगम (Amalgam) क्या होता है?",
+    "options_en": [
+      "Any alloy containing copper",
+      "An alloy of iron and carbon",
+      "An alloy in which one of the metals is mercury",
+      "An ore of aluminium"
+    ],
+    "options_hi": [
+      "ताँबे से बनी कोई भी मिश्रधातु",
+      "लोहे और कार्बन की मिश्रधातु",
+      "वह मिश्रधातु जिसमें एक धातु पारा (मर्करी) हो",
+      "ऐलुमिनियम का एक अयस्क"
+    ],
+    "correct_index": 2,
+    "explanation_en": "If one of the metals in an alloy is mercury (Hg), the alloy is known as an amalgam.",
+    "explanation_hi": "यदि किसी मिश्रधातु में एक धातु पारा (मर्करी) हो, तो उसे अमलगम कहते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why is pure 24-carat gold NOT suitable for making jewellery, and how is it made suitable in India?",
+    "question_hi": "शुद्ध 24 कैरेट सोना आभूषण बनाने के लिए उपयुक्त क्यों नहीं होता और भारत में इसे उपयुक्त कैसे बनाया जाता है?",
+    "options_en": [
+      "It is too brittle; mixed with lead",
+      "It rusts quickly; coated with zinc",
+      "It melts at 30 °C; mixed with mercury",
+      "It is very soft; alloyed with silver or copper (usually 22-carat gold)"
+    ],
+    "options_hi": [
+      "यह बहुत भंगुर होता है; सीसा मिलाकर",
+      "इसमें जल्दी जंग लगता है; जस्ता चढ़ाकर",
+      "यह 30 °C पर पिघलता है; पारा मिलाकर",
+      "यह बहुत मुलायम होता है; इसमें चाँदी या ताँबा मिलाकर (प्रायः 22 कैरेट सोना)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Pure gold (24 carat) is very soft and unsuitable for jewellery. In India, 22-carat gold (22 parts pure gold + 2 parts Cu or Ag) is used to make it harder.",
+    "explanation_hi": "शुद्ध सोना (24 कैरेट) बहुत नरम होता है, इसलिए आभूषण बनाने के लिए 22 भाग शुद्ध सोने में 2 भाग ताँबा या चाँदी मिलाकर 22 कैरेट सोना बनाया जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the effect of alloying on the electrical conductivity and melting point of a pure metal?",
+    "question_hi": "मिश्रधातु बनाने पर शुद्ध धातु की विद्युत चालकता और गलनांक पर सामान्यतः क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "Both electrical conductivity and melting point of an alloy are generally less than that of pure metals",
+      "Both increase greatly",
+      "Electrical conductivity increases while melting point drops to zero",
+      "Neither property changes"
+    ],
+    "options_hi": [
+      "मिश्रधातु की विद्युत चालकता और गलनांक दोनों प्रायः शुद्ध धातु से कम होते हैं",
+      "दोनों बहुत अधिक बढ़ जाते हैं",
+      "चालकता बढ़ती है और गलनांक शून्य हो जाता है",
+      "किसी भी गुण में परिवर्तन नहीं होता"
+    ],
+    "correct_index": 0,
+    "explanation_en": "According to NCERT Class 10, the electrical conductivity and melting point of an alloy are less than those of pure metals (e.g., brass and bronze are poor conductors compared to pure copper).",
+    "explanation_hi": "मिश्रधातु की विद्युत चालकता तथा गलनांक शुद्ध धातु की अपेक्षा कम होते हैं (जैसे ताँबे की तुलना में पीतल और काँसा विद्युत के अच्छे चालक नहीं हैं)।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why is pure iron never used in its pure state for structural work, and what is added to make it hard and strong?",
+    "question_hi": "शुद्ध लोहे का उपयोग निर्माण कार्यों में शुद्ध रूप से क्यों नहीं किया जाता और इसे कठोर व मजबूत बनाने के लिए इसमें क्या मिलाया जाता है?",
+    "options_en": [
+      "Pure iron is brittle; zinc is added",
+      "Pure iron is very soft and stretches easily when hot; a small amount (~0.05%) of carbon is added",
+      "Pure iron is liquid; mercury is added",
+      "Pure iron is non-magnetic; copper is added"
+    ],
+    "options_hi": [
+      "शुद्ध लोहा भंगुर होता है; जस्ता मिलाया जाता है",
+      "शुद्ध लोहा अत्यंत नरम होता है और गर्म करने पर खिंचता है; इसमें थोड़ा (~0.05%) कार्बन मिलाया जाता है",
+      "शुद्ध लोहा द्रव होता है; पारा मिलाया जाता है",
+      "शुद्ध लोहा अचुंबकीय होता है; ताँबा मिलाया जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Pure iron is very soft and stretches easily when hot, but mixing it with about 0.05% carbon makes it hard and strong.",
+    "explanation_hi": "शुद्ध लोहा बहुत नरम होता है और गर्म होने पर आसानी से खिंच जाता है; इसमें लगभग 0.05% कार्बन मिलाने पर यह कठोर और प्रबल हो जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is 'tinning' (कलई करना) in corrosion prevention?",
+    "question_hi": "संक्षारण से बचाव में 'कलई करना' (Tinning) किसे कहते हैं?",
+    "options_en": [
+      "Coating copper with silver",
+      "Coating zinc with iron",
+      "Coating brass or copper cooking vessels with a thin layer of tin (Sn)",
+      "Dipping steel in molten lead"
+    ],
+    "options_hi": [
+      "ताँबे पर चाँदी की परत चढ़ाना",
+      "जिंक पर लोहे की परत चढ़ाना",
+      "पीतल या ताँबे के बर्तनों पर टिन (Sn) की पतली परत चढ़ाना",
+      "स्टील को पिघले सीसे में डुबोना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Tinning involves coating copper or brass utensils (or iron food cans) with non-toxic tin (Sn) to prevent corrosion and food poisoning.",
+    "explanation_hi": "ताँबे या पीतल के बर्तनों (या खाद्य डिब्बों) को संक्षारण और अम्लों से अभिक्रिया से बचाने के लिए उन पर टिन (Sn) की पतली परत चढ़ाने को कलई करना कहते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Where is the famous ancient rust-resistant Iron Pillar located in India?",
+    "question_hi": "भारत में प्रसिद्ध प्राचीन जंगरोधी लौह स्तंभ कहाँ स्थित है?",
+    "options_en": [
+      "Jaipur",
+      "Patna",
+      "Varanasi",
+      "Near Qutub Minar in Delhi"
+    ],
+    "options_hi": [
+      "जयपुर में",
+      "पटना में",
+      "वाराणसी में",
+      "दिल्ली में कुतुब मीनार के पास"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The Iron Pillar near the Qutub Minar in Delhi, built over 1600 years ago, has resisted rusting due to ancient Indian metallurgical techniques forming a protective passive film.",
+    "explanation_hi": "दिल्ली में कुतुब मीनार के पास स्थित 1600 वर्ष से अधिक पुराना लौह स्तंभ प्राचीन भारतीय धातुकर्म के कारण आज भी जंग से सुरक्षित है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "An alloy is defined as:",
+    "question_hi": "मिश्रधातु (Alloy) की सही परिभाषा क्या है?",
+    "options_en": [
+      "A homogeneous mixture of two or more metals, or a metal and a non-metal",
+      "A heterogeneous mixture of two non-metals only",
+      "A pure metallic compound formed by covalent bonding",
+      "An ore containing gangue impurities"
+    ],
+    "options_hi": [
+      "दो या दो से अधिक धातुओं, अथवा एक धातु और एक अधातु का समांगी मिश्रण",
+      "केवल दो अधातुओं का विषमांगी मिश्रण",
+      "सहसंयोजक आबंध से बना शुद्ध धात्विक यौगिक",
+      "गैंग अशुद्धियों वाला अयस्क"
+    ],
+    "correct_index": 0,
+    "explanation_en": "An alloy is a homogeneous mixture of two or more metals, or a metal and a non-metal (such as steel containing Fe and C).",
+    "explanation_hi": "दो या दो से अधिक धातुओं, या एक धातु और एक अधातु के समांगी मिश्रण को मिश्रधातु कहते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which metal is NOT capable of forming an amalgam with mercury and is therefore used for making containers to store or transport mercury?",
+    "question_hi": "निम्नलिखित में से कौन-सी धातु पारे के साथ अमलगम नहीं बनाती है, इसलिए पारे को रखने या ले जाने के पात्र इसी के बनाए जाते हैं?",
+    "options_en": [
+      "Sodium",
+      "Iron",
+      "Zinc",
+      "Silver"
+    ],
+    "options_hi": [
+      "सोडियम",
+      "लोहा (आयरन)",
+      "जस्ता",
+      "चाँदी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Iron (along with platinum and tungsten) does not readily form an amalgam with mercury, so iron bottles/vessels are used to store mercury.",
+    "explanation_hi": "लोहा पारे के साथ अमलगम नहीं बनाता है, इसलिए पारे को सुरक्षित रखने के लिए लोहे के पात्रों का उपयोग किया जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In 22-carat gold, what is the percentage of pure gold by mass/parts?",
+    "question_hi": "22 कैरेट सोने में शुद्ध सोने का प्रतिशत लगभग कितना होता है?",
+    "options_en": [
+      "100%",
+      "75%",
+      "91.67%",
+      "50%"
+    ],
+    "options_hi": [
+      "100%",
+      "75%",
+      "91.67%",
+      "50%"
+    ],
+    "correct_index": 2,
+    "explanation_en": "22-carat gold contains 22 parts pure gold out of 24 parts: (22 / 24) × 100 ≈ 91.67%.",
+    "explanation_hi": "22 कैरेट सोने में 24 भाग में से 22 भाग शुद्ध सोना होता है: (22 / 24) × 100 ≈ 91.67%।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which alloy is used in making electrical circuits and good-conductivity wires—pure copper or brass/bronze?",
+    "question_hi": "विद्युत परिपथ बनाने के लिए ताँबे और उसकी मिश्रधातुओं (पीतल/काँसा) में से किसका उपयोग किया जाता है और क्यों?",
+    "options_en": [
+      "Brass, because it has higher conductivity than copper",
+      "Bronze, because it melts at 50 °C",
+      "Solder, because it is an insulator",
+      "Pure copper, because alloys like brass and bronze are poor conductors of electricity compared to copper"
+    ],
+    "options_hi": [
+      "पीतल, क्योंकि इसकी चालकता ताँबे से अधिक है",
+      "काँसा, क्योंकि यह 50 °C पर पिघलता है",
+      "सोल्डर, क्योंकि यह कुचालक है",
+      "शुद्ध ताँबा, क्योंकि पीतल और काँसा ताँबे की तुलना में विद्युत के अच्छे चालक नहीं हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Pure copper is used for electrical circuits because alloying reduces electrical conductivity; brass and bronze are not good conductors of electricity.",
+    "explanation_hi": "विद्युत परिपथ में शुद्ध ताँबे का उपयोग होता है क्योंकि मिश्रधातु बनाने से विद्युत चालकता घट जाती है; पीतल और काँसा विद्युत के अच्छे चालक नहीं हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which method is used to prevent rusting of car bumpers, bicycle handlebars, and bathroom taps while giving them a shiny appearance?",
+    "question_hi": "कार के बंपर, साइकिल के हैंडल और नलों को जंग से बचाने तथा चमकदार बनाने के लिए किस विधि का उपयोग किया जाता है?",
+    "options_en": [
+      "Chrome plating (electroplating with chromium)",
+      "Roasting",
+      "Calcination",
+      "Amalgamation"
+    ],
+    "options_hi": [
+      "क्रोमियम लेपन (क्रोम प्लेटिंग)",
+      "भर्जन",
+      "निस्तापन",
+      "अमलगमीकरण"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Electroplating iron/steel parts with chromium (chrome plating) provides a bright, scratch-resistant, and rust-proof surface.",
+    "explanation_hi": "लोहे या इस्पात की वस्तुओं पर क्रोमियम की परत (क्रोम प्लेटिंग) चढ़ाने से वे चमकदार बनती हैं और उनमें जंग नहीं लगता।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "A metallic element X is extracted by electrolysis of its molten chloride, forms an oxide that reacts with water to give a strong alkali, and is cut easily with a knife. Identify X.",
+    "question_hi": "एक धात्विक तत्व X अपने गलित क्लोराइड के वैद्युत अपघटन से प्राप्त होता है, इसका ऑक्साइड जल में घुलकर प्रबल क्षार बनाता है और इसे चाकू से आसानी से काटा जा सकता है। X की पहचान करें।",
+    "options_en": [
+      "Iron",
+      "Sodium",
+      "Copper",
+      "Silver"
+    ],
+    "options_hi": [
+      "लोहा",
+      "सोडियम",
+      "ताँबा",
+      "चाँदी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Sodium (Na) is soft enough to cut with a knife, extracted from molten NaCl, and Na2O dissolves in water to form strong alkali NaOH.",
+    "explanation_hi": "सोडियम (Na) चाकू से काटा जा सकता है, गलित NaCl के वैद्युत अपघटन से प्राप्त होता है और इसका ऑक्साइड Na2O जल में घुलकर प्रबल क्षार NaOH बनाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which of the following pairs of alloys BOTH contain Copper (Cu) as their major constituent?",
+    "question_hi": "निम्नलिखित में से किन दो मिश्रधातुओं में ताँबा (Cu) मुख्य घटक के रूप में होता है?",
+    "options_en": [
+      "Solder and Steel",
+      "Amalgam and Solder",
+      "Brass and Bronze",
+      "Stainless steel and Amalgam"
+    ],
+    "options_hi": [
+      "सोल्डर और स्टील",
+      "अमलगम और सोल्डर",
+      "पीतल और काँसा",
+      "स्टेनलेस स्टील और अमलगम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Both brass (Cu + Zn) and bronze (Cu + Sn) have copper as their primary metal.",
+    "explanation_hi": "पीतल (Cu + Zn) और काँसा (Cu + Sn) दोनों में ताँबा मुख्य धातु के रूप में उपस्थित रहता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "An element A reacts with oxygen to form an oxide AO which dissolves in dilute HCl as well as aqueous NaOH. Element A is most likely:",
+    "question_hi": "एक तत्व A ऑक्सीजन से संयोग कर ऑक्साइड AO बनाता है जो तनु HCl तथा जलीय NaOH दोनों में घुल जाता है। तत्व A संभवतः क्या है?",
+    "options_en": [
+      "Sodium",
+      "Carbon",
+      "Calcium",
+      "Zinc"
+    ],
+    "options_hi": [
+      "सोडियम",
+      "कार्बन",
+      "कैल्सियम",
+      "जस्ता (जिंक)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Zn forms ZnO (formula type AO), which is an amphoteric oxide reacting with both HCl and NaOH.",
+    "explanation_hi": "जस्ता (Zn) ऑक्साइड ZnO (AO प्रकार) बनाता है, जो एक उभयधर्मी ऑक्साइड है और HCl व NaOH दोनों से अभिक्रिया करता है।",
+    "batch_number": 10
+  }
+]

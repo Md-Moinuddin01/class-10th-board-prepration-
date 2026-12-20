@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { getCurrentUser } from "@/lib/auth";
 import { getDb, getIstDateString } from "@/lib/db";
 import { ensureSeeded } from "@/lib/seed";
+import { hydrateAllUserPracticeFromBlob } from "@/lib/practice-store";
 
 function computeStreak(dates: string[]): number {
   if (dates.length === 0) return 0;
@@ -28,6 +29,7 @@ export async function GET() {
   }
 
   ensureSeeded();
+  await hydrateAllUserPracticeFromBlob(user.id).catch(() => {});
   const db = getDb();
 
   const subjects = db

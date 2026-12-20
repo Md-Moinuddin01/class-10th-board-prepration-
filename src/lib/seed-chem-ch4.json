@@ -1,0 +1,4002 @@
+[
+  {
+    "question_en": "What is the atomic number of carbon?",
+    "question_hi": "कार्बन की परमाणु संख्या कितनी होती है?",
+    "options_en": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "options_hi": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Carbon has 6 protons in its nucleus, so its atomic number is 6 and its electronic configuration is 2, 4.",
+    "explanation_hi": "कार्बन के नाभिक में 6 प्रोटॉन होते हैं, इसलिए इसकी परमाणु संख्या 6 तथा इलेक्ट्रॉनिक विन्यास 2, 4 है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the approximate percentage of carbon present in the Earth's crust in the form of minerals?",
+    "question_hi": "भूपर्पटी में खनिजों के रूप में कार्बन की अनुमानित प्रतिशत मात्रा कितनी है?",
+    "options_en": [
+      "0.02%",
+      "0.03%",
+      "0.2%",
+      "2.0%"
+    ],
+    "options_hi": [
+      "0.02%",
+      "0.03%",
+      "0.2%",
+      "2.0%"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The Earth's crust contains only about 0.02% carbon in the form of minerals like carbonates, hydrogen-carbonates, coal, and petroleum.",
+    "explanation_hi": "भूपर्पटी में खनिजों (जैसे कार्बोनेट, हाइड्रोजनकार्बोनेट, कोयला एवं पेट्रोलियम) के रूप में केवल लगभग 0.02% कार्बन उपस्थित है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What percentage of carbon dioxide is present in the Earth's atmosphere?",
+    "question_hi": "पृथ्वी के वायुमंडल में कार्बन डाइऑक्साइड की मात्रा कितने प्रतिशत है?",
+    "options_en": [
+      "0.02%",
+      "0.03%",
+      "0.3%",
+      "0.003%"
+    ],
+    "options_hi": [
+      "0.02%",
+      "0.03%",
+      "0.3%",
+      "0.003%"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The atmosphere contains about 0.03% carbon dioxide (CO2).",
+    "explanation_hi": "वायुमंडल में लगभग 0.03% कार्बन डाइऑक्साइड (CO2) उपस्थित है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "How many valence electrons are present in a neutral carbon atom?",
+    "question_hi": "एक उदासीन कार्बन परमाणु में कितने संयोजकता इलेक्ट्रॉन होते हैं?",
+    "options_en": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "options_hi": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Carbon has electronic configuration 2, 4, so it has 4 electrons in its outermost (valence) shell.",
+    "explanation_hi": "कार्बन का इलेक्ट्रॉनिक विन्यास 2, 4 है, अतः इसके सबसे बाहरी (संयोजकता) कोश में 4 इलेक्ट्रॉन होते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why does carbon NOT form a C4- anion by gaining four electrons?",
+    "question_hi": "कार्बन चार इलेक्ट्रॉन प्राप्त करके C4- ऋणायन क्यों नहीं बनाता है?",
+    "options_en": [
+      "It would be difficult for the nucleus with 6 protons to hold onto 10 electrons",
+      "It has no space in the L shell",
+      "Carbon is a metal that only loses electrons",
+      "The ion would immediately turn into neon"
+    ],
+    "options_hi": [
+      "6 प्रोटॉन वाले नाभिक के लिए 10 इलेक्ट्रॉनों को धारण करना कठिन होता है",
+      "इसके L कोश में कोई स्थान नहीं होता",
+      "कार्बन एक धातु है जो केवल इलेक्ट्रॉन खोती है",
+      "आयन तुरंत नियॉन में बदल जाता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Gaining 4 electrons would give 10 electrons total, which is hard for a nucleus with only 6 protons to hold strongly.",
+    "explanation_hi": "4 इलेक्ट्रॉन प्राप्त करने पर कुल 10 इलेक्ट्रॉन हो जाएंगे, जिन्हें केवल 6 प्रोटॉन वाले नाभिक द्वारा संभालना अत्यधिक कठिन होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why does carbon NOT form a C4+ cation by losing four electrons?",
+    "question_hi": "कार्बन चार इलेक्ट्रॉन खोकर C4+ धनायन क्यों नहीं बनाता है?",
+    "options_en": [
+      "Losing 4 electrons requires a large amount of energy",
+      "Carbon has zero electronegativity",
+      "C4+ is heavier than C4-",
+      "Protons would leave the nucleus"
+    ],
+    "options_hi": [
+      "4 इलेक्ट्रॉनों को निकालने के लिए अत्यधिक ऊर्जा की आवश्यकता होती है",
+      "कार्बन की विद्युतऋणात्मकता शून्य होती है",
+      "C4+ का द्रव्यमान C4- से अधिक होता है",
+      "नाभिक से प्रोटॉन बाहर निकल जाते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Removing 4 valence electrons requires a huge amount of energy, leaving behind a carbon cation with 6 protons holding just 2 electrons.",
+    "explanation_hi": "4 इलेक्ट्रॉनों को खोने के लिए बहुत अधिक ऊर्जा की आवश्यकता होती है, जिससे 6 प्रोटॉन वाले नाभिक में केवल 2 इलेक्ट्रॉन बचते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "How does carbon achieve a noble gas configuration in its compounds?",
+    "question_hi": "कार्बन अपने यौगिकों में उत्कृष्ट गैस विन्यास किस प्रकार प्राप्त करता है?",
+    "options_en": [
+      "By transferring 4 electrons completely",
+      "By forming metallic bonds",
+      "By losing 2 protons",
+      "By sharing its valence electrons with other atoms"
+    ],
+    "options_hi": [
+      "4 इलेक्ट्रॉनों के पूर्ण स्थानांतरण द्वारा",
+      "धात्विक आबंध बनाकर",
+      "2 प्रोटॉन खोकर",
+      "अन्य परमाणुओं के साथ अपने संयोजकता इलेक्ट्रॉनों की साझेदारी द्वारा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Carbon overcomes the difficulty of forming C4+ or C4- by sharing its valence electrons with carbon or other atoms to form covalent bonds.",
+    "explanation_hi": "कार्बन C4+ या C4- बनाने के बजाय अन्य परमाणुओं के साथ संयोजकता इलेक्ट्रॉनों की साझेदारी करके सहसंयोजक आबंध बनाता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which type of chemical bond is formed by the sharing of an electron pair between two atoms?",
+    "question_hi": "दो परमाणुओं के बीच इलेक्ट्रॉन युग्म की साझेदारी से बनने वाले रासायनिक आबंध को क्या कहते हैं?",
+    "options_en": [
+      "Covalent bond",
+      "Hydrogen bond",
+      "Ionic bond",
+      "Metallic bond"
+    ],
+    "options_hi": [
+      "सहसंयोजक आबंध",
+      "हाइड्रोजन आबंध",
+      "आयनिक आबंध",
+      "धात्विक आबंध"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Bonds formed by the sharing of an electron pair between two atoms are called covalent bonds.",
+    "explanation_hi": "दो परमाणुओं के बीच इलेक्ट्रॉन युग्म की साझेदारी द्वारा बनने वाले आबंध सहसंयोजक आबंध कहलाते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which nearest noble gas configuration does a hydrogen atom attain by sharing one electron in an H2 molecule?",
+    "question_hi": "H2 अणु में एक इलेक्ट्रॉन की साझेदारी करके हाइड्रोजन परमाणु किस निकटतम उत्कृष्ट गैस का विन्यास प्राप्त करता है?",
+    "options_en": [
+      "Helium",
+      "Argon",
+      "Neon",
+      "Krypton"
+    ],
+    "options_hi": [
+      "हीलियम",
+      "आर्गन",
+      "नियॉन",
+      "क्रिप्टॉन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Each hydrogen atom has 1 electron in its K shell and shares 1 electron to attain the duplet configuration of helium (2 electrons).",
+    "explanation_hi": "प्रत्येक हाइड्रोजन परमाणु के K कोश में 1 इलेक्ट्रॉन होता है और 1 इलेक्ट्रॉन साझा कर यह हीलियम (2 इलेक्ट्रॉन) का विन्यास प्राप्त करता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "How many covalent bonds exist between the two chlorine atoms in a Cl2 molecule?",
+    "question_hi": "Cl2 अणु में दो क्लोरीन परमाणुओं के बीच कितने सहसंयोजक आबंध होते हैं?",
+    "options_en": [
+      "One double bond",
+      "One single bond",
+      "One triple bond",
+      "Two single bonds"
+    ],
+    "options_hi": [
+      "एक द्विआबंध",
+      "एक एकल आबंध",
+      "एक त्रिआबंध",
+      "दो एकल आबंध"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Chlorine (atomic number 17; configuration 2,8,7) needs 1 electron to complete its octet, so two Cl atoms share one pair of electrons to form a single covalent bond.",
+    "explanation_hi": "क्लोरीन (विन्यास 2,8,7) को अष्टक पूरा करने के लिए 1 इलेक्ट्रॉन चाहिए, अतः दो Cl परमाणु एक इलेक्ट्रॉन युग्म साझा कर एकल आबंध बनाते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What type of covalent bond is formed between the two oxygen atoms in an O2 molecule?",
+    "question_hi": "O2 अणु में दो ऑक्सीजन परमाणुओं के बीच किस प्रकार का सहसंयोजक आबंध बनता है?",
+    "options_en": [
+      "Double bond",
+      "Single bond",
+      "Triple bond",
+      "Ionic bond"
+    ],
+    "options_hi": [
+      "द्विआबंध",
+      "एकल आबंध",
+      "त्रिआबंध",
+      "आयनिक आबंध"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Oxygen (2,6) has 6 valence electrons and needs 2 more for an octet, so two O atoms share two pairs of electrons, forming a double bond (O=O).",
+    "explanation_hi": "ऑक्सीजन (2,6) के बाहरी कोश में 6 इलेक्ट्रॉन होते हैं, इसलिए दो O परमाणु दो-दो इलेक्ट्रॉनों की साझेदारी कर द्विआबंध (O=O) बनाते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "How many pairs of electrons are shared between the two nitrogen atoms in an N2 molecule?",
+    "question_hi": "N2 अणु में दो नाइट्रोजन परमाणुओं के बीच कितने इलेक्ट्रॉन युग्मों की साझेदारी होती है?",
+    "options_en": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Nitrogen (atomic number 7; configuration 2,5) needs 3 electrons for an octet, so two N atoms share 3 pairs of electrons to form a triple bond (N≡N).",
+    "explanation_hi": "नाइट्रोजन (परमाणु संख्या 7, विन्यास 2,5) को अष्टक पूरा करने के लिए 3 इलेक्ट्रॉन चाहिए, अतः दो N परमाणु 3 इलेक्ट्रॉन युग्म साझा कर त्रिआबंध बनाते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "How many single covalent bonds are present in a molecule of ammonia (NH3)?",
+    "question_hi": "अमोनिया (NH3) के एक अणु में कितने एकल सहसंयोजक आबंध होते हैं?",
+    "options_en": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In NH3, one nitrogen atom shares one electron pair with each of the three hydrogen atoms, forming 3 single covalent bonds.",
+    "explanation_hi": "NH3 में एक नाइट्रोजन परमाणु तीन हाइड्रोजन परमाणुओं के साथ एक-एक इलेक्ट्रॉन युग्म साझा कर 3 एकल सहसंयोजक आबंध बनाता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "How many unshared (lone) pairs of electrons are left on the oxygen atom in a water (H2O) molecule?",
+    "question_hi": "जल (H2O) के अणु में ऑक्सीजन परमाणु पर कितने अनाबंधी (एकाकी) इलेक्ट्रॉन युग्म शेष रहते हैं?",
+    "options_en": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "options_hi": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Oxygen has 6 valence electrons; 2 are shared with two H atoms in single bonds, leaving 4 non-bonding electrons (2 lone pairs).",
+    "explanation_hi": "ऑक्सीजन के 6 संयोजकता इलेक्ट्रॉनों में से 2 दो H परमाणुओं से आबंध बनाते हैं, जिससे 4 इलेक्ट्रॉन (2 एकाकी युग्म) शेष रहते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the total number of covalent bonds (shared pairs) in a carbon dioxide (CO2) molecule?",
+    "question_hi": "कार्बन डाइऑक्साइड (CO2) के एक अणु में कुल कितने सहसंयोजक आबंध (साझा युग्म) होते हैं?",
+    "options_en": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "options_hi": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In CO2 (O=C=O), carbon forms a double bond with each of the two oxygen atoms, making 4 shared electron pairs (covalent bonds) in total.",
+    "explanation_hi": "CO2 (O=C=O) में कार्बन प्रत्येक ऑक्सीजन परमाणु के साथ द्विआबंध बनाता है, जिससे कुल 4 सहसंयोजक आबंध (साझा युग्म) होते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In an S8 molecule of sulphur, how are the eight sulphur atoms arranged?",
+    "question_hi": "सल्फर के S8 अणु में आठ सल्फर परमाणु किस प्रकार जुड़े होते हैं?",
+    "options_en": [
+      "In a crown-shaped ring",
+      "In a straight open chain",
+      "In a tetrahedron",
+      "As four separate S2 pairs"
+    ],
+    "options_hi": [
+      "एक मुकुट जैसी वलय (रिंग) के रूप में",
+      "एक सीधी खुली शृंखला में",
+      "एक चतुष्फलक में",
+      "चार अलग S2 युग्मों के रूप में"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Eight sulphur atoms (each with 6 valence electrons) form single covalent bonds with two neighbours to create a puckered/crown-shaped S8 ring.",
+    "explanation_hi": "आठ सल्फर परमाणु एक-दूसरे से एकल सहसंयोजक आबंध द्वारा जुड़कर एक वलय (मुकुट के आकार की रिंग) बनाते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why do covalently bonded compounds generally have low melting and boiling points compared to ionic compounds?",
+    "question_hi": "आयनिक यौगिकों की तुलना में सहसंयोजक यौगिकों के गलनांक और क्वथनांक सामान्यतः कम क्यों होते हैं?",
+    "options_en": [
+      "Intermolecular forces between covalent molecules are weak",
+      "Covalent bonds inside molecules are extremely weak",
+      "Covalent compounds contain no nuclei",
+      "They exist only as gases"
+    ],
+    "options_hi": [
+      "सहसंयोजक अणुओं के बीच अंतरा-अणुक बल कमजोर होते हैं",
+      "अणुओं के भीतर के सहसंयोजक आबंध अत्यंत कमजोर होते हैं",
+      "सहसंयोजक यौगिकों में नाभिक नहीं होते",
+      "ये केवल गैस अवस्था में पाए जाते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Although bonds within a covalent molecule are strong, the intermolecular forces between molecules are weak, so little energy is needed to separate them.",
+    "explanation_hi": "सहसंयोजक अणुओं के भीतर आबंध मजबूत होते हैं, लेकिन अणुओं के बीच अंतरा-अणुक आकर्षण बल दुर्बल होते हैं, अतः कम ऊर्जा में ही ये अलग हो जाते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why are most covalent compounds poor conductors of electricity?",
+    "question_hi": "अधिकांश सहसंयोजक यौगिक विद्युत के कुचालक क्यों होते हैं?",
+    "options_en": [
+      "They do not dissolve in petrol",
+      "They absorb all electric charge",
+      "Their molecules are too heavy to move",
+      "Electron sharing does not produce free charged ions"
+    ],
+    "options_hi": [
+      "ये पेट्रोल में नहीं घुलते",
+      "ये सारा विद्युत आवेश अवशोषित कर लेते हैं",
+      "इनके अणु गति करने के लिए बहुत भारी होते हैं",
+      "इलेक्ट्रॉनों की साझेदारी से कोई मुक्त आवेशित आयन नहीं बनते"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Because electrons are shared between atoms and no charged particles (ions) are formed, covalent compounds are generally poor conductors of electricity.",
+    "explanation_hi": "चूँकि इलेक्ट्रॉन परमाणुओं के बीच साझा होते हैं और कोई आवेशित कण (आयन) नहीं बनते, इसलिए सहसंयोजक यौगिक सामान्यतः विद्युत के कुचालक होते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which compound among the following has both the lowest melting point (90 K) and boiling point (111 K) listed in the NCERT covalent compounds table?",
+    "question_hi": "NCERT की सहसंयोजक यौगिक सारणी के अनुसार निम्नलिखित में से किस यौगिक का गलनांक (90 K) और क्वथनांक (111 K) सबसे कम है?",
+    "options_en": [
+      "Methane",
+      "Chloroform",
+      "Ethanol",
+      "Acetic acid"
+    ],
+    "options_hi": [
+      "मीथेन",
+      "क्लोरोफॉर्म",
+      "एथेनॉल",
+      "एसीटिक अम्ल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Methane (CH4) has a melting point of 90 K and boiling point of 111 K, much lower than chloroform, ethanol, or acetic acid.",
+    "explanation_hi": "मीथेन (CH4) का गलनांक 90 K और क्वथनांक 111 K होता है, जो क्लोरोफॉर्म, एथेनॉल और एसीटिक अम्ल से काफी कम है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the molecular formula of chloroform?",
+    "question_hi": "क्लोरोफॉर्म का आण्विक सूत्र क्या है?",
+    "options_en": [
+      "CH3Cl",
+      "CHCl3",
+      "CH2Cl2",
+      "CCl4"
+    ],
+    "options_hi": [
+      "CH3Cl",
+      "CHCl3",
+      "CH2Cl2",
+      "CCl4"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Chloroform (trichloromethane) has one carbon bonded to one hydrogen and three chlorine atoms, giving the formula CHCl3.",
+    "explanation_hi": "क्लोरोफॉर्म (ट्राइक्लोरोमीथेन) में एक कार्बन से एक हाइड्रोजन और तीन क्लोरीन परमाणु जुड़े होते हैं, इसका सूत्र CHCl3 है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the unique property of carbon atoms to link with other carbon atoms to form long chains, branched chains, or rings called?",
+    "question_hi": "कार्बन परमाणुओं की अन्य कार्बन परमाणुओं से जुड़कर लंबी शृंखला, शाखित शृंखला या वलय बनाने की अद्वितीय क्षमता को क्या कहते हैं?",
+    "options_en": [
+      "Isomerism",
+      "Catenation",
+      "Allotropy",
+      "Saponification"
+    ],
+    "options_hi": [
+      "समावयवता",
+      "शृंखलन",
+      "अपररूपता",
+      "साबुनीकरण"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Catenation is the unique ability of carbon to form strong bonds with other carbon atoms, giving rise to large molecules.",
+    "explanation_hi": "कार्बन की अपने ही परमाणुओं के साथ प्रबल आबंध बनाकर बड़े अणु निर्मित करने की क्षमता शृंखलन (Catenation) कहलाती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which property of carbon refers to its valency of 4, allowing it to bond with four other atoms of carbon or monovalent elements?",
+    "question_hi": "कार्बन का कौन-सा गुण इसकी संयोजकता 4 होने को दर्शाता है, जिससे यह चार अन्य परमाणुओं के साथ आबंध बना सकता है?",
+    "options_en": [
+      "Tetravalency",
+      "Catenation",
+      "Isomerism",
+      "Polymerisation"
+    ],
+    "options_hi": [
+      "चतुःसंयोजकता",
+      "शृंखलन",
+      "समावयवता",
+      "बहुलकीकरण"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Because carbon has a valency of 4 (tetravalency), it can form covalent bonds with four other atoms.",
+    "explanation_hi": "कार्बन की संयोजकता 4 होने के गुण को चतुःसंयोजकता कहते हैं, जिससे यह चार अन्य एकसंयोजी परमाणुओं या कार्बन से आबंध बना सकता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why are carbon-carbon bonds exceptionally strong and stable compared to silicon-silicon bonds?",
+    "question_hi": "सिलिकॉन-सिलिकॉन आबंध की तुलना में कार्बन-कार्बन आबंध अत्यधिक प्रबल और स्थायी क्यों होते हैं?",
+    "options_en": [
+      "Carbon has a larger atomic radius than silicon",
+      "Carbon is radioactive",
+      "Silicon has 6 valence electrons",
+      "Carbon has a small atomic size, so its nucleus holds shared electron pairs strongly"
+    ],
+    "options_hi": [
+      "कार्बन की परमाणु त्रिज्या सिलिकॉन से बड़ी होती है",
+      "कार्बन रेडियोधर्मी होता है",
+      "सिलिकॉन में 6 संयोजकता इलेक्ट्रॉन होते हैं",
+      "कार्बन का परमाणु आकार छोटा होता है, जिससे नाभिक साझे के इलेक्ट्रॉनों को मजबूती से पकड़े रहता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Carbon's small atomic size enables its nucleus to hold the shared pairs of electrons strongly, whereas larger atoms form much weaker bonds.",
+    "explanation_hi": "कार्बन का छोटा आकार उसके नाभिक को इलेक्ट्रॉनों के सहभागी युग्मों को मजबूती से पकड़े रखने में सक्षम बनाता है, जबकि बड़े परमाणुओं के आबंध दुर्बल होते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Up to how many atoms can silicon form chains with hydrogen before the compounds become very reactive and unstable?",
+    "question_hi": "सिलिकॉन हाइड्रोजन के साथ लगभग कितने परमाणुओं तक की शृंखला वाले यौगिक बनाता है, जो अत्यधिक अभिक्रियाशील होते हैं?",
+    "options_en": [
+      "7 or 8 atoms",
+      "50 atoms",
+      "2 or 3 atoms",
+      "1000 atoms"
+    ],
+    "options_hi": [
+      "7 या 8 परमाणु",
+      "50 परमाणु",
+      "2 या 3 परमाणु",
+      "1000 परमाणु"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Silicon forms compounds with hydrogen having chains of up to 7 or 8 atoms, but these compounds are very reactive unlike stable long carbon chains.",
+    "explanation_hi": "सिलिकॉन हाइड्रोजन के साथ 7 या 8 परमाणुओं तक की शृंखला वाले यौगिक बनाता है, लेकिन ये अत्यधिक अभिक्रियाशील होते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What are different physical forms of the same element having similar chemical properties called?",
+    "question_hi": "एक ही तत्व के विभिन्न भौतिक रूप जिनके रासायनिक गुण समान होते हैं, क्या कहलाते हैं?",
+    "options_en": [
+      "Isotopes",
+      "Isomers",
+      "Homologues",
+      "Allotropes"
+    ],
+    "options_hi": [
+      "समस्थानिक",
+      "समावयवी",
+      "समजात",
+      "अपररूप"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Allotropes are different structural forms of the same element (like diamond, graphite, and fullerene for carbon) with different physical properties but similar chemical properties.",
+    "explanation_hi": "एक ही तत्व के विभिन्न संरचनात्मक रूप (जैसे कार्बन के हीरा, ग्रेफाइट और फुलेरीन), जिनके भौतिक गुण भिन्न पर रासायनिक गुण समान होते हैं, अपररूप कहलाते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which allotrope of carbon is the hardest naturally occurring substance known?",
+    "question_hi": "कार्बन का कौन-सा अपररूप प्रकृति में ज्ञात सबसे कठोर पदार्थ है?",
+    "options_en": [
+      "Graphite",
+      "Diamond",
+      "Fullerene",
+      "Coal"
+    ],
+    "options_hi": [
+      "ग्रेफाइट",
+      "हीरा",
+      "फुलेरीन",
+      "कोयला"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In diamond, each carbon atom is bonded to four other carbon atoms in a rigid three-dimensional tetrahedral structure, making it the hardest natural substance.",
+    "explanation_hi": "हीरे में प्रत्येक कार्बन परमाणु चार अन्य कार्बन परमाणुओं से जुड़कर एक दृढ़ त्रिआयामी संरचना बनाता है, जिससे यह सबसे कठोर प्राकृतिक पदार्थ है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In the crystal structure of diamond, how many other carbon atoms is each carbon atom bonded to?",
+    "question_hi": "हीरे की क्रिस्टल संरचना में प्रत्येक कार्बन परमाणु कितने अन्य कार्बन परमाणुओं से आबंधित होता है?",
+    "options_en": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "options_hi": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Each carbon atom in diamond forms four strong single covalent bonds with four neighbouring carbon atoms in a rigid 3D network.",
+    "explanation_hi": "हीरे में प्रत्येक कार्बन परमाणु चार निकटवर्ती कार्बन परमाणुओं के साथ चार एकल सहसंयोजक आबंध बनाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why does graphite conduct electricity whereas diamond does not?",
+    "question_hi": "ग्रेफाइट विद्युत का सुचालक क्यों होता है जबकि हीरा नहीं?",
+    "options_en": [
+      "Graphite contains metallic iron impurities",
+      "Graphite has ionic bonds between layers",
+      "Diamond has a layered hexagonal structure",
+      "Each carbon in graphite is bonded to 3 carbons, leaving 1 free valence electron"
+    ],
+    "options_hi": [
+      "ग्रेफाइट में लोहे की अशुद्धियाँ होती हैं",
+      "ग्रेफाइट की परतों के बीच आयनिक आबंध होते हैं",
+      "हीरे की संरचना षट्कोणीय परतदार होती है",
+      "ग्रेफाइट में प्रत्येक कार्बन केवल 3 कार्बन से जुड़ा होता है, जिससे 1 मुक्त इलेक्ट्रॉन रहता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In graphite, each carbon bonds to three other carbons (one of the bonds is a double bond), allowing valence electrons to move freely across layers and conduct electricity.",
+    "explanation_hi": "ग्रेफाइट में प्रत्येक कार्बन तीन अन्य कार्बन से जुड़ता है (एक द्विआबंध होता है), जिससे मुक्त इलेक्ट्रॉन विद्युत का चालन करते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the geometric arrangement of carbon atoms within each layer of graphite?",
+    "question_hi": "ग्रेफाइट की प्रत्येक परत में कार्बन परमाणुओं की ज्यामितीय व्यवस्था कैसी होती है?",
+    "options_en": [
+      "Tetrahedral",
+      "Cubic lattice",
+      "Pentagonal rings only",
+      "Hexagonal array"
+    ],
+    "options_hi": [
+      "चतुष्फलकीय",
+      "घनीय जालक",
+      "केवल पंचभुजाकार वलय",
+      "षट्कोणीय जाल (हेक्सागोनल)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Graphite consists of carbon atoms arranged in flat hexagonal arrays placed in layers one above the other.",
+    "explanation_hi": "ग्रेफाइट की संरचना में कार्बन परमाणु एक के ऊपर एक स्थित सपाट षट्कोणीय (हेक्सागोनल) परतों के रूप में व्यवस्थित होते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why is graphite smooth and slippery to touch, making it useful as a dry lubricant?",
+    "question_hi": "ग्रेफाइट छूने में चिकना और फिसलनदार क्यों होता है, जिससे इसका उपयोग शुष्क स्नेहक के रूप में होता है?",
+    "options_en": [
+      "It melts at body temperature",
+      "It contains liquid oil inside its pores",
+      "Each carbon atom is bonded to only one other carbon",
+      "Its hexagonal layers can slide easily over one another"
+    ],
+    "options_hi": [
+      "यह शरीर के तापमान पर पिघल जाता है",
+      "इसके छिद्रों में तरल तेल होता है",
+      "प्रत्येक कार्बन केवल एक अन्य कार्बन से जुड़ा होता है",
+      "इसकी षट्कोणीय परतें एक-दूसरे के ऊपर आसानी से फिसल सकती हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The hexagonal layers in graphite are held together by weak forces, allowing them to slide smoothly over one another.",
+    "explanation_hi": "ग्रेफाइट की षट्कोणीय परतों के बीच दुर्बल बल होते हैं, जिसके कारण परतें एक-दूसरे पर आसानी से फिसल सकती हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "How can synthetic diamonds be manufactured from pure carbon?",
+    "question_hi": "शुद्ध कार्बन से संश्लेषित (कृत्रिम) हीरा किस प्रकार बनाया जा सकता है?",
+    "options_en": [
+      "By dissolving carbon in cold water",
+      "By subjecting pure carbon to very high pressure and temperature",
+      "By burning graphite in excess oxygen",
+      "By passing electricity through coal"
+    ],
+    "options_hi": [
+      "कार्बन को ठंडे जल में घोलकर",
+      "शुद्ध कार्बन को अत्यधिक उच्च दाब एवं ताप पर उपचारित करके",
+      "अधिक ऑक्सीजन में ग्रेफाइट को जलाकर",
+      "कोयले में विद्युत धारा प्रवाहित करके"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Diamonds can be synthesized by subjecting pure carbon to very high pressure and temperature; they are smaller but otherwise indistinguishable from natural diamonds.",
+    "explanation_hi": "शुद्ध कार्बन को अत्यधिक उच्च दाब और ताप पर रखकर कृत्रिम हीरे बनाए जाते हैं, जो आकार में छोटे होते हैं पर प्राकृतिक हीरे जैसे ही होते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "How many carbon atoms are present in a Buckminsterfullerene molecule?",
+    "question_hi": "बकमिनस्टरफुलेरीन के एक अणु में कितने कार्बन परमाणु होते हैं?",
+    "options_en": [
+      "12",
+      "30",
+      "60",
+      "120"
+    ],
+    "options_hi": [
+      "12",
+      "30",
+      "60",
+      "120"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Buckminsterfullerene has the formula C-60, containing 60 carbon atoms arranged in the shape of a football.",
+    "explanation_hi": "बकमिनस्टरफुलेरीन का सूत्र C-60 है, जिसमें 60 कार्बन परमाणु फुटबॉल के आकार में व्यवस्थित होते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Buckminsterfullerene (C-60) was named after which architect because its shape resembled his geodesic dome?",
+    "question_hi": "बकमिनस्टरफुलेरीन (C-60) का नाम किस वास्तुकार के नाम पर रखा गया क्योंकि इसकी आकृति उनके जियोडेसिक गुंबद जैसी थी?",
+    "options_en": [
+      "Buckminster Fuller",
+      "Frank Lloyd Wright",
+      "Gustave Eiffel",
+      "Friedrich Kekule"
+    ],
+    "options_hi": [
+      "बकमिनस्टर फुलर",
+      "फ्रैंक लॉयड राइट",
+      "गुस्ताव एफिल",
+      "फ्रेडरिक केकुले"
+    ],
+    "correct_index": 0,
+    "explanation_en": "C-60 looked like the geodesic dome designed by US architect Buckminster Fuller, so the molecule was named fullerene.",
+    "explanation_hi": "C-60 की संरचना अमेरिकी वास्तुकार बकमिनस्टर फुलर द्वारा डिजाइन किए गए जियोडेसिक गुंबद जैसी थी, इसलिए इसे फुलेरीन नाम दिया गया।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What happens when diamond and graphite are burned completely in excess oxygen?",
+    "question_hi": "जब हीरा और ग्रेफाइट को पर्याप्त ऑक्सीजन में पूर्णतः जलाया जाता है, तो क्या होता है?",
+    "options_en": [
+      "Only diamond produces CO2",
+      "Both leave behind ash",
+      "Graphite produces SO2 while diamond produces CO2",
+      "Both produce only carbon dioxide and leave no residue"
+    ],
+    "options_hi": [
+      "केवल हीरा CO2 बनाता है",
+      "दोनों राख छोड़ते हैं",
+      "ग्रेफाइट SO2 तथा हीरा CO2 बनाता है",
+      "दोनों केवल कार्बन डाइऑक्साइड बनाते हैं और कोई अवशेष नहीं छोड़ते"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Because both diamond and graphite are pure elemental forms of carbon, both burn in oxygen to give only CO2 with identical chemical properties.",
+    "explanation_hi": "हीरा और ग्रेफाइट दोनों शुद्ध कार्बन के अपररूप हैं, अतः दोनों ऑक्सीजन में जलकर केवल CO2 देते हैं और कोई अवशेष नहीं छोड़ते।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Earlier, organic compounds were thought to be formed only within living systems under the influence of which supposed force?",
+    "question_hi": "प्रारंभ में यह माना जाता था कि कार्बनिक यौगिक केवल सजीवों के भीतर किस काल्पनिक शक्ति के प्रभाव से बन सकते हैं?",
+    "options_en": [
+      "Gravitational force",
+      "Nuclear force",
+      "Electrostatic force",
+      "Vital force"
+    ],
+    "options_hi": [
+      "गुरुत्वाकर्षण बल",
+      "नाभिकीय बल",
+      "स्थिरवैद्युत बल",
+      "जीवन शक्ति (वाइटल फोर्स)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Before 1828, scientists believed a 'vital force' present only in living organisms was necessary to synthesize organic compounds.",
+    "explanation_hi": "1828 से पहले यह माना जाता था कि कार्बनिक यौगिकों के संश्लेषण के लिए सजीवों में पाई जाने वाली 'जीवन शक्ति' आवश्यक है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which scientist disproved the vital force theory in 1828 by synthesizing urea from ammonium cyanate?",
+    "question_hi": "1828 में अमोनियम सायनेट से यूरिया का संश्लेषण कर किस वैज्ञानिक ने जीवन शक्ति सिद्धांत को गलत सिद्ध किया?",
+    "options_en": [
+      "Antoine Lavoisier",
+      "Friedrich Wohler",
+      "John Dalton",
+      "J.J. Thomson"
+    ],
+    "options_hi": [
+      "एंटोनी लावोजियर",
+      "फ्रेडरिक वोहलर",
+      "जॉन डाल्टन",
+      "जे.जे. थॉमसन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Friedrich Wohler disproved the vital force theory in 1828 by preparing urea (an organic compound) from inorganic ammonium cyanate.",
+    "explanation_hi": "फ्रेडरिक वोहलर ने 1828 में अकार्बनिक अमोनियम सायनेट से यूरिया (एक कार्बनिक यौगिक) बनाकर जीवन शक्ति सिद्धांत का खंडन किया।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which of the following elements is NOT studied as a carbon compound in organic chemistry, despite containing carbon?",
+    "question_hi": "निम्नलिखित में से किसे कार्बन होने के बावजूद कार्बनिक रसायन में कार्बन यौगिक के रूप में नहीं बल्कि अकार्बनिक के रूप में पढ़ा जाता है?",
+    "options_en": [
+      "Methane",
+      "Calcium carbonate",
+      "Ethanol",
+      "Ethanoic acid"
+    ],
+    "options_hi": [
+      "मीथेन",
+      "कैल्शियम कार्बोनेट",
+      "एथेनॉल",
+      "एथेनॉइक अम्ल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Carbides, oxides of carbon, carbonate (like CaCO3), and hydrogencarbonate salts continue to be studied under inorganic chemistry.",
+    "explanation_hi": "कार्बाइड, कार्बन के ऑक्साइड, कार्बोनेट (जैसे CaCO3) और हाइड्रोजनकार्बोनेट लवणों का अध्ययन अकार्बनिक रसायन में किया जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which allotrope of carbon is commonly used as an electrode in dry cells and electrolytic cells?",
+    "question_hi": "शुष्क सेल और विद्युत-अपघटनी सेल में इलेक्ट्रोड के रूप में कार्बन के किस अपररूप का उपयोग किया जाता है?",
+    "options_en": [
+      "Graphite",
+      "Diamond",
+      "Fullerene",
+      "Coke only"
+    ],
+    "options_hi": [
+      "ग्रेफाइट",
+      "हीरा",
+      "फुलेरीन",
+      "केवल कोक"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Graphite is a good conductor of electricity and chemically inert, making it ideal for electrodes.",
+    "explanation_hi": "ग्रेफाइट विद्युत का सुचालक और रासायनिक रूप से अक्रिय होता है, इसलिए इसका उपयोग इलेक्ट्रोड बनाने में होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which two factors primarily account for the existence of millions of carbon compounds?",
+    "question_hi": "लाखों कार्बन यौगिकों के अस्तित्व के लिए मुख्य रूप से कौन-से दो कारक उत्तरदायी हैं?",
+    "options_en": [
+      "Metallic lustre and high density",
+      "High atomic mass and ionic bonding",
+      "Radioactivity and malleability",
+      "Tetravalency and catenation"
+    ],
+    "options_hi": [
+      "धात्विक चमक और उच्च घनत्व",
+      "उच्च परमाणु द्रव्यमान और आयनिक आबंध",
+      "रेडियोधर्मिता और आघातवर्ध्यता",
+      "चतुःसंयोजकता और शृंखलन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Carbon's tetravalency (valency 4) and catenation (self-linking ability) enable it to form an immense variety of compounds.",
+    "explanation_hi": "कार्बन की चतुःसंयोजकता और शृंखलन गुण ही असंख्य कार्बन यौगिकों के निर्माण के मुख्य कारण हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which statement accurately compares diamond and graphite?",
+    "question_hi": "हीरा और ग्रेफाइट की तुलना करने वाला कौन-सा कथन सही है?",
+    "options_en": [
+      "Both are bad conductors of electricity",
+      "Both have identical 3D tetrahedral crystal structures",
+      "Graphite is harder than diamond",
+      "Diamond has high density and hardness, whereas graphite is soft and conducts electricity"
+    ],
+    "options_hi": [
+      "दोनों विद्युत के कुचालक हैं",
+      "दोनों की त्रिआयामी चतुष्फलकीय क्रिस्टल संरचना समान है",
+      "ग्रेफाइट हीरे से अधिक कठोर होता है",
+      "हीरा कठोर एवं उच्च घनत्व वाला है, जबकि ग्रेफाइट मुलायम और विद्युत का सुचालक है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Diamond is rigid, hard, and non-conducting, while graphite has sliding layers, is soft, and conducts electricity due to free electrons.",
+    "explanation_hi": "हीरा कठोर एवं कुचालक है, जबकि ग्रेफाइट परतदार संरचना के कारण मुलायम तथा मुक्त इलेक्ट्रॉन के कारण विद्युत का सुचालक है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Compounds containing only carbon and hydrogen are called:",
+    "question_hi": "केवल कार्बन और हाइड्रोजन से बने यौगिक क्या कहलाते हैं?",
+    "options_en": [
+      "Carbohydrates",
+      "Alcohols",
+      "Hydrocarbons",
+      "Esters"
+    ],
+    "options_hi": [
+      "कार्बोहाइड्रेट",
+      "ऐल्कोहॉल",
+      "हाइड्रोकार्बन",
+      "एस्टर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "All carbon compounds that contain just carbon and hydrogen are called hydrocarbons.",
+    "explanation_hi": "केवल कार्बन और हाइड्रोजन से मिलकर बने सभी कार्बनिक यौगिक हाइड्रोकार्बन कहलाते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What are hydrocarbons in which all carbon-carbon bonds are single bonds called?",
+    "question_hi": "वे हाइड्रोकार्बन जिनमें सभी कार्बन-कार्बन आबंध एकल आबंध होते हैं, क्या कहलाते हैं?",
+    "options_en": [
+      "Unsaturated hydrocarbons",
+      "Saturated hydrocarbons",
+      "Aromatic hydrocarbons",
+      "Alkynes"
+    ],
+    "options_hi": [
+      "असंतृप्त हाइड्रोकार्बन",
+      "संतृप्त हाइड्रोकार्बन",
+      "एरोमैटिक हाइड्रोकार्बन",
+      "ऐल्काइन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Saturated hydrocarbons (alkanes) have only single covalent bonds between carbon atoms.",
+    "explanation_hi": "संतृप्त हाइड्रोकार्बन (ऐल्केन) में कार्बन परमाणुओं के बीच केवल एकल सहसंयोजक आबंध होते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the general formula of alkanes (saturated open-chain hydrocarbons)?",
+    "question_hi": "ऐल्केन (संतृप्त खुली शृंखला वाले हाइड्रोकार्बन) का सामान्य सूत्र क्या है?",
+    "options_en": [
+      "CnH2n+2",
+      "CnH2n",
+      "CnH2n-2",
+      "CnH2n+1"
+    ],
+    "options_hi": [
+      "CnH2n+2",
+      "CnH2n",
+      "CnH2n-2",
+      "CnH2n+1"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Alkanes follow the general formula CnH2n+2, where n is the number of carbon atoms (e.g., CH4, C2H6, C3H8).",
+    "explanation_hi": "ऐल्केन का सामान्य सूत्र CnH2n+2 होता है, जहाँ n कार्बन परमाणुओं की संख्या है (जैसे CH4, C2H6, C3H8)।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the general formula of alkenes containing one double bond?",
+    "question_hi": "एक द्विआबंध वाले ऐल्कीन का सामान्य सूत्र क्या है?",
+    "options_en": [
+      "CnH2n+2",
+      "CnHn",
+      "CnH2n-2",
+      "CnH2n"
+    ],
+    "options_hi": [
+      "CnH2n+2",
+      "CnHn",
+      "CnH2n-2",
+      "CnH2n"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Alkenes with one C=C double bond follow the general formula CnH2n (starting with n = 2, ethene C2H4).",
+    "explanation_hi": "एक C=C द्विआबंध वाले ऐल्कीन का सामान्य सूत्र CnH2n है (प्रथम सदस्य एथीन C2H4 है)।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the general formula of alkynes containing one triple bond?",
+    "question_hi": "एक त्रिआबंध वाले ऐल्काइन का सामान्य सूत्र क्या है?",
+    "options_en": [
+      "CnH2n+2",
+      "CnH2n",
+      "CnH2n-4",
+      "CnH2n-2"
+    ],
+    "options_hi": [
+      "CnH2n+2",
+      "CnH2n",
+      "CnH2n-4",
+      "CnH2n-2"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Alkynes with one C≡C triple bond follow the general formula CnH2n-2 (starting with n = 2, ethyne C2H2).",
+    "explanation_hi": "एक C≡C त्रिआबंध वाले ऐल्काइन का सामान्य सूत्र CnH2n-2 है (प्रथम सदस्य एथाइन C2H2 है)।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which of the following is the simplest alkane, widely used as a fuel and a major component of biogas and CNG?",
+    "question_hi": "निम्नलिखित में से कौन-सा सबसे सरल ऐल्केन है, जो बायोगैस और CNG का मुख्य घटक है?",
+    "options_en": [
+      "Ethane",
+      "Propane",
+      "Methane",
+      "Butane"
+    ],
+    "options_hi": [
+      "एथेन",
+      "प्रोपेन",
+      "मीथेन",
+      "ब्यूटेन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Methane (CH4) is the simplest hydrocarbon and is a major component of biogas and compressed natural gas (CNG).",
+    "explanation_hi": "मीथेन (CH4) सबसे सरल हाइड्रोकार्बन है तथा बायोगैस और संपीड़ित प्राकृतिक गैस (CNG) का मुख्य घटक है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How many covalent bonds are present in a molecule of ethane (C2H6)?",
+    "question_hi": "एथेन (C2H6) के एक अणु में कितने सहसंयोजक आबंध होते हैं?",
+    "options_en": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "options_hi": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Ethane (C2H6) has 1 C-C single bond and 6 C-H single bonds, giving 7 covalent bonds in total.",
+    "explanation_hi": "एथेन (C2H6) में 1 C-C एकल आबंध और 6 C-H एकल आबंध होते हैं, अर्थात् कुल 7 सहसंयोजक आबंध होते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How many covalent bonds are present in a molecule of propane (C3H8)?",
+    "question_hi": "प्रोपेन (C3H8) के एक अणु में कुल कितने सहसंयोजक आबंध होते हैं?",
+    "options_en": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "options_hi": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Propane (CH3-CH2-CH3) has 2 C-C bonds and 8 C-H bonds, making 10 covalent bonds in total.",
+    "explanation_hi": "प्रोपेन (CH3-CH2-CH3) में 2 C-C आबंध और 8 C-H आबंध होते हैं, अतः कुल 10 सहसंयोजक आबंध होते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which of the following formulas represents an unsaturated hydrocarbon?",
+    "question_hi": "निम्नलिखित में से कौन-सा सूत्र एक असंतृप्त हाइड्रोकार्बन को दर्शाता है?",
+    "options_en": [
+      "C3H6",
+      "C3H8",
+      "C2H6",
+      "C4H10"
+    ],
+    "options_hi": [
+      "C3H6",
+      "C3H8",
+      "C2H6",
+      "C4H10"
+    ],
+    "correct_index": 0,
+    "explanation_en": "C3H6 fits CnH2n (propene, containing a C=C double bond), so it is unsaturated, whereas C2H6, C3H8, and C4H10 fit CnH2n+2 (alkanes).",
+    "explanation_hi": "C3H6 सूत्र CnH2n के अनुरूप है (प्रोपीन, जिसमें द्विआबंध होता है), इसलिए यह असंतृप्त है, जबकि अन्य तीनों ऐल्केन हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which of the following represents an alkyne?",
+    "question_hi": "निम्नलिखित में से कौन एक ऐल्काइन को दर्शाता है?",
+    "options_en": [
+      "C2H4",
+      "C4H10",
+      "C3H6",
+      "C3H4"
+    ],
+    "options_hi": [
+      "C2H4",
+      "C4H10",
+      "C3H6",
+      "C3H4"
+    ],
+    "correct_index": 3,
+    "explanation_en": "For n = 3, CnH2n-2 gives C3H4 (propyne), which contains a carbon-carbon triple bond.",
+    "explanation_hi": "n = 3 के लिए CnH2n-2 से C3H4 (प्रोपाइन) प्राप्त होता है, जिसमें कार्बन-कार्बन त्रिआबंध होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the molecular formula of ethene, the first member of the alkene series?",
+    "question_hi": "ऐल्कीन श्रेणी के प्रथम सदस्य एथीन का आण्विक सूत्र क्या है?",
+    "options_en": [
+      "CH2",
+      "C2H2",
+      "C2H4",
+      "C2H6"
+    ],
+    "options_hi": [
+      "CH2",
+      "C2H2",
+      "C2H4",
+      "C2H6"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Ethene has 2 carbon atoms joined by a double bond and 4 hydrogen atoms, giving C2H4.",
+    "explanation_hi": "एथीन में दो कार्बन परमाणु द्विआबंध से तथा 4 हाइड्रोजन परमाणुओं से जुड़े होते हैं, अतः इसका सूत्र C2H4 है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the common name of ethyne (C2H2), which is used in oxy-acetylene welding?",
+    "question_hi": "ऑक्सी-एसिटिलीन वेल्डिंग में प्रयुक्त एथाइन (C2H2) का सामान्य नाम क्या है?",
+    "options_en": [
+      "Ethylene",
+      "Acetylene",
+      "Methylene",
+      "Propylene"
+    ],
+    "options_hi": [
+      "एथिलीन",
+      "एसिटिलीन",
+      "मेथिलीन",
+      "प्रोपिलीन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Ethyne (H-C≡C-H) is commonly called acetylene; when burnt with pure oxygen it produces a very hot flame for welding.",
+    "explanation_hi": "एथाइन (H-C≡C-H) का सामान्य नाम एसिटिलीन है; शुद्ध ऑक्सीजन के साथ जलने पर यह वेल्डिंग के लिए अत्यंत उच्च ताप वाली ज्वाला देती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How many hydrogen atoms are present in one molecule of pentane?",
+    "question_hi": "पेंटेन के एक अणु में कितने हाइड्रोजन परमाणु होते हैं?",
+    "options_en": [
+      "10",
+      "11",
+      "12",
+      "14"
+    ],
+    "options_hi": [
+      "10",
+      "11",
+      "12",
+      "14"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Pentane is an alkane with 5 carbon atoms; using CnH2n+2, H = 2(5) + 2 = 12, so its formula is C5H12.",
+    "explanation_hi": "पेंटेन 5 कार्बन वाला ऐल्केन है; सूत्र CnH2n+2 से H = 2(5) + 2 = 12, अतः सूत्र C5H12 होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How many single and triple bonds are present in an ethyne (C2H2) molecule?",
+    "question_hi": "एथाइन (C2H2) के एक अणु में कितने एकल और त्रिआबंध होते हैं?",
+    "options_en": [
+      "2 single bonds and 1 triple bond",
+      "1 single bond and 1 triple bond",
+      "2 single bonds and 1 double bond",
+      "3 single bonds and 0 triple bonds"
+    ],
+    "options_hi": [
+      "2 एकल आबंध और 1 त्रिआबंध",
+      "1 एकल आबंध और 1 त्रिआबंध",
+      "2 एकल आबंध और 1 द्विआबंध",
+      "3 एकल आबंध और 0 त्रिआबंध"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In H-C≡C-H, there are 2 C-H single bonds and 1 C≡C triple bond.",
+    "explanation_hi": "H-C≡C-H संरचना में 2 C-H एकल आबंध और 1 C≡C त्रिआबंध होते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why is 'methene' (CH2) not possible as a stable alkene molecule?",
+    "question_hi": "एक स्थायी ऐल्कीन अणु के रूप में 'मेथीन' (CH2) का अस्तित्व क्यों नहीं होता है?",
+    "options_en": [
+      "CH2 is a noble gas",
+      "Hydrogen cannot bond with carbon",
+      "Carbon has only 2 valence electrons",
+      "A carbon-carbon double bond requires at least two carbon atoms"
+    ],
+    "options_hi": [
+      "CH2 एक उत्कृष्ट गैस है",
+      "हाइड्रोजन कार्बन से आबंध नहीं बना सकता",
+      "कार्बन में केवल 2 संयोजकता इलेक्ट्रॉन होते हैं",
+      "कार्बन-कार्बन द्विआबंध बनाने के लिए कम से कम दो कार्बन परमाणु आवश्यक हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "An alkene must contain at least one C=C double bond, which requires at least 2 carbon atoms, making ethene (C2H4) the first member.",
+    "explanation_hi": "ऐल्कीन में कम से कम एक C=C द्विआबंध होना आवश्यक है, जिसके लिए न्यूनतम 2 कार्बन परमाणु चाहिए; अतः प्रथम सदस्य एथीन (C2H4) है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which hydrocarbon among the following is saturated?",
+    "question_hi": "निम्नलिखित में से कौन-सा हाइड्रोकार्बन संतृप्त है?",
+    "options_en": [
+      "C2H2",
+      "C4H8",
+      "C5H12",
+      "C6H6"
+    ],
+    "options_hi": [
+      "C2H2",
+      "C4H8",
+      "C5H12",
+      "C6H6"
+    ],
+    "correct_index": 2,
+    "explanation_en": "C5H12 obeys CnH2n+2 (pentane) and has only single bonds, so it is saturated.",
+    "explanation_hi": "C5H12 सूत्र CnH2n+2 (पेंटेन) का पालन करता है और इसमें केवल एकल आबंध हैं, अतः यह संतृप्त है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How many electrons are shared between the two carbon atoms in an ethene (C2H4) molecule?",
+    "question_hi": "एथीन (C2H4) के अणु में दो कार्बन परमाणुओं के बीच कुल कितने इलेक्ट्रॉनों की साझेदारी होती है?",
+    "options_en": [
+      "2 electrons",
+      "6 electrons",
+      "4 electrons",
+      "8 electrons"
+    ],
+    "options_hi": [
+      "2 इलेक्ट्रॉन",
+      "6 इलेक्ट्रॉन",
+      "4 इलेक्ट्रॉन",
+      "8 इलेक्ट्रॉन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Ethene has a C=C double bond, which consists of 2 shared pairs of electrons, i.e., 4 electrons.",
+    "explanation_hi": "एथीन में C=C द्विआबंध होता है, जिसमें 2 इलेक्ट्रॉन युग्म अर्थात् कुल 4 इलेक्ट्रॉनों की साझेदारी होती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which hydrocarbon series is chemically more reactive: saturated or unsaturated, and why?",
+    "question_hi": "संतृप्त और असंतृप्त हाइड्रोकार्बन में से कौन अधिक अभिक्रियाशील होते हैं और क्यों?",
+    "options_en": [
+      "Saturated, because single bonds break easily",
+      "Unsaturated, because double and triple bonds readily undergo addition reactions",
+      "Saturated, because they have more hydrogen",
+      "Both have identical chemical reactivity"
+    ],
+    "options_hi": [
+      "संतृप्त, क्योंकि एकल आबंध आसानी से टूटते हैं",
+      "असंतृप्त, क्योंकि द्विआबंध और त्रिआबंध आसानी से संकलन अभिक्रियाएँ करते हैं",
+      "संतृप्त, क्योंकि उनमें अधिक हाइड्रोजन होते हैं",
+      "दोनों की रासायनिक अभिक्रियाशीलता समान होती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unsaturated hydrocarbons are generally more reactive than saturated hydrocarbons due to the presence of multiple (double or triple) bonds.",
+    "explanation_hi": "द्विआबंध या त्रिआबंध की उपस्थिति के कारण असंतृप्त हाइड्रोकार्बन सामान्यतः संतृप्त हाइड्रोकार्बन की तुलना में अधिक अभिक्रियाशील होते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the molecular formula of butyne?",
+    "question_hi": "ब्यूटाइन का आण्विक सूत्र क्या है?",
+    "options_en": [
+      "C4H6",
+      "C4H8",
+      "C4H10",
+      "C4H4"
+    ],
+    "options_hi": [
+      "C4H6",
+      "C4H8",
+      "C4H10",
+      "C4H4"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Butyne has 4 carbons (n = 4) and belongs to alkynes (CnH2n-2): C4H2(4)-2 = C4H6.",
+    "explanation_hi": "ब्यूटाइन में 4 कार्बन (n = 4) होते हैं और यह ऐल्काइन (CnH2n-2) है, अतः सूत्र C4H6 होगा।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How many C-H bonds are there in one molecule of methane (CH4)?",
+    "question_hi": "मीथेन (CH4) के एक अणु में कितने C-H आबंध होते हैं?",
+    "options_en": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In methane, one carbon atom shares one electron each with four hydrogen atoms, forming 4 C-H single covalent bonds.",
+    "explanation_hi": "मीथेन में एक कार्बन परमाणु चार हाइड्रोजन परमाणुओं के साथ साझेदारी कर 4 C-H एकल सहसंयोजक आबंध बनाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Compounds having the identical molecular formula but different structural arrangements of atoms are called:",
+    "question_hi": "समान आण्विक सूत्र परंतु भिन्न संरचनात्मक व्यवस्था वाले यौगिक क्या कहलाते हैं?",
+    "options_en": [
+      "Allotropes",
+      "Homologues",
+      "Isotopes",
+      "Structural isomers"
+    ],
+    "options_hi": [
+      "अपररूप",
+      "समजात",
+      "समस्थानिक",
+      "संरचनात्मक समावयवी"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Compounds with identical molecular formula but different structures are known as structural isomers.",
+    "explanation_hi": "समान आण्विक सूत्र लेकिन भिन्न संरचनाओं वाले यौगिक संरचनात्मक समावयवी कहलाते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "How many structural isomers does butane (C4H10) have?",
+    "question_hi": "ब्यूटेन (C4H10) के कितने संरचनात्मक समावयवी होते हैं?",
+    "options_en": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Butane (C4H10) has 2 structural isomers: straight-chain n-butane and branched-chain isobutane (2-methylpropane).",
+    "explanation_hi": "ब्यूटेन (C4H10) के 2 संरचनात्मक समावयवी होते हैं: सीधी शृंखला वाला n-ब्यूटेन और शाखित शृंखला वाला आइसोब्यूटेन।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "How many structural isomers are possible for pentane (C5H12)?",
+    "question_hi": "पेंटेन (C5H12) के कितने संरचनात्मक समावयवी संभव हैं?",
+    "options_en": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "options_hi": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Pentane (C5H12) has 3 structural isomers: n-pentane, isopentane (2-methylbutane), and neopentane (2,2-dimethylpropane).",
+    "explanation_hi": "पेंटेन (C5H12) के 3 संरचनात्मक समावयवी होते हैं: n-पेंटेन, आइसोपेंटेन और निओपेंटेन।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "How many structural isomers does hexane (C6H14) have?",
+    "question_hi": "हेक्सेन (C6H14) के कितने संरचनात्मक समावयवी होते हैं?",
+    "options_en": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "options_hi": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Hexane (C6H14) has 5 structural isomers.",
+    "explanation_hi": "हेक्सेन (C6H14) के 5 संरचनात्मक समावयवी होते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the minimum number of carbon atoms required in an alkane to exhibit structural isomerism?",
+    "question_hi": "संरचनात्मक समावयवता दर्शाने के लिए किसी ऐल्केन में कम से कम कितने कार्बन परमाणु होने चाहिए?",
+    "options_en": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "options_hi": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Methane (1 C), ethane (2 C), and propane (3 C) have only one possible carbon skeleton; branching starts at butane (4 C).",
+    "explanation_hi": "मीथेन, एथेन और प्रोपेन का केवल एक ही ढांचा संभव है; शाखन और समावयवता की शुरुआत 4 कार्बन वाले ब्यूटेन से होती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the molecular formula of cyclohexane?",
+    "question_hi": "साइक्लोहेक्सेन का आण्विक सूत्र क्या है?",
+    "options_en": [
+      "C6H6",
+      "C6H10",
+      "C6H14",
+      "C6H12"
+    ],
+    "options_hi": [
+      "C6H6",
+      "C6H10",
+      "C6H14",
+      "C6H12"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Cyclohexane is a saturated cyclic hydrocarbon with 6 CH2 units arranged in a ring, so its formula is C6H12.",
+    "explanation_hi": "साइक्लोहेक्सेन एक संतृप्त चक्रीय हाइड्रोकार्बन है जिसके वलय में 6 CH2 इकाइयाँ होती हैं, अतः इसका सूत्र C6H12 है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "How many single covalent bonds are present in a molecule of cyclohexane (C6H12)?",
+    "question_hi": "साइक्लोहेक्सेन (C6H12) के एक अणु में कुल कितने एकल सहसंयोजक आबंध होते हैं?",
+    "options_en": [
+      "12",
+      "15",
+      "18",
+      "20"
+    ],
+    "options_hi": [
+      "12",
+      "15",
+      "18",
+      "20"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Cyclohexane has 6 C-C single bonds forming the ring and 12 C-H single bonds (two H on each C), totaling 18 single covalent bonds.",
+    "explanation_hi": "साइक्लोहेक्सेन में वलय के 6 C-C एकल आबंध और 12 C-H एकल आबंध होते हैं, अर्थात् कुल 18 एकल सहसंयोजक आबंध होते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the molecular formula of benzene?",
+    "question_hi": "बेंजीन का आण्विक सूत्र क्या है?",
+    "options_en": [
+      "C6H12",
+      "C6H6",
+      "C6H14",
+      "C5H6"
+    ],
+    "options_hi": [
+      "C6H12",
+      "C6H6",
+      "C6H14",
+      "C5H6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Benzene is an unsaturated cyclic hydrocarbon with six carbon atoms and six hydrogen atoms, having formula C6H6.",
+    "explanation_hi": "बेंजीन एक असंतृप्त चक्रीय हाइड्रोकार्बन है जिसमें 6 कार्बन और 6 हाइड्रोजन परमाणु होते हैं, इसका सूत्र C6H6 है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In the structural representation of benzene (C6H6), how many single and double bonds are present?",
+    "question_hi": "बेंजीन (C6H6) की संरचना में कितने एकल और कितने द्विआबंध होते हैं?",
+    "options_en": [
+      "6 single bonds and 3 double bonds",
+      "9 single bonds and 3 double bonds",
+      "3 single bonds and 6 double bonds",
+      "12 single bonds and 0 double bonds"
+    ],
+    "options_hi": [
+      "6 एकल आबंध और 3 द्विआबंध",
+      "9 एकल आबंध और 3 द्विआबंध",
+      "3 एकल आबंध और 6 द्विआबंध",
+      "12 एकल आबंध और 0 द्विआबंध"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Benzene has alternating 3 C-C single bonds and 3 C=C double bonds in its 6-membered ring, plus 6 C-H single bonds = 9 single bonds and 3 double bonds.",
+    "explanation_hi": "बेंजीन के वलय में एकांतर क्रम से 3 C-C एकल आबंध व 3 C=C द्विआबंध तथा 6 C-H एकल आबंध होते हैं, अर्थात् कुल 9 एकल और 3 द्विआबंध।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which cyclic saturated hydrocarbon has the same molecular formula as propene (C3H6)?",
+    "question_hi": "किस चक्रीय संतृप्त हाइड्रोकार्बन का आण्विक सूत्र प्रोपीन (C3H6) के समान होता है?",
+    "options_en": [
+      "Cyclopropane",
+      "Cyclobutane",
+      "Cyclopentane",
+      "Cyclohexane"
+    ],
+    "options_hi": [
+      "साइक्लोप्रोपेन",
+      "साइक्लोब्यूटेन",
+      "साइक्लोपेंटेन",
+      "साइक्लोहेक्सेन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Cyclopropane has 3 carbon atoms in a triangular ring, each bonded to 2 H atoms, giving C3H6—the same formula as propene.",
+    "explanation_hi": "साइक्लोप्रोपेन में 3 कार्बन परमाणुओं का त्रिभुजाकार वलय होता है और प्रत्येक पर 2 H जुड़े होते हैं, अतः इसका सूत्र भी C3H6 है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "How many C-C single bonds are there in cyclopentane (C5H10)?",
+    "question_hi": "साइक्लोपेंटेन (C5H10) में कितने C-C एकल आबंध होते हैं?",
+    "options_en": [
+      "4",
+      "5",
+      "10",
+      "15"
+    ],
+    "options_hi": [
+      "4",
+      "5",
+      "10",
+      "15"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In cyclopentane, 5 carbon atoms form a closed pentagon ring connected by 5 C-C single bonds.",
+    "explanation_hi": "साइक्लोपेंटेन में 5 कार्बन परमाणु एक बंद पंचभुज वलय में 5 C-C एकल आबंधों से जुड़े होते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which of the following pairs are structural isomers of each other?",
+    "question_hi": "निम्नलिखित में से कौन-सा युग्म परस्पर संरचनात्मक समावयवी है?",
+    "options_en": [
+      "Ethane and Ethene",
+      "Methane and Ethane",
+      "n-Butane and Isobutane",
+      "Propane and Cyclopropane"
+    ],
+    "options_hi": [
+      "एथेन और एथीन",
+      "मीथेन और एथेन",
+      "n-ब्यूटेन और आइसोब्यूटेन",
+      "प्रोपेन और साइक्लोप्रोपेन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Both n-butane and isobutane have the molecular formula C4H10, differing only in carbon chain branching.",
+    "explanation_hi": "n-ब्यूटेन और आइसोब्यूटेन दोनों का आण्विक सूत्र C4H10 है, केवल कार्बन शृंखला के शाखन में भिन्नता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the IUPAC name of isobutane?",
+    "question_hi": "आइसोब्यूटेन का IUPAC नाम क्या है?",
+    "options_en": [
+      "2-methylbutane",
+      "1-methylpropane",
+      "2-methylpropane",
+      "2,2-dimethylpropane"
+    ],
+    "options_hi": [
+      "2-मेथिलब्यूटेन",
+      "1-मेथिलप्रोपेन",
+      "2-मेथिलप्रोपेन",
+      "2,2-डाइमेथिलप्रोपेन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Isobutane has a 3-carbon propane main chain with a methyl (-CH3) branch on carbon-2, so its IUPAC name is 2-methylpropane.",
+    "explanation_hi": "आइसोब्यूटेन में 3 कार्बन की मुख्य प्रोपेन शृंखला के दूसरे कार्बन पर एक मेथिल (-CH3) समूह जुड़ा होता है, अतः इसका IUPAC नाम 2-मेथिलप्रोपेन है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the IUPAC name of neopentane?",
+    "question_hi": "निओपेंटेन का IUPAC नाम क्या है?",
+    "options_en": [
+      "2-methylbutane",
+      "2,2-dimethylpropane",
+      "2-methylpentane",
+      "3-methylbutane"
+    ],
+    "options_hi": [
+      "2-मेथिलब्यूटेन",
+      "2,2-डाइमेथिलप्रोपेन",
+      "2-मेथिलपेंटेन",
+      "3-मेथिलब्यूटेन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Neopentane has a central carbon attached to four methyl groups; the longest chain has 3 carbons with two methyl groups on C-2, i.e. 2,2-dimethylpropane.",
+    "explanation_hi": "निओपेंटेन में सबसे लंबी शृंखला 3 कार्बन की होती है और कार्बन-2 पर दो मेथिल समूह जुड़े होते हैं, अतः नाम 2,2-डाइमेथिलप्रोपेन है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which statement is TRUE about both cyclohexane and benzene?",
+    "question_hi": "साइक्लोहेक्सेन और बेंजीन दोनों के विषय में कौन-सा कथन सत्य है?",
+    "options_en": [
+      "Both contain a six-carbon ring",
+      "Both are saturated hydrocarbons",
+      "Both have the same number of hydrogen atoms",
+      "Both contain three double bonds"
+    ],
+    "options_hi": [
+      "दोनों में छह कार्बन परमाणुओं का वलय होता है",
+      "दोनों संतृप्त हाइड्रोकार्बन हैं",
+      "दोनों में हाइड्रोजन परमाणुओं की संख्या समान होती है",
+      "दोनों में तीन द्विआबंध होते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Cyclohexane (C6H12, saturated) and benzene (C6H6, unsaturated) both contain a ring of 6 carbon atoms.",
+    "explanation_hi": "साइक्लोहेक्सेन (C6H12, संतृप्त) और बेंजीन (C6H6, असंतृप्त) दोनों में 6 कार्बन परमाणुओं का वलय होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Coal was formed over millions of years from the remains of:",
+    "question_hi": "लाखों वर्षों में कोयले का निर्माण किसके अवशेषों से हुआ है?",
+    "options_en": [
+      "Tiny marine plants and animals",
+      "Limestone rocks",
+      "Volcanic lava only",
+      "Trees, ferns, and other land plants buried under the earth"
+    ],
+    "options_hi": [
+      "छोटे समुद्री पौधों और जंतुओं से",
+      "चूना पत्थर की चट्टानों से",
+      "केवल ज्वालामुखी के लावा से",
+      "पृथ्वी के नीचे दबे वृक्षों, फर्न और अन्य स्थलीय पौधों से"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Coal was formed from the remains of trees, ferns, and other plants that got buried under the earth and compressed under high temperature and pressure.",
+    "explanation_hi": "कोयले का निर्माण लाखों वर्ष पहले पृथ्वी में दबे वृक्षों, फर्न और अन्य पौधों के अवशेषों के उच्च दाब व ताप से अपघटन द्वारा हुआ।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Petroleum and natural gas were primarily formed from:",
+    "question_hi": "पेट्रोलियम और प्राकृतिक गैस का निर्माण मुख्य रूप से किससे हुआ था?",
+    "options_en": [
+      "Meteorites",
+      "Atmospheric nitrogen and oxygen",
+      "Land dinosaurs only",
+      "Remains of tiny plants and animals that lived in the sea"
+    ],
+    "options_hi": [
+      "उल्कापिंडों से",
+      "वायुमंडलीय नाइट्रोजन और ऑक्सीजन से",
+      "केवल स्थलीय डायनासोर से",
+      "समुद्र में रहने वाले सूक्ष्म पौधों और जंतुओं के अवशेषों से"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Oil and gas are the remains of millions of tiny plants and animals that lived in the sea, sank to the seabed, and decomposed in the absence of air.",
+    "explanation_hi": "पेट्रोलियम और प्राकृतिक गैस समुद्र में रहने वाले करोड़ों सूक्ष्म जीवों और पौधों के अवशेषों से बने जो समुद्र तल की गाद में दबकर हवा की अनुपस्थिति में अपघटित हुए।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why do coal and petroleum contain nitrogen and sulphur in addition to carbon and hydrogen?",
+    "question_hi": "कोयला और पेट्रोलियम में कार्बन और हाइड्रोजन के अलावा नाइट्रोजन और सल्फर भी क्यों पाए जाते हैं?",
+    "options_en": [
+      "They are added at oil refineries",
+      "Rainwater adds nitrogen and sulphur underground",
+      "They originated from biological matter (biomass) containing proteins and other compounds",
+      "Carbon converts into sulphur under pressure"
+    ],
+    "options_hi": [
+      "तेल शोधनशालाओं में इन्हें मिलाया जाता है",
+      "वर्षा का जल भूमि के अंदर नाइट्रोजन और सल्फर मिलाता है",
+      "इनकी उत्पत्ति जैव द्रव्य (बायोमास) से हुई है जिसमें प्रोटीन आदि होते हैं",
+      "दाब के कारण कार्बन सल्फर में बदल जाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Coal and petroleum are formed from biomass containing biological molecules rich in N and S; burning them releases oxides of sulphur and nitrogen.",
+    "explanation_hi": "कोयला और पेट्रोलियम जैव द्रव्य से बने होते हैं, इसलिए इनमें नाइट्रोजन और सल्फर भी होते हैं, जिनके जलने से इनके ऑक्साइड बनते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "How many hydrogen atoms are needed to convert one molecule of benzene (C6H6) into cyclohexane (C6H12)?",
+    "question_hi": "बेंजीन (C6H6) के एक अणु को साइक्लोहेक्सेन (C6H12) में बदलने के लिए कितने हाइड्रोजन परमाणुओं की आवश्यकता होती है?",
+    "options_en": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "options_hi": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correct_index": 2,
+    "explanation_en": "C6H6 + 3H2 -> C6H12; three H2 molecules (6 H atoms) saturate the three double bonds of benzene.",
+    "explanation_hi": "C6H6 + 3H2 -> C6H12; बेंजीन के तीन द्विआबंधों को संतृप्त करने के लिए 3 H2 अणु (6 हाइड्रोजन परमाणु) चाहिए।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which formula correctly represents a saturated cyclic hydrocarbon with 4 carbon atoms (cyclobutane)?",
+    "question_hi": "4 कार्बन परमाणु वाले संतृप्त चक्रीय हाइड्रोकार्बन (साइक्लोब्यूटेन) का सही सूत्र क्या है?",
+    "options_en": [
+      "C4H8",
+      "C4H10",
+      "C4H6",
+      "C4H4"
+    ],
+    "options_hi": [
+      "C4H8",
+      "C4H10",
+      "C4H6",
+      "C4H4"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Cycloalkanes have the general formula CnH2n, so for 4 carbons cyclobutane is C4H8.",
+    "explanation_hi": "साइक्लोऐल्केन का सामान्य सूत्र CnH2n होता है, अतः 4 कार्बन वाले साइक्लोब्यूटेन का सूत्र C4H8 होगा।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In a hydrocarbon chain, an element such as chlorine, oxygen, or nitrogen replacing one or more hydrogen atoms is called a:",
+    "question_hi": "हाइड्रोकार्बन शृंखला में एक या अधिक हाइड्रोजन को प्रतिस्थापित करने वाला क्लोरीन, ऑक्सीजन या नाइट्रोजन जैसा तत्व क्या कहलाता है?",
+    "options_en": [
+      "Heteroatom",
+      "Noble element",
+      "Alkali metal",
+      "Allotrope"
+    ],
+    "options_hi": [
+      "विषम परमाणु (हेटेरोएटम)",
+      "उत्कृष्ट तत्व",
+      "क्षार धातु",
+      "अपररूप"
+    ],
+    "correct_index": 0,
+    "explanation_en": "An atom of an element other than carbon and hydrogen (such as Cl, Br, O, N, S) that replaces hydrogen in a hydrocarbon is called a heteroatom.",
+    "explanation_hi": "हाइड्रोकार्बन शृंखला में हाइड्रोजन को प्रतिस्थापित करने वाले अन्य तत्वों (जैसे Cl, Br, O, N, S) के परमाणु को विषम परमाणु (Heteroatom) कहते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "An atom or a group of atoms that largely determines the chemical properties of an organic compound regardless of carbon chain length is called a:",
+    "question_hi": "परमाणु या परमाणुओं का वह समूह जो कार्बन शृंखला की लंबाई से स्वतंत्र होकर कार्बनिक यौगिक के विशिष्ट रासायनिक गुणों को निर्धारित करता है, क्या कहलाता है?",
+    "options_en": [
+      "Alkyl radical",
+      "Isomer group",
+      "Valence shell",
+      "Functional group"
+    ],
+    "options_hi": [
+      "ऐल्किल मूलक",
+      "समावयवी समूह",
+      "संयोजकता कोश",
+      "प्रकार्यात्मक समूह"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Heteroatoms and the groups containing them confer specific properties to the compound and are called functional groups.",
+    "explanation_hi": "विषम परमाणु तथा उनसे युक्त वे समूह जो यौगिक को विशिष्ट रासायनिक गुण प्रदान करते हैं, प्रकार्यात्मक समूह (Functional group) कहलाते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which functional group is represented by -OH?",
+    "question_hi": "-OH किस प्रकार्यात्मक समूह को दर्शाता है?",
+    "options_en": [
+      "Aldehyde",
+      "Ketone",
+      "Alcohol",
+      "Carboxylic acid"
+    ],
+    "options_hi": [
+      "ऐल्डिहाइड",
+      "कीटोन",
+      "ऐल्कोहॉल",
+      "कार्बोक्सिलिक अम्ल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The hydroxyl group (-OH) attached to a saturated carbon chain represents the alcohol functional group.",
+    "explanation_hi": "संतृप्त कार्बन शृंखला से जुड़ा -OH (हाइड्रॉक्सिल) समूह ऐल्कोहॉल प्रकार्यात्मक समूह को दर्शाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which functional group has the structure -CHO?",
+    "question_hi": "-CHO संरचना किस प्रकार्यात्मक समूह की है?",
+    "options_en": [
+      "Alcohol",
+      "Aldehyde",
+      "Ketone",
+      "Carboxylic acid"
+    ],
+    "options_hi": [
+      "ऐल्कोहॉल",
+      "ऐल्डिहाइड",
+      "कीटोन",
+      "कार्बोक्सिलिक अम्ल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The -CHO group (a terminal carbon double-bonded to oxygen and single-bonded to hydrogen) is the aldehyde group.",
+    "explanation_hi": "-CHO समूह (जिसमें कार्बन ऑक्सीजन से द्विआबंध तथा हाइड्रोजन से एकल आबंध बनाता है) ऐल्डिहाइड समूह कहलाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Identify the functional group represented by >C=O (where carbon is bonded to two other carbon atoms):",
+    "question_hi": ">C=O (जहाँ कार्बन दो अन्य कार्बन परमाणुओं से जुड़ा हो) किस प्रकार्यात्मक समूह को दर्शाता है?",
+    "options_en": [
+      "Aldehyde",
+      "Ketone",
+      "Ester",
+      "Alcohol"
+    ],
+    "options_hi": [
+      "ऐल्डिहाइड",
+      "कीटोन",
+      "एस्टर",
+      "ऐल्कोहॉल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A carbonyl group (>C=O) flanked on both sides by carbon atoms is a ketone functional group.",
+    "explanation_hi": "जब कार्बोनिल समूह (>C=O) के दोनों ओर कार्बन परमाणु जुड़े हों, तो वह कीटोन प्रकार्यात्मक समूह कहलाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which functional group is represented by -COOH?",
+    "question_hi": "-COOH किस प्रकार्यात्मक समूह का सूत्र है?",
+    "options_en": [
+      "Carboxylic acid",
+      "Aldehyde",
+      "Ketone",
+      "Alcohol"
+    ],
+    "options_hi": [
+      "कार्बोक्सिलिक अम्ल",
+      "ऐल्डिहाइड",
+      "कीटोन",
+      "ऐल्कोहॉल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The -COOH group (a carbonyl group joined to a hydroxyl group) is the carboxylic acid functional group.",
+    "explanation_hi": "-COOH समूह कार्बोक्सिलिक अम्ल प्रकार्यात्मक समूह को दर्शाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which functional group is always located at the end of a carbon chain and never in the middle?",
+    "question_hi": "कौन-सा प्रकार्यात्मक समूह हमेशा कार्बन शृंखला के सिरे पर स्थित होता है, मध्य में कभी नहीं?",
+    "options_en": [
+      "Ketone (>C=O)",
+      "Alkene (>C=C<)",
+      "Halo (-Cl)",
+      "Aldehyde (-CHO)"
+    ],
+    "options_hi": [
+      "कीटोन (>C=O)",
+      "ऐल्कीन (>C=C<)",
+      "हैलो (-Cl)",
+      "ऐल्डिहाइड (-CHO)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In -CHO, three of carbon's four valencies are already occupied by O and H, leaving only one bond to attach to the carbon chain—so it is always terminal.",
+    "explanation_hi": "-CHO में कार्बन की चार में से तीन संयोजकताएँ O और H से जुड़ी होती हैं, इसलिए यह केवल एक ओर से शृंखला के सिरे पर ही जुड़ सकता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why must the simplest ketone (propanone) contain at least three carbon atoms?",
+    "question_hi": "सबसे सरल कीटोन (प्रोपेनोन) में कम से कम तीन कार्बन परमाणु होना क्यों आवश्यक है?",
+    "options_en": [
+      "Ketones always contain a benzene ring",
+      "Ketones have three oxygen atoms",
+      "The >C=O carbon must be bonded to a carbon atom on both sides",
+      "Two-carbon ketones are gases that decompose"
+    ],
+    "options_hi": [
+      "कीटोन में हमेशा बेंजीन वलय होता है",
+      "कीटोन में तीन ऑक्सीजन परमाणु होते हैं",
+      ">C=O के कार्बन का दोनों तरफ कार्बन परमाणुओं से जुड़ा होना आवश्यक है",
+      "दो कार्बन वाले कीटोन विघटित हो जाते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In a ketone, the >C=O carbon cannot have an H attached (otherwise it becomes an aldehyde); it must be attached to two carbons, making CH3COCH3 (3 carbons) the smallest ketone.",
+    "explanation_hi": "कीटोन में >C=O के दोनों ओर कार्बन परमाणु जुड़े होने चाहिए (अन्यथा वह ऐल्डिहाइड बन जाएगा), इसलिए प्रोपेनोन (CH3COCH3, 3 कार्बन) सबसे छोटा कीटोन है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is a series of carbon compounds in which the same functional group substitutes for hydrogen in a carbon chain called?",
+    "question_hi": "कार्बन यौगिकों की ऐसी श्रेणी जिसमें कार्बन शृंखला में स्थित हाइड्रोजन को एक ही प्रकार्यात्मक समूह प्रतिस्थापित करता है, क्या कहलाती है?",
+    "options_en": [
+      "Isomeric series",
+      "Periodic series",
+      "Homologous series",
+      "Electrochemical series"
+    ],
+    "options_hi": [
+      "समावयवी श्रेणी",
+      "आवर्त श्रेणी",
+      "समजातीय श्रेणी",
+      "विद्युत रासायनिक श्रेणी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A homologous series is a family of organic compounds having the same functional group and general formula, where successive members differ by a -CH2- unit.",
+    "explanation_hi": "यौगिकों की ऐसी शृंखला जिसमें एक ही प्रकार्यात्मक समूह होता है और क्रमागत सदस्यों में -CH2- का अंतर होता है, समजातीय श्रेणी कहलाती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "By what atomic group do two consecutive members of a homologous series differ?",
+    "question_hi": "किसी समजातीय श्रेणी के दो क्रमागत सदस्यों के आण्विक सूत्र में किस इकाई का अंतर होता है?",
+    "options_en": [
+      "-CH-",
+      "-CH2-",
+      "-CH3",
+      "-C2H4-"
+    ],
+    "options_hi": [
+      "-CH-",
+      "-CH2-",
+      "-CH3",
+      "-C2H4-"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Each successive member in a homologous series differs from the previous one by a -CH2- (methylene) group.",
+    "explanation_hi": "समजातीय श्रेणी के दो क्रमागत सदस्यों के बीच सदैव एक -CH2- समूह का अंतर होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the difference in molecular mass between any two adjacent members of a homologous series?",
+    "question_hi": "समजातीय श्रेणी के किन्हीं दो क्रमागत सदस्यों के आण्विक द्रव्यमान में कितना अंतर होता है?",
+    "options_en": [
+      "14 u",
+      "12 u",
+      "16 u",
+      "18 u"
+    ],
+    "options_hi": [
+      "14 u",
+      "12 u",
+      "16 u",
+      "18 u"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Since successive members differ by -CH2-, the difference in molecular mass is 12 + 2(1) = 14 u.",
+    "explanation_hi": "क्रमागत सदस्यों में -CH2- का अंतर होता है, जिसका आण्विक द्रव्यमान 12 + 2(1) = 14 u है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which property changes gradually as molecular mass increases within a homologous series?",
+    "question_hi": "समजातीय श्रेणी में आण्विक द्रव्यमान बढ़ने के साथ किस गुण में क्रमिक परिवर्तन दिखाई देता है?",
+    "options_en": [
+      "Valency of carbon",
+      "Number of oxygen atoms in -OH",
+      "Functional group identity",
+      "Physical properties like melting point and boiling point"
+    ],
+    "options_hi": [
+      "कार्बन की संयोजकता",
+      "-OH में ऑक्सीजन परमाणुओं की संख्या",
+      "प्रकार्यात्मक समूह की पहचान",
+      "गलनांक और क्वथनांक जैसे भौतिक गुण"
+    ],
+    "correct_index": 3,
+    "explanation_en": "As molecular mass increases in a homologous series, physical properties such as melting point, boiling point, and solubility show a regular gradation.",
+    "explanation_hi": "समजातीय श्रेणी में आण्विक द्रव्यमान बढ़ने पर गलनांक, क्वथनांक और विलेयता जैसे भौतिक गुणों में क्रमिक परिवर्तन होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why do all members of a homologous series exhibit similar chemical properties?",
+    "question_hi": "समजातीय श्रेणी के सभी सदस्यों के रासायनिक गुण लगभग समान क्यों होते हैं?",
+    "options_en": [
+      "They have the same molecular mass",
+      "They have the same melting point",
+      "They have the same number of carbon atoms",
+      "Chemical properties are determined solely by the same functional group"
+    ],
+    "options_hi": [
+      "उनका आण्विक द्रव्यमान समान होता है",
+      "उनका गलनांक समान होता है",
+      "उनमें कार्बन परमाणुओं की संख्या समान होती है",
+      "रासायनिक गुण केवल समान प्रकार्यात्मक समूह द्वारा निर्धारित होते हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Because all members of a homologous series contain the same functional group, their chemical properties remain similar.",
+    "explanation_hi": "समजातीय श्रेणी के सभी सदस्यों में एक ही प्रकार्यात्मक समूह उपस्थित होता है, इसलिए उनके रासायनिक गुण समान रहते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which of the following pairs belong to the SAME homologous series?",
+    "question_hi": "निम्नलिखित में से कौन-सा युग्म एक ही समजातीय श्रेणी से संबंधित है?",
+    "options_en": [
+      "CH3OH and CH3CHO",
+      "C2H6 and C2H4",
+      "CH3OH and C2H5OH",
+      "HCOOH and CH3COCH3"
+    ],
+    "options_hi": [
+      "CH3OH और CH3CHO",
+      "C2H6 और C2H4",
+      "CH3OH और C2H5OH",
+      "HCOOH और CH3COCH3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "CH3OH (methanol) and C2H5OH (ethanol) both have the -OH functional group and differ by -CH2-, so they belong to the alcohol homologous series.",
+    "explanation_hi": "CH3OH (मेथेनॉल) और C2H5OH (एथेनॉल) दोनों में -OH समूह है और इनमें -CH2- का अंतर है, अतः ये ऐल्कोहॉल समजातीय श्रेणी के सदस्य हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which of the following sets represents three consecutive members of the alkyne homologous series?",
+    "question_hi": "निम्नलिखित में से कौन-सा समूह ऐल्काइन समजातीय श्रेणी के तीन क्रमागत सदस्यों को दर्शाता है?",
+    "options_en": [
+      "CH4, C2H6, C3H8",
+      "C2H2, C3H4, C4H6",
+      "C2H4, C3H6, C4H8",
+      "C2H2, C2H4, C2H6"
+    ],
+    "options_hi": [
+      "CH4, C2H6, C3H8",
+      "C2H2, C3H4, C4H6",
+      "C2H4, C3H6, C4H8",
+      "C2H2, C2H4, C2H6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Ethyne (C2H2), propyne (C3H4), and butyne (C4H6) are the first three members of the alkyne series (CnH2n-2).",
+    "explanation_hi": "एथाइन (C2H2), प्रोपाइन (C3H4) और ब्यूटाइन (C4H6) ऐल्काइन श्रेणी (CnH2n-2) के प्रथम तीन क्रमागत सदस्य हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the next higher homologue of propanol (C3H7OH)?",
+    "question_hi": "प्रोपेनॉल (C3H7OH) का अगला उच्च समजात क्या है?",
+    "options_en": [
+      "C4H9OH",
+      "C2H5OH",
+      "C4H8OH",
+      "C5H11OH"
+    ],
+    "options_hi": [
+      "C4H9OH",
+      "C2H5OH",
+      "C4H8OH",
+      "C5H11OH"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Adding a -CH2- unit to C3H7OH gives C4H9OH (butanol).",
+    "explanation_hi": "C3H7OH में एक -CH2- इकाई जोड़ने पर C4H9OH (ब्यूटेनॉल) प्राप्त होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Identify the functional group present in CH3COCH3 (propanone):",
+    "question_hi": "CH3COCH3 (प्रोपेनोन) में उपस्थित प्रकार्यात्मक समूह की पहचान करें:",
+    "options_en": [
+      "Ketone",
+      "Alcohol",
+      "Aldehyde",
+      "Carboxylic acid"
+    ],
+    "options_hi": [
+      "कीटोन",
+      "ऐल्कोहॉल",
+      "ऐल्डिहाइड",
+      "कार्बोक्सिलिक अम्ल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "CH3-CO-CH3 has a >C=O group attached to two methyl carbons, which is a ketone group.",
+    "explanation_hi": "CH3-CO-CH3 में >C=O समूह दोनों ओर कार्बन से जुड़ा है, जो कीटोन प्रकार्यात्मक समूह है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which functional group is present in ethanoic acid (CH3COOH)?",
+    "question_hi": "एथेनॉइक अम्ल (CH3COOH) में कौन-सा प्रकार्यात्मक समूह उपस्थित है?",
+    "options_en": [
+      "-OH",
+      "-CHO",
+      ">C=O",
+      "-COOH"
+    ],
+    "options_hi": [
+      "-OH",
+      "-CHO",
+      ">C=O",
+      "-COOH"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Ethanoic acid contains the -COOH (carboxylic acid) functional group.",
+    "explanation_hi": "एथेनॉइक अम्ल में -COOH (कार्बोक्सिलिक अम्ल) प्रकार्यात्मक समूह उपस्थित होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the general formula of the homologous series of saturated monohydric alcohols?",
+    "question_hi": "संतृप्त ऐल्कोहॉल की समजातीय श्रेणी का सामान्य सूत्र क्या है?",
+    "options_en": [
+      "CnH2n-1OH",
+      "CnH2nOH",
+      "CnH2n+1OH",
+      "CnH2n+2OH"
+    ],
+    "options_hi": [
+      "CnH2n-1OH",
+      "CnH2nOH",
+      "CnH2n+1OH",
+      "CnH2n+2OH"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Replacing one H of an alkane (CnH2n+2) with -OH gives the alcohol series CnH2n+1OH (e.g., CH3OH, C2H5OH).",
+    "explanation_hi": "ऐल्केन (CnH2n+2) से एक H को -OH द्वारा प्रतिस्थापित करने पर ऐल्कोहॉल का सामान्य सूत्र CnH2n+1OH प्राप्त होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In a haloalkane like CH3CH2Cl, which atom acts as the functional group substituent?",
+    "question_hi": "CH3CH2Cl जैसे हैलोऐल्केन में कौन-सा परमाणु प्रकार्यात्मक समूह के रूप में कार्य करता है?",
+    "options_en": [
+      "Carbon",
+      "Chlorine",
+      "Hydrogen",
+      "Oxygen"
+    ],
+    "options_hi": [
+      "कार्बन",
+      "क्लोरीन",
+      "हाइड्रोजन",
+      "ऑक्सीजन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Halogen atoms (-Cl, -Br) replacing hydrogen in hydrocarbons form the halo functional group.",
+    "explanation_hi": "हाइड्रोकार्बन में हाइड्रोजन को प्रतिस्थापित करने वाला हैलोजन परमाणु (-Cl, -Br) हैलो प्रकार्यात्मक समूह होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "According to IUPAC nomenclature, which root word is used for a carbon chain containing 4 carbon atoms?",
+    "question_hi": "IUPAC नामपद्धति के अनुसार 4 कार्बन परमाणुओं वाली शृंखला के लिए किस मूल शब्द (रूट वर्ड) का उपयोग किया जाता है?",
+    "options_en": [
+      "Prop-",
+      "But-",
+      "Pent-",
+      "Hex-"
+    ],
+    "options_hi": [
+      "प्रोप-",
+      "ब्यूट-",
+      "पेंट-",
+      "हेक्स-"
+    ],
+    "correct_index": 1,
+    "explanation_en": "IUPAC prefixes/roots for 1 to 6 carbons are: meth- (1), eth- (2), prop- (3), but- (4), pent- (5), hex- (6).",
+    "explanation_hi": "1 से 6 कार्बन के लिए IUPAC मूल शब्द क्रमशः मेथ-, एथ-, प्रोप-, ब्यूट-, पेंट- और हेक्स- हैं; अतः 4 कार्बन के लिए 'ब्यूट-' प्रयुक्त होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the IUPAC suffix used for a compound containing an alcohol (-OH) functional group?",
+    "question_hi": "ऐल्कोहॉल (-OH) प्रकार्यात्मक समूह वाले यौगिक के IUPAC नाम में कौन-सा अनुलग्न (प्रत्यय) लगाया जाता है?",
+    "options_en": [
+      "-ol",
+      "-one",
+      "-al",
+      "-oic acid"
+    ],
+    "options_hi": [
+      "-ऑल (-ol)",
+      "-ओन (-one)",
+      "-ऐल (-al)",
+      "-ओइक अम्ल (-oic acid)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Alcohols are named by replacing the final '-e' of the parent alkane with the suffix '-ol' (e.g., ethane -> ethanol).",
+    "explanation_hi": "ऐल्कोहॉल के नामकरण में संगत ऐल्केन के अंत से 'e' हटाकर '-ऑल (-ol)' प्रत्यय जोड़ा जाता है (जैसे एथेन -> एथेनॉल)।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the IUPAC suffix for compounds containing an aldehyde (-CHO) group?",
+    "question_hi": "ऐल्डिहाइड (-CHO) समूह वाले यौगिकों के IUPAC नाम में कौन-सा अनुलग्न प्रयोग किया जाता है?",
+    "options_en": [
+      "-ol",
+      "-ene",
+      "-one",
+      "-al"
+    ],
+    "options_hi": [
+      "-ऑल (-ol)",
+      "-ईन (-ene)",
+      "-ओन (-one)",
+      "-ऐल (-al)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Aldehydes use the suffix '-al' (e.g., methanal, ethanal, propanal).",
+    "explanation_hi": "ऐल्डिहाइड यौगिकों के नाम के अंत में '-ऐल (-al)' अनुलग्न जोड़ा जाता है (जैसे मेथेनैल, एथेनैल)।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the IUPAC suffix for a ketone (>C=O) functional group?",
+    "question_hi": "कीटोन (>C=O) प्रकार्यात्मक समूह के लिए IUPAC नामकरण में कौन-सा अनुलग्न लगाया जाता है?",
+    "options_en": [
+      "-al",
+      "-ol",
+      "-one",
+      "-yne"
+    ],
+    "options_hi": [
+      "-ऐल (-al)",
+      "-ऑल (-ol)",
+      "-ओन (-one)",
+      "-आइन (-yne)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Ketones are named by replacing the trailing '-e' of the alkane with '-one' (e.g., propane -> propanone).",
+    "explanation_hi": "कीटोन के नामकरण में ऐल्केन के अंत में '-ओन (-one)' प्रत्यय लगाया जाता है (जैसे प्रोपेन -> प्रोपेनोन)।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the IUPAC name of the compound CH3-CH2-CHO?",
+    "question_hi": "यौगिक CH3-CH2-CHO का IUPAC नाम क्या है?",
+    "options_en": [
+      "Ethanal",
+      "Propanol",
+      "Propanal",
+      "Propanone"
+    ],
+    "options_hi": [
+      "एथेनैल",
+      "प्रोपेनॉल",
+      "प्रोपेनैल",
+      "प्रोपेनोन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "CH3-CH2-CHO has 3 carbon atoms in total (including the -CHO carbon) and an aldehyde group, so its IUPAC name is propanal.",
+    "explanation_hi": "CH3-CH2-CHO में कुल 3 कार्बन परमाणु हैं और -CHO ऐल्डिहाइड समूह है, अतः इसका IUPAC नाम प्रोपेनैल है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the IUPAC name of CH3-CH2-CH2-Br?",
+    "question_hi": "CH3-CH2-CH2-Br का IUPAC नाम क्या है?",
+    "options_en": [
+      "Bromomethane",
+      "1-Bromopropane",
+      "Bromoethane",
+      "1-Bromobutane"
+    ],
+    "options_hi": [
+      "ब्रोमोमीथेन",
+      "1-ब्रोमोप्रोपेन",
+      "ब्रोमोएथेन",
+      "1-ब्रोमोब्यूटेन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The 3-carbon chain is propane and the bromine substituent (-Br) is at C-1, giving the prefix bromo- -> 1-bromopropane (or bromopropane).",
+    "explanation_hi": "इसमें 3 कार्बन की प्रोपेन शृंखला के पहले कार्बन पर ब्रोमीन (-Br) उपसर्ग जुड़ा है, अतः नाम 1-ब्रोमोप्रोपेन है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the IUPAC name of CH3-CH2-COOH?",
+    "question_hi": "CH3-CH2-COOH का IUPAC नाम क्या है?",
+    "options_en": [
+      "Propanoic acid",
+      "Ethanoic acid",
+      "Butanoic acid",
+      "Propanal"
+    ],
+    "options_hi": [
+      "प्रोपेनॉइक अम्ल",
+      "एथेनॉइक अम्ल",
+      "ब्यूटेनॉइक अम्ल",
+      "प्रोपेनैल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Counting the carbon in -COOH, there are 3 carbon atoms (prop-) with a carboxylic acid group (-oic acid), so it is propanoic acid.",
+    "explanation_hi": "-COOH के कार्बन को मिलाकर कुल 3 कार्बन परमाणु हैं, अतः इस कार्बोक्सिलिक अम्ल का नाम प्रोपेनॉइक अम्ल है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the IUPAC name of formic acid (HCOOH), the acid found in ant stings?",
+    "question_hi": "चींटी के डंक में पाए जाने वाले फॉर्मिक अम्ल (HCOOH) का IUPAC नाम क्या है?",
+    "options_en": [
+      "Ethanoic acid",
+      "Propanoic acid",
+      "Methanal",
+      "Methanoic acid"
+    ],
+    "options_hi": [
+      "एथेनॉइक अम्ल",
+      "प्रोपेनॉइक अम्ल",
+      "मेथेनैल",
+      "मेथेनॉइक अम्ल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "HCOOH contains 1 carbon atom and a -COOH group, so its IUPAC name is methanoic acid.",
+    "explanation_hi": "HCOOH में 1 कार्बन परमाणु और -COOH समूह है, इसलिए इसका IUPAC नाम मेथेनॉइक अम्ल है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the common name of methanal (HCHO)?",
+    "question_hi": "मेथेनैल (HCHO) का सामान्य (प्रचलित) नाम क्या है?",
+    "options_en": [
+      "Acetaldehyde",
+      "Formic acid",
+      "Acetone",
+      "Formaldehyde"
+    ],
+    "options_hi": [
+      "एसिटैल्डिहाइड",
+      "फॉर्मिक अम्ल",
+      "एसीटोन",
+      "फॉर्मेल्डिहाइड"
+    ],
+    "correct_index": 3,
+    "explanation_en": "HCHO has IUPAC name methanal and common name formaldehyde.",
+    "explanation_hi": "HCHO का IUPAC नाम मेथेनैल तथा सामान्य नाम फॉर्मेल्डिहाइड है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the common name of ethanal (CH3CHO)?",
+    "question_hi": "एथेनैल (CH3CHO) का सामान्य नाम क्या है?",
+    "options_en": [
+      "Formaldehyde",
+      "Acetic acid",
+      "Acetaldehyde",
+      "Acetone"
+    ],
+    "options_hi": [
+      "फॉर्मेल्डिहाइड",
+      "एसीटिक अम्ल",
+      "एसिटैल्डिहाइड",
+      "एसीटोन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "CH3CHO has IUPAC name ethanal and common name acetaldehyde.",
+    "explanation_hi": "CH3CHO का IUPAC नाम एथेनैल और सामान्य नाम एसिटैल्डिहाइड है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the IUPAC name of acetone (CH3COCH3)?",
+    "question_hi": "एसीटोन (CH3COCH3) का IUPAC नाम क्या है?",
+    "options_en": [
+      "Propanal",
+      "Propanone",
+      "Butanone",
+      "Ethanol"
+    ],
+    "options_hi": [
+      "प्रोपेनैल",
+      "प्रोपेनोन",
+      "ब्यूटेनोन",
+      "एथेनॉल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Acetone (CH3COCH3) is a 3-carbon ketone, so its IUPAC name is propanone.",
+    "explanation_hi": "एसीटोन (CH3COCH3) तीन कार्बन वाला कीटोन है, जिसका IUPAC नाम प्रोपेनोन है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the IUPAC name of acetic acid (CH3COOH)?",
+    "question_hi": "एसीटिक अम्ल (CH3COOH) का IUPAC नाम क्या है?",
+    "options_en": [
+      "Ethanoic acid",
+      "Methanoic acid",
+      "Propanoic acid",
+      "Butanoic acid"
+    ],
+    "options_hi": [
+      "एथेनॉइक अम्ल",
+      "मेथेनॉइक अम्ल",
+      "प्रोपेनॉइक अम्ल",
+      "ब्यूटेनॉइक अम्ल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "CH3COOH contains 2 carbons and a carboxylic acid group, so its IUPAC name is ethanoic acid.",
+    "explanation_hi": "CH3COOH में 2 कार्बन परमाणु और -COOH समूह है, इसलिए इसका IUPAC नाम एथेनॉइक अम्ल है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the IUPAC name of CH3-CH2-CH=CH2?",
+    "question_hi": "CH3-CH2-CH=CH2 का IUPAC नाम क्या है?",
+    "options_en": [
+      "But-1-ene",
+      "Butane",
+      "But-2-ene",
+      "But-1-yne"
+    ],
+    "options_hi": [
+      "ब्यूट-1-ईन",
+      "ब्यूटेन",
+      "ब्यूट-2-ईन",
+      "ब्यूट-1-आइन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Numbering from the end nearest the double bond puts C=C at position 1 in a 4-carbon chain, so it is but-1-ene.",
+    "explanation_hi": "द्विआबंध के निकटतम सिरे से अंकन करने पर 4 कार्बन शृंखला में द्विआबंध पहले स्थान पर आता है, अतः नाम ब्यूट-1-ईन है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which prefix is used in IUPAC nomenclature for a -Cl substituent?",
+    "question_hi": "IUPAC नामकरण में -Cl प्रतिस्थापी के लिए किस पूर्वलग्न (उपसर्ग) का उपयोग किया जाता है?",
+    "options_en": [
+      "Bromo-",
+      "Carbo-",
+      "Fluoro-",
+      "Chloro-"
+    ],
+    "options_hi": [
+      "ब्रोमो-",
+      "कार्बो-",
+      "फ्लोरो-",
+      "क्लोरो-"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Halogen functional groups (-Cl, -Br) are named as prefixes: chloro- for -Cl and bromo- for -Br.",
+    "explanation_hi": "हैलोजन प्रकार्यात्मक समूहों (-Cl, -Br) को पूर्वलग्न के रूप में लिखा जाता है: -Cl के लिए क्लोरो- और -Br के लिए ब्रोमो-।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which compound corresponds to the IUPAC name 'hexanal'?",
+    "question_hi": "IUPAC नाम 'हेक्सेनैल' किस यौगिक को दर्शाता है?",
+    "options_en": [
+      "C5H11OH",
+      "C6H13CHO",
+      "C5H11CHO",
+      "C5H11COOH"
+    ],
+    "options_hi": [
+      "C5H11OH",
+      "C6H13CHO",
+      "C5H11CHO",
+      "C5H11COOH"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Hexanal has 6 carbons total and an aldehyde (-CHO) group; 5 carbons in C5H11 plus 1 carbon in -CHO equals 6 carbons (C5H11CHO).",
+    "explanation_hi": "हेक्सेनैल में कुल 6 कार्बन और -CHO समूह होता है; C5H11 के 5 कार्बन तथा -CHO का 1 कार्बन मिलकर 6 कार्बन (C5H11CHO) बनाते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the structural formula of butanone?",
+    "question_hi": "ब्यूटेनोन का संरचनात्मक सूत्र क्या है?",
+    "options_en": [
+      "CH3-CH2-CH2-CHO",
+      "CH3-CO-CH2-CH3",
+      "CH3-CH2-CO-CH2-CH3",
+      "CH3-CH2-CH2-OH"
+    ],
+    "options_hi": [
+      "CH3-CH2-CH2-CHO",
+      "CH3-CO-CH2-CH3",
+      "CH3-CH2-CO-CH2-CH3",
+      "CH3-CH2-CH2-OH"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Butanone has 4 carbon atoms with a ketone (>C=O) group on carbon-2: CH3-CO-CH2-CH3.",
+    "explanation_hi": "ब्यूटेनोन में 4 कार्बन परमाणु होते हैं और कार्बन-2 पर कीटोन (>C=O) समूह होता है: CH3-CO-CH2-CH3।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the IUPAC name of C3H7OH (with -OH on carbon-1)?",
+    "question_hi": "C3H7OH (जिसमें -OH कार्बन-1 पर हो) का IUPAC नाम क्या है?",
+    "options_en": [
+      "Propanal",
+      "Propan-1-ol",
+      "Propanone",
+      "Propanoic acid"
+    ],
+    "options_hi": [
+      "प्रोपेनैल",
+      "प्रोपेन-1-ऑल",
+      "प्रोपेनोन",
+      "प्रोपेनॉइक अम्ल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A 3-carbon chain (propane) with an -OH group at carbon-1 is named propan-1-ol (commonly propanol).",
+    "explanation_hi": "3 कार्बन की शृंखला में कार्बन-1 पर -OH समूह जुड़े होने पर इसे प्रोपेन-1-ऑल (प्रोपेनॉल) कहते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which IUPAC name correctly corresponds to CH3-C≡CH?",
+    "question_hi": "CH3-C≡CH का सही IUPAC नाम क्या है?",
+    "options_en": [
+      "Propyne",
+      "Propene",
+      "Propane",
+      "Propanal"
+    ],
+    "options_hi": [
+      "प्रोपाइन",
+      "प्रोपीन",
+      "प्रोपेन",
+      "प्रोपेनैल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "CH3-C≡CH has 3 carbon atoms and a triple bond (-yne), so its IUPAC name is propyne.",
+    "explanation_hi": "CH3-C≡CH में 3 कार्बन परमाणु और एक त्रिआबंध (-आइन) है, अतः इसका नाम प्रोपाइन है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In IUPAC naming, why is the final 'e' of the parent alkane retained before a prefix, but dropped before suffixes like '-ol', '-al', '-one', or '-oic acid'?",
+    "question_hi": "IUPAC नामकरण में '-ol', '-al', '-one' या '-oic acid' जैसे अनुलग्न जोड़ते समय मूल ऐल्केन का अंतिम 'e' क्यों हटा दिया जाता है?",
+    "options_en": [
+      "Because all alcohols are gases",
+      "To show that the compound is unsaturated",
+      "Because carbon loses a bond",
+      "Because the functional group suffix begins with a vowel (a, e, i, o, u)"
+    ],
+    "options_hi": [
+      "क्योंकि सभी ऐल्कोहॉल गैस होते हैं",
+      "यौगिक की असंतृप्तता दर्शाने के लिए",
+      "क्योंकि कार्बन का एक आबंध कम हो जाता है",
+      "क्योंकि प्रकार्यात्मक समूह का अनुलग्न स्वर (vowel) से प्रारंभ होता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In English IUPAC naming, when the suffix starts with a vowel (o, a), the trailing 'e' of the parent hydrocarbon is dropped (e.g., propane + ol -> propanol).",
+    "explanation_hi": "अंग्रेजी IUPAC नियमों में जब अनुलग्न किसी स्वर (जैसे o, a) से शुरू होता है, तो मूल नाम का अंतिम 'e' हटा दिया जाता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the molecular formula of pentanoic acid?",
+    "question_hi": "पेंटेनॉइक अम्ल का आण्विक सूत्र क्या है?",
+    "options_en": [
+      "C4H9CHO",
+      "C5H11COOH",
+      "C4H9COOH",
+      "C3H7COOH"
+    ],
+    "options_hi": [
+      "C4H9CHO",
+      "C5H11COOH",
+      "C4H9COOH",
+      "C3H7COOH"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Pentanoic acid contains 5 carbon atoms total: 4 carbons in C4H9 plus 1 carbon in -COOH gives C4H9COOH (or C5H10O2).",
+    "explanation_hi": "पेंटेनॉइक अम्ल में कुल 5 कार्बन परमाणु होते हैं: C4H9 के 4 कार्बन और -COOH का 1 कार्बन मिलकर C4H9COOH बनाते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the main products formed when carbon or a hydrocarbon undergoes complete combustion in excess oxygen?",
+    "question_hi": "अधिक ऑक्सीजन में कार्बन या किसी हाइड्रोकार्बन के पूर्ण दहन से मुख्य रूप से कौन-से उत्पाद बनते हैं?",
+    "options_en": [
+      "Carbon monoxide and hydrogen",
+      "Alcohol and water",
+      "Carbon dioxide, water, heat, and light",
+      "Soot and methane"
+    ],
+    "options_hi": [
+      "कार्बन मोनोऑक्साइड और हाइड्रोजन",
+      "ऐल्कोहॉल और जल",
+      "कार्बन डाइऑक्साइड, जल, ऊष्मा और प्रकाश",
+      "कालिख और मीथेन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Complete combustion of hydrocarbons in sufficient oxygen produces CO2 and H2O along with the release of heat and light.",
+    "explanation_hi": "पर्याप्त ऑक्सीजन में हाइड्रोकार्बन के पूर्ण दहन से ऊष्मा और प्रकाश के साथ CO2 तथा जल (H2O) बनता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What type of flame do saturated hydrocarbons generally produce upon burning in sufficient air?",
+    "question_hi": "पर्याप्त वायु में जलने पर संतृप्त हाइड्रोकार्बन सामान्यतः किस प्रकार की ज्वाला देते हैं?",
+    "options_en": [
+      "Yellow sooty flame",
+      "Clean blue flame without soot",
+      "Green smoky flame",
+      "Red non-luminous flame with heavy smoke"
+    ],
+    "options_hi": [
+      "पीली कज्जली ज्वाला",
+      "बिना धुएँ की स्वच्छ नीली ज्वाला",
+      "हरी धुएँदार ज्वाला",
+      "भारी धुएँ के साथ लाल ज्वाला"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Saturated hydrocarbons generally burn completely in sufficient air to give a clean blue flame.",
+    "explanation_hi": "संतृप्त हाइड्रोकार्बन पर्याप्त वायु की उपस्थिति में पूर्णतः जलकर स्वच्छ नीली ज्वाला उत्पन्न करते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why do unsaturated carbon compounds generally burn with a yellow flame and produce lots of black smoke (soot)?",
+    "question_hi": "असंतृप्त कार्बन यौगिक सामान्यतः अत्यधिक काले धुएँ (कज्जल) के साथ पीली ज्वाला से क्यों जलते हैं?",
+    "options_en": [
+      "They have a higher percentage of carbon, leading to incomplete combustion in air",
+      "They have a higher percentage of hydrogen",
+      "They do not react with oxygen",
+      "They contain nitrogen impurities"
+    ],
+    "options_hi": [
+      "इनमें कार्बन का प्रतिशत अधिक होता है, जिससे वायु में अपूर्ण दहन होता है",
+      "इनमें हाइड्रोजन का प्रतिशत अधिक होता है",
+      "ये ऑक्सीजन से अभिक्रिया नहीं करते",
+      "इनमें नाइट्रोजन की अशुद्धियाँ होती हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Unsaturated compounds have a higher carbon-to-hydrogen ratio, so air alone does not oxidize all the carbon completely, leaving unburnt soot particles that glow yellow.",
+    "explanation_hi": "असंतृप्त यौगिकों में कार्बन का प्रतिशत अधिक होने से वायु की ऑक्सीजन में सभी कार्बन का पूर्ण दहन नहीं हो पाता, जिससे बिना जले कार्बन कण पीली ज्वाला और कालिख देते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "If the bottom of cooking vessels in a kitchen starts turning black over a gas stove, what does it indicate?",
+    "question_hi": "यदि गैस चूल्हे पर पकाते समय बर्तन की तली काली हो रही हो, तो यह क्या दर्शाता है?",
+    "options_en": [
+      "The fuel is burning completely",
+      "The gas has turned into liquid",
+      "The vessel is made of copper",
+      "The air holes are blocked and the fuel is wasting due to incomplete combustion"
+    ],
+    "options_hi": [
+      "ईंधन का पूर्ण दहन हो रहा है",
+      "गैस द्रव में बदल गई है",
+      "बर्तन तांबे का बना है",
+      "वायु के छिद्र अवरुद्ध हो गए हैं और अपूर्ण दहन से ईंधन व्यर्थ हो रहा है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Blackening of vessel bottoms shows sooty incomplete combustion caused by blocked air inlets restricting oxygen supply to the burner.",
+    "explanation_hi": "बर्तनों की तली का काला पड़ना दर्शाता है कि वायु छिद्र बंद हैं और ऑक्सीजन की कमी से ईंधन का अपूर्ण दहन (कालिख) हो रहा है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which substances are burnt in Activity 4.3 (camphor, naphthalene) to demonstrate a yellow sooty flame from unsaturated/aromatic carbon compounds?",
+    "question_hi": "असंतृप्त/एरोमैटिक कार्बन यौगिकों से पीली कज्जली ज्वाला दर्शाने के लिए क्रियाकलाप में किन पदार्थों को जलाया जाता है?",
+    "options_en": [
+      "Methane and ethanol",
+      "Propane and butane",
+      "Sodium chloride and sugar",
+      "Naphthalene and camphor"
+    ],
+    "options_hi": [
+      "मीथेन और एथेनॉल",
+      "प्रोपेन और ब्यूटेन",
+      "सोडियम क्लोराइड और चीनी",
+      "नैफ्थलीन और कपूर"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In NCERT Activity 4.3, burning camphor and naphthalene on a spatula produces a yellow smoky flame and deposits soot on a metal plate.",
+    "explanation_hi": "कपूर और नैफ्थलीन को जलाने पर पीली कज्जली ज्वाला निकलती है और धातु की प्लेट पर काली कालिख जमा हो जाती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why does coal or charcoal initially burn with a flame and later just glow red without a flame?",
+    "question_hi": "कोयला या चारकोल प्रारंभ में ज्वाला के साथ जलता है और बाद में बिना ज्वाला के केवल लाल अंगारे की तरह क्यों चमकता है?",
+    "options_en": [
+      "Oxygen stops reacting after 5 minutes",
+      "Solid carbon melts into water",
+      "A flame is produced only when gaseous substances burn; volatile substances burn off first",
+      "Coal turns into diamond on heating"
+    ],
+    "options_hi": [
+      "5 मिनट बाद ऑक्सीजन अभिक्रिया करना बंद कर देती है",
+      "ठोस कार्बन पिघलकर जल बन जाता है",
+      "ज्वाला केवल गैसीय पदार्थों के जलने पर उत्पन्न होती है; वाष्पशील गैसें पहले जलकर समाप्त हो जाती हैं",
+      "गर्म करने पर कोयला हीरे में बदल जाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A flame is produced only when gaseous substances burn. Once volatile gases in wood or coal escape and burn, the remaining solid carbon glows red without a flame.",
+    "explanation_hi": "केवल गैसीय पदार्थों के जलने पर ही ज्वाला उत्पन्न होती है। लकड़ी या कोयले की वाष्पशील गैसें जल जाने के बाद शेष ठोस कार्बन बिना ज्वाला के केवल लाल दहकता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What happens when ethanol is heated with alkaline potassium permanganate (KMnO4) or acidified potassium dichromate (K2Cr2O7)?",
+    "question_hi": "एथेनॉल को क्षारीय पोटैशियम परमैंगनेट (KMnO4) या अम्लीकृत पोटैशियम डाइक्रोमेट (K2Cr2O7) के साथ गर्म करने पर क्या बनता है?",
+    "options_en": [
+      "Ethene",
+      "Ethanoic acid",
+      "Methane",
+      "Ethane"
+    ],
+    "options_hi": [
+      "एथीन",
+      "एथेनॉइक अम्ल",
+      "मीथेन",
+      "एथेन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Alkaline KMnO4 and acidified K2Cr2O7 act as oxidizing agents, adding oxygen to ethanol (CH3CH2OH) to convert it into ethanoic acid (CH3COOH).",
+    "explanation_hi": "क्षारीय KMnO4 और अम्लीकृत K2Cr2O7 ऑक्सीकारक हैं, जो एथेनॉल को ऑक्सीकृत करके एथेनॉइक अम्ल (CH3COOH) में बदल देते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In the oxidation of ethanol to ethanoic acid using alkaline KMnO4, what role does alkaline KMnO4 play?",
+    "question_hi": "क्षारीय KMnO4 की सहायता से एथेनॉल के एथेनॉइक अम्ल में ऑक्सीकरण में KMnO4 की क्या भूमिका है?",
+    "options_en": [
+      "Oxidizing agent",
+      "Reducing agent",
+      "Dehydrating agent",
+      "Neutralizing base"
+    ],
+    "options_hi": [
+      "ऑक्सीकारक",
+      "अपचायक",
+      "निर्जलीकारक",
+      "उदासीनीकरण क्षार"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Substances like alkaline KMnO4 and acidified K2Cr2O7 supply oxygen to starting materials and are known as oxidizing agents.",
+    "explanation_hi": "क्षारीय KMnO4 और अम्लीकृत K2Cr2O7 जैसे पदार्थ अन्य पदार्थों को ऑक्सीजन देने की क्षमता रखते हैं, अतः इन्हें ऑक्सीकारक कहा जाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "When alkaline KMnO4 is added drop by drop to warm ethanol, why does the purple colour of KMnO4 initially disappear?",
+    "question_hi": "गर्म एथेनॉल में बूँद-बूँद क्षारीय KMnO4 मिलाने पर प्रारंभ में KMnO4 का बैंगनी रंग क्यों गायब हो जाता है?",
+    "options_en": [
+      "KMnO4 is consumed while oxidizing ethanol into ethanoic acid",
+      "KMnO4 evaporates due to heat",
+      "Ethanol bleaches all colours permanently",
+      "KMnO4 reacts with glass"
+    ],
+    "options_hi": [
+      "एथेनॉल को एथेनॉइक अम्ल में ऑक्सीकृत करने में KMnO4 प्रयुक्त हो जाता है",
+      "गर्मी से KMnO4 वाष्पित हो जाता है",
+      "एथेनॉल सभी रंगों को स्थायी रूप से विरंजित करता है",
+      "KMnO4 काँच से अभिक्रिया करता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Initially, purple MnO4- ions are consumed in oxidizing ethanol; once all ethanol is oxidized, further drops retain the purple colour.",
+    "explanation_hi": "प्रारंभ में एथेनॉल के ऑक्सीकरण में KMnO4 खर्च हो जाता है जिससे रंग गायब होता है; सारा एथेनॉल ऑक्सीकृत होने के बाद बैंगनी रंग बना रहता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which catalysts are commonly used in the hydrogenation (addition of H2) of unsaturated hydrocarbons and vegetable oils?",
+    "question_hi": "असंतृप्त हाइड्रोकार्बन और वनस्पति तेलों के हाइड्रोजनीकरण (H2 के संकलन) में सामान्यतः किन उत्प्रेरकों का उपयोग होता है?",
+    "options_en": [
+      "Sodium or Potassium",
+      "Zinc or Mercury",
+      "Conc. H2SO4 or HCl",
+      "Nickel (Ni) or Palladium (Pd)"
+    ],
+    "options_hi": [
+      "सोडियम या पोटैशियम",
+      "जिंक या मरकरी",
+      "सांद्र H2SO4 या HCl",
+      "निकेल (Ni) या पैलेडियम (Pd)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Unsaturated hydrocarbons add hydrogen in the presence of catalysts such as palladium (Pd) or nickel (Ni) to give saturated hydrocarbons.",
+    "explanation_hi": "पैलेडियम (Pd) या निकेल (Ni) जैसे उत्प्रेरकों की उपस्थिति में असंतृप्त हाइड्रोकार्बन हाइड्रोजन जोड़कर संतृप्त हाइड्रोकार्बन बनाते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the industrial process of converting liquid vegetable oils (unsaturated) into solid vanaspati ghee (saturated fats) called?",
+    "question_hi": "द्रव वनस्पति तेलों (असंतृप्त) को ठोस वनस्पति घी (संतृप्त वसा) में बदलने की औद्योगिक प्रक्रिया को क्या कहते हैं?",
+    "options_en": [
+      "Saponification",
+      "Esterification",
+      "Hydrogenation",
+      "Dehydration"
+    ],
+    "options_hi": [
+      "साबुनीकरण",
+      "एस्टरीकरण",
+      "हाइड्रोजनीकरण",
+      "निर्जलीकरण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Vegetable oils contain long unsaturated carbon chains; hydrogenation with H2 over a nickel catalyst converts them into saturated vegetable ghee.",
+    "explanation_hi": "वनस्पति तेलों में लंबी असंतृप्त कार्बन शृंखलाएँ होती हैं; निकेल उत्प्रेरक की उपस्थिति में हाइड्रोजनीकरण द्वारा इन्हें वनस्पति घी में बदला जाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why are vegetable oils generally considered healthier for cooking than animal fats?",
+    "question_hi": "भोजन पकाने के लिए जंतु वसा की तुलना में वनस्पति तेलों को सामान्यतः अधिक स्वास्थ्यवर्धक क्यों माना जाता है?",
+    "options_en": [
+      "Animal fats are unsaturated and evaporate fast",
+      "Vegetable oils contain unsaturated fatty acids, whereas animal fats contain saturated fatty acids which are harmful to health",
+      "Vegetable oils contain sodium chloride",
+      "Animal fats cannot be digested at all"
+    ],
+    "options_hi": [
+      "जंतु वसा असंतृप्त होती है और जल्दी उड़ जाती है",
+      "वनस्पति तेलों में असंतृप्त वसा अम्ल होते हैं, जबकि जंतु वसा में संतृप्त वसा अम्ल होते हैं जो स्वास्थ्य के लिए हानिकारक हैं",
+      "वनस्पति तेलों में सोडियम क्लोराइड होता है",
+      "जंतु वसा का पाचन बिल्कुल नहीं होता"
+    ],
+    "correct_index": 1,
+    "explanation_en": "NCERT notes that animal fats generally contain saturated fatty acids said to be harmful for health, so oils containing unsaturated fatty acids should be chosen for cooking.",
+    "explanation_hi": "जंतु वसा में सामान्यतः संतृप्त वसा अम्ल होते हैं जो स्वास्थ्य के लिए हानिकारक माने जाते हैं, अतः पकाने के लिए असंतृप्त वसा अम्ल वाले वनस्पति तेल चुनने चाहिए।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which chemical test is used to distinguish between saturated hydrocarbons (like butter/alkanes) and unsaturated hydrocarbons (like cooking oil/alkenes)?",
+    "question_hi": "संतृप्त हाइड्रोकार्बन और असंतृप्त हाइड्रोकार्बन (जैसे मक्खन और खाद्य तेल) के बीच अंतर करने के लिए किस रासायनिक परीक्षण का उपयोग किया जाता है?",
+    "options_en": [
+      "Blue litmus test",
+      "Bromine water test (decolourization of reddish-brown bromine)",
+      "Sodium bicarbonate test",
+      "Flame conductivity test"
+    ],
+    "options_hi": [
+      "नीला लिटमस परीक्षण",
+      "ब्रोमीन जल परीक्षण (लाल-भूरे ब्रोमीन का रंग उड़ना)",
+      "सोडियम बाइकार्बोनेट परीक्षण",
+      "ज्वाला चालकता परीक्षण"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unsaturated compounds undergo an addition reaction with bromine water, decolourizing its reddish-brown colour, whereas saturated compounds do not.",
+    "explanation_hi": "असंतृप्त यौगिक ब्रोमीन जल के साथ संकलन अभिक्रिया करके उसका लाल-भूरा रंग उड़ा देते हैं, जबकि संतृप्त यौगिक ऐसा नहीं करते।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which type of reaction do saturated hydrocarbons (like methane) undergo with chlorine in the presence of sunlight?",
+    "question_hi": "सूर्य के प्रकाश की उपस्थिति में संतृप्त हाइड्रोकार्बन (जैसे मीथेन) क्लोरीन के साथ किस प्रकार की अभिक्रिया करते हैं?",
+    "options_en": [
+      "Substitution reaction",
+      "Addition reaction",
+      "Neutralization reaction",
+      "Esterification reaction"
+    ],
+    "options_hi": [
+      "प्रतिस्थापन अभिक्रिया",
+      "संकलन अभिक्रिया",
+      "उदासीनीकरण अभिक्रिया",
+      "एस्टरीकरण अभिक्रिया"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Because alkanes are unreactive in the dark, chlorine replaces hydrogen atoms one by one in the presence of sunlight in a substitution reaction.",
+    "explanation_hi": "सूर्य के प्रकाश की उपस्थिति में क्लोरीन एक-एक करके मीथेन के हाइड्रोजन परमाणुओं को हटा देती है; इसे प्रतिस्थापन अभिक्रिया कहते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What are the products of the first step of the substitution reaction CH4 + Cl2 in the presence of sunlight?",
+    "question_hi": "सूर्य के प्रकाश में CH4 + Cl2 की प्रतिस्थापन अभिक्रिया के प्रथम चरण में क्या उत्पाद बनते हैं?",
+    "options_en": [
+      "C2H6 + HCl",
+      "CCl4 + H2",
+      "CH2Cl2 + H2O",
+      "CH3Cl + HCl"
+    ],
+    "options_hi": [
+      "C2H6 + HCl",
+      "CCl4 + H2",
+      "CH2Cl2 + H2O",
+      "CH3Cl + HCl"
+    ],
+    "correct_index": 3,
+    "explanation_en": "CH4 + Cl2 --(sunlight)--> CH3Cl (chloromethane) + HCl.",
+    "explanation_hi": "CH4 + Cl2 --(सूर्य का प्रकाश)--> CH3Cl (क्लोरोमीथेन) + HCl बनता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which hydrocarbon among the following will undergo an ADDITION reaction with hydrogen?",
+    "question_hi": "निम्नलिखित में से कौन-सा हाइड्रोकार्बन हाइड्रोजन के साथ संकलन (योग) अभिक्रिया करेगा?",
+    "options_en": [
+      "CH4",
+      "C2H6",
+      "C3H6",
+      "C4H10"
+    ],
+    "options_hi": [
+      "CH4",
+      "C2H6",
+      "C3H6",
+      "C4H10"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Only unsaturated hydrocarbons undergo addition reactions. C3H6 (propene) is unsaturated, while CH4, C2H6, and C4H10 are saturated alkanes.",
+    "explanation_hi": "केवल असंतृप्त हाइड्रोकार्बन ही संकलन अभिक्रिया करते हैं। C3H6 (प्रोपीन) असंतृप्त है, जबकि अन्य तीनों संतृप्त ऐल्केन हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the role of a catalyst like Nickel in the hydrogenation of ethene to ethane?",
+    "question_hi": "एथीन से एथेन बनाने के हाइड्रोजनीकरण में निकेल जैसे उत्प्रेरक की क्या भूमिका होती है?",
+    "options_en": [
+      "It is permanently consumed to form nickel hydride",
+      "It lowers the mass of ethane formed",
+      "It changes the rate of reaction without itself undergoing any permanent change",
+      "It supplies oxygen to the reaction"
+    ],
+    "options_hi": [
+      "यह स्थायी रूप से खर्च होकर निकेल हाइड्राइड बनाता है",
+      "यह बनने वाले एथेन का द्रव्यमान कम करता है",
+      "यह स्वयं में कोई स्थायी परिवर्तन हुए बिना अभिक्रिया की दर को प्रभावित करता है",
+      "यह अभिक्रिया को ऑक्सीजन प्रदान करता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Catalysts are substances that cause a reaction to occur or proceed at a different rate without the reaction itself being affected.",
+    "explanation_hi": "उत्प्रेरक वे पदार्थ हैं जिनके कारण अभिक्रिया भिन्न दर से आगे बढ़ती है और जो स्वयं अभिक्रिया से अप्रभावित रहते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which gas is primarily responsible for acid rain when fossil fuels like coal and petroleum are burnt?",
+    "question_hi": "कोयला और पेट्रोलियम जैसे जीवाश्म ईंधनों के जलने पर अम्लीय वर्षा के लिए मुख्य रूप से कौन-सी गैसें उत्तरदायी होती हैं?",
+    "options_en": [
+      "Oxygen and Hydrogen",
+      "Oxides of sulphur and nitrogen",
+      "Helium and Neon",
+      "Methane and Ethane"
+    ],
+    "options_hi": [
+      "ऑक्सीजन और हाइड्रोजन",
+      "सल्फर और नाइट्रोजन के ऑक्साइड",
+      "हीलियम और नियॉन",
+      "मीथेन और एथेन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Combustion of coal and petroleum releases oxides of sulphur and nitrogen, which are major pollutants causing acid rain.",
+    "explanation_hi": "कोयले और पेट्रोलियम के दहन से सल्फर और नाइट्रोजन के ऑक्साइड मुक्त होते हैं, जो वायु प्रदूषण और अम्ल वर्षा के प्रमुख कारण हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What product is formed when propene (CH3-CH=CH2) reacts with H2 in the presence of a nickel catalyst?",
+    "question_hi": "निकेल उत्प्रेरक की उपस्थिति में प्रोपीन (CH3-CH=CH2) की H2 से अभिक्रिया होने पर क्या बनता है?",
+    "options_en": [
+      "Propane",
+      "Propyne",
+      "Propanol",
+      "Ethane"
+    ],
+    "options_hi": [
+      "प्रोपेन",
+      "प्रोपाइन",
+      "प्रोपेनॉल",
+      "एथेन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Hydrogen adds across the double bond of propene (C3H6 + H2 -> C3H8), forming saturated propane.",
+    "explanation_hi": "प्रोपीन के द्विआबंध पर हाइड्रोजन जुड़कर (C3H6 + H2 -> C3H8) संतृप्त प्रोपेन बनाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In the balanced equation for complete combustion of methane: CH4 + x O2 -> CO2 + y H2O, what are the values of x and y?",
+    "question_hi": "मीथेन के पूर्ण दहन के संतुलित समीकरण CH4 + x O2 -> CO2 + y H2O में x और y के मान क्या हैं?",
+    "options_en": [
+      "x = 1, y = 2",
+      "x = 3, y = 2",
+      "x = 2, y = 1",
+      "x = 2, y = 2"
+    ],
+    "options_hi": [
+      "x = 1, y = 2",
+      "x = 3, y = 2",
+      "x = 2, y = 1",
+      "x = 2, y = 2"
+    ],
+    "correct_index": 3,
+    "explanation_en": "CH4 + 2O2 -> CO2 + 2H2O + heat and light; thus x = 2 and y = 2.",
+    "explanation_hi": "संतुलित समीकरण CH4 + 2O2 -> CO2 + 2H2O + ऊष्मा और प्रकाश है, अतः x = 2 और y = 2 होगा।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the molecular formula of ethanol?",
+    "question_hi": "एथेनॉल का आण्विक सूत्र क्या है?",
+    "options_en": [
+      "CH3OH",
+      "CH3COOH",
+      "C3H7OH",
+      "C2H5OH"
+    ],
+    "options_hi": [
+      "CH3OH",
+      "CH3COOH",
+      "C3H7OH",
+      "C2H5OH"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Ethanol has 2 carbon atoms and an -OH functional group, giving the formula CH3CH2OH or C2H5OH.",
+    "explanation_hi": "एथेनॉल में 2 कार्बन परमाणु और -OH समूह होता है, इसका सूत्र CH3CH2OH या C2H5OH है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What are the melting point and boiling point of pure ethanol according to the NCERT textbook?",
+    "question_hi": "NCERT पाठ्यपुस्तक के अनुसार शुद्ध एथेनॉल का गलनांक और क्वथनांक कितना होता है?",
+    "options_en": [
+      "mp 290 K, bp 391 K",
+      "mp 90 K, bp 111 K",
+      "mp 156 K, bp 351 K",
+      "mp 209 K, bp 334 K"
+    ],
+    "options_hi": [
+      "गलनांक 290 K, क्वथनांक 391 K",
+      "गलनांक 90 K, क्वथनांक 111 K",
+      "गलनांक 156 K, क्वथनांक 351 K",
+      "गलनांक 209 K, क्वथनांक 334 K"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Ethanol melts at 156 K and boils at 351 K (about 78 degrees C), so it is a liquid at room temperature.",
+    "explanation_hi": "एथेनॉल का गलनांक 156 K और क्वथनांक 351 K (लगभग 78°C) होता है, इसलिए यह कमरे के ताप पर द्रव है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In what proportion is ethanol soluble in water?",
+    "question_hi": "एथेनॉल जल में किस अनुपात में विलेय (घुलनशील) होता है?",
+    "options_en": [
+      "Completely insoluble in water",
+      "Soluble in water in all proportions",
+      "Soluble only above 80 degrees C",
+      "Only 5% soluble"
+    ],
+    "options_hi": [
+      "जल में पूर्णतः अघुलनशील",
+      "जल में सभी अनुपातों में घुलनशील",
+      "केवल 80°C से ऊपर घुलनशील",
+      "केवल 5% घुलनशील"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Ethanol is a good solvent and is completely miscible (soluble) in water in all proportions.",
+    "explanation_hi": "एथेनॉल एक अच्छा विलायक है और जल में सभी अनुपातों में पूर्णतः घुलनशील है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why is ethanol widely used in medicines such as tincture of iodine, cough syrups, and many tonics?",
+    "question_hi": "टिंचर आयोडीन, कफ सिरप और अनेक टॉनिक जैसी औषधियों में एथेनॉल का व्यापक उपयोग क्यों किया जाता है?",
+    "options_en": [
+      "Because it is a good solvent",
+      "Because it is a solid catalyst",
+      "Because it acts as a strong mineral acid",
+      "Because it turns litmus blue"
+    ],
+    "options_hi": [
+      "क्योंकि यह एक अच्छा विलायक है",
+      "क्योंकि यह एक ठोस उत्प्रेरक है",
+      "क्योंकि यह एक प्रबल खनिज अम्ल है",
+      "क्योंकि यह लिटमस को नीला कर देता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Because ethanol is an excellent solvent for many organic medicinal compounds, it is used in tincture iodine, cough syrups, and tonics.",
+    "explanation_hi": "एक उत्तम विलायक होने के कारण एथेनॉल का उपयोग टिंचर आयोडीन, कफ सिरप और कई टॉनिक में किया जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which gas is evolved when a small piece of sodium metal is dropped into pure ethanol?",
+    "question_hi": "शुद्ध एथेनॉल में सोडियम धातु का एक छोटा टुकड़ा डालने पर कौन-सी गैस निकलती है?",
+    "options_en": [
+      "Hydrogen",
+      "Carbon dioxide",
+      "Oxygen",
+      "Methane"
+    ],
+    "options_hi": [
+      "हाइड्रोजन",
+      "कार्बन डाइऑक्साइड",
+      "ऑक्सीजन",
+      "मीथेन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "2Na + 2CH3CH2OH -> 2CH3CH2O-Na+ (sodium ethoxide) + H2(g); hydrogen gas bubbles are evolved and burn with a pop sound.",
+    "explanation_hi": "2Na + 2CH3CH2OH -> 2CH3CH2ONa (सोडियम एथॉक्साइड) + H2(g); इसमें हाइड्रोजन गैस निकलती है जो फट-फट ध्वनि के साथ जलती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the name of the ionic compound CH3CH2O-Na+ formed when sodium reacts with ethanol?",
+    "question_hi": "सोडियम की एथेनॉल से अभिक्रिया द्वारा बनने वाले आयनिक यौगिक CH3CH2ONa का नाम क्या है?",
+    "options_en": [
+      "Sodium ethanoate",
+      "Sodium carbonate",
+      "Sodium methoxide",
+      "Sodium ethoxide"
+    ],
+    "options_hi": [
+      "सोडियम एथेनोएट",
+      "सोडियम कार्बोनेट",
+      "सोडियम मेथॉक्साइड",
+      "सोडियम एथॉक्साइड"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Reaction of ethanol with sodium yields hydrogen gas and sodium ethoxide (CH3CH2O-Na+).",
+    "explanation_hi": "एथेनॉल और सोडियम की अभिक्रिया से हाइड्रोजन गैस तथा सोडियम एथॉक्साइड (CH3CH2ONa) बनता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What product is formed when ethanol is heated at 443 K with excess concentrated sulphuric acid (H2SO4)?",
+    "question_hi": "एथेनॉल को 443 K ताप पर आधिक्य सांद्र सल्फ्यूरिक अम्ल (H2SO4) के साथ गर्म करने पर क्या उत्पाद बनता है?",
+    "options_en": [
+      "Ethane",
+      "Ethyne",
+      "Ethene",
+      "Ethanoic acid"
+    ],
+    "options_hi": [
+      "एथेन",
+      "एथाइन",
+      "एथीन",
+      "एथेनॉइक अम्ल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Heating ethanol at 443 K with excess conc. H2SO4 causes dehydration of ethanol to give ethene (CH2=CH2) and H2O.",
+    "explanation_hi": "443 K पर आधिक्य सांद्र H2SO4 के साथ गर्म करने पर एथेनॉल का निर्जलीकरण होता है और एथीन (CH2=CH2) तथा जल बनता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In the conversion of ethanol to ethene using hot concentrated H2SO4 at 443 K, what role does concentrated H2SO4 play?",
+    "question_hi": "443 K पर गर्म सांद्र H2SO4 द्वारा एथेनॉल से एथीन बनने की अभिक्रिया में सांद्र H2SO4 किस रूप में कार्य करता है?",
+    "options_en": [
+      "Oxidizing agent",
+      "Dehydrating agent",
+      "Reducing agent",
+      "Hydrogenating agent"
+    ],
+    "options_hi": [
+      "ऑक्सीकारक",
+      "निर्जलीकारक (डिहाइड्रेटिंग एजेंट)",
+      "अपचायक",
+      "हाइड्रोजनीकरण कारक"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Concentrated H2SO4 removes a water molecule from ethanol, so it acts as a dehydrating agent.",
+    "explanation_hi": "सांद्र H2SO4 एथेनॉल से जल का एक अणु बाहर निकाल देता है, अतः यह निर्जलीकारक के रूप में कार्य करता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is 'absolute alcohol'?",
+    "question_hi": "'परिशुद्ध ऐल्कोहॉल' (Absolute alcohol) किसे कहते हैं?",
+    "options_en": [
+      "50% ethanol in water",
+      "100% pure ethanol",
+      "Ethanol mixed with methanol",
+      "Ethanoic acid in water"
+    ],
+    "options_hi": [
+      "जल में 50% एथेनॉल",
+      "100% शुद्ध एथेनॉल",
+      "मेथेनॉल मिश्रित एथेनॉल",
+      "जल में एथेनॉइक अम्ल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "100% pure ethanol (free from water) is referred to as absolute alcohol.",
+    "explanation_hi": "100% शुद्ध (जलरहित) एथेनॉल को परिशुद्ध ऐल्कोहॉल (Absolute alcohol) कहा जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why is industrial ethanol mixed with poisonous substances like methanol and dyes (such as copper sulphate) to make 'denatured alcohol'?",
+    "question_hi": "औद्योगिक एथेनॉल में मेथेनॉल जैसे विषैले पदार्थ और रंजक (जैसे कॉपर सल्फेट) मिलाकर 'विकृत ऐल्कोहॉल' (Denatured alcohol) क्यों बनाया जाता है?",
+    "options_en": [
+      "To prevent its misuse for drinking purposes",
+      "To increase its boiling point",
+      "To turn it into vinegar",
+      "To make it freeze easily"
+    ],
+    "options_hi": [
+      "पेय के रूप में इसके दुरुपयोग को रोकने के लिए",
+      "इसका क्वथनांक बढ़ाने के लिए",
+      "इसे सिरका में बदलने के लिए",
+      "इसे आसानी से जमाने के लिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Ethanol is an important industrial solvent; to prevent people from drinking industrial supply, poisonous methanol and blue dyes are added to denature it.",
+    "explanation_hi": "औद्योगिक उपयोग के एथेनॉल का पीने में दुरुपयोग रोकने के लिए इसमें मेथेनॉल और नीला रंजक मिलाकर इसे अयोग्य (विकृत) बनाया जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why can consuming even a small quantity of methanol (CH3OH) be fatal or cause permanent blindness?",
+    "question_hi": "मेथेनॉल (CH3OH) की थोड़ी-सी मात्रा का भी सेवन प्राणघातक या स्थायी अंधेपन का कारण क्यों बन सकता है?",
+    "options_en": [
+      "Methanol freezes inside the stomach",
+      "Methanol stops oxygen transport like CO2",
+      "Methanol turns into diamond in blood",
+      "In the liver, methanol is oxidized to methanal, which coagulates cell protoplasm and damages the optic nerve"
+    ],
+    "options_hi": [
+      "मेथेनॉल पेट के अंदर जम जाता है",
+      "मेथेनॉल CO2 की तरह ऑक्सीजन रोकता है",
+      "मेथेनॉल रक्त में हीरे में बदल जाता है",
+      "यकृत में मेथेनॉल ऑक्सीकृत होकर मेथेनैल बनाता है, जो कोशिकाओं के प्रोटोप्लाज्म को स्कंदित कर ऑप्टिक तंत्रिका को नष्ट करता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Methanol is oxidized to methanal in the liver. Methanal reacts rapidly with cell components, coagulates protoplasm (like an egg cooking), and damages the optic nerve causing blindness.",
+    "explanation_hi": "यकृत में मेथेनॉल मेथेनैल में ऑक्सीकृत हो जाता है, जो कोशिकाओं के घटकों से अभिक्रिया कर प्रोटोप्लाज्म को स्कंदित कर देता है और ऑप्टिक तंत्रिका को प्रभावित कर अंधापन लाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How does consumption of large quantities of ethanol affect the human nervous system?",
+    "question_hi": "अधिक मात्रा में एथेनॉल के सेवन से मानव तंत्रिका तंत्र पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "It speeds up metabolic processes and improves coordination",
+      "It strengthens the optic nerve",
+      "It slows metabolic processes and depresses the central nervous system",
+      "It increases muscle coordination"
+    ],
+    "options_hi": [
+      "यह उपापचयी प्रक्रियाओं को तेज करता है और समन्वय बढ़ाता है",
+      "यह ऑप्टिक तंत्रिका को मजबूत करता है",
+      "यह उपापचयी प्रक्रियाओं को धीमा करता है और केंद्रीय तंत्रिका तंत्र को कमजोर करता है",
+      "यह मांसपेशियों का समन्वय बढ़ाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Large quantities of ethanol slow metabolic processes and depress the central nervous system, causing lack of coordination, mental confusion, drowsiness, and stupor.",
+    "explanation_hi": "अधिक एथेनॉल के सेवन से उपापचयी प्रक्रियाएँ धीमी पड़ जाती हैं और केंद्रीय तंत्रिका तंत्र कमजोर हो जाता है, जिससे समन्वय की कमी और मानसिक भ्रम होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which agricultural byproduct is fermented to produce ethanol on a large scale for use as a clean fuel additive?",
+    "question_hi": "स्वच्छ ईंधन योज्य के रूप में बड़े पैमाने पर एथेनॉल के उत्पादन के लिए किस कृषि उपोत्पाद का किण्वन किया जाता है?",
+    "options_en": [
+      "Wheat husk",
+      "Mustard oil cake",
+      "Molasses from sugarcane",
+      "Dry pine needles"
+    ],
+    "options_hi": [
+      "गेहूँ का भूसा",
+      "सरसों की खली",
+      "गन्ने का शीरा (मोलासेस)",
+      "सूखी चीड़ की पत्तियाँ"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Sugarcane plants efficiently convert sunlight into chemical energy; sugarcane juice makes molasses, which is fermented to produce ethanol (alcohol).",
+    "explanation_hi": "गन्ने के रस से प्राप्त शीरे (मोलासेस) का किण्वन करके बड़े पैमाने पर एथेनॉल तैयार किया जाता है, जिसे पेट्रोल में मिलाकर स्वच्छ ईंधन के रूप में उपयोग करते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What are the products when ethanol burns completely in air?",
+    "question_hi": "वायु में एथेनॉल के पूर्ण दहन से क्या उत्पाद बनते हैं?",
+    "options_en": [
+      "Ethanoic acid and H2",
+      "CO2 and H2O only (with heat and light)",
+      "Methane and O2",
+      "Ethene and CO"
+    ],
+    "options_hi": [
+      "एथेनॉइक अम्ल और H2",
+      "केवल CO2 और H2O (ऊष्मा एवं प्रकाश के साथ)",
+      "मीथेन और O2",
+      "एथीन और CO"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Ethanol burns cleanly in sufficient oxygen to form only carbon dioxide and water: C2H5OH + 3O2 -> 2CO2 + 3H2O.",
+    "explanation_hi": "पर्याप्त ऑक्सीजन में एथेनॉल स्वच्छता से जलकर केवल कार्बन डाइऑक्साइड और जल (C2H5OH + 3O2 -> 2CO2 + 3H2O) देता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What effect does pure ethanol have on dry red or blue litmus paper?",
+    "question_hi": "शुद्ध एथेनॉल का शुष्क लाल या नीले लिटमस पत्र पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "No change in colour of either litmus paper",
+      "Turns red litmus blue",
+      "Turns blue litmus red",
+      "Bleaches both litmus papers white"
+    ],
+    "options_hi": [
+      "दोनों में से किसी भी लिटमस के रंग में कोई परिवर्तन नहीं होता",
+      "लाल लिटमस को नीला करता है",
+      "नीले लिटमस को लाल करता है",
+      "दोनों लिटमस पत्रों को सफेद कर देता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Ethanol is neutral toward litmus paper (unlike carboxylic acids), so it causes no colour change.",
+    "explanation_hi": "एथेनॉल लिटमस के प्रति उदासीन होता है, इसलिए यह लाल या नीले किसी भी लिटमस पत्र का रंग नहीं बदलता।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How can ethanol be converted back into ethane in two steps?",
+    "question_hi": "दो चरणों में एथेनॉल को एथेन में कैसे परिवर्तित किया जा सकता है?",
+    "options_en": [
+      "Oxidation with KMnO4 followed by reaction with NaOH",
+      "Reaction with Cl2 in sunlight followed by water",
+      "Reaction with Na followed by esterification",
+      "Dehydration with hot conc. H2SO4 to ethene, followed by hydrogenation over Ni"
+    ],
+    "options_hi": [
+      "KMnO4 से ऑक्सीकरण फिर NaOH से अभिक्रिया",
+      "सूर्य के प्रकाश में Cl2 से अभिक्रिया फिर जल",
+      "Na से अभिक्रिया फिर एस्टरीकरण",
+      "गर्म सांद्र H2SO4 से निर्जलीकरण द्वारा एथीन, फिर Ni की उपस्थिति में हाइड्रोजनीकरण"
+    ],
+    "correct_index": 3,
+    "explanation_en": "First dehydrate ethanol (443 K, conc. H2SO4) to ethene (C2H4), then hydrogenate ethene with H2/Ni to get ethane (C2H6).",
+    "explanation_hi": "पहले 443 K पर सांद्र H2SO4 से एथेनॉल का निर्जलीकरण कर एथीन बनाते हैं, फिर Ni उत्प्रेरक की उपस्थिति में H2 जोड़कर एथेन प्राप्त करते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which chemical reaction distinguishes ethanol from ethanoic acid using sodium hydrogen carbonate (NaHCO3)?",
+    "question_hi": "सोडियम हाइड्रोजनकार्बोनेट (NaHCO3) के उपयोग से एथेनॉल और एथेनॉइक अम्ल में अंतर कैसे किया जाता है?",
+    "options_en": [
+      "Ethanol gives CO2 brisk effervescence while ethanoic acid does not",
+      "Ethanol forms a yellow precipitate",
+      "Both give hydrogen gas",
+      "Ethanoic acid gives brisk effervescence of CO2 while ethanol does not react"
+    ],
+    "options_hi": [
+      "एथेनॉल CO2 की तीव्र बुदबुदाहट देता है जबकि एथेनॉइक अम्ल नहीं",
+      "एथेनॉल पीला अवक्षेप बनाता है",
+      "दोनों हाइड्रोजन गैस देते हैं",
+      "एथेनॉइक अम्ल CO2 की तीव्र बुदबुदाहट देता है जबकि एथेनॉल अभिक्रिया नहीं करता"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Ethanoic acid reacts with NaHCO3 to liberate CO2 gas with brisk effervescence, whereas ethanol does not react with NaHCO3.",
+    "explanation_hi": "एथेनॉइक अम्ल NaHCO3 के साथ तीव्र बुदबुदाहट के साथ CO2 गैस मुक्त करता है, जबकि एथेनॉल NaHCO3 से कोई अभिक्रिया नहीं करता।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which country uses a mixture of petrol and alcohol (ethanol) extensively as a cleaner motor fuel?",
+    "question_hi": "NCERT के अनुसार किस देश में पेट्रोल में ऐल्कोहॉल (एथेनॉल) मिलाकर स्वच्छ ईंधन के रूप में व्यापक उपयोग किया जाता रहा है?",
+    "options_en": [
+      "Norway",
+      "Japan",
+      "Brazil",
+      "Egypt"
+    ],
+    "options_hi": [
+      "नॉर्वे",
+      "जापान",
+      "ब्राजील",
+      "मिस्र"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Brazil has famously used ethanol-blended petrol (derived from sugarcane) as a cleaner motor fuel.",
+    "explanation_hi": "ब्राजील में गन्ने से प्राप्त एथेनॉल को पेट्रोल में मिलाकर स्वच्छ मोटर ईंधन के रूप में बड़े पैमाने पर उपयोग किया जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which of the following is the correct balanced equation for the dehydration of ethanol?",
+    "question_hi": "एथेनॉल के निर्जलीकरण का सही संतुलित समीकरण निम्नलिखित में से कौन-सा है?",
+    "options_en": [
+      "CH3CH2OH --(Hot conc. H2SO4)--> CH≡CH + 2H2O",
+      "CH3CH2OH --(Hot conc. H2SO4)--> CH2=CH2 + H2O",
+      "CH3CH2OH + H2O --> CH3COOH + H2",
+      "2CH3CH2OH --> C4H10 + H2O"
+    ],
+    "options_hi": [
+      "CH3CH2OH --(गर्म सांद्र H2SO4)--> CH≡CH + 2H2O",
+      "CH3CH2OH --(गर्म सांद्र H2SO4)--> CH2=CH2 + H2O",
+      "CH3CH2OH + H2O --> CH3COOH + H2",
+      "2CH3CH2OH --> C4H10 + H2O"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Dehydration of ethanol with hot concentrated H2SO4 at 443 K removes one H2O molecule to form ethene (CH2=CH2).",
+    "explanation_hi": "443 K पर गर्म सांद्र H2SO4 की उपस्थिति में एथेनॉल से एक जल अणु निकलने पर एथीन (CH2=CH2) और H2O बनता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which property makes ethanol useful in spirit lamps and antifreeze mixtures in cold countries?",
+    "question_hi": "कौन-सा गुण एथेनॉल को ठंडे देशों में स्पिरिट लैंप और एंटीफ्रीज मिश्रणों में उपयोगी बनाता है?",
+    "options_en": [
+      "Very low freezing/melting point of 156 K (-117 degrees C) and clean combustion",
+      "High melting point of 290 K",
+      "Ability to turn lime water milky",
+      "High electrical conductivity"
+    ],
+    "options_hi": [
+      "156 K (-117°C) का अत्यंत कम हिमांक और स्वच्छ दहन",
+      "290 K का उच्च गलनांक",
+      "चूने के पानी को दूधिया करने की क्षमता",
+      "उच्च विद्युत चालकता"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Ethanol's very low freezing point (156 K) keeps it liquid in extreme cold, and it burns cleanly without soot.",
+    "explanation_hi": "एथेनॉल का हिमांक (156 K) बहुत कम होने से यह अत्यधिक ठंड में भी द्रव रहता है और बिना धुएँ के स्वच्छ जलता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What percentage aqueous solution of ethanoic (acetic) acid is commonly known as vinegar?",
+    "question_hi": "एथेनॉइक (एसीटिक) अम्ल के कितने प्रतिशत जलीय विलयन को सामान्यतः सिरका (विनेगर) कहा जाता है?",
+    "options_en": [
+      "5-8%",
+      "1-2%",
+      "25-30%",
+      "95-100%"
+    ],
+    "options_hi": [
+      "5-8%",
+      "1-2%",
+      "25-30%",
+      "95-100%"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A 5-8% solution of acetic acid (ethanoic acid) in water is called vinegar and is widely used as a preservative in pickles.",
+    "explanation_hi": "जल में एसीटिक अम्ल के 5-8% विलयन को सिरका कहते हैं, जिसका उपयोग अचार में परिरक्षक के रूप में होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why is pure ethanoic acid often called 'glacial acetic acid'?",
+    "question_hi": "शुद्ध एथेनॉइक अम्ल को प्रायः 'ग्लेशियल एसीटिक अम्ल' क्यों कहा जाता है?",
+    "options_en": [
+      "It is obtained directly from glaciers",
+      "It boils below 273 K",
+      "It turns blue like ice",
+      "Its melting point is 290 K (17 degrees C), so it often freezes during winter in cold climates"
+    ],
+    "options_hi": [
+      "यह सीधे हिमनदों से प्राप्त होता है",
+      "यह 273 K से नीचे उबलता है",
+      "यह बर्फ की तरह नीला दिखता है",
+      "इसका गलनांक 290 K (17°C) है, इसलिए ठंडे प्रदेशों में शीत ऋतु में यह प्रायः जम जाता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The melting point of pure ethanoic acid is 290 K, so it freezes into ice-like crystals in cold winter climates, earning the name glacial acetic acid.",
+    "explanation_hi": "शुद्ध एथेनॉइक अम्ल का गलनांक 290 K होता है, अतः ठंडी जलवायु में शीत ऋतु में यह बर्फ जैसा जम जाता है; इसलिए इसे ग्लेशियल एसीटिक अम्ल कहते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How does the acidic strength of ethanoic acid compare with hydrochloric acid (HCl) of the same concentration?",
+    "question_hi": "समान सांद्रता पर एथेनॉइक अम्ल की अम्लीय प्रबलता की तुलना हाइड्रोक्लोरिक अम्ल (HCl) से कैसे की जाती है?",
+    "options_en": [
+      "Ethanoic acid is stronger than HCl",
+      "Both are equally strong acids",
+      "Ethanoic acid is a weak acid (partially ionized), whereas HCl is a strong mineral acid (completely ionized)",
+      "Ethanoic acid is neutral and not acidic"
+    ],
+    "options_hi": [
+      "एथेनॉइक अम्ल HCl से अधिक प्रबल है",
+      "दोनों समान रूप से प्रबल अम्ल हैं",
+      "एथेनॉइक अम्ल एक दुर्बल अम्ल (आंशिक आयनित) है, जबकि HCl एक प्रबल खनिज अम्ल (पूर्ण आयनित) है",
+      "एथेनॉइक अम्ल उदासीन है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Unlike mineral acids like HCl which are completely ionized, carboxylic acids like ethanoic acid are weak acids and ionize only partially in water.",
+    "explanation_hi": "HCl जैसे खनिज अम्ल पूर्णतः आयनित होते हैं, जबकि एथेनॉइक अम्ल जैसे कार्बोक्सिलिक अम्ल जल में आंशिक रूप से आयनित होने वाले दुर्बल अम्ल हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What sweet-smelling class of compounds is formed when a carboxylic acid reacts with an alcohol in the presence of an acid catalyst?",
+    "question_hi": "अम्ल उत्प्रेरक की उपस्थिति में कार्बोक्सिलिक अम्ल और ऐल्कोहॉल की अभिक्रिया से बनने वाले मीठी गंध वाले यौगिकों के वर्ग को क्या कहते हैं?",
+    "options_en": [
+      "Ketones",
+      "Esters",
+      "Aldehydes",
+      "Soaps"
+    ],
+    "options_hi": [
+      "कीटोन",
+      "एस्टर",
+      "ऐल्डिहाइड",
+      "साबुन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Reaction between a carboxylic acid and an alcohol in the presence of an acid catalyst (conc. H2SO4) produces a sweet-smelling ester and water (esterification).",
+    "explanation_hi": "अम्ल उत्प्रेरक की उपस्थिति में कार्बोक्सिलिक अम्ल और ऐल्कोहॉल की अभिक्रिया से मीठी गंध वाले एस्टर और जल बनते हैं; इसे एस्टरीकरण कहते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which ester is formed when ethanoic acid reacts with absolute ethanol in the presence of concentrated H2SO4?",
+    "question_hi": "सांद्र H2SO4 की उपस्थिति में एथेनॉइक अम्ल की शुद्ध एथेनॉल से अभिक्रिया होने पर कौन-सा एस्टर बनता है?",
+    "options_en": [
+      "Methyl ethanoate",
+      "Ethyl ethanoate",
+      "Ethyl methanoate",
+      "Sodium ethanoate"
+    ],
+    "options_hi": [
+      "मेथिल एथेनोएट",
+      "एथिल एथेनोएट",
+      "एथिल मेथेनोएट",
+      "सोडियम एथेनोएट"
+    ],
+    "correct_index": 1,
+    "explanation_en": "CH3COOH + CH3CH2OH --(Acid)--> CH3COOC2H5 (ethyl ethanoate) + H2O.",
+    "explanation_hi": "CH3COOH + CH3CH2OH --(अम्ल)--> CH3COOC2H5 (एथिल एथेनोएट) + H2O बनता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "For which practical applications are esters widely used?",
+    "question_hi": "एस्टरों का व्यापक उपयोग किन व्यावहारिक कार्यों में किया जाता है?",
+    "options_en": [
+      "Making perfumes and as flavouring agents",
+      "Making electrodes and lubricants",
+      "Bleaching cotton clothes",
+      "Hardening vegetable oils"
+    ],
+    "options_hi": [
+      "इत्र (परफ्यूम) बनाने तथा स्वाद उत्पन्न करने वाले कारकों के रूप में",
+      "इलेक्ट्रोड और स्नेहक बनाने में",
+      "सूती कपड़ों के विरंजन में",
+      "वनस्पति तेलों को कठोर बनाने में"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Because esters have pleasant, fruity/sweet smells, they are used in making perfumes and as flavouring agents.",
+    "explanation_hi": "मीठी और फल जैसी सुगंध के कारण एस्टरों का उपयोग इत्र (परफ्यूम) बनाने और खाद्य पदार्थों में स्वाद कारक के रूप में होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What happens when an ester (such as ethyl ethanoate) is treated with sodium hydroxide (NaOH) solution?",
+    "question_hi": "जब किसी एस्टर (जैसे एथिल एथेनोएट) की अभिक्रिया सोडियम हाइड्रॉक्साइड (NaOH) विलयन से कराई जाती है, तो क्या प्राप्त होता है?",
+    "options_en": [
+      "Only carboxylic acid and CO2",
+      "Sodium metal and methane",
+      "Ethene and water",
+      "The original alcohol and sodium salt of the carboxylic acid"
+    ],
+    "options_hi": [
+      "केवल कार्बोक्सिलिक अम्ल और CO2",
+      "सोडियम धातु और मीथेन",
+      "एथीन और जल",
+      "मूल ऐल्कोहॉल तथा कार्बोक्सिलिक अम्ल का सोडियम लवण"
+    ],
+    "correct_index": 3,
+    "explanation_en": "On treating with NaOH (an alkali), an ester is converted back to the alcohol and sodium salt of carboxylic acid: CH3COOC2H5 + NaOH -> C2H5OH + CH3COONa.",
+    "explanation_hi": "क्षार (NaOH) से उपचार करने पर एस्टर पुनः ऐल्कोहॉल और कार्बोक्सिलिक अम्ल के सोडियम लवण में बदल जाता है: CH3COOC2H5 + NaOH -> C2H5OH + CH3COONa।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why is the alkaline hydrolysis of an ester to form an alcohol and sodium salt of carboxylic acid called 'saponification'?",
+    "question_hi": "क्षार द्वारा एस्टर के जल-अपघटन से ऐल्कोहॉल और कार्बोक्सिलिक अम्ल का सोडियम लवण बनने की अभिक्रिया को 'साबुनीकरण' क्यों कहते हैं?",
+    "options_en": [
+      "Because it produces vinegar",
+      "Because it creates foam without water",
+      "Because this reaction is used in the preparation of soap from fats/oils (esters)",
+      "Because it requires sulphuric acid"
+    ],
+    "options_hi": [
+      "क्योंकि इससे सिरका बनता है",
+      "क्योंकि यह बिना जल के झाग बनाती है",
+      "क्योंकि इस अभिक्रिया का उपयोग वसा/तेलों (एस्टर) से साबुन बनाने में किया जाता है",
+      "क्योंकि इसमें सल्फ्यूरिक अम्ल की आवश्यकता होती है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Fats and oils are esters of long-chain carboxylic acids; treating them with NaOH/KOH yields soap (sodium/potassium salts of fatty acids) and glycerol, hence the name saponification.",
+    "explanation_hi": "वसा और तेल लंबी शृंखला वाले वसा अम्लों के एस्टर होते हैं; क्षार (NaOH) से इनकी अभिक्रिया द्वारा साबुन बनाया जाता है, इसलिए इसे साबुनीकरण कहते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What are the products formed when ethanoic acid reacts with sodium hydroxide (NaOH)?",
+    "question_hi": "एथेनॉइक अम्ल की सोडियम हाइड्रॉक्साइड (NaOH) से अभिक्रिया होने पर क्या उत्पाद बनते हैं?",
+    "options_en": [
+      "Sodium ethoxide and H2",
+      "Ethyl ethanoate and water",
+      "Sodium ethanoate (CH3COONa) and water",
+      "Sodium carbonate and methane"
+    ],
+    "options_hi": [
+      "सोडियम एथॉक्साइड और H2",
+      "एथिल एथेनोएट और जल",
+      "सोडियम एथेनोएट (CH3COONa) और जल",
+      "सोडियम कार्बोनेट और मीथेन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Like mineral acids, ethanoic acid reacts with a base such as NaOH to give a salt (sodium ethanoate/acetate) and water: NaOH + CH3COOH -> CH3COONa + H2O.",
+    "explanation_hi": "एथेनॉइक अम्ल NaOH जैसे क्षारक के साथ उदासीनीकरण अभिक्रिया कर लवण (सोडियम एथेनोएट) तथा जल (CH3COONa + H2O) बनाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What gas is evolved with brisk effervescence when ethanoic acid is added to sodium carbonate (Na2CO3) or sodium hydrogencarbonate (NaHCO3)?",
+    "question_hi": "सोडियम कार्बोनेट (Na2CO3) या सोडियम हाइड्रोजनकार्बोनेट (NaHCO3) में एथेनॉइक अम्ल मिलाने पर तीव्र बुदबुदाहट के साथ कौन-सी गैस निकलती है?",
+    "options_en": [
+      "Hydrogen",
+      "Carbon dioxide",
+      "Oxygen",
+      "Carbon monoxide"
+    ],
+    "options_hi": [
+      "हाइड्रोजन",
+      "कार्बन डाइऑक्साइड",
+      "ऑक्सीजन",
+      "कार्बन मोनोऑक्साइड"
+    ],
+    "correct_index": 1,
+    "explanation_en": "2CH3COOH + Na2CO3 -> 2CH3COONa + H2O + CO2; and CH3COOH + NaHCO3 -> CH3COONa + H2O + CO2.",
+    "explanation_hi": "एथेनॉइक अम्ल Na2CO3 या NaHCO3 से अभिक्रिया कर सोडियम एथेनोएट, जल तथा कार्बन डाइऑक्साइड (CO2) गैस उत्पन्न करता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "When the gas evolved by reacting ethanoic acid with NaHCO3 is passed through freshly prepared lime water, what is observed?",
+    "question_hi": "एथेनॉइक अम्ल और NaHCO3 की अभिक्रिया से निकलने वाली गैस को ताजे चूने के पानी से गुजारने पर क्या प्रेक्षण मिलता है?",
+    "options_en": [
+      "The lime water turns milky due to formation of CaCO3",
+      "The lime water turns pink",
+      "The lime water starts boiling",
+      "No visible change occurs"
+    ],
+    "options_hi": [
+      "CaCO3 बनने के कारण चूने का पानी दूधिया हो जाता है",
+      "चूने का पानी गुलाबी हो जाता है",
+      "चूने का पानी उबलने लगता है",
+      "कोई दृश्य परिवर्तन नहीं होता"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The evolved gas is CO2, which reacts with lime water [Ca(OH)2] to form insoluble white calcium carbonate (CaCO3), turning it milky.",
+    "explanation_hi": "निकलने वाली CO2 गैस चूने के पानी [Ca(OH)2] से अभिक्रिया कर अघुलनशील सफेद CaCO3 बनाती है, जिससे पानी दूधिया हो जाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the correct chemical formula of sodium ethanoate (sodium acetate)?",
+    "question_hi": "सोडियम एथेनोएट (सोडियम एसीटेट) का सही रासायनिक सूत्र क्या है?",
+    "options_en": [
+      "CH3CH2ONa",
+      "Na2CO3",
+      "HCOONa",
+      "CH3COONa"
+    ],
+    "options_hi": [
+      "CH3CH2ONa",
+      "Na2CO3",
+      "HCOONa",
+      "CH3COONa"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Replacing the acidic H of ethanoic acid (CH3COOH) with Na+ yields sodium ethanoate, CH3COONa.",
+    "explanation_hi": "एथेनॉइक अम्ल (CH3COOH) के अम्लीय H को Na+ द्वारा प्रतिस्थापित करने पर सोडियम एथेनोएट (CH3COONa) प्राप्त होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What happens when a drop of ethanoic acid is placed on universal indicator paper compared to dilute HCl of equal concentration?",
+    "question_hi": "समान सांद्रता वाले तनु HCl की तुलना में एथेनॉइक अम्ल की एक बूँद सार्वत्रिक सूचक (यूनिवर्सल इंडिकेटर) पर डालने पर क्या दर्शाती है?",
+    "options_en": [
+      "Both show exactly the same pH 1",
+      "Ethanoic acid shows pH 1 while HCl shows pH 6",
+      "Ethanoic acid turns the indicator dark violet (pH 14)",
+      "Ethanoic acid shows a higher pH (less acidic) than HCl"
+    ],
+    "options_hi": [
+      "दोनों बिल्कुल समान pH 1 दर्शाते हैं",
+      "एथेनॉइक अम्ल pH 1 और HCl pH 6 दर्शाता है",
+      "एथेनॉइक अम्ल सूचक को गहरा बैंगनी (pH 14) कर देता है",
+      "एथेनॉइक अम्ल HCl की तुलना में अधिक pH (कम अम्लीय) दर्शाता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Ethanoic acid is a weak acid producing fewer H+ ions, so its pH is higher (orange/yellow, ~pH 3-4) compared to strong HCl (red, ~pH 1).",
+    "explanation_hi": "दुर्बल अम्ल होने के कारण एथेनॉइक अम्ल कम H+ आयन देता है, अतः इसका pH मान प्रबल अम्ल HCl की तुलना में अधिक होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In the esterification reaction, what is the role of concentrated sulphuric acid (H2SO4)?",
+    "question_hi": "एस्टरीकरण अभिक्रिया में सांद्र सल्फ्यूरिक अम्ल (H2SO4) की क्या भूमिका होती है?",
+    "options_en": [
+      "It acts as a base to neutralize the acid",
+      "It supplies sodium ions",
+      "It acts as a catalyst and dehydrating agent removing water",
+      "It oxidizes ethanol to methane"
+    ],
+    "options_hi": [
+      "यह अम्ल को उदासीन करने वाले क्षारक के रूप में कार्य करता है",
+      "यह सोडियम आयन प्रदान करता है",
+      "यह उत्प्रेरक तथा जल को हटाने वाले निर्जलीकारक के रूप में कार्य करता है",
+      "यह एथेनॉल को मीथेन में ऑक्सीकृत करता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Concentrated H2SO4 speeds up the esterification reaction as a catalyst and absorbs the water formed to shift equilibrium toward the ester.",
+    "explanation_hi": "सांद्र H2SO4 उत्प्रेरक के रूप में अभिक्रिया को तेज करता है और बनने वाले जल को अवशोषित कर एस्टर निर्माण को बढ़ावा देता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why is the reaction mixture of ethanol, ethanoic acid, and conc. H2SO4 heated in a water bath rather than directly over a flame during esterification?",
+    "question_hi": "एस्टरीकरण प्रयोग में एथेनॉल, एथेनॉइक अम्ल और सांद्र H2SO4 के मिश्रण को सीधे ज्वाला पर न रखकर जल-ऊष्मक (वाटर बाथ) में क्यों गर्म किया जाता है?",
+    "options_en": [
+      "Water bath increases temperature above 500 degrees C",
+      "Ethanol is highly inflammable and could catch fire over an open flame",
+      "Glass test tubes melt in water",
+      "H2SO4 reacts with air only in a water bath"
+    ],
+    "options_hi": [
+      "जल-ऊष्मक तापमान को 500°C से ऊपर ले जाता है",
+      "एथेनॉल अत्यंत ज्वलनशील है और खुली ज्वाला पर आग पकड़ सकता है",
+      "काँच की परखनली जल में पिघल जाती है",
+      "H2SO4 केवल जल-ऊष्मक में वायु से अभिक्रिया करता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Ethanol is volatile and highly inflammable, so heating gently in a beaker containing water (water bath) prevents fire hazards.",
+    "explanation_hi": "एथेनॉल वाष्पशील और अत्यंत ज्वलनशील होता है, इसलिए आग लगने के खतरे से बचने के लिए इसे जल-ऊष्मक में धीरे-धीरे गर्म किया जाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the smell of ethyl ethanoate formed during esterification?",
+    "question_hi": "एस्टरीकरण के दौरान बनने वाले एथिल एथेनोएट की गंध कैसी होती है?",
+    "options_en": [
+      "Sweet, fruity smell",
+      "Pungent smell of rotten eggs",
+      "Smell of burning sulphur",
+      "Completely odourless"
+    ],
+    "options_hi": [
+      "मीठी, फलों जैसी सुगंध",
+      "सड़े अंडे जैसी तीखी गंध",
+      "जलते हुए गंधक जैसी गंध",
+      "पूर्णतः गंधहीन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Esters like ethyl ethanoate are sweet-smelling (fruity) substances.",
+    "explanation_hi": "एथिल एथेनोएट जैसे एस्टर मीठी, फलों जैसी सुगंध वाले पदार्थ होते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which gas is produced when ethanoic acid reacts with reactive metals like sodium or magnesium?",
+    "question_hi": "सोडियम या मैग्नीशियम जैसी क्रियाशील धातुओं से एथेनॉइक अम्ल की अभिक्रिया होने पर कौन-सी गैस निकलती है?",
+    "options_en": [
+      "Hydrogen",
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen"
+    ],
+    "options_hi": [
+      "हाइड्रोजन",
+      "कार्बन डाइऑक्साइड",
+      "ऑक्सीजन",
+      "नाइट्रोजन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Active metals react with ethanoic acid to displace hydrogen gas: 2CH3COOH + 2Na -> 2CH3COONa + H2.",
+    "explanation_hi": "क्रियाशील धातुएँ एथेनॉइक अम्ल से अभिक्रिया कर हाइड्रोजन गैस मुक्त करती हैं: 2CH3COOH + 2Na -> 2CH3COONa + H2।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which compound is formed alongside soap during the saponification of natural fats or vegetable oils with NaOH?",
+    "question_hi": "प्राकृतिक वसा या वनस्पति तेलों के NaOH के साथ साबुनीकरण में साबुन के साथ कौन-सा सह-उत्पाद बनता है?",
+    "options_en": [
+      "Methanol",
+      "Acetone",
+      "Ethene",
+      "Glycerol"
+    ],
+    "options_hi": [
+      "मेथेनॉल",
+      "एसीटोन",
+      "एथीन",
+      "ग्लिसरॉल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Natural oils/fats are triesters of glycerol with fatty acids; alkaline hydrolysis produces soap and glycerol.",
+    "explanation_hi": "प्राकृतिक तेल/वसा ग्लिसरॉल के ट्राइएस्टर होते हैं; क्षारीय जल-अपघटन से साबुन के साथ ग्लिसरॉल प्राप्त होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which pair of reactants will form methyl ethanoate (CH3COOCH3) upon heating with conc. H2SO4?",
+    "question_hi": "सांद्र H2SO4 के साथ गर्म करने पर अभिकारकों का कौन-सा युग्म मेथिल एथेनोएट (CH3COOCH3) बनाएगा?",
+    "options_en": [
+      "Methanoic acid and ethanol",
+      "Ethanoic acid and ethanol",
+      "Ethanoic acid and methanol",
+      "Methanoic acid and methanol"
+    ],
+    "options_hi": [
+      "मेथेनॉइक अम्ल और एथेनॉल",
+      "एथेनॉइक अम्ल और एथेनॉल",
+      "एथेनॉइक अम्ल और मेथेनॉल",
+      "मेथेनॉइक अम्ल और मेथेनॉल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Ethanoic acid (CH3COOH) + methanol (CH3OH) -> methyl ethanoate (CH3COOCH3) + H2O.",
+    "explanation_hi": "एथेनॉइक अम्ल (CH3COOH) + मेथेनॉल (CH3OH) -> मेथिल एथेनोएट (CH3COOCH3) + H2O।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the boiling point of pure ethanoic acid?",
+    "question_hi": "शुद्ध एथेनॉइक अम्ल का क्वथनांक कितना होता है?",
+    "options_en": [
+      "351 K",
+      "391 K",
+      "290 K",
+      "334 K"
+    ],
+    "options_hi": [
+      "351 K",
+      "391 K",
+      "290 K",
+      "334 K"
+    ],
+    "correct_index": 1,
+    "explanation_en": "According to the NCERT table, acetic (ethanoic) acid has a melting point of 290 K and a boiling point of 391 K (118 degrees C).",
+    "explanation_hi": "NCERT सारणी के अनुसार एथेनॉइक अम्ल का गलनांक 290 K तथा क्वथनांक 391 K (118°C) होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Chemically, what are soaps?",
+    "question_hi": "रासायनिक रूप से साबुन क्या होते हैं?",
+    "options_en": [
+      "Calcium salts of short-chain alcohols",
+      "Sodium or potassium salts of long-chain carboxylic acids",
+      "Ammonium salts of sulphuric acid",
+      "Esters of glycerol only"
+    ],
+    "options_hi": [
+      "छोटी शृंखला वाले ऐल्कोहॉल के कैल्शियम लवण",
+      "लंबी शृंखला वाले कार्बोक्सिलिक अम्लों के सोडियम या पोटैशियम लवण",
+      "सल्फ्यूरिक अम्ल के अमोनियम लवण",
+      "केवल ग्लिसरॉल के एस्टर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Molecules of soap are sodium or potassium salts of long-chain carboxylic (fatty) acids.",
+    "explanation_hi": "साबुन के अणु लंबी शृंखला वाले कार्बोक्सिलिक (वसा) अम्लों के सोडियम या पोटैशियम लवण होते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In a soap molecule, which part is hydrophilic (water-attracting) and dissolves in water?",
+    "question_hi": "साबुन के अणु का कौन-सा भाग जलरागी (हाइड्रोफिलिक) होता है और जल में घुल जाता है?",
+    "options_en": [
+      "The ionic end (-COO- Na+)",
+      "The long hydrocarbon chain",
+      "The methyl group at the tail",
+      "Both ends equally repel water"
+    ],
+    "options_hi": [
+      "आयनिक सिरा (-COO- Na+)",
+      "लंबी हाइड्रोकार्बन शृंखला",
+      "पूँछ पर स्थित मेथिल समूह",
+      "दोनों सिरे समान रूप से जल से दूर भागते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A soap molecule has two ends: an ionic hydrophilic end (-COO- Na+) that interacts with water, and a hydrocarbon hydrophobic tail that interacts with oil/dirt.",
+    "explanation_hi": "साबुन के अणु में दो सिरे होते हैं: आयनिक सिरा (-COO- Na+) जो जलरागी (जल से जुड़ने वाला) होता है, तथा हाइड्रोकार्बन पूँछ जो जलविरागी होती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which part of a soap molecule is hydrophobic (water-repelling) and dissolves in oil or grease?",
+    "question_hi": "साबुन के अणु का कौन-सा भाग जलविरागी (हाइड्रोफोबिक) होता है और तेल या चिकनाई में घुलता है?",
+    "options_en": [
+      "The sodium ion (Na+)",
+      "The carboxylate ionic head (-COO-)",
+      "The potassium ion (K+)",
+      "The long non-polar hydrocarbon chain (tail)"
+    ],
+    "options_hi": [
+      "सोडियम आयन (Na+)",
+      "कार्बोक्सिलेट आयनिक सिरा (-COO-)",
+      "पोटैशियम आयन (K+)",
+      "लंबी अध्रुवीय हाइड्रोकार्बन शृंखला (पूँछ)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The long hydrocarbon tail of a soap molecule is hydrophobic (insoluble in water) and attaches to oily dirt.",
+    "explanation_hi": "साबुन के अणु की लंबी हाइड्रोकार्बन पूँछ जलविरागी होती है और तैलीय मैल से जुड़ जाती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the spherical cluster of soap molecules formed around an oil droplet in water called?",
+    "question_hi": "जल में तेल की बूँद के चारों ओर साबुन के अणुओं द्वारा बनाए गए गोलाकार गुच्छे को क्या कहते हैं?",
+    "options_en": [
+      "Crystal lattice",
+      "Polymer",
+      "Micelle",
+      "Isomer"
+    ],
+    "options_hi": [
+      "क्रिस्टल जालक",
+      "बहुलक",
+      "मिसेल",
+      "समावयवी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Soap molecules arrange radially around oil/dirt with hydrophobic tails inward and ionic heads outward in water, forming structures called micelles.",
+    "explanation_hi": "जल में साबुन के अणु तैलीय मैल के चारों ओर इस प्रकार व्यवस्थित होते हैं कि जलविरागी पूँछ अंदर (तेल की ओर) और आयनिक सिरा बाहर (जल की ओर) रहता है; इस संरचना को मिसेल कहते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In a soap micelle formed in water, how are the soap molecules oriented?",
+    "question_hi": "जल में बने साबुन के मिसेल में साबुन के अणु किस प्रकार अभिविन्यासित होते हैं?",
+    "options_en": [
+      "Ionic heads point inward and hydrocarbon tails point outward toward water",
+      "Both ends point outward",
+      "Hydrocarbon tails point inward toward the oil droplet and ionic heads point outward toward water",
+      "They lie flat on the surface without clustering"
+    ],
+    "options_hi": [
+      "आयनिक सिरे अंदर की ओर तथा हाइड्रोकार्बन पूँछ बाहर जल की ओर",
+      "दोनों सिरे बाहर की ओर",
+      "हाइड्रोकार्बन पूँछ अंदर तेल की बूँद की ओर तथा आयनिक सिरे बाहर जल की ओर",
+      "वे बिना गुच्छा बनाए सतह पर सीधे लेटे रहते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In a micelle, the hydrophobic hydrocarbon ends face the centre (oil/dirt), while the hydrophilic ionic ends face outward into the surrounding water.",
+    "explanation_hi": "मिसेल में जलविरागी हाइड्रोकार्बन सिरे केंद्र (तेल/मैल) की ओर तथा जलरागी आयनिक सिरे बाहर जल की ओर रहते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why does a soap solution appear cloudy?",
+    "question_hi": "साबुन का विलयन धुंधला (बादल जैसा) क्यों दिखाई देता है?",
+    "options_en": [
+      "Soap turns into calcium carbonate",
+      "The soap micelles are large enough to scatter light",
+      "Soap absorbs all visible light",
+      "Soap never dissolves in water at all"
+    ],
+    "options_hi": [
+      "साबुन कैल्शियम कार्बोनेट में बदल जाता है",
+      "साबुन के मिसेल इतने बड़े होते हैं कि वे प्रकाश को प्रकीर्णित कर देते हैं",
+      "साबुन सारा दृश्य प्रकाश अवशोषित कर लेता है",
+      "साबुन जल में बिल्कुल नहीं घुलता"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Soap micelles form a colloid whose particles are large enough to scatter light, making the soap solution appear cloudy.",
+    "explanation_hi": "साबुन के मिसेल कोलाइड बनाते हैं, जिनके कण आकार में इतने बड़े होते हैं कि प्रकाश का प्रकीर्णन कर देते हैं, इसलिए विलयन धुंधला दिखता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why do soap micelles stay suspended in water as a colloid and NOT precipitate out together?",
+    "question_hi": "साबुन के मिसेल जल में कोलाइड के रूप में निलंबित क्यों रहते हैं और आपस में जुड़कर अवक्षेपित क्यों नहीं होते?",
+    "options_en": [
+      "Because of ion-ion repulsion between the negatively charged outer ionic heads of different micelles",
+      "Due to gravitational repulsion",
+      "Because oil makes them float like wood",
+      "Because water molecules break the covalent bonds"
+    ],
+    "options_hi": [
+      "विभिन्न मिसेलों के बाहरी ऋणावेशित आयनिक सिरों के बीच आयन-आयन प्रतिकर्षण के कारण",
+      "गुरुत्वीय प्रतिकर्षण के कारण",
+      "क्योंकि तेल उन्हें लकड़ी की तरह तैराता है",
+      "क्योंकि जल के अणु सहसंयोजक आबंध तोड़ देते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The negatively charged carboxylate heads on the surface of micelles repel one another (ion-ion repulsion), keeping them dispersed in water so dirt rinses away easily.",
+    "explanation_hi": "मिसेलों के बाहरी सतह पर समान आवेश होने से उनके बीच आयन-आयन प्रतिकर्षण होता है, जिससे वे अवक्षेपित नहीं होते और मैल आसानी से धुल जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why do soaps fail to form micelles cleanly in ethanol instead of water?",
+    "question_hi": "जल के बजाय एथेनॉल में साबुन मिसेल का निर्माण क्यों नहीं करता?",
+    "options_en": [
+      "Ethanol reacts explosively with soap",
+      "Ethanol has a higher density than water",
+      "Soap molecules become ionic gases in ethanol",
+      "The hydrocarbon chain of soap is soluble in ethanol, so no clustering occurs"
+    ],
+    "options_hi": [
+      "एथेनॉल साबुन से विस्फोटक अभिक्रिया करता है",
+      "एथेनॉल का घनत्व जल से अधिक होता है",
+      "एथेनॉल में साबुन के अणु आयनिक गैस बन जाते हैं",
+      "साबुन की हाइड्रोकार्बन शृंखला एथेनॉल में घुलनशील होती है, अतः गुच्छे नहीं बनते"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A micelle forms in water because the hydrocarbon tail is insoluble in water; in ethanol, the tail dissolves well so micelles do not form.",
+    "explanation_hi": "जल में हाइड्रोकार्बन पूँछ अघुलनशील होने से मिसेल बनता है, जबकि एथेनॉल में हाइड्रोकार्बन शृंखला घुल जाती है, इसलिए मिसेल नहीं बनता।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which dissolved metal ions in hard water react with soap to form an insoluble curdy precipitate called 'scum'?",
+    "question_hi": "कठोर जल में घुले कौन-से धातु आयन साबुन से अभिक्रिया करके 'स्कम' (मैल/दही जैसा अघुलनशील अवक्षेप) बनाते हैं?",
+    "options_en": [
+      "Na+ and K+",
+      "Ag+ and Au+",
+      "Fe2+ and Cu2+",
+      "Ca2+ and Mg2+"
+    ],
+    "options_hi": [
+      "Na+ और K+",
+      "Ag+ और Au+",
+      "Fe2+ और Cu2+",
+      "Ca2+ और Mg2+"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Calcium (Ca2+) and magnesium (Mg2+) salts present in hard water react with soap to form an insoluble precipitate called scum, wasting soap before lather forms.",
+    "explanation_hi": "कठोर जल में उपस्थित कैल्शियम (Ca2+) और मैग्नीशियम (Mg2+) आयन साबुन से अभिक्रिया करके अघुलनशील अवक्षेप (स्कम) बनाते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Chemically, what are synthetic detergents generally composed of?",
+    "question_hi": "रासायनिक रूप से संश्लेषित अपमार्जक (डिटर्जेंट) सामान्यतः किससे बने होते हैं?",
+    "options_en": [
+      "Calcium salts of acetic acid",
+      "Pure sodium hydroxide crystals",
+      "Sodium salts of sulphonic acids or ammonium salts with chloride/bromide ions (long hydrocarbon chain)",
+      "Esters of short-chain alcohols"
+    ],
+    "options_hi": [
+      "एसीटिक अम्ल के कैल्शियम लवण",
+      "शुद्ध सोडियम हाइड्रॉक्साइड क्रिस्टल",
+      "सल्फोनिक अम्लों के सोडियम लवण या क्लोराइड/ब्रोमाइड आयनों वाले अमोनियम लवण (लंबी हाइड्रोकार्बन शृंखला)",
+      "छोटी शृंखला वाले ऐल्कोहॉल के एस्टर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Detergents are generally sodium salts of sulphonic acids or ammonium salts with chlorides or bromides having long hydrocarbon chains.",
+    "explanation_hi": "अपमार्जक सामान्यतः लंबी हाइड्रोकार्बन शृंखला वाले सल्फोनिक अम्लों के सोडियम लवण अथवा क्लोराइड/ब्रोमाइड आयन युक्त अमोनियम लवण होते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why are detergents effective even in hard water, unlike soaps?",
+    "question_hi": "साबुनों के विपरीत अपमार्जक (डिटर्जेंट) कठोर जल में भी प्रभावी क्यों होते हैं?",
+    "options_en": [
+      "Detergents boil the hard water",
+      "The charged ends of detergents do not form insoluble precipitates with Ca2+ and Mg2+ ions",
+      "Detergents contain diamond dust",
+      "Detergents convert Ca2+ into Na+"
+    ],
+    "options_hi": [
+      "अपमार्जक कठोर जल को उबाल देते हैं",
+      "अपमार्जकों के आवेशित सिरे Ca2+ और Mg2+ आयनों के साथ अघुलनशील अवक्षेप (स्कम) नहीं बनाते",
+      "अपमार्जकों में हीरे का चूर्ण होता है",
+      "अपमार्जक Ca2+ को Na+ में बदल देते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The charged sulphonate or ammonium heads of detergents do not form insoluble precipitates with Ca2+ and Mg2+ ions in hard water, so they remain effective.",
+    "explanation_hi": "अपमार्जकों के आवेशित सिरे कठोर जल में उपस्थित Ca2+ और Mg2+ आयनों के साथ अघुलनशील अवक्षेप नहीं बनाते, इसलिए वे कठोर जल में भी प्रभावी रहते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which products commonly use synthetic detergents as their main cleansing ingredient?",
+    "question_hi": "निम्नलिखित में से किन उत्पादों में मुख्य सफाई घटक के रूप में अपमार्जकों का उपयोग किया जाता है?",
+    "options_en": [
+      "Shampoos and laundry cleaning products",
+      "Cooking oils and butter",
+      "Pickles and vinegar",
+      "Graphite pencils"
+    ],
+    "options_hi": [
+      "शैम्पू और कपड़े धोने के उत्पाद",
+      "खाद्य तेल और मक्खन",
+      "अचार और सिरका",
+      "ग्रेफाइट पेंसिल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Detergents are widely used to make shampoos and products for cleaning clothes.",
+    "explanation_hi": "अपमार्जकों का उपयोग सामान्यतः शैम्पू और कपड़े धोने के उत्पाद बनाने में होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why is agitation (beating clothes with a paddle, scrubbing with a brush, or churning in a washing machine) necessary when washing with soap?",
+    "question_hi": "साबुन से कपड़े धोते समय उन्हें पीटना, ब्रश से रगड़ना या वॉशिंग मशीन में घुमाना (आंदोलित करना) क्यों आवश्यक होता है?",
+    "options_en": [
+      "To help pull oily dirt out of the fabric surface and disperse it into micelles in water",
+      "To break the cloth fibres",
+      "To convert soap into detergent",
+      "To freeze the water"
+    ],
+    "options_hi": [
+      "कपड़े की सतह से तैलीय मैल को छुड़ाकर जल में मिसेल के रूप में घोलने में सहायता के लिए",
+      "कपड़े के रेशों को तोड़ने के लिए",
+      "साबुन को अपमार्जक में बदलने के लिए",
+      "जल को जमाने के लिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Mechanical agitation helps detach the oily dirt trapped in micelles from the fabric surface so it stays suspended in water and washes away.",
+    "explanation_hi": "यांत्रिक आंदोलन से मिसेल में फँसा तैलीय मैल कपड़े की सतह से अलग होकर जल में निलंबित हो जाता है और बहकर बाहर निकल जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "A student shakes 10 mL of distilled water in test tube A and 10 mL of hard water in test tube B with equal drops of soap solution. What will be observed?",
+    "question_hi": "एक छात्र परखनली A में 10 mL आसुत जल तथा परखनली B में 10 mL कठोर जल लेकर दोनों में बराबर बूँदें साबुन का घोल डालकर हिलाता है। क्या प्रेक्षण होगा?",
+    "options_en": [
+      "Both tubes turn bright red",
+      "Tube B produces more foam than Tube A",
+      "Neither tube forms any foam or precipitate",
+      "Tube A produces thick foam while Tube B forms curdy white precipitate (scum) with very little foam"
+    ],
+    "options_hi": [
+      "दोनों परखनलियाँ चमकदार लाल हो जाएँगी",
+      "परखनली B में A से अधिक झाग बनेगा",
+      "दोनों में न झाग बनेगा न अवक्षेप",
+      "परखनली A में अधिक झाग बनेगा जबकि परखनली B में बहुत कम झाग और दही जैसा सफेद अवक्षेप (स्कम) बनेगा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Distilled (soft) water produces abundant lather easily with soap, whereas hard water forms insoluble white scum with Ca2+/Mg2+ ions and little foam.",
+    "explanation_hi": "आसुत (मृदु) जल में साबुन आसानी से भरपूर झाग देता है, जबकि कठोर जल में Ca2+/Mg2+ के कारण सफेद अवक्षेप (स्कम) बनता है और झाग कम आता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "How can you check experimentally whether a given sample of water is hard using a detergent?",
+    "question_hi": "क्या केवल अपमार्जक (डिटर्जेंट) का उपयोग करके यह जाँचा जा सकता है कि दिया गया जल कठोर है या मृदु?",
+    "options_en": [
+      "Yes, detergents form scum only in soft water",
+      "Yes, detergents turn blue in hard water",
+      "No, because detergents produce good lather in both soft and hard water",
+      "Yes, detergents freeze in hard water"
+    ],
+    "options_hi": [
+      "हाँ, अपमार्जक केवल मृदु जल में स्कम बनाते हैं",
+      "हाँ, अपमार्जक कठोर जल में नीले हो जाते हैं",
+      "नहीं, क्योंकि अपमार्जक मृदु और कठोर दोनों प्रकार के जल में अच्छा झाग बनाते हैं",
+      "हाँ, अपमार्जक कठोर जल में जम जाते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Detergents lather well in both hard and soft water without forming scum, so soap—not detergent—is used to distinguish hard water from soft water.",
+    "explanation_hi": "अपमार्जक कठोर और मृदु दोनों जलों में बिना स्कम बनाए अच्छा झाग देते हैं, अतः कठोर जल की पहचान के लिए साबुन का उपयोग किया जाता है, अपमार्जक का नहीं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which of the following statements about an organic compound 'X' (C2H4O2) that reacts with NaHCO3 to release CO2 is correct?",
+    "question_hi": "एक कार्बनिक यौगिक 'X' (C2H4O2) जो NaHCO3 से अभिक्रिया कर CO2 मुक्त करता है, के बारे में कौन-सा कथन सही है?",
+    "options_en": [
+      "X is ethanol",
+      "X is ethanoic acid",
+      "X is ethanal",
+      "X is ethyl ethanoate"
+    ],
+    "options_hi": [
+      "X एथेनॉल है",
+      "X एथेनॉइक अम्ल है",
+      "X एथेनैल है",
+      "X एथिल एथेनोएट है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "C2H4O2 corresponds to CH3COOH (ethanoic acid), which reacts with NaHCO3 to liberate CO2 gas.",
+    "explanation_hi": "C2H4O2 सूत्र CH3COOH (एथेनॉइक अम्ल) का है, जो NaHCO3 से अभिक्रिया कर CO2 गैस मुक्त करता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "An organic compound 'A' (C2H6O) reacts with sodium to evolve H2 gas and on heating with conc. H2SO4 at 443 K gives an unsaturated gas 'B'. Identify A and B:",
+    "question_hi": "एक कार्बनिक यौगिक 'A' (C2H6O) सोडियम से अभिक्रिया कर H2 गैस देता है तथा 443 K पर सांद्र H2SO4 के साथ गर्म करने पर असंतृप्त गैस 'B' देता है। A और B की पहचान करें:",
+    "options_en": [
+      "A = Ethanoic acid, B = Methane",
+      "A = Ethanol, B = Ethene",
+      "A = Ethene, B = Ethane",
+      "A = Methanol, B = Ethyne"
+    ],
+    "options_hi": [
+      "A = एथेनॉइक अम्ल, B = मीथेन",
+      "A = एथेनॉल, B = एथीन",
+      "A = एथीन, B = एथेन",
+      "A = मेथेनॉल, B = एथाइन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A is ethanol (C2H5OH = C2H6O), which reacts with Na to give H2 and dehydrates at 443 K with conc. H2SO4 to form ethene (C2H4).",
+    "explanation_hi": "A एथेनॉल (C2H5OH = C2H6O) है, जो Na से H2 देता है तथा 443 K पर सांद्र H2SO4 से निर्जलीकृत होकर एथीन (B) बनाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which compound among the following does NOT decolourize bromine water?",
+    "question_hi": "निम्नलिखित में से कौन-सा यौगिक ब्रोमीन जल का रंग नहीं उड़ाएगा?",
+    "options_en": [
+      "Propane (C3H8)",
+      "Ethyne (C2H2)",
+      "Propene (C3H6)",
+      "Ethene (C2H4)"
+    ],
+    "options_hi": [
+      "प्रोपेन (C3H8)",
+      "एथाइन (C2H2)",
+      "प्रोपीन (C3H6)",
+      "एथीन (C2H4)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Propane (C3H8) is a saturated alkane and does not undergo addition reaction with bromine water, whereas alkenes and alkynes do.",
+    "explanation_hi": "प्रोपेन (C3H8) एक संतृप्त ऐल्केन है और ब्रोमीन जल के साथ संकलन अभिक्रिया नहीं करता, जबकि ऐल्कीन व ऐल्काइन ब्रोमीन का रंग उड़ा देते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which pair of compounds shows the correct match between functional group and suffix?",
+    "question_hi": "निम्नलिखित में से किस युग्म में प्रकार्यात्मक समूह और अनुलग्न का मिलान सही है?",
+    "options_en": [
+      "-CHO : -one",
+      ">C=O : -al",
+      "-OH : -ene",
+      "-COOH : -oic acid"
+    ],
+    "options_hi": [
+      "-CHO : -ओन",
+      ">C=O : -ऐल",
+      "-OH : -ईन",
+      "-COOH : -ओइक अम्ल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "-COOH uses '-oic acid', -CHO uses '-al', >C=O uses '-one', and -OH uses '-ol'.",
+    "explanation_hi": "-COOH के लिए '-ओइक अम्ल', -CHO के लिए '-ऐल', >C=O के लिए '-ओन' तथा -OH के लिए '-ऑल' अनुलग्न प्रयुक्त होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which statement correctly summarizes the difference between soaps and detergents regarding environmental biodegradability and hard water?",
+    "question_hi": "पर्यावरणीय जैव-निम्नीकरणीयता और कठोर जल के संबंध में साबुन एवं अपमार्जक के बीच सही अंतर कौन-सा कथन दर्शाता है?",
+    "options_en": [
+      "Soaps work well in hard water; detergents work only in soft water",
+      "Both soaps and detergents form scum in hard water",
+      "Soaps form scum in hard water (while being biodegradable), whereas detergents work in hard water without scum",
+      "Detergents are sodium salts of acetic acid"
+    ],
+    "options_hi": [
+      "साबुन कठोर जल में अच्छा कार्य करते हैं; अपमार्जक केवल मृदु जल में",
+      "साबुन और अपमार्जक दोनों कठोर जल में स्कम बनाते हैं",
+      "साबुन कठोर जल में स्कम बनाते हैं (पर जैव-निम्नीकरणीय हैं), जबकि अपमार्जक बिना स्कम बनाए कठोर जल में भी कार्य करते हैं",
+      "अपमार्जक एसीटिक अम्ल के सोडियम लवण होते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Soaps are biodegradable but form insoluble scum in hard water with Ca2+/Mg2+; detergents do not form scum in hard water and remain effective.",
+    "explanation_hi": "साबुन जैव-निम्नीकरणीय होते हैं पर कठोर जल में Ca2+/Mg2+ से स्कम बनाते हैं, जबकि अपमार्जक कठोर जल में बिना स्कम बनाए प्रभावी रहते हैं।",
+    "batch_number": 10
+  }
+]

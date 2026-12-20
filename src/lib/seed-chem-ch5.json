@@ -1,0 +1,4002 @@
+[
+  {
+    "question_en": "In which year did Johann Wolfgang Dobereiner propose the Law of Triads?",
+    "question_hi": "जोहान वोल्फगैंग डोबेराइनर ने त्रिक का नियम किस वर्ष प्रस्तावित किया था?",
+    "options_en": [
+      "1817",
+      "1866",
+      "1869",
+      "1913"
+    ],
+    "options_hi": [
+      "1817",
+      "1866",
+      "1869",
+      "1913"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Johann Wolfgang Dobereiner, a German chemist, arranged elements with similar properties into groups of three called triads in 1817.",
+    "explanation_hi": "जर्मन रसायनज्ञ जोहान वोल्फगैंग डोबेराइनर ने 1817 में समान गुणों वाले तत्वों को तीन-तीन के समूहों (त्रिक) में व्यवस्थित किया था।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "According to Dobereiner's Law of Triads, when three elements in a triad are written in order of increasing atomic masses, what is true about the middle element?",
+    "question_hi": "डोबेराइनर के त्रिक नियम के अनुसार, जब एक त्रिक के तीन तत्वों को बढ़ते परमाणु द्रव्यमान के क्रम में लिखा जाता है, तो बीच वाले तत्व के बारे में क्या सत्य है?",
+    "options_en": [
+      "Its atomic mass is the sum of the other two elements",
+      "Its atomic mass is roughly the average of the atomic masses of the other two elements",
+      "Its atomic number equals the product of the other two",
+      "Its atomic mass is double the first element's atomic mass"
+    ],
+    "options_hi": [
+      "इसका परमाणु द्रव्यमान अन्य दो तत्वों के योग के बराबर होता है",
+      "इसका परमाणु द्रव्यमान अन्य दो तत्वों के परमाणु द्रव्यमान का लगभग औसत होता है",
+      "इसकी परमाणु संख्या अन्य दो के गुणनफल के बराबर होती है",
+      "इसका परमाणु द्रव्यमान पहले तत्व के परमाणु द्रव्यमान का दोगुना होता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Dobereiner showed that the atomic mass of the middle element of a triad was roughly the arithmetic mean of the atomic masses of the other two elements.",
+    "explanation_hi": "डोबेराइनर ने दिखाया कि त्रिक के बीच वाले तत्व का परमाणु द्रव्यमान अन्य दो तत्वों के परमाणु द्रव्यमान के औसत के लगभग बराबर होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following groups is a Dobereiner triad?",
+    "question_hi": "निम्नलिखित में से कौन-सा समूह एक डोबेराइनर त्रिक है?",
+    "options_en": [
+      "C, Si, Ge",
+      "N, P, As",
+      "Li, Na, K",
+      "O, S, Se"
+    ],
+    "options_hi": [
+      "C, Si, Ge",
+      "N, P, As",
+      "Li, Na, K",
+      "O, S, Se"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Lithium (7), Sodium (23), and Potassium (39) form one of the classic Dobereiner triads because (7 + 39) / 2 = 23.",
+    "explanation_hi": "लिथियम (7), सोडियम (23) और पोटैशियम (39) डोबेराइनर का एक प्रमुख त्रिक बनाते हैं क्योंकि (7 + 39) / 2 = 23 होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In the Dobereiner triad containing Calcium (atomic mass 40) and Barium (atomic mass 137), what is the approximate atomic mass of Strontium?",
+    "question_hi": "कैल्शियम (परमाणु द्रव्यमान 40) और बेरियम (परमाणु द्रव्यमान 137) वाले डोबेराइनर त्रिक में स्ट्रॉन्शियम का लगभग परमाणु द्रव्यमान कितना है?",
+    "options_en": [
+      "72.5",
+      "177.0",
+      "97.0",
+      "88.5"
+    ],
+    "options_hi": [
+      "72.5",
+      "177.0",
+      "97.0",
+      "88.5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The average of Ca (40) and Ba (137) is (40 + 137) / 2 = 88.5, which is very close to the actual atomic mass of Sr (87.6 or 88).",
+    "explanation_hi": "Ca (40) और Ba (137) का औसत (40 + 137) / 2 = 88.5 है, जो स्ट्रॉन्शियम के वास्तविक परमाणु द्रव्यमान (लगभग 88) के बहुत निकट है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which triad consists of halogens in Dobereiner's classification?",
+    "question_hi": "डोबेराइनर के वर्गीकरण में कौन-सा त्रिक हैलोजन तत्वों का है?",
+    "options_en": [
+      "Cl, Br, I",
+      "F, Cl, Br",
+      "F, Br, I",
+      "Cl, I, At"
+    ],
+    "options_hi": [
+      "Cl, Br, I",
+      "F, Cl, Br",
+      "F, Br, I",
+      "Cl, I, At"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Chlorine (35.5), Bromine (80), and Iodine (127) form a Dobereiner triad; (35.5 + 127) / 2 = 81.25, close to 80.",
+    "explanation_hi": "क्लोरीन (35.5), ब्रोमीन (80) और आयोडीन (127) एक डोबेराइनर त्रिक बनाते हैं; (35.5 + 127) / 2 = 81.25, जो 80 के निकट है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "If A, B, and C form a Dobereiner triad and the atomic masses of A and B are 7 and 23 respectively, what is the atomic mass of C?",
+    "question_hi": "यदि A, B और C एक डोबेराइनर त्रिक बनाते हैं तथा A और B के परमाणु द्रव्यमान क्रमशः 7 और 23 हैं, तो C का परमाणु द्रव्यमान क्या होगा?",
+    "options_en": [
+      "15",
+      "39",
+      "30",
+      "46"
+    ],
+    "options_hi": [
+      "15",
+      "39",
+      "30",
+      "46"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Since B = (A + C) / 2, we get 23 = (7 + C) / 2, so C = 46 - 7 = 39.",
+    "explanation_hi": "चूँकि B = (A + C) / 2 होता है, इसलिए 23 = (7 + C) / 2 से C = 46 - 7 = 39 प्राप्त होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "How many triads could Dobereiner identify from the elements known at that time?",
+    "question_hi": "डोबेराइनर उस समय ज्ञात तत्वों में से कितने त्रिक पहचान सके थे?",
+    "options_en": [
+      "Only 1",
+      "8",
+      "Only 3",
+      "18"
+    ],
+    "options_hi": [
+      "केवल 1",
+      "8",
+      "केवल 3",
+      "18"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Dobereiner could identify only three triads (Li-Na-K, Ca-Sr-Ba, and Cl-Br-I) from the elements known at that time.",
+    "explanation_hi": "डोबेराइनर उस समय ज्ञात तत्वों में से केवल तीन त्रिक (Li-Na-K, Ca-Sr-Ba तथा Cl-Br-I) ही पहचान सके थे।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why did Dobereiner's triad system fail as a complete classification method?",
+    "question_hi": "डोबेराइनर की त्रिक प्रणाली एक पूर्ण वर्गीकरण पद्धति के रूप में क्यों असफल रही?",
+    "options_en": [
+      "It only worked for gases",
+      "It used atomic number instead of atomic mass",
+      "It placed noble gases in the wrong group",
+      "It could not classify all the elements known at that time into triads"
+    ],
+    "options_hi": [
+      "यह केवल गैसों के लिए काम करती थी",
+      "इसमें परमाणु द्रव्यमान के बजाय परमाणु संख्या का उपयोग किया गया था",
+      "इसमें अक्रिय गैसों को गलत समूह में रखा गया था",
+      "यह उस समय ज्ञात सभी तत्वों को त्रिकों में वर्गीकृत नहीं कर सकी"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The main limitation of Dobereiner's triads was that only a few elements could be arranged into triads; most known elements did not fit.",
+    "explanation_hi": "डोबेराइनर के त्रिक नियम की मुख्य सीमा यह थी कि उस समय ज्ञात अधिकांश तत्व इस नियम में फिट नहीं बैठते थे।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is NOT a Dobereiner triad?",
+    "question_hi": "निम्नलिखित में से कौन-सा डोबेराइनर त्रिक नहीं है?",
+    "options_en": [
+      "N, P, As",
+      "Ca, Sr, Ba",
+      "Cl, Br, I",
+      "Li, Na, K"
+    ],
+    "options_hi": [
+      "N, P, As",
+      "Ca, Sr, Ba",
+      "Cl, Br, I",
+      "Li, Na, K"
+    ],
+    "correct_index": 0,
+    "explanation_en": "For N (14), P (31), and As (74.9), the mean of N and As is (14 + 74.9) / 2 = 44.45, which is far from 31, so N, P, As is not a Dobereiner triad.",
+    "explanation_hi": "N (14), P (31) और As (74.9) के लिए N और As का औसत (14 + 74.9)/2 = 44.45 है जो 31 से बहुत भिन्न है, अतः N, P, As त्रिक नहीं है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Elements X, Y, Z form a Dobereiner triad with atomic masses 35.5, 80, and 127 respectively. Which elements do X, Y, and Z represent?",
+    "question_hi": "तत्व X, Y, Z एक डोबेराइनर त्रिक बनाते हैं जिनके परमाणु द्रव्यमान क्रमशः 35.5, 80 और 127 हैं। X, Y और Z किन तत्वों को दर्शाते हैं?",
+    "options_en": [
+      "Lithium, Sodium, Potassium",
+      "Chlorine, Bromine, Iodine",
+      "Calcium, Strontium, Barium",
+      "Fluorine, Chlorine, Bromine"
+    ],
+    "options_hi": [
+      "लिथियम, सोडियम, पोटैशियम",
+      "क्लोरीन, ब्रोमीन, आयोडीन",
+      "कैल्शियम, स्ट्रॉन्शियम, बेरियम",
+      "फ्लोरीन, क्लोरीन, ब्रोमीन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Chlorine has atomic mass 35.5 u, Bromine ~80 u, and Iodine ~127 u.",
+    "explanation_hi": "क्लोरीन का परमाणु द्रव्यमान 35.5 u, ब्रोमीन का लगभग 80 u और आयोडीन का लगभग 127 u होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What was the earliest basic attempt to classify elements based on their general physical and chemical nature?",
+    "question_hi": "तत्वों को उनके सामान्य भौतिक और रासायनिक गुणों के आधार पर वर्गीकृत करने का सबसे प्रारंभिक प्रयास क्या था?",
+    "options_en": [
+      "Classification by isotopes",
+      "Classification into s, p, d, f blocks",
+      "Classification into metals and non-metals",
+      "Classification by electron affinity"
+    ],
+    "options_hi": [
+      "समस्थानिकों के आधार पर वर्गीकरण",
+      "s, p, d, f ब्लॉकों में वर्गीकरण",
+      "धातुओं और अधातुओं में वर्गीकरण",
+      "इलेक्ट्रॉन बंधुता के आधार पर वर्गीकरण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "At present, 118 elements are known; the earliest simple classification divided elements into metals and non-metals.",
+    "explanation_hi": "सबसे प्रारंभिक सरल प्रयास में तत्वों को धातु और अधातु दो वर्गों में बाँटा गया था।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which property did Dobereiner use to order the three elements within each triad?",
+    "question_hi": "डोबेराइनर ने प्रत्येक त्रिक के तीन तत्वों को क्रमबद्ध करने के लिए किस गुण का उपयोग किया?",
+    "options_en": [
+      "Increasing atomic number",
+      "Decreasing valency",
+      "Increasing density",
+      "Increasing atomic mass"
+    ],
+    "options_hi": [
+      "बढ़ती परमाणु संख्या",
+      "घटती संयोजकता",
+      "बढ़ता घनत्व",
+      "बढ़ता परमाणु द्रव्यमान"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Dobereiner arranged the three elements of each triad in order of increasing atomic masses.",
+    "explanation_hi": "डोबेराइनर ने प्रत्येक त्रिक के तीन तत्वों को बढ़ते हुए परमाणु द्रव्यमान के क्रम में रखा था।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why do the elements in the triad Li, Na, K show similar chemical properties?",
+    "question_hi": "त्रिक Li, Na, K के तत्व समान रासायनिक गुण क्यों दर्शाते हैं?",
+    "options_en": [
+      "They all have 1 electron in their outermost shell",
+      "They all have the same atomic mass",
+      "They are all non-metals",
+      "They all have the same number of shells"
+    ],
+    "options_hi": [
+      "इन सभी के सबसे बाहरी कोश में 1 इलेक्ट्रॉन होता है",
+      "इन सभी का परमाणु द्रव्यमान समान होता है",
+      "ये सभी अधातु हैं",
+      "इन सभी में कोशों की संख्या समान होती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Li (2,1), Na (2,8,1), and K (2,8,8,1) each have 1 valence electron, giving them similar chemical reactivity.",
+    "explanation_hi": "Li (2,1), Na (2,8,1) और K (2,8,8,1) सभी के बाह्यतम कोश में 1 संयोजकता इलेक्ट्रॉन होता है, जिससे इनके रासायनिक गुण समान होते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In NCERT Class 10 Science, a student checks three sets of elements (A: N, P, As; B: Ca, Sr, Ba; C: Cl, Br, I) for Dobereiner's triads. Which sets actually satisfy the triad mass rule?",
+    "question_hi": "एक छात्र डोबेराइनर के त्रिक नियम की जाँच तीन समूहों (A: N, P, As; B: Ca, Sr, Ba; C: Cl, Br, I) पर करता है। इनमें से कौन-से समूह वास्तव में त्रिक नियम का पालन करते हैं?",
+    "options_en": [
+      "Only A and B",
+      "Only B and C",
+      "Only A and C",
+      "A, B, and C all"
+    ],
+    "options_hi": [
+      "केवल A और B",
+      "केवल B और C",
+      "केवल A और C",
+      "A, B और C सभी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In NCERT Table 5.1, Group B (Ca, Sr, Ba) and Group C (Cl, Br, I) form Dobereiner triads, while Group A (N, P, As) does not.",
+    "explanation_hi": "NCERT के अनुसार समूह B (Ca, Sr, Ba) और समूह C (Cl, Br, I) डोबेराइनर त्रिक बनाते हैं, जबकि समूह A (N, P, As) त्रिक नहीं बनाता।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which country did Johann Wolfgang Dobereiner belong to?",
+    "question_hi": "जोहान वोल्फगैंग डोबेराइनर किस देश के वैज्ञानिक थे?",
+    "options_en": [
+      "England",
+      "Russia",
+      "Germany",
+      "France"
+    ],
+    "options_hi": [
+      "इंग्लैंड",
+      "रूस",
+      "जर्मनी",
+      "फ्रांस"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Johann Wolfgang Dobereiner was a German chemist (1780-1849).",
+    "explanation_hi": "जोहान वोल्फगैंग डोबेराइनर एक जर्मन रसायनज्ञ थे।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the main purpose of classifying elements into a periodic table?",
+    "question_hi": "तत्वों को आवर्त सारणी में वर्गीकृत करने का मुख्य उद्देश्य क्या है?",
+    "options_en": [
+      "To make elements radioactive",
+      "To convert non-metals into metals",
+      "To increase the atomic mass of elements",
+      "To study the properties of elements systematically and predict behavior of similar elements"
+    ],
+    "options_hi": [
+      "तत्वों को रेडियोधर्मी बनाना",
+      "अधातुओं को धातुओं में बदलना",
+      "तत्वों का परमाणु द्रव्यमान बढ़ाना",
+      "तत्वों के गुणों का व्यवस्थित अध्ययन करना और समान तत्वों के व्यवहार का अनुमान लगाना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Classification helps study a large number of elements systematically by grouping elements with similar physical and chemical properties.",
+    "explanation_hi": "वर्गीकरण से बड़ी संख्या में तत्वों के भौतिक और रासायनिक गुणों का व्यवस्थित एवं आसान अध्ययन संभव होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "If the atomic masses of Lithium and Potassium are 6.9 u and 39.0 u respectively, what is their average atomic mass as per Dobereiner's triad?",
+    "question_hi": "यदि लिथियम और पोटैशियम के परमाणु द्रव्यमान क्रमशः 6.9 u और 39.0 u हैं, तो डोबेराइनर के त्रिक के अनुसार इनका औसत परमाणु द्रव्यमान क्या होगा?",
+    "options_en": [
+      "22.95 u",
+      "25.0 u",
+      "32.1 u",
+      "45.9 u"
+    ],
+    "options_hi": [
+      "22.95 u",
+      "25.0 u",
+      "32.1 u",
+      "45.9 u"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Average = (6.9 + 39.0) / 2 = 45.9 / 2 = 22.95 u, which matches Sodium's atomic mass (~23.0 u).",
+    "explanation_hi": "औसत = (6.9 + 39.0) / 2 = 45.9 / 2 = 22.95 u, जो सोडियम के परमाणु द्रव्यमान (~23.0 u) से मेल खाता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which triad among the following has elements that are all alkaline earth metals?",
+    "question_hi": "निम्नलिखित में से किस त्रिक के सभी तत्व क्षारीय मृदा धातु हैं?",
+    "options_en": [
+      "Li, Na, K",
+      "Ca, Sr, Ba",
+      "Cl, Br, I",
+      "He, Ne, Ar"
+    ],
+    "options_hi": [
+      "Li, Na, K",
+      "Ca, Sr, Ba",
+      "Cl, Br, I",
+      "He, Ne, Ar"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Calcium (Ca), Strontium (Sr), and Barium (Ba) all belong to Group 2 (alkaline earth metals).",
+    "explanation_hi": "कैल्शियम (Ca), स्ट्रॉन्शियम (Sr) और बेरियम (Ba) सभी समूह 2 (क्षारीय मृदा धातु) के सदस्य हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why can Fluorine (19), Chlorine (35.5), and Bromine (80) NOT form a Dobereiner triad?",
+    "question_hi": "फ्लोरीन (19), क्लोरीन (35.5) और ब्रोमीन (80) एक डोबेराइनर त्रिक क्यों नहीं बना सकते?",
+    "options_en": [
+      "They do not have similar chemical properties",
+      "Fluorine is a metal",
+      "The average of 19 and 80 is 49.5, which is not close to 35.5",
+      "Bromine has lower atomic mass than Chlorine"
+    ],
+    "options_hi": [
+      "इनके रासायनिक गुण समान नहीं हैं",
+      "फ्लोरीन एक धातु है",
+      "19 और 80 का औसत 49.5 है, जो 35.5 के निकट नहीं है",
+      "ब्रोमीन का परमाणु द्रव्यमान क्लोरीन से कम है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Although F, Cl, Br are all halogens, (19 + 80)/2 = 49.5, which differs significantly from Chlorine's atomic mass (35.5).",
+    "explanation_hi": "यद्यपि F, Cl, Br सभी हैलोजन हैं, फिर भी (19 + 80)/2 = 49.5 होता है, जो क्लोरीन के परमाणु द्रव्यमान (35.5) से काफी अलग है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Besides chemical properties, what was the common feature of elements in a single Dobereiner triad?",
+    "question_hi": "रासायनिक गुणों के अलावा, एक ही डोबेराइनर त्रिक के तत्वों में क्या समानता थी?",
+    "options_en": [
+      "Equal number of neutrons",
+      "Same atomic radius",
+      "Same physical state at room temperature",
+      "Same valency"
+    ],
+    "options_hi": [
+      "न्यूट्रॉनों की समान संख्या",
+      "समान परमाणु त्रिज्या",
+      "कमरे के ताप पर समान भौतिक अवस्था",
+      "समान संयोजकता"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Elements in a Dobereiner triad have the same valency (e.g. 1 for Li, Na, K; 2 for Ca, Sr, Ba; 1 for Cl, Br, I) and belong to the same group.",
+    "explanation_hi": "एक त्रिक के तत्वों की संयोजकता समान होती है (जैसे Li, Na, K की 1; Ca, Sr, Ba की 2) और वे एक ही समूह के होते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Who proposed the Law of Octaves in 1866?",
+    "question_hi": "1866 में अष्टक नियम (Law of Octaves) किसने प्रतिपादित किया?",
+    "options_en": [
+      "Dmitri Mendeleev",
+      "John Newlands",
+      "Henry Moseley",
+      "Johann Dobereiner"
+    ],
+    "options_hi": [
+      "दिमित्री मेंडेलीफ",
+      "जॉन न्यूलैंड्स",
+      "हेनरी मोजले",
+      "जोहान डोबेराइनर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In 1866, English scientist John Newlands arranged the then known elements in order of increasing atomic masses and proposed the Law of Octaves.",
+    "explanation_hi": "1866 में अंग्रेज वैज्ञानिक जॉन न्यूलैंड्स ने ज्ञात तत्वों को बढ़ते परमाणु द्रव्यमान के क्रम में व्यवस्थित कर अष्टक नियम दिया।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "How many elements were known when John Newlands formulated his Law of Octaves?",
+    "question_hi": "जब जॉन न्यूलैंड्स ने अष्टक नियम बनाया था, तब कितने तत्व ज्ञात थे?",
+    "options_en": [
+      "42",
+      "63",
+      "56",
+      "118"
+    ],
+    "options_hi": [
+      "42",
+      "63",
+      "56",
+      "118"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Newlands assumed that only 56 elements existed in nature and arranged all 56 known elements in his table.",
+    "explanation_hi": "न्यूलैंड्स के समय केवल 56 तत्व ज्ञात थे और उन्होंने मान लिया था कि प्रकृति में केवल 56 तत्व ही मौजूद हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "With which element did Newlands start his Law of Octaves table and with which element did it end?",
+    "question_hi": "न्यूलैंड्स की अष्टक नियम तालिका किस तत्व से शुरू हुई और किस तत्व पर समाप्त हुई?",
+    "options_en": [
+      "Helium to Uranium",
+      "Hydrogen to Polonium",
+      "Lithium to Calcium",
+      "Hydrogen to Thorium"
+    ],
+    "options_hi": [
+      "हीलियम से यूरेनियम",
+      "हाइड्रोजन से पोलोनियम",
+      "लिथियम से कैल्शियम",
+      "हाइड्रोजन से थोरियम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Newlands started with Hydrogen (lowest atomic mass) and ended at Thorium, which was the 56th element.",
+    "explanation_hi": "न्यूलैंड्स ने सबसे कम परमाणु द्रव्यमान वाले हाइड्रोजन से शुरुआत की और 56वें तत्व थोरियम पर इसे समाप्त किया।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Up to which element was Newlands' Law of Octaves found to be applicable?",
+    "question_hi": "न्यूलैंड्स का अष्टक नियम किस तत्व तक ही लागू होता पाया गया?",
+    "options_en": [
+      "Calcium",
+      "Magnesium",
+      "Iron",
+      "Thorium"
+    ],
+    "options_hi": [
+      "कैल्शियम",
+      "मैग्नीशियम",
+      "लोहा (आयरन)",
+      "थोरियम"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Newlands' Law of Octaves was found to be applicable only up to Calcium (Ca); after Calcium, every eighth element did not possess properties similar to the first.",
+    "explanation_hi": "न्यूलैंड्स का अष्टक नियम केवल कैल्शियम (Ca) तक ही लागू होता था; इसके बाद प्रत्येक आठवाँ तत्व पहले तत्व जैसा गुण नहीं दर्शाता था।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Newlands compared his periodic arrangement of elements to which system?",
+    "question_hi": "न्यूलैंड्स ने तत्वों की अपनी आवर्त व्यवस्था की तुलना किससे की थी?",
+    "options_en": [
+      "Planets in the solar system",
+      "Octaves found in music",
+      "Days of the week",
+      "Colors of the rainbow"
+    ],
+    "options_hi": [
+      "सौरमंडल के ग्रहों से",
+      "संगीत के अष्टक (सुरों) से",
+      "सप्ताह के दिनों से",
+      "इंद्रधनुष के रंगों से"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Newlands found that every eighth element had properties similar to the first, just like the eighth note in Indian (sa, re, ga, ma, pa, da, ni) or Western (do, re, mi, fa, sol, la, ti) music.",
+    "explanation_hi": "न्यूलैंड्स ने पाया कि प्रत्येक आठवें तत्व के गुण पहले तत्व के समान होते हैं, ठीक संगीत के अष्टक (सा, रे, ग, म, प, ध, नि) के समान।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "According to Newlands' Law of Octaves, the properties of Lithium are similar to which element?",
+    "question_hi": "न्यूलैंड्स के अष्टक नियम के अनुसार लिथियम के गुण किस तत्व के समान हैं?",
+    "options_en": [
+      "Magnesium",
+      "Potassium",
+      "Sodium",
+      "Beryllium"
+    ],
+    "options_hi": [
+      "मैग्नीशियम",
+      "पोटैशियम",
+      "सोडियम",
+      "बेरिलियम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Counting from Lithium (1) through Be (2), B (3), C (4), N (5), O (6), F (7), the eighth element is Sodium (8), so Li and Na share similar properties.",
+    "explanation_hi": "लिथियम (1) से गिनने पर Be (2), B (3), C (4), N (5), O (6), F (7) के बाद आठवाँ तत्व सोडियम (8) आता है, अतः Li और Na के गुण समान हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In Newlands' Octaves, which element is the eighth element starting from Beryllium?",
+    "question_hi": "न्यूलैंड्स के अष्टक में बेरिलियम से गिनने पर आठवाँ तत्व कौन-सा है?",
+    "options_en": [
+      "Boron",
+      "Sodium",
+      "Aluminium",
+      "Magnesium"
+    ],
+    "options_hi": [
+      "बोरॉन",
+      "सोडियम",
+      "एल्युमिनियम",
+      "मैग्नीशियम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Starting from Be (1): B (2), C (3), N (4), O (5), F (6), Na (7), the eighth element is Magnesium (Mg).",
+    "explanation_hi": "Be (1) से गिनने पर B (2), C (3), N (4), O (5), F (6), Na (7) के बाद आठवाँ तत्व मैग्नीशियम (Mg) है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which pair of elements did Newlands place together in the same slot in his table?",
+    "question_hi": "न्यूलैंड्स ने अपनी तालिका में किन दो तत्वों को एक ही स्थान पर एक साथ रख दिया था?",
+    "options_en": [
+      "Cobalt and Nickel",
+      "Copper and Zinc",
+      "Iron and Manganese",
+      "Sodium and Potassium"
+    ],
+    "options_hi": [
+      "कोबाल्ट और निकेल",
+      "ताँबा और जस्ता",
+      "लोहा और मैंगनीज",
+      "सोडियम और पोटैशियम"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Newlands placed two elements in the same slot in several places, notably Cobalt (Co) and Nickel (Ni) together.",
+    "explanation_hi": "न्यूलैंड्स ने कई स्थानों पर एक ही स्लॉट में दो तत्व रख दिए थे, विशेषकर कोबाल्ट (Co) और निकेल (Ni) को एक साथ रखा।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In Newlands' table, Cobalt and Nickel were placed in the same column as which very different elements?",
+    "question_hi": "न्यूलैंड्स की तालिका में कोबाल्ट और निकेल को किन अत्यंत भिन्न गुणों वाले तत्वों के साथ एक ही स्तंभ में रखा गया था?",
+    "options_en": [
+      "Li, Na, K",
+      "F, Cl, Br",
+      "Be, Mg, Ca",
+      "O, S, Se"
+    ],
+    "options_hi": [
+      "Li, Na, K",
+      "F, Cl, Br",
+      "Be, Mg, Ca",
+      "O, S, Se"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Newlands put Co and Ni in the same column as Fluorine, Chlorine, and Bromine, even though Co and Ni have completely different properties from halogens.",
+    "explanation_hi": "न्यूलैंड्स ने Co और Ni को फ्लोरीन, क्लोरीन और ब्रोमीन के स्तंभ में रख दिया, जबकि इनके गुण हैलोजन से बिल्कुल भिन्न हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which element, resembling Cobalt and Nickel in properties, was placed far away from them in Newlands' table?",
+    "question_hi": "कोबाल्ट और निकेल के समान गुण वाला कौन-सा तत्व न्यूलैंड्स की तालिका में उनसे बहुत दूर रखा गया था?",
+    "options_en": [
+      "Chromium",
+      "Zinc",
+      "Iron",
+      "Silver"
+    ],
+    "options_hi": [
+      "क्रोमियम",
+      "जस्ता (Zn)",
+      "लोहा (Fe)",
+      "चाँदी (Ag)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Iron (Fe), which closely resembles Cobalt and Nickel in properties, was placed far away from Co and Ni in Newlands' table (in the O, S column).",
+    "explanation_hi": "लोहा (Fe), जिसके गुण कोबाल्ट और निकेल से बहुत मिलते हैं, न्यूलैंड्स की तालिका में उनसे बहुत दूर रखा गया था।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What incorrect assumption did Newlands make about the total number of elements in nature?",
+    "question_hi": "प्रकृति में कुल तत्वों की संख्या के बारे में न्यूलैंड्स ने क्या गलत धारणा बना ली थी?",
+    "options_en": [
+      "There are infinite elements",
+      "All elements are gases",
+      "Only 118 elements existed",
+      "Only 56 elements existed and no more would be discovered"
+    ],
+    "options_hi": [
+      "प्रकृति में अनंत तत्व हैं",
+      "सभी तत्व गैस हैं",
+      "केवल 118 तत्व मौजूद हैं",
+      "केवल 56 तत्व मौजूद हैं और भविष्य में कोई नया तत्व नहीं खोजा जाएगा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Newlands assumed only 56 elements existed in nature and left no gaps for future elements; new discoveries broke his pattern.",
+    "explanation_hi": "न्यूलैंड्स ने कल्पना की कि प्रकृति में केवल 56 तत्व ही हैं और नए तत्वों के लिए कोई स्थान नहीं छोड़ा; नए तत्वों की खोज से उनका नियम टूट गया।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What happened to Newlands' Law of Octaves after the discovery of noble gases?",
+    "question_hi": "अक्रिय गैसों (नोबल गैसों) की खोज के बाद न्यूलैंड्स के अष्टक नियम का क्या हुआ?",
+    "options_en": [
+      "The ninth element became similar to the first instead of the eighth, making the Law of Octaves irrelevant",
+      "It became valid up to Thorium",
+      "Noble gases fit into the Cobalt slot",
+      "It matched the modern periodic table exactly"
+    ],
+    "options_hi": [
+      "आठवें के बजाय नौवाँ तत्व पहले तत्व के समान हो गया, जिससे अष्टक नियम अप्रासंगिक हो गया",
+      "यह थोरियम तक मान्य हो गया",
+      "अक्रिय गैसें कोबाल्ट वाले स्थान पर फिट हो गईं",
+      "यह आधुनिक आवर्त सारणी से पूरी तरह मेल खा गया"
+    ],
+    "correct_index": 0,
+    "explanation_en": "With the discovery of noble gases, every ninth element (not eighth) showed properties similar to the first, invalidating the octave relationship.",
+    "explanation_hi": "अक्रिय गैसों की खोज के बाद आठवें के स्थान पर नौवाँ तत्व पहले तत्व के समान गुण वाला हो गया, जिससे अष्टक नियम असंगत हो गया।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which of the following elements is placed under the musical note 'Sa' (first column) along with Hydrogen in Newlands' Octaves?",
+    "question_hi": "न्यूलैंड्स के अष्टक में हाइड्रोजन के साथ 'सा' (पहले स्तंभ) के अंतर्गत निम्नलिखित में से कौन-से तत्व रखे गए थे?",
+    "options_en": [
+      "Li, Na, K",
+      "F, Cl, Co and Ni, Br",
+      "Be, Mg, Ca",
+      "B, Al, Cr"
+    ],
+    "options_hi": [
+      "Li, Na, K",
+      "F, Cl, Co तथा Ni, Br",
+      "Be, Mg, Ca",
+      "B, Al, Cr"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In Newlands' Octaves (NCERT Table 5.3), the 'sa (do)' column contains H, F, Cl, Co and Ni, Br.",
+    "explanation_hi": "न्यूलैंड्स के अष्टक (NCERT तालिका 5.3) में 'सा (do)' स्तंभ में H, F, Cl, Co तथा Ni, Br रखे गए थे।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In Newlands' Octaves, Carbon (C) and Silicon (Si) fall under the same musical note column because:",
+    "question_hi": "न्यूलैंड्स के अष्टक में कार्बन (C) और सिलिकॉन (Si) एक ही स्वर स्तंभ में आते हैं क्योंकि:",
+    "options_en": [
+      "They are noble gases",
+      "Carbon is heavier than Silicon",
+      "Silicon is the eighth element after Carbon",
+      "They both have 2 valence electrons"
+    ],
+    "options_hi": [
+      "वे दोनों अक्रिय गैसें हैं",
+      "कार्बन, सिलिकॉन से भारी है",
+      "सिलिकॉन, कार्बन के बाद आठवाँ तत्व है",
+      "उन दोनों में 2 संयोजकता इलेक्ट्रॉन होते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Counting from C (1): N (2), O (3), F (4), Na (5), Mg (6), Al (7), Si is the 8th element and has similar valency (4) to C.",
+    "explanation_hi": "C (1) से गिनने पर N (2), O (3), F (4), Na (5), Mg (6), Al (7) के बाद Si आठवाँ तत्व है और इसके गुण (संयोजकता 4) C के समान हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Did Dobereiner's triads also exist in the columns of Newlands' Octaves?",
+    "question_hi": "क्या डोबेराइनर के त्रिक न्यूलैंड्स के अष्टक के स्तंभों में भी मौजूद थे?",
+    "options_en": [
+      "No, none of them existed",
+      "Newlands removed Li, Na, K from his table",
+      "Only Cl, Br, I appeared in the same row",
+      "Yes, for example Li, Na, K appeared in the same column"
+    ],
+    "options_hi": [
+      "नहीं, उनमें से कोई भी मौजूद नहीं था",
+      "न्यूलैंड्स ने Li, Na, K को अपनी तालिका से हटा दिया था",
+      "केवल Cl, Br, I एक ही पंक्ति में आए थे",
+      "हाँ, उदाहरण के लिए Li, Na, K एक ही स्तंभ में आए थे"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Yes! Comparing Dobereiner's triads with Newlands' Octaves shows that Li, Na, K are all in the 're (re)' column of Newlands' table.",
+    "explanation_hi": "हाँ, न्यूलैंड्स के अष्टक के 'रे' स्तंभ में डोबेराइनर का त्रिक Li, Na, K एक साथ मौजूद था।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which fundamental quantity did Newlands use to arrange elements in his table?",
+    "question_hi": "न्यूलैंड्स ने अपनी तालिका में तत्वों को व्यवस्थित करने के लिए किस मौलिक गुण का उपयोग किया?",
+    "options_en": [
+      "Increasing atomic mass",
+      "Atomic number",
+      "Number of neutrons",
+      "Electronegativity"
+    ],
+    "options_hi": [
+      "बढ़ता हुआ परमाणु द्रव्यमान",
+      "परमाणु संख्या",
+      "न्यूट्रॉनों की संख्या",
+      "विद्युत ऋणात्मकता"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Like Dobereiner and Mendeleev, Newlands arranged elements in order of increasing atomic masses.",
+    "explanation_hi": "डोबेराइनर और मेंडेलीफ की तरह न्यूलैंड्स ने भी तत्वों को बढ़ते परमाणु द्रव्यमान के क्रम में व्यवस्थित किया था।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In Newlands' Octaves, what was the position of Cerium (Ce) and Lanthanum (La)?",
+    "question_hi": "न्यूलैंड्स के अष्टक में सीरियम (Ce) और लैंथेनम (La) की क्या स्थिति थी?",
+    "options_en": [
+      "They were omitted completely",
+      "Both were placed together in the same slot",
+      "They were placed at the very beginning before Hydrogen",
+      "They were placed in separate noble gas columns"
+    ],
+    "options_hi": [
+      "इन्हें पूरी तरह छोड़ दिया गया था",
+      "दोनों को एक ही स्लॉट में एक साथ रखा गया था",
+      "इन्हें हाइड्रोजन से पहले सबसे शुरू में रखा गया था",
+      "इन्हें अलग अक्रिय गैस स्तंभ में रखा गया था"
+    ],
+    "correct_index": 1,
+    "explanation_en": "To fit all 56 elements into the table, Newlands adjusted two elements in the same slot at two places: Co & Ni, and Ce & La.",
+    "explanation_hi": "सभी 56 तत्वों को तालिका में समायोजित करने के लिए न्यूलैंड्स ने दो स्थानों पर एक ही स्लॉट में दो-दो तत्व रखे: Co व Ni तथा Ce व La।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why did Newlands' Law of Octaves work well for lighter elements up to Calcium?",
+    "question_hi": "न्यूलैंड्स का अष्टक नियम कैल्शियम तक के हल्के तत्वों के लिए अच्छी तरह से क्यों काम कर गया?",
+    "options_en": [
+      "Because all elements up to Calcium are metals",
+      "Because Calcium has atomic mass 80",
+      "Because up to Calcium (Z=20), no transition (d-block) elements or noble gases were present in his list",
+      "Because heavier elements do not have electrons"
+    ],
+    "options_hi": [
+      "क्योंकि कैल्शियम तक के सभी तत्व धातु हैं",
+      "क्योंकि कैल्शियम का परमाणु द्रव्यमान 80 है",
+      "क्योंकि कैल्शियम (Z=20) तक उसकी सूची में संक्रमण तत्व और अक्रिय गैसें नहीं थीं, जिससे हर 8वें तत्व की आवर्तिता बनी रही",
+      "क्योंकि भारी तत्वों में इलेक्ट्रॉन नहीं होते"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Up to Ca (Z=20), each period (without noble gases) had 7 elements, so the 8th element fell in the same group; after Ca, 10 d-block elements enter, breaking the 8-element cycle.",
+    "explanation_hi": "कैल्शियम (Z=20) तक अक्रिय गैसों के बिना प्रत्येक आवर्त में 7 तत्व थे, अतः 8वाँ तत्व समान वर्ग में आता था; Ca के बाद d-ब्लॉक के 10 तत्व आने से 8 का क्रम टूट जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which pair of elements has similar properties according to Newlands' Octaves: Nitrogen and ______?",
+    "question_hi": "न्यूलैंड्स के अष्टक के अनुसार नाइट्रोजन (N) के गुण किस तत्व के समान हैं?",
+    "options_en": [
+      "Oxygen",
+      "Chlorine",
+      "Sulphur",
+      "Phosphorus"
+    ],
+    "options_hi": [
+      "ऑक्सीजन",
+      "क्लोरीन",
+      "सल्फर",
+      "फॉस्फोरस"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Starting from N (1): O (2), F (3), Na (4), Mg (5), Al (6), Si (7), Phosphorus (P) is the 8th element and resembles N.",
+    "explanation_hi": "N (1) से गिनने पर O (2), F (3), Na (4), Mg (5), Al (6), Si (7) के बाद आठवाँ तत्व फॉस्फोरस (P) आता है, जिसके गुण N से मिलते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which statement is FALSE regarding Newlands' Law of Octaves?",
+    "question_hi": "न्यूलैंड्स के अष्टक नियम के संबंध में कौन-सा कथन असत्य है?",
+    "options_en": [
+      "It left gaps for undiscovered elements",
+      "It ended with Thorium",
+      "It was proposed in 1866",
+      "It failed after Calcium"
+    ],
+    "options_hi": [
+      "इसमें अज्ञात तत्वों के लिए रिक्त स्थान छोड़े गए थे",
+      "यह थोरियम पर समाप्त हुआ",
+      "यह 1866 में प्रस्तावित हुआ था",
+      "यह कैल्शियम के बाद असफल रहा"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Leaving gaps for undiscovered elements was a key feature of Mendeleev's periodic table, not Newlands' Octaves.",
+    "explanation_hi": "अज्ञात तत्वों के लिए रिक्त स्थान छोड़ना मेंडेलीफ की आवर्त सारणी की विशेषता थी, न्यूलैंड्स के अष्टक की नहीं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Who is credited as the main contributor to the early development of the Periodic Table of elements in 1869?",
+    "question_hi": "1869 में तत्वों की आवर्त सारणी के प्रारंभिक विकास का मुख्य श्रेय किसे दिया जाता है?",
+    "options_en": [
+      "John Newlands",
+      "Henry Moseley",
+      "Dmitri Ivanovich Mendeleev",
+      "Antoine Lavoisier"
+    ],
+    "options_hi": [
+      "जॉन न्यूलैंड्स",
+      "हेनरी मोजले",
+      "दिमित्री इवानोविच मेंडेलीफ",
+      "एंटोनी लावोज़िए"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Russian chemist Dmitri Ivanovich Mendeleev formulated the Periodic Law and published his periodic table in 1869.",
+    "explanation_hi": "रूसी रसायनज्ञ दिमित्री इवानोविच मेंडेलीफ ने 1869 में आवर्त नियम प्रतिपादित किया और अपनी आवर्त सारणी प्रकाशित की।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How many elements were known when Mendeleev started his work on the periodic table?",
+    "question_hi": "जब मेंडेलीफ ने आवर्त सारणी पर अपना कार्य प्रारंभ किया, तब कितने तत्व ज्ञात थे?",
+    "options_en": [
+      "56",
+      "118",
+      "92",
+      "63"
+    ],
+    "options_hi": [
+      "56",
+      "118",
+      "92",
+      "63"
+    ],
+    "correct_index": 3,
+    "explanation_en": "When Mendeleev started his work, 63 elements were known.",
+    "explanation_hi": "जब मेंडेलीफ ने अपना कार्य शुरू किया था, तब 63 तत्व ज्ञात थे।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "According to Mendeleev's Periodic Law, the properties of elements are a periodic function of their:",
+    "question_hi": "मेंडेलीफ के आवर्त नियम के अनुसार, तत्वों के गुणधर्म किसके आवर्त फलन होते हैं?",
+    "options_en": [
+      "Atomic masses",
+      "Atomic numbers",
+      "Number of neutrons",
+      "Densities"
+    ],
+    "options_hi": [
+      "परमाणु द्रव्यमानों के",
+      "परमाणु संख्याओं के",
+      "न्यूट्रॉनों की संख्या के",
+      "घनत्व के"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Mendeleev's Periodic Law states: 'The properties of elements are the periodic function of their atomic masses.'",
+    "explanation_hi": "मेंडेलीफ का आवर्त नियम कहता है: 'तत्वों के गुणधर्म उनके परमाणु द्रव्यमान का आवर्त फलन होते हैं।'",
+    "batch_number": 3
+  },
+  {
+    "question_en": "To examine chemical properties while building his periodic table, Mendeleev concentrated on compounds formed by elements with which two elements?",
+    "question_hi": "अपनी आवर्त सारणी बनाते समय रासायनिक गुणों के अध्ययन के लिए मेंडेलीफ ने तत्वों के किन दो तत्वों के साथ बने यौगिकों पर ध्यान केंद्रित किया?",
+    "options_en": [
+      "Nitrogen and Carbon",
+      "Oxygen and Hydrogen",
+      "Chlorine and Sulphur",
+      "Sodium and Chlorine"
+    ],
+    "options_hi": [
+      "नाइट्रोजन और कार्बन",
+      "ऑक्सीजन और हाइड्रोजन",
+      "क्लोरीन और सल्फर",
+      "सोडियम और क्लोरीन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Mendeleev selected Hydrogen and Oxygen because they are very reactive and formed compounds (hydrides and oxides) with most elements.",
+    "explanation_hi": "मेंडेलीफ ने ऑक्सीजन और हाइड्रोजन को चुना क्योंकि ये अत्यंत सक्रिय हैं तथा अधिकांश तत्वों के साथ ऑक्साइड और हाइड्राइड बनाते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How many vertical columns (groups) and horizontal rows (periods) were there in Mendeleev's original Periodic Table?",
+    "question_hi": "मेंडेलीफ की मूल आवर्त सारणी में कितने ऊर्ध्वाधर स्तंभ (समूह) और क्षैतिज पंक्तियाँ (आवर्त) थीं?",
+    "options_en": [
+      "7 groups and 18 periods",
+      "18 groups and 7 periods",
+      "8 groups and 6 periods",
+      "9 groups and 7 periods"
+    ],
+    "options_hi": [
+      "7 समूह और 18 आवर्त",
+      "18 समूह और 7 आवर्त",
+      "8 समूह और 6 आवर्त",
+      "9 समूह और 7 आवर्त"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Mendeleev's periodic table (shown in NCERT Table 5.4) contains 8 vertical columns called 'groups' (I to VIII) and 6 horizontal rows called 'periods' (1 to 6).",
+    "explanation_hi": "मेंडेलीफ की आवर्त सारणी (NCERT तालिका 5.4) में 8 ऊर्ध्वाधर स्तंभ जिन्हें 'समूह' (I से VIII) तथा 6 क्षैतिज पंक्तियाँ जिन्हें 'आवर्त' (1 से 6) कहते हैं, थीं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In Mendeleev's Periodic Table, what are the vertical columns and horizontal rows called respectively?",
+    "question_hi": "मेंडेलीफ की आवर्त सारणी में ऊर्ध्वाधर स्तंभों और क्षैतिज पंक्तियों को क्रमशः क्या कहा जाता है?",
+    "options_en": [
+      "Periods and Groups",
+      "Blocks and Series",
+      "Triads and Octaves",
+      "Groups and Periods"
+    ],
+    "options_hi": [
+      "आवर्त और समूह",
+      "ब्लॉक और श्रेणी",
+      "त्रिक और अष्टक",
+      "समूह और आवर्त"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In Mendeleev's Periodic Table, vertical columns are called groups and horizontal rows are called periods.",
+    "explanation_hi": "मेंडेलीफ की आवर्त सारणी में ऊर्ध्वाधर स्तंभों को 'समूह' (Groups) और क्षैतिज पंक्तियों को 'आवर्त' (Periods) कहा जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In Mendeleev's table, groups I through VII are each subdivided into how many subgroups?",
+    "question_hi": "मेंडेलीफ की तालिका में समूह I से VII तक प्रत्येक को कितने उप-समूहों में विभाजित किया गया है?",
+    "options_en": [
+      "Two (A and B)",
+      "None",
+      "Three (A, B, C)",
+      "Four"
+    ],
+    "options_hi": [
+      "दो (A और B)",
+      "कोई नहीं",
+      "तीन (A, B, C)",
+      "चार"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Groups I to VII in Mendeleev's periodic table are each divided into two subgroups, A and B, whereas Group VIII has no A/B subdivision (it contains sets of three transition elements).",
+    "explanation_hi": "मेंडेलीफ की आवर्त सारणी में समूह I से VII तक प्रत्येक को A और B दो उप-समूहों में बाँटा गया है, जबकि समूह VIII में ऐसा विभाजन नहीं है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In Mendeleev's Periodic Table, what is the general formula of the oxide of an element 'R' belonging to Group I?",
+    "question_hi": "मेंडेलीफ की आवर्त सारणी में समूह I के किसी तत्व 'R' के ऑक्साइड का सामान्य सूत्र क्या है?",
+    "options_en": [
+      "RO",
+      "R2O",
+      "RO2",
+      "R2O3"
+    ],
+    "options_hi": [
+      "RO",
+      "R2O",
+      "RO2",
+      "R2O3"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Elements in Group I (like H, Li, Na, K) have valency 1, so their general oxide formula is R2O (e.g., H2O, Na2O).",
+    "explanation_hi": "समूह I के तत्वों (जैसे H, Li, Na, K) की संयोजकता 1 होती है, अतः उनके ऑक्साइड का सामान्य सूत्र R2O होता है (जैसे H2O, Na2O)।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the general formula of the hydride and oxide of Group IV elements in Mendeleev's Periodic Table?",
+    "question_hi": "मेंडेलीफ की आवर्त सारणी में समूह IV के तत्वों के हाइड्राइड और ऑक्साइड का सामान्य सूत्र क्या है?",
+    "options_en": [
+      "RH3 and R2O3",
+      "RH2 and RO",
+      "RH4 and RO2",
+      "RH and R2O7"
+    ],
+    "options_hi": [
+      "RH3 और R2O3",
+      "RH2 और RO",
+      "RH4 और RO2",
+      "RH और R2O7"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Group IV elements (like C and Si) have valency 4, forming hydrides of type RH4 (CH4, SiH4) and oxides of type RO2 (CO2, SiO2).",
+    "explanation_hi": "समूह IV के तत्वों (जैसे C, Si) की संयोजकता 4 होती है, इसलिए वे RH4 प्रकार के हाइड्राइड (CH4) और RO2 प्रकार के ऑक्साइड (CO2) बनाते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Using Mendeleev's Periodic Table, what is the predicted formula for the oxide of Potassium (K, Group I)?",
+    "question_hi": "मेंडेलीफ की आवर्त सारणी का उपयोग करते हुए पोटैशियम (K, समूह I) के ऑक्साइड का सूत्र क्या होगा?",
+    "options_en": [
+      "KO",
+      "K2O3",
+      "KO2",
+      "K2O"
+    ],
+    "options_hi": [
+      "KO",
+      "K2O3",
+      "KO2",
+      "K2O"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Since Potassium is in Group I (general oxide formula R2O), the formula of Potassium oxide is K2O.",
+    "explanation_hi": "चूँकि पोटैशियम समूह I में है (ऑक्साइड का सामान्य सूत्र R2O), इसलिए पोटैशियम ऑक्साइड का सूत्र K2O होगा।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Using Mendeleev's Periodic Table, what is the formula for the oxide of Aluminium (Al, Group III)?",
+    "question_hi": "मेंडेलीफ की आवर्त सारणी के अनुसार एल्युमिनियम (Al, समूह III) के ऑक्साइड का सूत्र क्या है?",
+    "options_en": [
+      "Al2O3",
+      "Al2O",
+      "AlO",
+      "AlO2"
+    ],
+    "options_hi": [
+      "Al2O3",
+      "Al2O",
+      "AlO",
+      "AlO2"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Group III has general oxide formula R2O3, so Aluminium forms Al2O3.",
+    "explanation_hi": "समूह III के ऑक्साइड का सामान्य सूत्र R2O3 है, इसलिए एल्युमिनियम का ऑक्साइड Al2O3 होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Using Mendeleev's Periodic Table, what is the formula for the oxide of Barium (Ba, Group II)?",
+    "question_hi": "मेंडेलीफ की आवर्त सारणी के अनुसार बेरियम (Ba, समूह II) के ऑक्साइड का सूत्र क्या है?",
+    "options_en": [
+      "Ba2O",
+      "BaO",
+      "BaO2",
+      "Ba2O3"
+    ],
+    "options_hi": [
+      "Ba2O",
+      "BaO",
+      "BaO2",
+      "Ba2O3"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Group II elements have valency 2 and general oxide formula RO, so Barium forms BaO.",
+    "explanation_hi": "समूह II के तत्वों की संयोजकता 2 और ऑक्साइड का सामान्य सूत्र RO होता है, अतः बेरियम BaO बनाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In Mendeleev's table, what is the general formula for the oxide of Group VII elements (like Chlorine and Manganese)?",
+    "question_hi": "मेंडेलीफ की तालिका में समूह VII के तत्वों (जैसे क्लोरीन और मैंगनीज) के ऑक्साइड का सामान्य सूत्र क्या है?",
+    "options_en": [
+      "R2O5",
+      "RO3",
+      "R2O7",
+      "RO4"
+    ],
+    "options_hi": [
+      "R2O5",
+      "RO3",
+      "R2O7",
+      "RO4"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Group VII has the general oxide formula R2O7 (e.g., Cl2O7, Mn2O7) and hydride formula RH.",
+    "explanation_hi": "समूह VII के ऑक्साइड का सामान्य सूत्र R2O7 (जैसे Cl2O7, Mn2O7) तथा हाइड्राइड का सूत्र RH होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In Mendeleev's Periodic Table, what is the general formula of the hydride of Group VI elements (such as Oxygen and Sulphur)?",
+    "question_hi": "मेंडेलीफ की आवर्त सारणी में समूह VI के तत्वों (जैसे ऑक्सीजन और सल्फर) के हाइड्राइड का सामान्य सूत्र क्या है?",
+    "options_en": [
+      "RH4",
+      "RH3",
+      "RH",
+      "RH2"
+    ],
+    "options_hi": [
+      "RH4",
+      "RH3",
+      "RH",
+      "RH2"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Group VI elements (O, S, Se) form hydrides of the general formula RH2 (such as H2O and H2S).",
+    "explanation_hi": "समूह VI के तत्व (O, S, Se) RH2 सामान्य सूत्र वाले हाइड्राइड (जैसे H2O और H2S) बनाते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How did Mendeleev sort elements onto cards before finalizing his periodic table?",
+    "question_hi": "अपनी आवर्त सारणी को अंतिम रूप देने से पहले मेंडेलीफ ने कार्डों पर तत्वों को किस प्रकार वर्गीकृत किया था?",
+    "options_en": [
+      "He wrote properties of each element on 63 cards and pinned similar ones together on the wall",
+      "He tested only their boiling points",
+      "He arranged them alphabetically",
+      "He arranged them by color"
+    ],
+    "options_hi": [
+      "उन्होंने 63 कार्डों पर प्रत्येक तत्व के गुण लिखे और समान गुण वाले तत्वों को दीवार पर एक साथ पिन किया",
+      "उन्होंने केवल उनके क्वथनांक की जाँच की",
+      "उन्होंने उन्हें वर्णमाला के क्रम में सजाया",
+      "उन्होंने उन्हें रंग के अनुसार सजाया"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Mendeleev wrote the properties of each of the 63 elements on separate cards and pinned cards of elements with similar properties together on a wall.",
+    "explanation_hi": "मेंडेलीफ ने 63 अलग-अलग कार्डों पर प्रत्येक तत्व के गुणधर्म लिखे और समान गुणधर्म वाले तत्वों के कार्डों को दीवार पर एक साथ पिन किया।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which formula represents the oxide of Group V elements (like Nitrogen and Phosphorus) in Mendeleev's table?",
+    "question_hi": "मेंडेलीफ की तालिका में समूह V के तत्वों (जैसे नाइट्रोजन और फॉस्फोरस) के ऑक्साइड का सामान्य सूत्र कौन-सा है?",
+    "options_en": [
+      "R2O3",
+      "R2O5",
+      "RO2",
+      "RO3"
+    ],
+    "options_hi": [
+      "R2O3",
+      "R2O5",
+      "RO2",
+      "RO3"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Group V in Mendeleev's periodic table has general oxide formula R2O5 (e.g., N2O5, P2O5) and hydride formula RH3 (e.g., NH3, PH3).",
+    "explanation_hi": "मेंडेलीफ की तालिका में समूह V के ऑक्साइड का सामान्य सूत्र R2O5 (जैसे N2O5, P2O5) और हाइड्राइड का सूत्र RH3 होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which group in Mendeleev's original table contains three elements in a single row cell, such as Fe, Co, Ni?",
+    "question_hi": "मेंडेलीफ की मूल तालिका के किस समूह की एक ही पंक्ति में Fe, Co, Ni जैसे तीन-तीन तत्व एक साथ रखे गए हैं?",
+    "options_en": [
+      "Group I",
+      "Group IV",
+      "Group VIII",
+      "Group VII"
+    ],
+    "options_hi": [
+      "समूह I",
+      "समूह IV",
+      "समूह VIII",
+      "समूह VII"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Group VIII contains transition triads in each long period: (Fe, Co, Ni), (Ru, Rh, Pd), and (Os, Ir, Pt).",
+    "explanation_hi": "समूह VIII में तीन-तीन संक्रमण तत्वों के समूह रखे गए हैं, जैसे (Fe, Co, Ni), (Ru, Rh, Pd) और (Os, Ir, Pt)।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What does the letter 'R' represent in the general formulas R2O, RO, RH4 in Mendeleev's Periodic Table?",
+    "question_hi": "मेंडेलीफ की आवर्त सारणी के सामान्य सूत्रों R2O, RO, RH4 में अक्षर 'R' किसे दर्शाता है?",
+    "options_en": [
+      "Only Radon gas",
+      "Radius of the atom",
+      "Relative atomic mass",
+      "Any element of that particular group"
+    ],
+    "options_hi": [
+      "केवल रेडॉन गैस को",
+      "परमाणु की त्रिज्या को",
+      "सापेक्ष परमाणु द्रव्यमान को",
+      "उस विशेष समूह के किसी भी तत्व को"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The letter 'R' is used as a general symbol to represent any of the elements in that group.",
+    "explanation_hi": "अक्षर 'R' उस समूह के किसी भी तत्व को दर्शाने के लिए सामान्य प्रतीक के रूप में प्रयुक्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In Mendeleev's Periodic Table, which periods are divided into 'First series' and 'Second series'?",
+    "question_hi": "मेंडेलीफ की आवर्त सारणी में कौन-से आवर्त 'प्रथम श्रेणी' (First series) और 'द्वितीय श्रेणी' (Second series) में विभाजित हैं?",
+    "options_en": [
+      "Periods 4, 5, 6",
+      "Periods 1, 2, 3",
+      "Only Period 1",
+      "Only Period 2"
+    ],
+    "options_hi": [
+      "आवर्त 4, 5, 6",
+      "आवर्त 1, 2, 3",
+      "केवल आवर्त 1",
+      "केवल आवर्त 2"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In Mendeleev's table (NCERT Table 5.4), periods 4, 5, and 6 are long periods and each is split into first and second series.",
+    "explanation_hi": "मेंडेलीफ की तालिका (NCERT तालिका 5.4) में आवर्त 4, 5 और 6 को प्रथम श्रेणी और द्वितीय श्रेणी में बाँटा गया है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What was the general oxide formula for Group VIII in Mendeleev's Periodic Table?",
+    "question_hi": "मेंडेलीफ की आवर्त सारणी में समूह VIII के ऑक्साइड का सामान्य सूत्र क्या लिखा गया है?",
+    "options_en": [
+      "R2O7",
+      "RO4",
+      "RO3",
+      "R2O"
+    ],
+    "options_hi": [
+      "R2O7",
+      "RO4",
+      "RO3",
+      "R2O"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Group VIII in Mendeleev's table is headed by the general oxide formula RO4 (e.g., OsO4, RuO4).",
+    "explanation_hi": "मेंडेलीफ की तालिका में समूह VIII के शीर्ष पर ऑक्साइड का सामान्य सूत्र RO4 (जैसे OsO4) दिया गया है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why did Mendeleev boldly leave some blank spaces (gaps) in his periodic table?",
+    "question_hi": "मेंडेलीफ ने अपनी आवर्त सारणी में निडरतापूर्वक कुछ रिक्त स्थान क्यों छोड़े थे?",
+    "options_en": [
+      "Because he forgot to test those elements",
+      "Because there was not enough space on the page",
+      "To separate metals from non-metals",
+      "He predicted the existence of some elements that had not been discovered yet"
+    ],
+    "options_hi": [
+      "क्योंकि वे उन तत्वों का परीक्षण करना भूल गए थे",
+      "पृष्ठ पर पर्याप्त स्थान न होने के कारण",
+      "धातुओं को अधातुओं से अलग करने के लिए",
+      "उन्होंने ऐसे तत्वों के अस्तित्व का अनुमान लगाया था जो उस समय तक खोजे नहीं गए थे"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Mendeleev left gaps for undiscovered elements and even predicted their properties based on the neighboring elements in the table.",
+    "explanation_hi": "मेंडेलीफ ने अज्ञात तत्वों के लिए रिक्त स्थान छोड़े और तालिका के पड़ोसी तत्वों के आधार पर उनके गुणों की भविष्यवाणी भी की।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which element discovered later replaced Mendeleev's predicted 'Eka-boron'?",
+    "question_hi": "बाद में खोजा गया कौन-सा तत्व मेंडेलीफ के अनुमानित 'एका-बोरॉन' के स्थान पर आया?",
+    "options_en": [
+      "Scandium",
+      "Gallium",
+      "Germanium",
+      "Technetium"
+    ],
+    "options_hi": [
+      "स्कैंडियम",
+      "गैलियम",
+      "जर्मेनियम",
+      "टेक्नीशियम"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Eka-boron predicted by Mendeleev was later discovered and named Scandium (Sc).",
+    "explanation_hi": "मेंडेलीफ द्वारा अनुमानित 'एका-बोरॉन' की बाद में खोज हुई और उसे स्कैंडियम (Sc) नाम दिया गया।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which element discovered later corresponded to Mendeleev's 'Eka-aluminium'?",
+    "question_hi": "मेंडेलीफ के 'एका-एल्युमिनियम' के अनुरूप बाद में कौन-सा तत्व खोजा गया?",
+    "options_en": [
+      "Scandium",
+      "Gallium",
+      "Germanium",
+      "Indium"
+    ],
+    "options_hi": [
+      "स्कैंडियम",
+      "गैलियम",
+      "जर्मेनियम",
+      "इंडियम"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Eka-aluminium was later discovered as Gallium (Ga), whose properties matched Mendeleev's predictions remarkably well.",
+    "explanation_hi": "एका-एल्युमिनियम की बाद में गैलियम (Ga) के रूप में खोज हुई, जिसके गुण मेंडेलीफ के अनुमानों से अद्भुत रूप से मेल खाते थे।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which element corresponds to Mendeleev's predicted 'Eka-silicon'?",
+    "question_hi": "मेंडेलीफ द्वारा अनुमानित 'एका-सिलिकॉन' किस तत्व के अनुरूप है?",
+    "options_en": [
+      "Scandium",
+      "Gallium",
+      "Germanium",
+      "Tin"
+    ],
+    "options_hi": [
+      "स्कैंडियम",
+      "गैलियम",
+      "जर्मेनियम",
+      "टिन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Eka-silicon predicted by Mendeleev was later discovered and named Germanium (Ge).",
+    "explanation_hi": "मेंडेलीफ का अनुमानित 'एका-सिलिकॉन' बाद में जर्मेनियम (Ge) के रूप में खोजा गया।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In naming predicted elements, what did the Sanskrit prefix 'Eka' mean to Mendeleev?",
+    "question_hi": "अनुमानित तत्वों के नामकरण में मेंडेलीफ के लिए संस्कृत उपसर्ग 'एका' (Eka) का क्या अर्थ था?",
+    "options_en": [
+      "Last",
+      "Unknown",
+      "Heavy",
+      "One (the element coming next after the named element in the same group)"
+    ],
+    "options_hi": [
+      "अंतिम",
+      "अज्ञात",
+      "भारी",
+      "एक (उसी समूह में उस तत्व से ठीक एक स्थान आगे आने वाला तत्व)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Mendeleev named predicted elements by prefixing 'Eka-' (Sanskrit for 'one') to the name of the preceding element in the same group (e.g., Eka-aluminium = one after Aluminium).",
+    "explanation_hi": "मेंडेलीफ ने अज्ञात तत्वों का नाम उसी समूह में उनसे पहले आने वाले तत्व के नाम में संस्कृत उपसर्ग 'एका' (अर्थात एक) जोड़कर रखा।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What were the predicted formula of oxide and chloride of Eka-aluminium (Gallium) by Mendeleev?",
+    "question_hi": "मेंडेलीफ द्वारा एका-एल्युमिनियम (गैलियम) के ऑक्साइड और क्लोराइड का अनुमानित सूत्र क्या था?",
+    "options_en": [
+      "E2O3 and ECl3",
+      "EO and ECl2",
+      "EO2 and ECl4",
+      "E2O and ECl"
+    ],
+    "options_hi": [
+      "E2O3 और ECl3",
+      "EO और ECl2",
+      "EO2 और ECl4",
+      "E2O और ECl"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Mendeleev predicted oxide formula E2O3 (actual Ga2O3) and chloride formula ECl3 (actual GaCl3) for Eka-aluminium.",
+    "explanation_hi": "मेंडेलीफ ने एका-एल्युमिनियम के ऑक्साइड का सूत्र E2O3 (वास्तविक Ga2O3) और क्लोराइड का सूत्र ECl3 (वास्तविक GaCl3) अनुमानित किया था।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What atomic mass did Mendeleev predict for Eka-aluminium, and what was the actual atomic mass of Gallium?",
+    "question_hi": "मेंडेलीफ ने एका-एल्युमिनियम का परमाणु द्रव्यमान कितना अनुमानित किया था और गैलियम का वास्तविक परमाणु द्रव्यमान कितना निकला?",
+    "options_en": [
+      "Predicted 44, actual 45",
+      "Predicted 68, actual 69.7",
+      "Predicted 72, actual 72.6",
+      "Predicted 80, actual 79.9"
+    ],
+    "options_hi": [
+      "अनुमानित 44, वास्तविक 45",
+      "अनुमानित 68, वास्तविक 69.7",
+      "अनुमानित 72, वास्तविक 72.6",
+      "अनुमानित 80, वास्तविक 79.9"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Mendeleev predicted an atomic mass of 68 for Eka-aluminium, and Gallium's atomic mass was found to be 69.7.",
+    "explanation_hi": "मेंडेलीफ ने एका-एल्युमिनियम का परमाणु द्रव्यमान 68 अनुमानित किया था, जबकि गैलियम का वास्तविक परमाणु द्रव्यमान 69.7 पाया गया।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why were noble gases (He, Ne, Ar) easily accommodated in Mendeleev's Periodic Table when discovered later?",
+    "question_hi": "बाद में खोजे जाने पर अक्रिय गैसों (He, Ne, Ar) को मेंडेलीफ की आवर्त सारणी में आसानी से कैसे समायोजित किया जा सका?",
+    "options_en": [
+      "They were merged into Group I",
+      "All previous elements were shifted by two slots",
+      "They could be placed in a new separate group (Zero group) without disturbing the existing order",
+      "They were placed outside the table"
+    ],
+    "options_hi": [
+      "उन्हें समूह I में मिला दिया गया",
+      "पिछले सभी तत्वों को दो स्थान खिसकाया गया",
+      "मौजूदा व्यवस्था को छेड़े बिना उन्हें एक नए अलग समूह (शून्य समूह) में रखा जा सका",
+      "उन्हें सारणी के बाहर रखा गया"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Because noble gases are very inert and present in extremely low concentrations, when discovered later they were placed in a new group without disturbing the existing table.",
+    "explanation_hi": "अक्रिय गैसें बहुत निष्क्रिय थीं; जब उनकी खोज हुई तो पिछली व्यवस्था को छेड़े बिना उन्हें एक नए शून्य समूह में रखा जा सका।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which pair of elements had to be inverted by Mendeleev (placing higher atomic mass before lower atomic mass) so that elements with similar properties stayed together?",
+    "question_hi": "समान गुणों वाले तत्वों को एक साथ रखने के लिए मेंडेलीफ को किस जोड़े के क्रम को उलटना पड़ा (अधिक परमाणु द्रव्यमान को कम से पहले रखना पड़ा)?",
+    "options_en": [
+      "Sodium (23) and Magnesium (24.3)",
+      "Calcium (40) and Scandium (45)",
+      "Carbon (12) and Nitrogen (14)",
+      "Cobalt (58.9) and Nickel (58.7)"
+    ],
+    "options_hi": [
+      "सोडियम (23) और मैग्नीशियम (24.3)",
+      "कैल्शियम (40) और स्कैंडियम (45)",
+      "कार्बन (12) और नाइट्रोजन (14)",
+      "कोबाल्ट (58.9) और निकेल (58.7)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Cobalt (atomic mass 58.9) appeared before Nickel (atomic mass 58.7) in Mendeleev's table to keep elements with similar properties grouped properly.",
+    "explanation_hi": "समान गुणों वाले तत्वों को एक साथ रखने के लिए कोबाल्ट (परमाणु द्रव्यमान 58.9) को निकेल (परमाणु द्रव्यमान 58.7) से पहले रखना पड़ा।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Apart from Cobalt and Nickel, which other pair shows an atomic mass inversion in Mendeleev's table?",
+    "question_hi": "कोबाल्ट और निकेल के अलावा किस अन्य जोड़े में मेंडेलीफ की तालिका में परमाणु द्रव्यमान का क्रम उलटा दिखता है?",
+    "options_en": [
+      "Tellurium (127.6) before Iodine (126.9)",
+      "Chlorine (35.5) before Argon (39.9)",
+      "Nitrogen (14) before Oxygen (16)",
+      "Phosphorus (31) before Sulphur (32)"
+    ],
+    "options_hi": [
+      "टेल्यूरियम (127.6) आयोडीन (126.9) से पहले",
+      "क्लोरीन (35.5) आर्गन (39.9) से पहले",
+      "नाइट्रोजन (14) ऑक्सीजन (16) से पहले",
+      "फॉस्फोरस (31) सल्फर (32) से पहले"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Tellurium (127.60) was placed in Group VI before Iodine (126.90) in Group VII because Iodine shares properties with halogens.",
+    "explanation_hi": "आयोडीन (126.90) के गुण हैलोजन से मिलने के कारण टेल्यूरियम (127.60) को उससे पहले समूह VI में रखा गया।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why did the discovery of isotopes pose a challenge to Mendeleev's Periodic Law?",
+    "question_hi": "समस्थानिकों (Isotopes) की खोज ने मेंडेलीफ के आवर्त नियम के समक्ष क्या चुनौती खड़ी की?",
+    "options_en": [
+      "Isotopes have different atomic numbers",
+      "Isotopes have similar chemical properties but different atomic masses, so they should need separate slots by atomic mass",
+      "Isotopes are always radioactive gases",
+      "Isotopes do not form oxides"
+    ],
+    "options_hi": [
+      "समस्थानिकों की परमाणु संख्या अलग होती है",
+      "समस्थानिकों के रासायनिक गुण समान किंतु परमाणु द्रव्यमान भिन्न होते हैं, अतः द्रव्यमान के आधार पर उन्हें अलग स्थान मिलना चाहिए था",
+      "समस्थानिक हमेशा रेडियोधर्मी गैसें होते हैं",
+      "समस्थानिक ऑक्साइड नहीं बनाते"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Isotopes of an element (like Cl-35 and Cl-37) have identical chemical properties but different atomic masses, creating a dilemma in an atomic-mass-based table.",
+    "explanation_hi": "किसी तत्व के समस्थानिकों (जैसे Cl-35 और Cl-37) के रासायनिक गुण समान लेकिन परमाणु द्रव्यमान भिन्न होते हैं, जिससे द्रव्यमान आधारित सारणी में उनके स्थान की समस्या उत्पन्न हुई।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why could no fixed position be assigned to Hydrogen in Mendeleev's Periodic Table?",
+    "question_hi": "मेंडेलीफ की आवर्त सारणी में हाइड्रोजन को कोई निश्चित स्थान क्यों नहीं दिया जा सका?",
+    "options_en": [
+      "Because Hydrogen is a noble gas",
+      "Because Hydrogen has no electrons",
+      "Because Hydrogen resembles both alkali metals (Group I) and halogens (Group VII)",
+      "Because Hydrogen does not react with oxygen"
+    ],
+    "options_hi": [
+      "क्योंकि हाइड्रोजन एक अक्रिय गैस है",
+      "क्योंकि हाइड्रोजन में इलेक्ट्रॉन नहीं होते",
+      "क्योंकि हाइड्रोजन क्षार धातुओं (समूह I) और हैलोजन (समूह VII) दोनों से समानता दर्शाता है",
+      "क्योंकि हाइड्रोजन ऑक्सीजन से अभिक्रिया नहीं करता"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Hydrogen forms H2O, HCl, H2S like alkali metals (Na2O, NaCl, Na2S), yet exists as diatomic molecules (H2) and forms covalent compounds like halogens (Cl2, F2).",
+    "explanation_hi": "हाइड्रोजन क्षार धातुओं की तरह HCl, H2O, H2S बनाता है और हैलोजन की तरह द्विपरमाणुक अणु (H2) तथा सहसंयोजक यौगिक भी बनाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "How does Hydrogen resemble alkali metals (such as Sodium)?",
+    "question_hi": "हाइड्रोजन क्षार धातुओं (जैसे सोडियम) से किस प्रकार समानता रखता है?",
+    "options_en": [
+      "It exists as a monoatomic gas",
+      "It has 8 valence electrons",
+      "It is a solid metal at room temperature",
+      "It combines with halogens, oxygen, and sulphur to form compounds with similar formulas (HCl, H2O, H2S like NaCl, Na2O, Na2S)"
+    ],
+    "options_hi": [
+      "यह एकपरमाणुक गैस के रूप में रहता है",
+      "इसके बाह्यतम कोश में 8 इलेक्ट्रॉन होते हैं",
+      "यह कमरे के ताप पर ठोस धातु है",
+      "यह हैलोजन, ऑक्सीजन और सल्फर से संयोग कर समान सूत्र वाले यौगिक (HCl, H2O, H2S जैसे NaCl, Na2O, Na2S) बनाता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both H and Na have 1 valence electron and form compounds with identical stoichiometry with Cl, O, and S.",
+    "explanation_hi": "H और Na दोनों में 1 संयोजकता इलेक्ट्रॉन होता है तथा दोनों Cl, O और S के साथ समान अनुपात वाले यौगिक बनाते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "How does Hydrogen resemble halogens (like Chlorine)?",
+    "question_hi": "हाइड्रोजन हैलोजन तत्वों (जैसे क्लोरीन) से किस प्रकार समानता रखता है?",
+    "options_en": [
+      "It exists as diatomic molecules (H2) and forms covalent compounds with metals and non-metals",
+      "It forms a basic oxide",
+      "It is a liquid at room temperature",
+      "It has 7 electrons in its outermost shell"
+    ],
+    "options_hi": [
+      "यह द्विपरमाणुक अणु (H2) के रूप में रहता है और धातुओं व अधातुओं के साथ सहसंयोजक यौगिक बनाता है",
+      "यह क्षारीय ऑक्साइड बनाता है",
+      "यह कमरे के ताप पर द्रव है",
+      "इसके बाह्यतम कोश में 7 इलेक्ट्रॉन होते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Like halogens (F2, Cl2), Hydrogen exists as a diatomic molecule (H2) and forms covalent bonds with non-metals and ionic hydrides with active metals.",
+    "explanation_hi": "हैलोजन (F2, Cl2) की तरह हाइड्रोजन द्विपरमाणुक अणु (H2) के रूप में पाया जाता है और अधातुओं के साथ सहसंयोजक यौगिक बनाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which limitation of Mendeleev's Periodic Table prevented scientists from predicting exactly how many elements could be discovered between two elements?",
+    "question_hi": "मेंडेलीफ की आवर्त सारणी की किस कमी के कारण वैज्ञानिक यह नहीं बता सकते थे कि दो तत्वों के बीच कितने नए तत्व खोजे जा सकते हैं?",
+    "options_en": [
+      "Atomic numbers increase by fractions",
+      "Atomic masses do not increase in a regular manner from one element to the next",
+      "There were only 6 periods",
+      "Noble gases were too heavy"
+    ],
+    "options_hi": [
+      "परमाणु संख्या भिन्न में बढ़ती है",
+      "एक तत्व से अगले तत्व तक जाने में परमाणु द्रव्यमान नियमित रूप से नहीं बढ़ते",
+      "केवल 6 आवर्त थे",
+      "अक्रिय गैसें बहुत भारी थीं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Because atomic mass does not increase in a uniform step-by-step manner (especially for heavier elements), it was impossible to predict how many elements lay between two given elements.",
+    "explanation_hi": "एक तत्व से दूसरे तत्व की ओर जाने पर परमाणु द्रव्यमान नियमित रूप से नहीं बढ़ता, इसलिए दो तत्वों के बीच खोजे जा सकने वाले तत्वों की संख्या का अनुमान लगाना कठिन था।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which of the following elements was NOT among the three famous elements predicted by Mendeleev using the 'Eka-' prefix?",
+    "question_hi": "मेंडेलीफ द्वारा 'एका-' उपसर्ग के साथ भविष्यवाणी किए गए तीन प्रसिद्ध तत्वों में निम्नलिखित में से कौन-सा शामिल नहीं था?",
+    "options_en": [
+      "Scandium",
+      "Gallium",
+      "Polonium",
+      "Germanium"
+    ],
+    "options_hi": [
+      "स्कैंडियम",
+      "गैलियम",
+      "पोलोनियम",
+      "जर्मेनियम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Mendeleev famously predicted Eka-boron (Scandium), Eka-aluminium (Gallium), and Eka-silicon (Germanium).",
+    "explanation_hi": "मेंडेलीफ ने प्रसिद्ध रूप से एका-बोरॉन (स्कैंडियम), एका-एल्युमिनियम (गैलियम) और एका-सिलिकॉन (जर्मेनियम) की भविष्यवाणी की थी; पोलोनियम इनमें नहीं था।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What was the formula of the oxide and chloride of Germanium (Eka-silicon) as predicted by Mendeleev?",
+    "question_hi": "मेंडेलीफ द्वारा जर्मेनियम (एका-सिलिकॉन) के ऑक्साइड और क्लोराइड का क्या सूत्र अनुमानित किया गया था?",
+    "options_en": [
+      "Ge2O3 and GeCl3",
+      "Ge2O5 and GeCl5",
+      "GeO and GeCl2",
+      "GeO2 and GeCl4"
+    ],
+    "options_hi": [
+      "Ge2O3 और GeCl3",
+      "Ge2O5 और GeCl5",
+      "GeO और GeCl2",
+      "GeO2 और GeCl4"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Eka-silicon lies in Group IV (like Silicon), so its oxide is GeO2 and its chloride is GeCl4.",
+    "explanation_hi": "एका-सिलिकॉन समूह IV में (सिलिकॉन के नीचे) स्थित था, अतः इसका ऑक्साइड GeO2 और क्लोराइड GeCl4 है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What property of Gallium (Eka-aluminium) closely matched Mendeleev's prediction of 'low melting point'?",
+    "question_hi": "गैलियम (एका-एल्युमिनियम) का कौन-सा गुण मेंडेलीफ के 'कम गलनांक' के अनुमान से बिल्कुल मेल खाता था?",
+    "options_en": [
+      "It melts at 302 K (about 29°C), just above room temperature",
+      "It melts at 1000°C",
+      "It is a gas at room temperature",
+      "It sublimes without melting"
+    ],
+    "options_hi": [
+      "यह 302 K (लगभग 29°C) पर, कमरे के तापमान से थोड़ा ऊपर ही पिघल जाता है",
+      "यह 1000°C पर पिघलता है",
+      "यह कमरे के ताप पर गैस है",
+      "यह बिना पिघले ऊर्ध्वपातित हो जाता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Mendeleev predicted a low melting point for Eka-aluminium, and Gallium actually melts at 302 K (29.76°C), melting even in one's hand.",
+    "explanation_hi": "मेंडेलीफ ने एका-एल्युमिनियम का गलनांक कम बताया था और गैलियम वास्तव में 302 K (लगभग 29.8°C) पर पिघल जाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which of the following was a major merit (achievement) of Mendeleev's Periodic Table?",
+    "question_hi": "निम्नलिखित में से कौन-सी मेंडेलीफ की आवर्त सारणी की एक प्रमुख उपलब्धि थी?",
+    "options_en": [
+      "Exact placement of isotopes",
+      "Prediction of undiscovered elements and their properties",
+      "Clear explanation of Hydrogen's single position",
+      "Elimination of atomic mass inversions"
+    ],
+    "options_hi": [
+      "समस्थानिकों का सटीक स्थान निर्धारण",
+      "अज्ञात तत्वों और उनके गुणों की सफल भविष्यवाणी",
+      "हाइड्रोजन के एकल स्थान की स्पष्ट व्याख्या",
+      "परमाणु द्रव्यमान के उलटे क्रम का पूर्ण उन्मूलन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Mendeleev's bold prediction of undiscovered elements (Sc, Ga, Ge) and their accurate properties was a triumph of his Periodic Table.",
+    "explanation_hi": "अज्ञात तत्वों (Sc, Ga, Ge) और उनके गुणों की सटीक भविष्यवाणी मेंडेलीफ की आवर्त सारणी की सबसे बड़ी उपलब्धि थी।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In Mendeleev's Periodic Table, why were some dissimilar elements placed together in the same group (like Cu, Ag, Au with Li, Na, K)?",
+    "question_hi": "मेंडेलीफ की आवर्त सारणी में कुछ असमान तत्व (जैसे Cu, Ag, Au को Li, Na, K के साथ) एक ही समूह में क्यों रख दिए गए थे?",
+    "options_en": [
+      "Because they are all gases",
+      "Because Cu, Ag, Au are alkali metals",
+      "Because they were placed in Subgroup A and Subgroup B of Group I based on valency/oxide formula R2O",
+      "Because their atomic numbers are equal"
+    ],
+    "options_hi": [
+      "क्योंकि वे सभी गैसें हैं",
+      "क्योंकि Cu, Ag, Au क्षार धातु हैं",
+      "क्योंकि R2O ऑक्साइड सूत्र/संयोजकता के आधार पर उन्हें समूह I के उप-समूह A और B में रखा गया था",
+      "क्योंकि उनकी परमाणु संख्या समान है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Group I had Subgroup A (alkali metals Li, Na, K) and Subgroup B (coinage metals Cu, Ag, Au) because both show +1 oxidation state in R2O oxides, even though their chemical properties differ greatly.",
+    "explanation_hi": "समूह I के उप-समूह A में क्षार धातु (Li, Na, K) और उप-समूह B में सिक्का धातु (Cu, Ag, Au) रखे गए क्योंकि दोनों R2O प्रकार के ऑक्साइड बनाते हैं, यद्यपि उनके गुण भिन्न हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Who showed in 1913 that the atomic number of an element is a more fundamental property than its atomic mass?",
+    "question_hi": "1913 में किसने यह दर्शाया कि किसी तत्व की परमाणु संख्या उसके परमाणु द्रव्यमान की तुलना में अधिक आधारभूत गुणधर्म है?",
+    "options_en": [
+      "Henry Moseley",
+      "Dmitri Mendeleev",
+      "John Newlands",
+      "Niels Bohr"
+    ],
+    "options_hi": [
+      "हेनरी मोजले",
+      "दिमित्री मेंडेलीफ",
+      "जॉन न्यूलैंड्स",
+      "नील्स बोहर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In 1913, English physicist Henry Moseley showed through X-ray studies that atomic number (Z) is a more fundamental property than atomic mass.",
+    "explanation_hi": "1913 में अंग्रेज भौतिक विज्ञानी हेनरी मोजले ने सिद्ध किया कि परमाणु संख्या (Z), परमाणु द्रव्यमान की तुलना में अधिक मौलिक गुण है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What does the Modern Periodic Law state?",
+    "question_hi": "आधुनिक आवर्त नियम क्या कहता है?",
+    "options_en": [
+      "Properties of elements are a periodic function of their atomic masses",
+      "Properties of elements are a periodic function of their atomic numbers",
+      "Properties of elements depend only on neutron number",
+      "Every eighth element has similar properties"
+    ],
+    "options_hi": [
+      "तत्वों के गुणधर्म उनके परमाणु द्रव्यमान का आवर्त फलन होते हैं",
+      "तत्वों के गुणधर्म उनकी परमाणु संख्या का आवर्त फलन होते हैं",
+      "तत्वों के गुणधर्म केवल न्यूट्रॉन संख्या पर निर्भर करते हैं",
+      "प्रत्येक आठवें तत्व के गुण समान होते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The Modern Periodic Law states: 'Properties of elements are a periodic function of their atomic number.'",
+    "explanation_hi": "आधुनिक आवर्त नियम के अनुसार: 'तत्वों के गुणधर्म उनकी परमाणु संख्या का आवर्त फलन होते हैं।'",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What does the atomic number (Z) of an element represent?",
+    "question_hi": "किसी तत्व की परमाणु संख्या (Z) क्या दर्शाती है?",
+    "options_en": [
+      "Number of neutrons in the nucleus",
+      "Sum of protons and neutrons",
+      "Number of protons in the nucleus of an atom",
+      "Atomic mass in grams"
+    ],
+    "options_hi": [
+      "नाभिक में न्यूट्रॉनों की संख्या",
+      "प्रोटॉन और न्यूट्रॉन का योग",
+      "परमाणु के नाभिक में प्रोटॉनों की संख्या",
+      "ग्राम में परमाणु द्रव्यमान"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Atomic number (Z) equals the number of protons in the nucleus of an atom (and equals the number of electrons in a neutral atom).",
+    "explanation_hi": "परमाणु संख्या (Z) परमाणु के नाभिक में स्थित प्रोटॉनों की संख्या के बराबर होती है (उदासीन परमाणु में यह इलेक्ट्रॉनों की संख्या के भी बराबर होती है)।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How many vertical columns (groups) and horizontal rows (periods) are present in the Modern Periodic Table?",
+    "question_hi": "आधुनिक आवर्त सारणी में कितने ऊर्ध्वाधर स्तंभ (समूह) और क्षैतिज पंक्तियाँ (आवर्त) हैं?",
+    "options_en": [
+      "8 groups and 6 periods",
+      "16 groups and 8 periods",
+      "7 groups and 18 periods",
+      "18 groups and 7 periods"
+    ],
+    "options_hi": [
+      "8 समूह और 6 आवर्त",
+      "16 समूह और 8 आवर्त",
+      "7 समूह और 18 आवर्त",
+      "18 समूह और 7 आवर्त"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The Modern Periodic Table has 18 vertical columns known as 'groups' and 7 horizontal rows known as 'periods'.",
+    "explanation_hi": "आधुनिक आवर्त सारणी में 18 ऊर्ध्वाधर स्तंभ हैं जिन्हें 'समूह' कहते हैं तथा 7 क्षैतिज पंक्तियाँ हैं जिन्हें 'आवर्त' कहते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How did the Modern Periodic Table resolve the Cobalt-Nickel anomaly of Mendeleev's table?",
+    "question_hi": "आधुनिक आवर्त सारणी ने मेंडेलीफ की सारणी की कोबाल्ट-निकेल विसंगति को कैसे दूर किया?",
+    "options_en": [
+      "Because Cobalt (Z=27) has a lower atomic number than Nickel (Z=28)",
+      "By changing their atomic masses",
+      "By placing Nickel before Cobalt",
+      "By putting both in Group 18"
+    ],
+    "options_hi": [
+      "क्योंकि कोबाल्ट (Z=27) की परमाणु संख्या निकेल (Z=28) से कम है",
+      "उनके परमाणु द्रव्यमान बदलकर",
+      "निकेल को कोबाल्ट से पहले रखकर",
+      "दोनों को समूह 18 में रखकर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "When arranged by atomic number, Cobalt (Z=27) naturally precedes Nickel (Z=28), eliminating the anomaly.",
+    "explanation_hi": "परमाणु संख्या के क्रम में रखने पर कोबाल्ट (Z=27) स्वतः ही निकेल (Z=28) से पहले आ जाता है, जिससे यह विसंगति दूर हो गई।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why do all isotopes of an element occupy the same position in the Modern Periodic Table?",
+    "question_hi": "आधुनिक आवर्त सारणी में किसी तत्व के सभी समस्थानिकों को एक ही स्थान पर क्यों रखा जाता है?",
+    "options_en": [
+      "They have the same atomic mass",
+      "They have the same atomic number",
+      "They have the same number of neutrons",
+      "They are all inert"
+    ],
+    "options_hi": [
+      "उनका परमाणु द्रव्यमान समान होता है",
+      "उनकी परमाणु संख्या समान होती है",
+      "उनमें न्यूट्रॉनों की संख्या समान होती है",
+      "वे सभी अक्रिय होते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Isotopes of an element have the same atomic number (number of protons), so all isotopes of an element share the exact same slot.",
+    "explanation_hi": "एक ही तत्व के सभी समस्थानिकों की परमाणु संख्या (प्रोटॉनों की संख्या) समान होती है, इसलिए आधुनिक आवर्त सारणी में उन्हें एक ही स्थान मिलता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the formula for the maximum number of electrons that can be accommodated in a shell with principal quantum number 'n'?",
+    "question_hi": "किसी कोश (कक्षा) 'n' में समायोजित किए जा सकने वाले इलेक्ट्रॉनों की अधिकतम संख्या का सूत्र क्या है?",
+    "options_en": [
+      "2n",
+      "n^2",
+      "2n^2",
+      "2(n+1)"
+    ],
+    "options_hi": [
+      "2n",
+      "n^2",
+      "2n^2",
+      "2(n+1)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The maximum number of electrons in a shell is given by the Bohr-Bury formula 2n^2, where n is the shell number (1 for K, 2 for L, 3 for M, etc.).",
+    "explanation_hi": "किसी कोश में इलेक्ट्रॉनों की अधिकतम संख्या 2n^2 सूत्र से दी जाती है, जहाँ n कोश संख्या है (K के लिए 1, L के लिए 2, M के लिए 3)।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What are the maximum numbers of electrons that K, L, M, and N shells can hold respectively according to the 2n^2 rule?",
+    "question_hi": "2n^2 नियम के अनुसार K, L, M और N कोशों में क्रमशः अधिकतम कितने इलेक्ट्रॉन आ सकते हैं?",
+    "options_en": [
+      "2, 8, 8, 18",
+      "4, 8, 16, 32",
+      "2, 6, 10, 14",
+      "2, 8, 18, 32"
+    ],
+    "options_hi": [
+      "2, 8, 8, 18",
+      "4, 8, 16, 32",
+      "2, 6, 10, 14",
+      "2, 8, 18, 32"
+    ],
+    "correct_index": 3,
+    "explanation_en": "For K (n=1): 2(1)^2 = 2; L (n=2): 2(2)^2 = 8; M (n=3): 2(3)^2 = 18; N (n=4): 2(4)^2 = 32.",
+    "explanation_hi": "K (n=1): 2; L (n=2): 8; M (n=3): 18; N (n=4): 32 इलेक्ट्रॉन अधिकतम आ सकते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How many elements are present in the 1st, 2nd, 3rd, 4th, 5th, and 6th periods of the Modern Periodic Table respectively?",
+    "question_hi": "आधुनिक आवर्त सारणी के 1वें, 2वें, 3वें, 4वें, 5वें और 6वें आवर्त में क्रमशः कितने तत्व हैं?",
+    "options_en": [
+      "2, 8, 8, 18, 18, 32",
+      "2, 8, 18, 18, 32, 32",
+      "8, 8, 18, 18, 32, 32",
+      "2, 8, 8, 8, 18, 32"
+    ],
+    "options_hi": [
+      "2, 8, 8, 18, 18, 32",
+      "2, 8, 18, 18, 32, 32",
+      "8, 8, 18, 18, 32, 32",
+      "2, 8, 8, 8, 18, 32"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The number of elements in periods 1 to 6 is 2, 8, 8, 18, 18, and 32 respectively (and 32 in the 7th period, making 118 total).",
+    "explanation_hi": "आवर्त 1 से 6 में तत्वों की संख्या क्रमशः 2, 8, 8, 18, 18 और 32 है (तथा 7वें आवर्त में 32 तत्व हैं)।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why does the 3rd period have only 8 elements even though the M shell can accommodate 18 electrons?",
+    "question_hi": "यद्यपि M कोश में 18 इलेक्ट्रॉन आ सकते हैं, फिर भी तीसरे आवर्त में केवल 8 तत्व ही क्यों होते हैं?",
+    "options_en": [
+      "Because M shell is unstable",
+      "Because the outermost shell can have at most 8 electrons before the next shell starts filling",
+      "Because there are no elements after Argon",
+      "Because 3rd period elements have no protons"
+    ],
+    "options_hi": [
+      "क्योंकि M कोश अस्थायी होता है",
+      "क्योंकि सबसे बाहरी कोश में अधिकतम 8 इलेक्ट्रॉन ही हो सकते हैं, इसके बाद नया कोश भरना शुरू हो जाता है",
+      "क्योंकि आर्गन के बाद कोई तत्व नहीं है",
+      "क्योंकि तीसरे आवर्त के तत्वों में प्रोटॉन नहीं होते"
+    ],
+    "correct_index": 1,
+    "explanation_en": "According to Bohr-Bury rules, the outermost shell of an atom cannot hold more than 8 electrons, so after Argon (2,8,8), Potassium (2,8,8,1) starts the 4th period.",
+    "explanation_hi": "बोहर-बरी नियम के अनुसार बाह्यतम कोश में अधिकतम 8 इलेक्ट्रॉन ही रह सकते हैं; इसलिए आर्गन (2,8,8) के बाद पोटैशियम (2,8,8,1) से चौथा आवर्त शुरू हो जाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which period is called the 'shortest period' (very short period) and how many elements does it contain?",
+    "question_hi": "किस आवर्त को 'अति लघु आवर्त' कहा जाता है और इसमें कितने तत्व हैं?",
+    "options_en": [
+      "3rd period, 8 elements",
+      "2nd period, 8 elements",
+      "1st period, 2 elements (H and He)",
+      "7th period, 32 elements"
+    ],
+    "options_hi": [
+      "तृतीय आवर्त, 8 तत्व",
+      "द्वितीय आवर्त, 8 तत्व",
+      "प्रथम आवर्त, 2 तत्व (H और He)",
+      "सप्तम आवर्त, 32 तत्व"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The 1st period contains only 2 elements (Hydrogen and Helium) and is the shortest period.",
+    "explanation_hi": "प्रथम आवर्त में केवल 2 तत्व (हाइड्रोजन और हीलियम) हैं और यह सबसे छोटा (अति लघु) आवर्त है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How many elements are present in the 2nd and 3rd periods (short periods) of the Modern Periodic Table?",
+    "question_hi": "आधुनिक आवर्त सारणी के दूसरे और तीसरे आवर्त (लघु आवर्त) में कितने-कितने तत्व होते हैं?",
+    "options_en": [
+      "2 each",
+      "32 each",
+      "18 each",
+      "8 each"
+    ],
+    "options_hi": [
+      "2-2",
+      "32-32",
+      "18-18",
+      "8-8"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both the 2nd period (Li to Ne) and the 3rd period (Na to Ar) contain 8 elements each.",
+    "explanation_hi": "दूसरे आवर्त (Li से Ne) और तीसरे आवर्त (Na से Ar) दोनों में 8-8 तत्व होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Where are the 14 Lanthanides (atomic numbers 58 to 71) and 14 Actinides (90 to 103) placed in the Modern Periodic Table?",
+    "question_hi": "आधुनिक आवर्त सारणी में 14 लैंथेनाइड (परमाणु संख्या 58-71) और 14 ऐक्टिनाइड (90-103) कहाँ रखे गए हैं?",
+    "options_en": [
+      "In two separate horizontal rows at the bottom of the main table",
+      "In Group 1 and Group 2",
+      "In Group 18",
+      "In Period 1"
+    ],
+    "options_hi": [
+      "मुख्य सारणी के नीचे दो अलग क्षैतिज पंक्तियों में",
+      "समूह 1 और समूह 2 में",
+      "समूह 18 में",
+      "आवर्त 1 में"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Lanthanides (6th period, Group 3) and Actinides (7th period, Group 3) are placed in two separate rows at the bottom so the table stays compact.",
+    "explanation_hi": "सारणी को संक्षिप्त रखने के लिए लैंथेनाइड (आवर्त 6, समूह 3) और ऐक्टिनाइड (आवर्त 7, समूह 3) को मुख्य सारणी के नीचे दो अलग पंक्तियों में रखा गया है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In the Modern Periodic Table, what does the zig-zag line separate?",
+    "question_hi": "आधुनिक आवर्त सारणी में टेढ़ी-मेढ़ी (ज़िग-ज़ैग) रेखा किसे अलग करती है?",
+    "options_en": [
+      "Solids from gases",
+      "Metals from non-metals",
+      "Alkali metals from alkaline earth metals",
+      "Lanthanides from actinides"
+    ],
+    "options_hi": [
+      "ठोस को गैसों से",
+      "धातुओं को अधातुओं से",
+      "क्षार धातुओं को क्षारीय मृदा धातुओं से",
+      "लैंथेनाइड को ऐक्टिनाइड से"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A zig-zag line separates metals (on the left) from non-metals (on the right), with metalloids lying along the border.",
+    "explanation_hi": "एक टेढ़ी-मेढ़ी रेखा बाईं ओर स्थित धातुओं को दाईं ओर स्थित अधातुओं से अलग करती है, तथा इस सीमा पर उपधातु स्थित होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why does atomic number always increase by exactly 1 when going from one element to the next in the Modern Periodic Table?",
+    "question_hi": "आधुनिक आवर्त सारणी में एक तत्व से अगले तत्व तक जाने पर परमाणु संख्या हमेशा ठीक 1 से क्यों बढ़ती है?",
+    "options_en": [
+      "Because atomic mass increases by 1",
+      "Because neutrons increase by 1",
+      "Because atomic number is a whole number equal to the number of protons",
+      "Because shells increase by 1"
+    ],
+    "options_hi": [
+      "क्योंकि परमाणु द्रव्यमान 1 से बढ़ता है",
+      "क्योंकि न्यूट्रॉन 1 से बढ़ते हैं",
+      "क्योंकि परमाणु संख्या एक पूर्ण संख्या है जो प्रोटॉनों की संख्या के बराबर होती है",
+      "क्योंकि कोश 1 से बढ़ते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Atomic number is always a positive integer and increases by 1 from one element to the next, unlike atomic mass which increases irregularly.",
+    "explanation_hi": "परमाणु संख्या हमेशा एक धनात्मक पूर्णांक होती है और एक तत्व से अगले तत्व तक ठीक 1 से बढ़ती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which statement is true about the elements present in any single vertical group of the Modern Periodic Table?",
+    "question_hi": "आधुनिक आवर्त सारणी के किसी एक ऊर्ध्वाधर समूह में उपस्थित तत्वों के बारे में कौन-सा कथन सत्य है?",
+    "options_en": [
+      "They have the same number of shells",
+      "They have different chemical properties",
+      "They have the same atomic mass",
+      "They have the same number of valence electrons"
+    ],
+    "options_hi": [
+      "उनमें कोशों की संख्या समान होती है",
+      "उनके रासायनिक गुणधर्म भिन्न होते हैं",
+      "उनका परमाणु द्रव्यमान समान होता है",
+      "उनमें संयोजकता इलेक्ट्रॉनों की संख्या समान होती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "All elements in the same group (except He in Group 18) have the same number of electrons in their outermost shell (valence electrons), so their chemical properties are similar.",
+    "explanation_hi": "एक ही समूह के सभी तत्वों (समूह 18 में हीलियम को छोड़कर) के बाह्यतम कोश में इलेक्ट्रॉनों की संख्या समान होती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is common among all elements belonging to the same horizontal period of the Modern Periodic Table?",
+    "question_hi": "आधुनिक आवर्त सारणी के एक ही क्षैतिज आवर्त में आने वाले सभी तत्वों में क्या समानता होती है?",
+    "options_en": [
+      "Same number of occupied electron shells",
+      "Same number of valence electrons",
+      "Same valency",
+      "Same atomic radius"
+    ],
+    "options_hi": [
+      "इलेक्ट्रॉन कोशों की समान संख्या",
+      "संयोजकता इलेक्ट्रॉनों की समान संख्या",
+      "समान संयोजकता",
+      "समान परमाणु त्रिज्या"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Elements in the same period have the same number of electron shells (e.g., all 2nd-period elements have 2 shells: K and L).",
+    "explanation_hi": "एक ही आवर्त के सभी तत्वों में कोशों की संख्या समान होती है (जैसे दूसरे आवर्त के सभी तत्वों में 2 कोश होते हैं)।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How many elements are present in the 6th period (very long period) of the Modern Periodic Table?",
+    "question_hi": "आधुनिक आवर्त सारणी के 6वें आवर्त (अति दीर्घ आवर्त) में कुल कितने तत्व होते हैं?",
+    "options_en": [
+      "8",
+      "32",
+      "18",
+      "14"
+    ],
+    "options_hi": [
+      "8",
+      "32",
+      "18",
+      "14"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The 6th period has 32 elements (Cs Z=55 to Rn Z=86), including the 14 lanthanides.",
+    "explanation_hi": "6वें आवर्त में 14 लैंथेनाइड सहित कुल 32 तत्व (Cs Z=55 से Rn Z=86 तक) होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which groups in the Modern Periodic Table contain transition elements?",
+    "question_hi": "आधुनिक आवर्त सारणी में संक्रमण तत्व किन समूहों में स्थित हैं?",
+    "options_en": [
+      "Groups 1 and 2",
+      "Groups 13 to 17",
+      "Groups 3 to 12",
+      "Group 18 only"
+    ],
+    "options_hi": [
+      "समूह 1 और 2",
+      "समूह 13 से 17",
+      "समूह 3 से 12",
+      "केवल समूह 18"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Groups 3 through 12 in the middle of the Modern Periodic Table contain the transition elements (d-block).",
+    "explanation_hi": "आधुनिक आवर्त सारणी के मध्य में स्थित समूह 3 से 12 तक के तत्व संक्रमण तत्व कहलाते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Where is Hydrogen placed in the Modern Periodic Table?",
+    "question_hi": "आधुनिक आवर्त सारणी में हाइड्रोजन को कहाँ रखा गया है?",
+    "options_en": [
+      "In Group 17 above Fluorine",
+      "In Group 2 above Beryllium",
+      "In Group 18 above Helium",
+      "At the top of Group 1 (Period 1) due to its atomic number 1 and 1 valence electron"
+    ],
+    "options_hi": [
+      "समूह 17 में फ्लोरीन के ऊपर",
+      "समूह 2 में बेरिलियम के ऊपर",
+      "समूह 18 में हीलियम के ऊपर",
+      "परमाणु संख्या 1 और 1 संयोजकता इलेक्ट्रॉन के कारण समूह 1 के शीर्ष (आवर्त 1) पर"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Hydrogen has atomic number 1 and electronic configuration 1 (1 valence electron in K shell), so it is placed at the top of Group 1 in Period 1.",
+    "explanation_hi": "हाइड्रोजन की परमाणु संख्या 1 है और बाह्यतम कोश में 1 इलेक्ट्रॉन है, इसलिए इसे आवर्त 1 के समूह 1 में सबसे ऊपर रखा गया है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "An element X has atomic number 11. Which period and group of the Modern Periodic Table does it belong to?",
+    "question_hi": "किसी तत्व X की परमाणु संख्या 11 है। यह आधुनिक आवर्त सारणी के किस आवर्त और समूह से संबंधित है?",
+    "options_en": [
+      "Period 2, Group 1",
+      "Period 3, Group 1",
+      "Period 3, Group 11",
+      "Period 1, Group 3"
+    ],
+    "options_hi": [
+      "आवर्त 2, समूह 1",
+      "आवर्त 3, समूह 1",
+      "आवर्त 3, समूह 11",
+      "आवर्त 1, समूह 3"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Z = 11 (Sodium) has electronic configuration 2, 8, 1. It has 3 shells (Period 3) and 1 valence electron (Group 1).",
+    "explanation_hi": "Z = 11 (सोडियम) का इलेक्ट्रॉनिक विन्यास 2, 8, 1 है। इसमें 3 कोश (आवर्त 3) और 1 संयोजकता इलेक्ट्रॉन (समूह 1) है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the electronic configuration of Chlorine (atomic number 17), and which group does it belong to?",
+    "question_hi": "क्लोरीन (परमाणु संख्या 17) का इलेक्ट्रॉनिक विन्यास क्या है और यह किस समूह में आता है?",
+    "options_en": [
+      "2, 8, 7; Group 7",
+      "2, 7, 8; Group 17",
+      "2, 8, 7; Group 17",
+      "2, 8, 6; Group 16"
+    ],
+    "options_hi": [
+      "2, 8, 7; समूह 7",
+      "2, 7, 8; समूह 17",
+      "2, 8, 7; समूह 17",
+      "2, 8, 6; समूह 16"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Chlorine (Z=17) has configuration 2, 8, 7. With 7 valence electrons (>2), its group number is 10 + 7 = 17.",
+    "explanation_hi": "क्लोरीन (Z=17) का इलेक्ट्रॉनिक विन्यास 2, 8, 7 है। बाह्यतम कोश में 7 इलेक्ट्रॉन होने के कारण इसकी समूह संख्या 10 + 7 = 17 है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "An element has electronic configuration 2, 8, 2. Which element is it and what is its group?",
+    "question_hi": "एक तत्व का इलेक्ट्रॉनिक विन्यास 2, 8, 2 है। यह कौन-सा तत्व है और इसका समूह क्या है?",
+    "options_en": [
+      "Calcium, Group 2",
+      "Aluminium, Group 13",
+      "Beryllium, Group 2",
+      "Magnesium, Group 2"
+    ],
+    "options_hi": [
+      "कैल्शियम, समूह 2",
+      "एल्युमिनियम, समूह 13",
+      "बेरिलियम, समूह 2",
+      "मैग्नीशियम, समूह 2"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Total electrons = 2 + 8 + 2 = 12, which is Magnesium (Mg). It has 2 valence electrons, so it is in Group 2.",
+    "explanation_hi": "कुल इलेक्ट्रॉन = 2 + 8 + 2 = 12, जो मैग्नीशियम (Mg) है। इसके बाह्यतम कोश में 2 इलेक्ट्रॉन हैं, अतः यह समूह 2 में है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which of the following elements has electronic configuration 2, 8, 8, 2?",
+    "question_hi": "निम्नलिखित में से किस तत्व का इलेक्ट्रॉनिक विन्यास 2, 8, 8, 2 है?",
+    "options_en": [
+      "Calcium (Z=20)",
+      "Potassium (Z=19)",
+      "Magnesium (Z=12)",
+      "Argon (Z=18)"
+    ],
+    "options_hi": [
+      "कैल्शियम (Z=20)",
+      "पोटैशियम (Z=19)",
+      "मैग्नीशियम (Z=12)",
+      "आर्गन (Z=18)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "2 + 8 + 8 + 2 = 20, which corresponds to Calcium (Ca) in Period 4 and Group 2.",
+    "explanation_hi": "2 + 8 + 8 + 2 = 20, जो आवर्त 4 और समूह 2 के तत्व कैल्शियम (Ca) का इलेक्ट्रॉनिक विन्यास है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which pair of atomic numbers represents elements belonging to the same group of the Modern Periodic Table?",
+    "question_hi": "परमाणु संख्याओं का कौन-सा जोड़ा आधुनिक आवर्त सारणी के एक ही समूह के तत्वों को दर्शाता है?",
+    "options_en": [
+      "6 and 12",
+      "9 and 17",
+      "11 and 18",
+      "4 and 14"
+    ],
+    "options_hi": [
+      "6 और 12",
+      "9 और 17",
+      "11 और 18",
+      "4 और 14"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Z=9 (F: 2,7) and Z=17 (Cl: 2,8,7) both have 7 valence electrons, so both belong to Group 17.",
+    "explanation_hi": "Z=9 (F: 2,7) और Z=17 (Cl: 2,8,7) दोनों के बाह्यतम कोश में 7 इलेक्ट्रॉन हैं, इसलिए दोनों समूह 17 से संबंधित हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which element with atomic number 1 to 20 has 2 electrons in its only shell and still belongs to Group 18?",
+    "question_hi": "परमाणु संख्या 1 से 20 के बीच कौन-सा तत्व अपने एकमात्र कोश में 2 इलेक्ट्रॉन होने के बावजूद समूह 18 में स्थित है?",
+    "options_en": [
+      "Hydrogen",
+      "Beryllium",
+      "Helium",
+      "Neon"
+    ],
+    "options_hi": [
+      "हाइड्रोजन",
+      "बेरिलियम",
+      "हीलियम",
+      "नियॉन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Helium (Z=2) has electronic configuration 2 (full K shell duplet), making it a noble gas placed in Group 18.",
+    "explanation_hi": "हीलियम (Z=2) का K कोश 2 इलेक्ट्रॉनों से पूर्णतः भरा (द्विक पूर्ण) होता है, अतः यह एक अक्रिय गैस है और समूह 18 में रखा गया है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Element P belongs to Period 2 and Group 15. What is its atomic number?",
+    "question_hi": "तत्व P आवर्त 2 और समूह 15 से संबंधित है। इसकी परमाणु संख्या क्या है?",
+    "options_en": [
+      "5",
+      "13",
+      "15",
+      "7"
+    ],
+    "options_hi": [
+      "5",
+      "13",
+      "15",
+      "7"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Period 2 means 2 shells (K, L). Group 15 means 5 valence electrons. So configuration is 2, 5, giving Z = 7 (Nitrogen).",
+    "explanation_hi": "आवर्त 2 का अर्थ है 2 कोश (K, L) और समूह 15 का अर्थ है 5 संयोजकता इलेक्ट्रॉन। अतः विन्यास 2, 5 होगा, जिससे परमाणु संख्या 7 (नाइट्रोजन) प्राप्त होती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which of the following elements belongs to Period 3 and Group 14?",
+    "question_hi": "निम्नलिखित में से कौन-सा तत्व आवर्त 3 और समूह 14 से संबंधित है?",
+    "options_en": [
+      "Silicon",
+      "Carbon",
+      "Aluminium",
+      "Phosphorus"
+    ],
+    "options_hi": [
+      "सिलिकॉन",
+      "कार्बन",
+      "एल्युमिनियम",
+      "फॉस्फोरस"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Period 3, Group 14 corresponds to configuration 2, 8, 4 (Z=14), which is Silicon (Si).",
+    "explanation_hi": "आवर्त 3 और समूह 14 का अर्थ है इलेक्ट्रॉनिक विन्यास 2, 8, 4 (Z=14), जो सिलिकॉन (Si) है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Element X (Z=12) reacts with element Y (Z=17) to form a compound. What is the chemical formula of this compound?",
+    "question_hi": "तत्व X (Z=12) तत्व Y (Z=17) के साथ अभिक्रिया करके एक यौगिक बनाता है। इस यौगिक का रासायनिक सूत्र क्या होगा?",
+    "options_en": [
+      "XY",
+      "XY2",
+      "X2Y",
+      "X2Y3"
+    ],
+    "options_hi": [
+      "XY",
+      "XY2",
+      "X2Y",
+      "X2Y3"
+    ],
+    "correct_index": 1,
+    "explanation_en": "X (2,8,2) has valency 2 (Mg) and Y (2,8,7) has valency 1 (Cl). Crossing valencies gives XY2 (MgCl2).",
+    "explanation_hi": "X (2,8,2) की संयोजकता 2 और Y (2,8,7) की संयोजकता 1 है। संयोजकता के क्रॉस से सूत्र XY2 (MgCl2) बनता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Element A (Z=11) combines with element B (Z=8). What is the formula of the resulting compound?",
+    "question_hi": "तत्व A (Z=11) तत्व B (Z=8) के साथ संयोग करता है। बनने वाले यौगिक का सूत्र क्या होगा?",
+    "options_en": [
+      "AB",
+      "AB2",
+      "A2B",
+      "A2B3"
+    ],
+    "options_hi": [
+      "AB",
+      "AB2",
+      "A2B",
+      "A2B3"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A (2,8,1) is Na with valency 1; B (2,6) is O with valency 2. The formula is A2B (Na2O).",
+    "explanation_hi": "A (2,8,1) की संयोजकता 1 और B (2,6) की संयोजकता 2 है, अतः यौगिक का सूत्र A2B (Na2O) होगा।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "How many valence electrons are present in Aluminium (Z=13), and what is its group number?",
+    "question_hi": "एल्युमिनियम (Z=13) में कितने संयोजकता इलेक्ट्रॉन होते हैं और इसकी समूह संख्या क्या है?",
+    "options_en": [
+      "3 valence electrons; Group 3",
+      "2 valence electrons; Group 12",
+      "5 valence electrons; Group 15",
+      "3 valence electrons; Group 13"
+    ],
+    "options_hi": [
+      "3 संयोजकता इलेक्ट्रॉन; समूह 3",
+      "2 संयोजकता इलेक्ट्रॉन; समूह 12",
+      "5 संयोजकता इलेक्ट्रॉन; समूह 15",
+      "3 संयोजकता इलेक्ट्रॉन; समूह 13"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Al (Z=13) has configuration 2, 8, 3 (3 valence electrons), so its group number is 10 + 3 = 13.",
+    "explanation_hi": "Al (Z=13) का विन्यास 2, 8, 3 है (3 संयोजकता इलेक्ट्रॉन), इसलिए इसकी समूह संख्या 10 + 3 = 13 है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which set of atomic numbers belongs exclusively to Period 2?",
+    "question_hi": "परमाणु संख्याओं का कौन-सा समुच्चय केवल दूसरे आवर्त से संबंधित है?",
+    "options_en": [
+      "3, 5, 7, 10",
+      "2, 4, 6, 8",
+      "4, 8, 12, 16",
+      "11, 13, 15, 17"
+    ],
+    "options_hi": [
+      "3, 5, 7, 10",
+      "2, 4, 6, 8",
+      "4, 8, 12, 16",
+      "11, 13, 15, 17"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Period 2 spans from Lithium (Z=3) to Neon (Z=10). Thus 3, 5, 7, 10 all lie in Period 2.",
+    "explanation_hi": "दूसरा आवर्त लिथियम (Z=3) से नियॉन (Z=10) तक है। अतः 3, 5, 7, 10 सभी आवर्त 2 में आते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "An atom has 2 shells and its outermost shell contains 6 electrons. Identify the element.",
+    "question_hi": "एक परमाणु में 2 कोश हैं और इसके सबसे बाहरी कोश में 6 इलेक्ट्रॉन हैं। तत्व को पहचानें।",
+    "options_en": [
+      "Carbon",
+      "Oxygen",
+      "Nitrogen",
+      "Sulphur"
+    ],
+    "options_hi": [
+      "कार्बन",
+      "ऑक्सीजन",
+      "नाइट्रोजन",
+      "सल्फर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "2 shells with 6 electrons in the outer L shell means configuration 2, 6 (Z=8), which is Oxygen.",
+    "explanation_hi": "2 कोश और बाहरी कोश में 6 इलेक्ट्रॉन का अर्थ है विन्यास 2, 6 (Z=8), जो ऑक्सीजन है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which of the following elements has twice as many electrons in its second shell (L) as in its first shell (K)?",
+    "question_hi": "निम्नलिखित में से किस तत्व के दूसरे कोश (L) में उसके पहले कोश (K) की तुलना में दोगुने इलेक्ट्रॉन होते हैं?",
+    "options_en": [
+      "Beryllium",
+      "Boron",
+      "Carbon",
+      "Nitrogen"
+    ],
+    "options_hi": [
+      "बेरिलियम",
+      "बोरॉन",
+      "कार्बन",
+      "नाइट्रोजन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Carbon (Z=6) has configuration 2, 4: K shell has 2 electrons and L shell has 4 electrons (twice of 2).",
+    "explanation_hi": "कार्बन (Z=6) का विन्यास 2, 4 है: K कोश में 2 इलेक्ट्रॉन और L कोश में 4 इलेक्ट्रॉन (2 का दोगुना) हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which element has three shells in total, with 4 electrons in its valence shell?",
+    "question_hi": "किस तत्व में कुल तीन कोश होते हैं, जिसके संयोजकता कोश में 4 इलेक्ट्रॉन होते हैं?",
+    "options_en": [
+      "Carbon",
+      "Phosphorus",
+      "Germanium",
+      "Silicon"
+    ],
+    "options_hi": [
+      "कार्बन",
+      "फॉस्फोरस",
+      "जर्मेनियम",
+      "सिलिकॉन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Three shells with 4 valence electrons gives 2, 8, 4 (Z=14), which is Silicon.",
+    "explanation_hi": "तीन कोश और संयोजकता कोश में 4 इलेक्ट्रॉन का विन्यास 2, 8, 4 (Z=14) होता है, जो सिलिकॉन (Si) है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Potassium (Z=19) is placed in Period 4 rather than Period 3 because:",
+    "question_hi": "पोटैशियम (Z=19) को आवर्त 3 के बजाय आवर्त 4 में क्यों रखा गया है?",
+    "options_en": [
+      "Its 19th electron enters the 4th (N) shell",
+      "It is heavier than Argon",
+      "It is a non-metal",
+      "It has 2 valence electrons"
+    ],
+    "options_hi": [
+      "इसका 19वाँ इलेक्ट्रॉन चौथे (N) कोश में प्रवेश करता है",
+      "यह आर्गन से भारी है",
+      "यह एक अधातु है",
+      "इसमें 2 संयोजकता इलेक्ट्रॉन हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Potassium (Z=19) has configuration 2, 8, 8, 1. Since 4 shells are occupied, it belongs to Period 4.",
+    "explanation_hi": "पोटैशियम (Z=19) का इलेक्ट्रॉनिक विन्यास 2, 8, 8, 1 है। इसमें 4 कोश भरे होने के कारण यह आवर्त 4 में आता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which of the following elements has completely filled K and L shells only?",
+    "question_hi": "निम्नलिखित में से किस तत्व के केवल K और L कोश पूर्णतः भरे होते हैं?",
+    "options_en": [
+      "Helium (Z=2)",
+      "Neon (Z=10)",
+      "Argon (Z=18)",
+      "Sodium (Z=11)"
+    ],
+    "options_hi": [
+      "हीलियम (Z=2)",
+      "नियॉन (Z=10)",
+      "आर्गन (Z=18)",
+      "सोडियम (Z=11)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Neon (Z=10) has electronic configuration 2, 8, which completely fills K (2) and L (8) shells.",
+    "explanation_hi": "नियॉन (Z=10) का विन्यास 2, 8 है, जिसमें K (2) और L (8) कोश पूर्णतः भरे हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If an element belongs to Group 16 and Period 3, what is its atomic number and identity?",
+    "question_hi": "यदि कोई तत्व समूह 16 और आवर्त 3 का सदस्य है, तो उसकी परमाणु संख्या और नाम क्या है?",
+    "options_en": [
+      "8, Oxygen",
+      "15, Phosphorus",
+      "16, Sulphur",
+      "17, Chlorine"
+    ],
+    "options_hi": [
+      "8, ऑक्सीजन",
+      "15, फॉस्फोरस",
+      "16, सल्फर",
+      "17, क्लोरीन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Period 3 means 3 shells; Group 16 means 6 valence electrons. Configuration 2, 8, 6 gives Z=16 (Sulphur).",
+    "explanation_hi": "आवर्त 3 का अर्थ है 3 कोश और समूह 16 का अर्थ है 6 संयोजकता इलेक्ट्रॉन। विन्यास 2, 8, 6 से Z=16 (सल्फर) प्राप्त होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the number of valence electrons in Argon (Z=18) and Calcium (Z=20) respectively?",
+    "question_hi": "आर्गन (Z=18) और कैल्शियम (Z=20) में क्रमशः संयोजकता इलेक्ट्रॉनों की संख्या कितनी है?",
+    "options_en": [
+      "8 and 8",
+      "2 and 8",
+      "6 and 2",
+      "8 and 2"
+    ],
+    "options_hi": [
+      "8 और 8",
+      "2 और 8",
+      "6 और 2",
+      "8 और 2"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Argon (2,8,8) has 8 valence electrons, while Calcium (2,8,8,2) has 2 valence electrons.",
+    "explanation_hi": "आर्गन (2,8,8) में 8 संयोजकता इलेक्ट्रॉन और कैल्शियम (2,8,8,2) में 2 संयोजकता इलेक्ट्रॉन होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which element among Z = 4, 9, 14, 19, 20 has chemical properties similar to Magnesium (Z=12)?",
+    "question_hi": "Z = 4, 9, 14, 19, 20 में से किस तत्व के रासायनिक गुण मैग्नीशियम (Z=12) के समान होंगे?",
+    "options_en": [
+      "Both Z = 4 and Z = 20",
+      "Only Z = 4",
+      "Only Z = 14",
+      "Z = 9 and Z = 19"
+    ],
+    "options_hi": [
+      "Z = 4 और Z = 20 दोनों",
+      "केवल Z = 4",
+      "केवल Z = 14",
+      "Z = 9 और Z = 19"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Z=4 (Be: 2,2), Z=12 (Mg: 2,8,2), and Z=20 (Ca: 2,8,8,2) all have 2 valence electrons and belong to Group 2, so Z=4 and Z=20 resemble Mg.",
+    "explanation_hi": "Z=4 (Be: 2,2), Z=12 (Mg: 2,8,2) और Z=20 (Ca: 2,8,8,2) सभी के बाह्यतम कोश में 2 इलेक्ट्रॉन हैं और वे समूह 2 के हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "How does the valency of elements vary on moving from left to right across a period (e.g., Period 2 or Period 3)?",
+    "question_hi": "किसी आवर्त (जैसे आवर्त 2 या 3) में बाएँ से दाएँ जाने पर तत्वों की संयोजकता कैसे परिवर्तित होती है?",
+    "options_en": [
+      "Continuously increases from 1 to 8",
+      "Remains constant throughout the period",
+      "First increases from 1 to 4, then decreases from 4 to 0",
+      "First decreases from 4 to 1, then increases to 7"
+    ],
+    "options_hi": [
+      "लगातार 1 से 8 तक बढ़ती है",
+      "पूरे आवर्त में समान रहती है",
+      "पहले 1 से 4 तक बढ़ती है, फिर 4 से 0 तक घटती है",
+      "पहले 4 से 1 तक घटती है, फिर 7 तक बढ़ती है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Across a period (Groups 1, 2, 13, 14, 15, 16, 17, 18), valency goes 1, 2, 3, 4, 3, 2, 1, 0.",
+    "explanation_hi": "आवर्त में बाएँ से दाएँ जाने पर संयोजकता क्रमशः 1, 2, 3, 4, 3, 2, 1, 0 होती है (पहले 1 से 4 तक बढ़ती है, फिर 0 तक घटती है)।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What happens to the valency of elements as we move down a group from top to bottom in the Modern Periodic Table?",
+    "question_hi": "आधुनिक आवर्त सारणी के किसी समूह में ऊपर से नीचे जाने पर तत्वों की संयोजकता पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "It increases",
+      "It decreases",
+      "It becomes zero",
+      "It remains the same"
+    ],
+    "options_hi": [
+      "बढ़ती है",
+      "घटती है",
+      "शून्य हो जाती है",
+      "समान रहती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "All elements in a group have the same number of valence electrons, so their valency remains the same down the group.",
+    "explanation_hi": "एक ही समूह के सभी तत्वों में संयोजकता इलेक्ट्रॉनों की संख्या समान होती है, इसलिए ऊपर से नीचे जाने पर संयोजकता समान रहती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "An element has atomic number 15 (Phosphorus). What is its valency?",
+    "question_hi": "एक तत्व की परमाणु संख्या 15 (फॉस्फोरस) है। इसकी संयोजकता क्या है?",
+    "options_en": [
+      "3",
+      "5",
+      "2",
+      "1"
+    ],
+    "options_hi": [
+      "3",
+      "5",
+      "2",
+      "1"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Phosphorus (2, 8, 5) has 5 valence electrons. Since it needs 3 electrons to complete its octet (8 - 5 = 3), its normal valency is 3 (it can also show 5 in PCl5).",
+    "explanation_hi": "फॉस्फोरस (2, 8, 5) के बाह्यतम कोश में 5 इलेक्ट्रॉन हैं। अष्टक पूर्ण करने के लिए इसे 3 इलेक्ट्रॉनों की आवश्यकता है (8 - 5 = 3), अतः संयोजकता 3 है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the valency of elements belonging to Group 18 (Noble gases)?",
+    "question_hi": "समूह 18 (अक्रिय गैसों) के तत्वों की संयोजकता क्या होती है?",
+    "options_en": [
+      "1",
+      "0",
+      "8",
+      "2"
+    ],
+    "options_hi": [
+      "1",
+      "0",
+      "8",
+      "2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Noble gases have completely filled outermost shells (2 for He, 8 for others), so they do not combine easily and have valency 0.",
+    "explanation_hi": "अक्रिय गैसों का बाह्यतम कोश पूर्णतः भरा होता है, इसलिए ये रासायनिक संयोग नहीं करतीं और इनकी संयोजकता शून्य (0) होती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What unit is commonly used to express atomic radius in the NCERT Class 10 textbook, and what is 1 pm equal to?",
+    "question_hi": "परमाणु त्रिज्या को व्यक्त करने के लिए प्रायः किस मात्रक का उपयोग किया जाता है और 1 pm किसके बराबर होता है?",
+    "options_en": [
+      "Nanometer; 10^-6 m",
+      "Millimeter; 10^-3 m",
+      "Picometer; 10^-12 m",
+      "Kilometer; 10^3 m"
+    ],
+    "options_hi": [
+      "नैनोमीटर; 10^-6 m",
+      "मिलीमीटर; 10^-3 m",
+      "पिकोमीटर; 10^-12 m",
+      "किलोमीटर; 10^3 m"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Atomic radius is measured in picometers (pm), where 1 pm = 10^-12 m. For example, Hydrogen's atomic radius is 37 pm.",
+    "explanation_hi": "परमाणु त्रिज्या को पिकोमीटर (pm) में मापा जाता है, जहाँ 1 pm = 10^-12 m होता है। हाइड्रोजन की परमाणु त्रिज्या 37 pm है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "How does atomic size (atomic radius) change on moving from left to right along a period?",
+    "question_hi": "किसी आवर्त में बाएँ से दाएँ जाने पर परमाणु का आकार (परमाणु त्रिज्या) कैसे बदलता है?",
+    "options_en": [
+      "Increases",
+      "First increases then decreases",
+      "Remains constant",
+      "Decreases"
+    ],
+    "options_hi": [
+      "बढ़ता है",
+      "पहले बढ़ता है फिर घटता है",
+      "समान रहता है",
+      "घटता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Moving left to right in a period, nuclear charge (number of protons) increases while electrons enter the same shell, pulling electrons closer to the nucleus and decreasing atomic size.",
+    "explanation_hi": "आवर्त में बाएँ से दाएँ जाने पर नाभिकीय आवेश बढ़ता है जबकि इलेक्ट्रॉन उसी कोश में जुड़ते हैं, जिससे नाभिक इलेक्ट्रॉनों को अधिक बल से खींचता है और आकार घटता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why does atomic size increase as we go down a group in the Modern Periodic Table?",
+    "question_hi": "आधुनिक आवर्त सारणी के किसी समूह में नीचे जाने पर परमाणु का आकार क्यों बढ़ता है?",
+    "options_en": [
+      "Because new electron shells are added at each step, increasing the distance between outermost electrons and nucleus",
+      "Because nuclear charge decreases",
+      "Because number of valence electrons decreases",
+      "Because neutrons repel electrons"
+    ],
+    "options_hi": [
+      "क्योंकि प्रत्येक चरण में एक नया कोश जुड़ता है जिससे नाभिक और सबसे बाहरी कोश के बीच की दूरी बढ़ जाती है",
+      "क्योंकि नाभिकीय आवेश घटता है",
+      "क्योंकि संयोजकता इलेक्ट्रॉनों की संख्या घटती है",
+      "क्योंकि न्यूट्रॉन इलेक्ट्रॉनों को प्रतिकर्षित करते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Going down a group adds a new shell each period; this increase in shell distance outweighs the increase in nuclear charge, so atomic size increases.",
+    "explanation_hi": "समूह में नीचे जाने पर हर आवर्त में एक नया कोश जुड़ जाता है, जिससे नाभिक और बाह्यतम इलेक्ट्रॉन के बीच की दूरी बढ़ जाती है और परमाणु आकार बढ़ता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which of the following elements of Period 2 has the largest atomic radius: Li, Be, B, C, N, O?",
+    "question_hi": "द्वितीय आवर्त के तत्वों Li, Be, B, C, N, O में से किसकी परमाणु त्रिज्या सबसे अधिक है?",
+    "options_en": [
+      "Oxygen (O)",
+      "Lithium (Li)",
+      "Carbon (C)",
+      "Beryllium (Be)"
+    ],
+    "options_hi": [
+      "ऑक्सीजन (O)",
+      "लिथियम (Li)",
+      "कार्बन (C)",
+      "बेरिलियम (Be)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Atomic radius decreases from left to right across Period 2 (Li: 152 pm > Be: 111 pm > B: 88 pm > C: 77 pm > N: 74 pm > O: 66 pm), so Li is largest.",
+    "explanation_hi": "द्वितीय आवर्त में बाएँ से दाएँ जाने पर परमाणु त्रिज्या घटती है, अतः सबसे बाईं ओर स्थित लिथियम (Li, 152 pm) की त्रिज्या सबसे अधिक है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which of the following Group 1 elements has the largest atomic size: Li, Na, K, Rb, Cs?",
+    "question_hi": "समूह 1 के निम्नलिखित तत्वों Li, Na, K, Rb, Cs में से किसका परमाणु आकार सबसे बड़ा है?",
+    "options_en": [
+      "Li",
+      "Na",
+      "Cs",
+      "K"
+    ],
+    "options_hi": [
+      "Li",
+      "Na",
+      "Cs",
+      "K"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Atomic size increases down a group due to addition of shells (Li < Na < K < Rb < Cs), so Caesium (Cs) has the largest atomic size among these.",
+    "explanation_hi": "समूह में नीचे जाने पर नए कोश जुड़ने से परमाणु आकार बढ़ता है (Li < Na < K < Rb < Cs), अतः सीज़ियम (Cs) का आकार सबसे बड़ा है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Arrange the following Period 3 elements in decreasing order of their atomic radius: Na, Mg, Al, Si, Cl.",
+    "question_hi": "तृतीय आवर्त के निम्नलिखित तत्वों को उनकी परमाणु त्रिज्या के घटते क्रम में व्यवस्थित करें: Na, Mg, Al, Si, Cl।",
+    "options_en": [
+      "Cl > Si > Al > Mg > Na",
+      "Na > Cl > Mg > Si > Al",
+      "Al > Mg > Na > Si > Cl",
+      "Na > Mg > Al > Si > Cl"
+    ],
+    "options_hi": [
+      "Cl > Si > Al > Mg > Na",
+      "Na > Cl > Mg > Si > Al",
+      "Al > Mg > Na > Si > Cl",
+      "Na > Mg > Al > Si > Cl"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Across Period 3 from left to right, effective nuclear charge increases and atomic radius decreases: Na > Mg > Al > Si > Cl.",
+    "explanation_hi": "आवर्त 3 में बाएँ से दाएँ जाने पर परमाणु त्रिज्या घटती है, इसलिए घटता क्रम Na > Mg > Al > Si > Cl होगा।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Between Fluorine (F, Z=9) and Chlorine (Cl, Z=17), which atom is larger in size and why?",
+    "question_hi": "फ्लोरीन (F, Z=9) और क्लोरीन (Cl, Z=17) में से किसका परमाणु आकार बड़ा है और क्यों?",
+    "options_en": [
+      "Chlorine, because it has 3 shells while Fluorine has 2 shells",
+      "Fluorine, because it is more electronegative",
+      "Both have equal size",
+      "Fluorine, because it has fewer protons"
+    ],
+    "options_hi": [
+      "क्लोरीन, क्योंकि इसमें 3 कोश हैं जबकि फ्लोरीन में 2 कोश हैं",
+      "फ्लोरीन, क्योंकि यह अधिक विद्युत ऋणात्मक है",
+      "दोनों का आकार समान है",
+      "फ्लोरीन, क्योंकि इसमें प्रोटॉन कम हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Cl (2,8,7) lies below F (2,7) in Group 17 and has an extra electron shell (3 shells vs 2 shells), making Cl larger than F.",
+    "explanation_hi": "क्लोरीन (2,8,7) समूह 17 में फ्लोरीन (2,7) के नीचे है और इसमें एक अतिरिक्त कोश (3 कोश बनाम 2 कोश) होता है, इसलिए Cl का आकार बड़ा है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which of the following elements has the smallest atomic radius: Na, Mg, P, Cl?",
+    "question_hi": "निम्नलिखित तत्वों Na, Mg, P, Cl में से किसकी परमाणु त्रिज्या सबसे छोटी है?",
+    "options_en": [
+      "Na",
+      "Cl",
+      "P",
+      "Mg"
+    ],
+    "options_hi": [
+      "Na",
+      "Cl",
+      "P",
+      "Mg"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Na, Mg, P, and Cl all belong to Period 3. Since atomic radius decreases from left to right, Cl (Group 17) is the smallest.",
+    "explanation_hi": "Na, Mg, P और Cl सभी आवर्त 3 में हैं। बाएँ से दाएँ परमाणु त्रिज्या घटती है, अतः सबसे दाईं ओर स्थित Cl की त्रिज्या सबसे छोटी है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the valency of Silicon (Z=14) and Oxygen (Z=8) respectively?",
+    "question_hi": "सिलिकॉन (Z=14) और ऑक्सीजन (Z=8) की संयोजकता क्रमशः कितनी है?",
+    "options_en": [
+      "4 and 6",
+      "2 and 4",
+      "4 and 2",
+      "6 and 2"
+    ],
+    "options_hi": [
+      "4 और 6",
+      "2 और 4",
+      "4 और 2",
+      "6 और 2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Si (2,8,4) has valency 4; O (2,6) needs 2 electrons to complete its octet, so its valency is 8 - 6 = 2.",
+    "explanation_hi": "Si (2,8,4) की संयोजकता 4 है और O (2,6) को अष्टक पूरा करने के लिए 2 इलेक्ट्रॉन चाहिए, अतः इसकी संयोजकता 8 - 6 = 2 है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which element among Be (Z=4), Mg (Z=12), Ca (Z=20) has the smallest atomic radius?",
+    "question_hi": "Be (Z=4), Mg (Z=12), Ca (Z=20) में से किसकी परमाणु त्रिज्या सबसे कम है?",
+    "options_en": [
+      "All have the same radius",
+      "Mg",
+      "Ca",
+      "Be"
+    ],
+    "options_hi": [
+      "सभी की त्रिज्या समान है",
+      "Mg",
+      "Ca",
+      "Be"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Be (2 shells) < Mg (3 shells) < Ca (4 shells), so Beryllium (Be) has the smallest atomic radius in Group 2 among these.",
+    "explanation_hi": "Be (2 कोश) < Mg (3 कोश) < Ca (4 कोश), इसलिए इन सभी में बेरिलियम (Be) की परमाणु त्रिज्या सबसे कम है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "How is the atomic radius of a free atom defined in simple terms in Class 10 Chemistry?",
+    "question_hi": "कक्षा 10 रसायन विज्ञान में परमाणु त्रिज्या को सरल शब्दों में कैसे परिभाषित किया जाता है?",
+    "options_en": [
+      "Distance between the centre of the nucleus and the outermost shell of an isolated atom",
+      "Distance between two nuclei of different atoms",
+      "Diameter of the nucleus",
+      "Radius of the K shell only"
+    ],
+    "options_hi": [
+      "एक स्वतंत्र परमाणु के नाभिक के केंद्र और उसके सबसे बाहरी कोश के बीच की दूरी",
+      "दो भिन्न परमाणुओं के नाभिकों के बीच की दूरी",
+      "नाभिक का व्यास",
+      "केवल K कोश की त्रिज्या"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Atomic size refers to the radius of an atom, which is visualized as the distance between the centre of the nucleus and the outermost shell.",
+    "explanation_hi": "परमाणु के आकार से तात्पर्य परमाणु की त्रिज्या से है, जो नाभिक के केंद्र और सबसे बाहरी कोश के बीच की दूरी होती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In Period 2, the atomic radius of Beryllium is 111 pm, Boron is 88 pm, and Nitrogen is 74 pm. What does this trend confirm?",
+    "question_hi": "दूसरे आवर्त में बेरिलियम की परमाणु त्रिज्या 111 pm, बोरॉन की 88 pm और नाइट्रोजन की 74 pm है। यह प्रवृत्ति क्या दर्शाती है?",
+    "options_en": [
+      "Atomic radius increases from left to right across a period",
+      "Atomic radius decreases from left to right across a period",
+      "Atomic radius is unrelated to nuclear charge",
+      "Nitrogen has more shells than Beryllium"
+    ],
+    "options_hi": [
+      "आवर्त में बाएँ से दाएँ परमाणु त्रिज्या बढ़ती है",
+      "आवर्त में बाएँ से दाएँ परमाणु त्रिज्या घटती है",
+      "परमाणु त्रिज्या का नाभिकीय आवेश से कोई संबंध नहीं है",
+      "नाइट्रोजन में बेरिलियम से अधिक कोश हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The values 111 pm -> 88 pm -> 74 pm clearly show that atomic radius decreases as we move from left to right in a period.",
+    "explanation_hi": "111 pm -> 88 pm -> 74 pm के मान स्पष्ट करते हैं कि आवर्त में बाएँ से दाएँ जाने पर परमाणु त्रिज्या घटती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "An element X forms a chloride with formula XCl4 and belongs to Period 2. What is its valency and identity?",
+    "question_hi": "एक तत्व X, XCl4 सूत्र वाला क्लोराइड बनाता है और दूसरे आवर्त में स्थित है। इसकी संयोजकता और पहचान क्या है?",
+    "options_en": [
+      "Valency 4, Silicon",
+      "Valency 2, Beryllium",
+      "Valency 4, Carbon",
+      "Valency 3, Boron"
+    ],
+    "options_hi": [
+      "संयोजकता 4, सिलिकॉन",
+      "संयोजकता 2, बेरिलियम",
+      "संयोजकता 4, कार्बन",
+      "संयोजकता 3, बोरॉन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Formula XCl4 shows valency 4; in Period 2, the Group 14 element with valency 4 is Carbon (CCl4).",
+    "explanation_hi": "XCl4 सूत्र से संयोजकता 4 ज्ञात होती है; दूसरे आवर्त में संयोजकता 4 वाला तत्व कार्बन (CCl4) है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which element has the atomic radius of 37 pm?",
+    "question_hi": "किस तत्व की परमाणु त्रिज्या 37 pm (पिकोमीटर) होती है?",
+    "options_en": [
+      "Helium",
+      "Neon",
+      "Lithium",
+      "Hydrogen"
+    ],
+    "options_hi": [
+      "हीलियम",
+      "नियॉन",
+      "लिथियम",
+      "हाइड्रोजन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "According to NCERT Class 10 Science Chapter 5, the atomic radius of the Hydrogen atom is 37 pm.",
+    "explanation_hi": "NCERT कक्षा 10 विज्ञान के अनुसार हाइड्रोजन परमाणु की त्रिज्या 37 pm होती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "If element A has 1 valence electron and element B has 7 valence electrons, what is the valency of each?",
+    "question_hi": "यदि तत्व A में 1 संयोजकता इलेक्ट्रॉन और तत्व B में 7 संयोजकता इलेक्ट्रॉन हैं, तो प्रत्येक की संयोजकता क्या होगी?",
+    "options_en": [
+      "Both A and B have valency 1",
+      "A has valency 1, B has valency 7",
+      "A has valency 7, B has valency 1",
+      "Both have valency 0"
+    ],
+    "options_hi": [
+      "A और B दोनों की संयोजकता 1 है",
+      "A की संयोजकता 1, B की संयोजकता 7",
+      "A की संयोजकता 7, B की संयोजकता 1",
+      "दोनों की संयोजकता 0 है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A loses 1 electron (valency 1) and B gains 1 electron (8 - 7 = 1, valency 1) to achieve stable octet/duplet.",
+    "explanation_hi": "A 1 इलेक्ट्रॉन त्यागता है (संयोजकता 1) और B अष्टक पूरा करने के लिए 1 इलेक्ट्रॉन ग्रहण करता है (8 - 7 = 1, संयोजकता 1)।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Among the ions/atoms Na (Z=11), K (Z=19), and Li (Z=3), arrange them in increasing order of atomic radius.",
+    "question_hi": "Na (Z=11), K (Z=19) और Li (Z=3) को परमाणु त्रिज्या के बढ़ते क्रम में व्यवस्थित करें।",
+    "options_en": [
+      "K < Na < Li",
+      "Li < Na < K",
+      "Na < Li < K",
+      "Li < K < Na"
+    ],
+    "options_hi": [
+      "K < Na < Li",
+      "Li < Na < K",
+      "Na < Li < K",
+      "Li < K < Na"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Going down Group 1, shells increase: Li (2 shells) < Na (3 shells) < K (4 shells).",
+    "explanation_hi": "समूह 1 में नीचे जाने पर कोशों की संख्या बढ़ती है: Li (2 कोश) < Na (3 कोश) < K (4 कोश)।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why are metals called electropositive elements?",
+    "question_hi": "धातुओं को विद्युत धनात्मक (Electropositive) तत्व क्यों कहा जाता है?",
+    "options_en": [
+      "They tend to gain electrons during bond formation",
+      "They always conduct heat poorly",
+      "They have zero charge in compounds",
+      "They tend to lose electrons while forming bonds, forming positive ions"
+    ],
+    "options_hi": [
+      "वे बंध बनाते समय इलेक्ट्रॉन ग्रहण करने की प्रवृत्ति रखती हैं",
+      "वे ऊष्मा की कुचालक होती हैं",
+      "यौगिकों में उन पर शून्य आवेश होता है",
+      "वे बंध बनाते समय इलेक्ट्रॉन त्यागकर धनायन बनाने की प्रवृत्ति रखती हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Metals have a tendency to lose valence electrons easily to form cations (positive ions), hence they are electropositive.",
+    "explanation_hi": "धातुओं में संयोजकता इलेक्ट्रॉन आसानी से त्यागकर धनायन बनाने की प्रवृत्ति होती है, इसलिए इन्हें विद्युत धनात्मक कहते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How does metallic character change as we move from left to right across a period?",
+    "question_hi": "किसी आवर्त में बाएँ से दाएँ जाने पर धात्विक गुणधर्म कैसे परिवर्तित होता है?",
+    "options_en": [
+      "Decreases",
+      "Increases",
+      "Remains unchanged",
+      "First decreases then increases"
+    ],
+    "options_hi": [
+      "घटता है",
+      "बढ़ता है",
+      "अपरिवर्तित रहता है",
+      "पहले घटता है फिर बढ़ता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Across a period, effective nuclear charge acting on valence electrons increases, making it harder to lose electrons; hence metallic character decreases.",
+    "explanation_hi": "आवर्त में बाएँ से दाएँ जाने पर संयोजकता इलेक्ट्रॉनों पर प्रभावी नाभिकीय आवेश बढ़ता है, जिससे इलेक्ट्रॉन त्यागना कठिन होता जाता है और धात्विक गुण घटता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How does metallic character vary on moving down a group from top to bottom?",
+    "question_hi": "किसी समूह में ऊपर से नीचे जाने पर धात्विक गुणधर्म में क्या परिवर्तन होता है?",
+    "options_en": [
+      "Decreases",
+      "Increases",
+      "Remains constant",
+      "Becomes zero"
+    ],
+    "options_hi": [
+      "घटता है",
+      "बढ़ता है",
+      "समान रहता है",
+      "शून्य हो जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Down a group, atomic size increases and the outermost electrons are farther from the nucleus, so they are lost more easily; thus metallic character increases.",
+    "explanation_hi": "समूह में नीचे जाने पर परमाणु आकार बढ़ता है और बाह्यतम इलेक्ट्रॉन नाभिक से दूर हो जाते हैं, जिससे वे आसानी से त्यागे जा सकते हैं; अतः धात्विक गुण बढ़ता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How does non-metallic character (and electronegativity) vary across a period from left to right?",
+    "question_hi": "आवर्त में बाएँ से दाएँ जाने पर अधात्विक गुणधर्म (और विद्युत ऋणात्मकता) कैसे बदलते हैं?",
+    "options_en": [
+      "Decreases",
+      "Remains unchanged",
+      "Increases",
+      "Vanishes at Group 17"
+    ],
+    "options_hi": [
+      "घटता है",
+      "समान रहता है",
+      "बढ़ता है",
+      "समूह 17 पर समाप्त हो जाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "As effective nuclear charge increases across a period, the tendency to gain electrons (non-metallic character / electronegativity) increases.",
+    "explanation_hi": "आवर्त में बाएँ से दाएँ प्रभावी नाभिकीय आवेश बढ़ने से इलेक्ट्रॉन ग्रहण करने की प्रवृत्ति (अधात्विक गुण व विद्युत ऋणात्मकता) बढ़ती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How does non-metallic character change on moving down a group?",
+    "question_hi": "किसी समूह में ऊपर से नीचे जाने पर अधात्विक गुणधर्म पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "Increases",
+      "Doubles in every period",
+      "Remains constant",
+      "Decreases"
+    ],
+    "options_hi": [
+      "बढ़ता है",
+      "हर आवर्त में दोगुना होता है",
+      "समान रहता है",
+      "घटता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Going down a group, atomic radius increases and the nucleus exerts less pull on incoming electrons, so non-metallic character decreases.",
+    "explanation_hi": "समूह में नीचे जाने पर परमाणु त्रिज्या बढ़ती है और नाभिक का आकर्षण कम होता है, जिससे इलेक्ट्रॉन ग्रहण करने की प्रवृत्ति (अधात्विक गुण) घटती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which of the following elements is the most electronegative element in the Periodic Table?",
+    "question_hi": "निम्नलिखित में से आवर्त सारणी का सबसे अधिक विद्युत ऋणात्मक तत्व कौन-सा है?",
+    "options_en": [
+      "Fluorine",
+      "Oxygen",
+      "Chlorine",
+      "Nitrogen"
+    ],
+    "options_hi": [
+      "फ्लोरीन",
+      "ऑक्सीजन",
+      "क्लोरीन",
+      "नाइट्रोजन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Fluorine (F) has the smallest size among halogens and the highest electronegativity (4.0 on Pauling scale) of all elements.",
+    "explanation_hi": "फ्लोरीन (F) हैलोजन में सबसे छोटा होने के कारण संपूर्ण आवर्त सारणी में सर्वाधिक विद्युत ऋणात्मक तत्व है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which of the following elements will lose an electron most easily: Li, Na, K, Mg?",
+    "question_hi": "निम्नलिखित तत्वों Li, Na, K, Mg में से कौन सबसे आसानी से इलेक्ट्रॉन त्याग देगा?",
+    "options_en": [
+      "Li",
+      "K",
+      "Na",
+      "Mg"
+    ],
+    "options_hi": [
+      "Li",
+      "K",
+      "Na",
+      "Mg"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Potassium (K) is lower in Group 1 than Li and Na (and to the left of Mg in Period 4), so it has the largest size and loses its valence electron most easily.",
+    "explanation_hi": "पोटैशियम (K) समूह 1 में Li और Na से नीचे है तथा इसका परमाणु आकार सबसे बड़ा है, इसलिए यह अपना संयोजकता इलेक्ट्रॉन सबसे आसानी से त्यागता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Arrange the elements Na, Mg, Al, Si, Cl in increasing order of their non-metallic character.",
+    "question_hi": "तत्वों Na, Mg, Al, Si, Cl को उनके अधात्विक गुणधर्म के बढ़ते क्रम में व्यवस्थित करें।",
+    "options_en": [
+      "Cl < Si < Al < Mg < Na",
+      "Mg < Na < Al < Si < Cl",
+      "Na < Mg < Al < Si < Cl",
+      "Na < Al < Mg < Cl < Si"
+    ],
+    "options_hi": [
+      "Cl < Si < Al < Mg < Na",
+      "Mg < Na < Al < Si < Cl",
+      "Na < Mg < Al < Si < Cl",
+      "Na < Al < Mg < Cl < Si"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Non-metallic character increases from left to right across Period 3: Na < Mg < Al < Si < Cl.",
+    "explanation_hi": "आवर्त 3 में बाएँ से दाएँ जाने पर अधात्विक गुण बढ़ता है, अतः क्रम Na < Mg < Al < Si < Cl होगा।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which element among Be, Mg, Ca, K is the most metallic (most electropositive)?",
+    "question_hi": "Be, Mg, Ca, K में से कौन-सा तत्व सबसे अधिक धात्विक (सर्वाधिक विद्युत धनात्मक) है?",
+    "options_en": [
+      "Be",
+      "Mg",
+      "Ca",
+      "K"
+    ],
+    "options_hi": [
+      "Be",
+      "Mg",
+      "Ca",
+      "K"
+    ],
+    "correct_index": 3,
+    "explanation_en": "K (Group 1, Period 4) is to the left of Ca (Group 2, Period 4) and below Na/Li, making K the most metallic among these four.",
+    "explanation_hi": "K (समूह 1, आवर्त 4) आवर्त 4 में Ca के बाईं ओर है और समूह 1 में नीचे स्थित है, इसलिए इन चारों में K सबसे अधिक धात्विक है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which halogen is the most reactive among F, Cl, Br, I?",
+    "question_hi": "F, Cl, Br, I में से कौन-सा हैलोजन सबसे अधिक क्रियाशील है?",
+    "options_en": [
+      "Fluorine",
+      "Bromine",
+      "Chlorine",
+      "Iodine"
+    ],
+    "options_hi": [
+      "फ्लोरीन",
+      "ब्रोमीन",
+      "क्लोरीन",
+      "आयोडीन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Non-metallic reactivity in Group 17 decreases down the group (F > Cl > Br > I) because smaller size makes gaining an electron easier; thus Fluorine is most reactive.",
+    "explanation_hi": "समूह 17 में ऊपर से नीचे अधात्विक क्रियाशीलता घटती है (F > Cl > Br > I) क्योंकि छोटे आकार के कारण इलेक्ट्रॉन ग्रहण करना आसान होता है; अतः फ्लोरीन सर्वाधिक क्रियाशील है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which alkali metal is more reactive: Lithium (Li), Sodium (Na), or Potassium (K)?",
+    "question_hi": "लिथियम (Li), सोडियम (Na) और पोटैशियम (K) में से कौन-सी क्षार धातु सबसे अधिक क्रियाशील है?",
+    "options_en": [
+      "Lithium",
+      "Potassium",
+      "Sodium",
+      "All are equally reactive"
+    ],
+    "options_hi": [
+      "लिथियम",
+      "पोटैशियम",
+      "सोडियम",
+      "सभी समान रूप से क्रियाशील हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Reactivity of metals in Group 1 increases down the group (Li < Na < K) because larger atoms lose their valence electron more readily.",
+    "explanation_hi": "समूह 1 में ऊपर से नीचे धातुओं की क्रियाशीलता बढ़ती है (Li < Na < K) क्योंकि बड़ा परमाणु आसानी से इलेक्ट्रॉन त्याग देता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Where are metals and non-metals generally located in the Modern Periodic Table?",
+    "question_hi": "आधुनिक आवर्त सारणी में धातुएँ और अधातुएँ सामान्यतः कहाँ स्थित हैं?",
+    "options_en": [
+      "Metals on the right-hand side and non-metals on the left-hand side",
+      "Metals only in Period 1 and non-metals in Period 7",
+      "Metals on the left-hand side and non-metals on the right-hand side",
+      "Metals only in Group 18"
+    ],
+    "options_hi": [
+      "धातुएँ दाईं ओर और अधातुएँ बाईं ओर",
+      "धातुएँ केवल आवर्त 1 में और अधातुएँ आवर्त 7 में",
+      "धातुएँ बाईं ओर और अधातुएँ दाईं ओर",
+      "धातुएँ केवल समूह 18 में"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Metals (like Na, Mg) are found towards the left-hand side of the Periodic Table, while non-metals (like S, Cl) are found towards the right-hand side.",
+    "explanation_hi": "आवर्त सारणी में धातुएँ (जैसे Na, Mg) बाईं ओर स्थित हैं, जबकि अधातुएँ (जैसे S, Cl) दाईं ओर स्थित हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which element in Period 2 has the highest tendency to gain electrons (excluding Neon)?",
+    "question_hi": "द्वितीय आवर्त में (नियॉन को छोड़कर) किस तत्व में इलेक्ट्रॉन ग्रहण करने की प्रवृत्ति सबसे अधिक होती है?",
+    "options_en": [
+      "Lithium",
+      "Carbon",
+      "Oxygen",
+      "Fluorine"
+    ],
+    "options_hi": [
+      "लिथियम",
+      "कार्बन",
+      "ऑक्सीजन",
+      "फ्लोरीन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Fluorine (Z=9, configuration 2,7) needs only 1 electron and has strong nuclear pull, giving it the highest tendency to gain an electron in Period 2.",
+    "explanation_hi": "फ्लोरीन (Z=9, विन्यास 2,7) को अष्टक के लिए केवल 1 इलेक्ट्रॉन चाहिए और इसका नाभिकीय आकर्षण सर्वाधिक है, अतः यह सबसे अधिक प्रवृत्ति से इलेक्ट्रॉन ग्रहण करता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What type of bond is typically formed between an element from Group 1 (metal) and an element from Group 17 (non-metal)?",
+    "question_hi": "समूह 1 के तत्व (धातु) और समूह 17 के तत्व (अधातु) के बीच सामान्यतः किस प्रकार का आबंध बनता है?",
+    "options_en": [
+      "Ionic (electrovalent) bond",
+      "Covalent bond",
+      "Metallic bond",
+      "Hydrogen bond"
+    ],
+    "options_hi": [
+      "आयनिक (विद्युत संयोजक) आबंध",
+      "सहसंयोजक आबंध",
+      "धात्विक आबंध",
+      "हाइड्रोजन आबंध"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Group 1 metals easily lose 1 electron and Group 17 halogens easily gain 1 electron, transferring electrons to form ionic bonds (e.g., NaCl).",
+    "explanation_hi": "समूह 1 की धातुएँ 1 इलेक्ट्रॉन त्यागती हैं और समूह 17 के हैलोजन 1 इलेक्ट्रॉन ग्रहण करते हैं; इलेक्ट्रॉनों के स्थानांतरण से आयनिक आबंध (जैसे NaCl) बनता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why are non-metals called electronegative elements?",
+    "question_hi": "अधातुओं को विद्युत ऋणात्मक (Electronegative) तत्व क्यों कहा जाता है?",
+    "options_en": [
+      "Because they conduct electricity well",
+      "Because they tend to form bonds by gaining electrons",
+      "Because they lose protons",
+      "Because they have zero valency"
+    ],
+    "options_hi": [
+      "क्योंकि वे विद्युत की सुचालक होती हैं",
+      "क्योंकि वे इलेक्ट्रॉन ग्रहण करके आबंध बनाने की प्रवृत्ति रखती हैं",
+      "क्योंकि वे प्रोटॉन त्यागती हैं",
+      "क्योंकि उनकी संयोजकता शून्य होती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Non-metals tend to gain electrons during bond formation, acquiring a negative charge (anions), hence they are electronegative.",
+    "explanation_hi": "अधातुओं में आबंध निर्माण के समय इलेक्ट्रॉन ग्रहण कर ऋणायन बनाने की प्रवृत्ति होती है, इसलिए इन्हें विद्युत ऋणात्मक कहते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which of the following elements is the LEAST metallic: Li, Be, B, C?",
+    "question_hi": "निम्नलिखित तत्वों Li, Be, B, C में से कौन सबसे कम धात्विक है?",
+    "options_en": [
+      "Li",
+      "Be",
+      "C",
+      "B"
+    ],
+    "options_hi": [
+      "Li",
+      "Be",
+      "C",
+      "B"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Metallic character decreases from left to right across Period 2 (Li > Be > B > C). Carbon is a non-metal and the least metallic of the four.",
+    "explanation_hi": "द्वितीय आवर्त में बाएँ से दाएँ जाने पर धात्विक गुण घटता है (Li > Be > B > C)। कार्बन एक अधातु है और इन चारों में सबसे कम धात्विक है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Between Sodium (Z=11) and Aluminium (Z=13), which is more electropositive and why?",
+    "question_hi": "सोडियम (Z=11) और एल्युमिनियम (Z=13) में से कौन अधिक विद्युत धनात्मक है और क्यों?",
+    "options_en": [
+      "Aluminium, because it has 3 valence electrons",
+      "Aluminium, because it is smaller in size",
+      "Both are equally electropositive",
+      "Sodium, because it has larger atomic size and lower nuclear charge in Period 3, making electron loss easier"
+    ],
+    "options_hi": [
+      "एल्युमिनियम, क्योंकि इसमें 3 संयोजकता इलेक्ट्रॉन हैं",
+      "एल्युमिनियम, क्योंकि इसका आकार छोटा है",
+      "दोनों समान रूप से विद्युत धनात्मक हैं",
+      "सोडियम, क्योंकि आवर्त 3 में इसका परमाणु आकार बड़ा और नाभिकीय आवेश कम है, जिससे इलेक्ट्रॉन त्यागना आसान है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In Period 3, Na (Group 1) has lower effective nuclear charge and larger radius than Al (Group 13), so Na loses its electron more easily and is more electropositive.",
+    "explanation_hi": "आवर्त 3 में Na का नाभिकीय आवेश Al की तुलना में कम और आकार बड़ा है, अतः Na अधिक आसानी से इलेक्ट्रॉन त्यागता है और अधिक विद्युत धनात्मक है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Among C, N, O, and F, which order correctly shows increasing electronegativity?",
+    "question_hi": "C, N, O और F में से विद्युत ऋणात्मकता के बढ़ते क्रम को कौन-सा विकल्प सही दर्शाता है?",
+    "options_en": [
+      "C < N < O < F",
+      "F < O < N < C",
+      "N < C < O < F",
+      "C < O < N < F"
+    ],
+    "options_hi": [
+      "C < N < O < F",
+      "F < O < N < C",
+      "N < C < O < F",
+      "C < O < N < F"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Electronegativity increases from left to right across Period 2: C (2.5) < N (3.0) < O (3.5) < F (4.0).",
+    "explanation_hi": "द्वितीय आवर्त में बाएँ से दाएँ जाने पर विद्युत ऋणात्मकता बढ़ती है, अतः सही बढ़ता क्रम C < N < O < F है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which element in Group 14 shows distinct metallic character at the bottom of the group?",
+    "question_hi": "समूह 14 के सबसे निचले भाग में कौन-सा तत्व स्पष्ट धात्विक गुण दर्शाता है?",
+    "options_en": [
+      "Carbon (C)",
+      "Lead (Pb)",
+      "Silicon (Si)",
+      "Germanium (Ge)"
+    ],
+    "options_hi": [
+      "कार्बन (C)",
+      "सीसा / लेड (Pb)",
+      "सिलिकॉन (Si)",
+      "जर्मेनियम (Ge)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In Group 14, metallic character increases down the group: C (non-metal) -> Si, Ge (metalloids) -> Sn, Pb (metals).",
+    "explanation_hi": "समूह 14 में नीचे जाने पर धात्विक गुण बढ़ता है: C (अधातु) -> Si, Ge (उपधातु) -> Sn, Pb (धातु)।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What happens to the tendency of elements to lose electrons as we move from left to right in a period?",
+    "question_hi": "किसी आवर्त में बाएँ से दाएँ जाने पर तत्वों की इलेक्ट्रॉन त्यागने की प्रवृत्ति पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "It increases steadily",
+      "It stays the same",
+      "It decreases steadily",
+      "It becomes infinite"
+    ],
+    "options_hi": [
+      "यह लगातार बढ़ती है",
+      "यह समान रहती है",
+      "यह लगातार घटती है",
+      "यह अनंत हो जाती है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "As effective nuclear charge increases from left to right across a period, the hold on valence electrons strengthens, so the tendency to lose electrons decreases.",
+    "explanation_hi": "आवर्त में बाएँ से दाएँ जाने पर प्रभावी नाभिकीय आवेश बढ़ने से इलेक्ट्रॉनों पर आकर्षण बढ़ता है, इसलिए इलेक्ट्रॉन त्यागने की प्रवृत्ति घटती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which group of elements in the Modern Periodic Table is known as 'Alkali Metals'?",
+    "question_hi": "आधुनिक आवर्त सारणी के किस समूह के तत्वों को 'क्षार धातु' (Alkali Metals) कहा जाता है?",
+    "options_en": [
+      "Group 1 (excluding Hydrogen)",
+      "Group 2",
+      "Group 17",
+      "Group 18"
+    ],
+    "options_hi": [
+      "समूह 1 (हाइड्रोजन को छोड़कर)",
+      "समूह 2",
+      "समूह 17",
+      "समूह 18"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Group 1 elements Li, Na, K, Rb, Cs, Fr are called alkali metals because their hydroxides are strong water-soluble bases (alkalis).",
+    "explanation_hi": "समूह 1 के तत्व (Li, Na, K, Rb, Cs, Fr) क्षार धातु कहलाते हैं क्योंकि इनके हाइड्रॉक्साइड जल में घुलनशील प्रबल क्षार होते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the special name given to Group 2 elements (Be, Mg, Ca, Sr, Ba, Ra)?",
+    "question_hi": "समूह 2 के तत्वों (Be, Mg, Ca, Sr, Ba, Ra) को किस विशेष नाम से जाना जाता है?",
+    "options_en": [
+      "Alkali metals",
+      "Alkaline earth metals",
+      "Halogens",
+      "Chalcogens"
+    ],
+    "options_hi": [
+      "क्षार धातु",
+      "क्षारीय मृदा धातु",
+      "हैलोजन",
+      "चैल्कोजन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Group 2 elements are called alkaline earth metals because their oxides are alkaline and occur in the Earth's crust.",
+    "explanation_hi": "समूह 2 के तत्वों को क्षारीय मृदा धातु (Alkaline earth metals) कहते हैं क्योंकि इनके ऑक्साइड क्षारीय होते हैं और भूपर्पटी में पाए जाते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Elements of Group 17 (F, Cl, Br, I) are collectively known as:",
+    "question_hi": "समूह 17 के तत्वों (F, Cl, Br, I) को सामूहिक रूप से क्या कहा जाता है?",
+    "options_en": [
+      "Noble gases",
+      "Alkali metals",
+      "Halogens",
+      "Metalloids"
+    ],
+    "options_hi": [
+      "अक्रिय गैसें",
+      "क्षार धातु",
+      "हैलोजन",
+      "उपधातु"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Group 17 elements are called halogens (meaning 'salt formers') because they react with metals to form salts like NaCl.",
+    "explanation_hi": "समूह 17 के तत्वों को हैलोजन (अर्थात 'लवण उत्पादक') कहा जाता है क्योंकि ये धातुओं से क्रिया कर लवण (जैसे NaCl) बनाते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which elements are known as 'Inert gases' or 'Noble gases'?",
+    "question_hi": "किन तत्वों को 'अक्रिय गैसें' या 'नोबल गैसें' कहा जाता है?",
+    "options_en": [
+      "Group 1 elements",
+      "Group 16 elements",
+      "Group 17 elements",
+      "Group 18 elements (He, Ne, Ar, Kr, Xe, Rn)"
+    ],
+    "options_hi": [
+      "समूह 1 के तत्व",
+      "समूह 16 के तत्व",
+      "समूह 17 के तत्व",
+      "समूह 18 के तत्व (He, Ne, Ar, Kr, Xe, Rn)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Group 18 elements (He, Ne, Ar, Kr, Xe, Rn) are called noble or inert gases because they have stable completely filled valence shells.",
+    "explanation_hi": "समूह 18 के तत्व (He, Ne, Ar, Kr, Xe, Rn) पूर्णतः भरे बाह्यतम कोश के कारण रासायनिक रूप से निष्क्रिय होते हैं, अतः इन्हें अक्रिय/नोबल गैसें कहते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What are elements that exhibit properties intermediate between metals and non-metals called?",
+    "question_hi": "वे तत्व जो धातुओं और अधातुओं दोनों के मध्यवर्ती गुणधर्म प्रदर्शित करते हैं, क्या कहलाते हैं?",
+    "options_en": [
+      "Metalloids (Semi-metals)",
+      "Isotopes",
+      "Halogens",
+      "Allotropes"
+    ],
+    "options_hi": [
+      "उपधातु (अर्धधातु)",
+      "समस्थानिक",
+      "हैलोजन",
+      "अपरूप"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Elements bordering the zig-zag line that show intermediate properties of both metals and non-metals are called metalloids or semi-metals.",
+    "explanation_hi": "टेढ़ी-मेढ़ी रेखा के किनारे स्थित वे तत्व जो धातु और अधातु दोनों के गुण दर्शाते हैं, उपधातु (Metalloids) कहलाते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following lists contains ONLY metalloids as given in the NCERT Periodic Table?",
+    "question_hi": "निम्नलिखित में से किस सूची में NCERT आवर्त सारणी के अनुसार केवल उपधातु (Metalloids) तत्व शामिल हैं?",
+    "options_en": [
+      "C, N, O, F, Cl, Br, I",
+      "B, Si, Ge, As, Sb, Te, Po",
+      "Li, Na, K, Be, Mg, Ca, Al",
+      "Fe, Co, Ni, Cu, Zn, Ag, Au"
+    ],
+    "options_hi": [
+      "C, N, O, F, Cl, Br, I",
+      "B, Si, Ge, As, Sb, Te, Po",
+      "Li, Na, K, Be, Mg, Ca, Al",
+      "Fe, Co, Ni, Cu, Zn, Ag, Au"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In NCERT Class 10 Science Ch 5, the seven elements bordering the zig-zag line—Boron (B), Silicon (Si), Germanium (Ge), Arsenic (As), Antimony (Sb), Tellurium (Te), and Polonium (Po)—are metalloids.",
+    "explanation_hi": "NCERT कक्षा 10 विज्ञान के अनुसार B, Si, Ge, As, Sb, Te और Po ये 7 तत्व उपधातु (Metalloids) हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following elements is a metalloid?",
+    "question_hi": "निम्नलिखित में से कौन-सा तत्व एक उपधातु है?",
+    "options_en": [
+      "Aluminium (Al)",
+      "Phosphorus (P)",
+      "Silicon (Si)",
+      "Sulphur (S)"
+    ],
+    "options_hi": [
+      "एल्युमिनियम (Al)",
+      "फॉस्फोरस (P)",
+      "सिलिकॉन (Si)",
+      "सल्फर (S)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Silicon (Si) is a classic metalloid (semiconductor); Al is a metal, while P and S are non-metals.",
+    "explanation_hi": "सिलिकॉन (Si) एक प्रमुख उपधातु है; Al धातु है जबकि P और S अधातु हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the general chemical nature of metallic oxides (such as Na2O and CaO)?",
+    "question_hi": "धात्विक ऑक्साइडों (जैसे Na2O और CaO) की सामान्य रासायनिक प्रकृति कैसी होती है?",
+    "options_en": [
+      "Acidic",
+      "Always amphoteric",
+      "Neutral",
+      "Basic"
+    ],
+    "options_hi": [
+      "अम्लीय",
+      "सदैव उभयधर्मी",
+      "उदासीन",
+      "क्षारीय"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In general, oxides of metals are basic in nature (they react with water to form bases/alkalis and neutralize acids).",
+    "explanation_hi": "सामान्यतः धातुओं के ऑक्साइड क्षारीय (Basic) प्रकृति के होते हैं (ये जल में घुलकर क्षार बनाते हैं और अम्ल को उदासीन करते हैं)।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the general nature of non-metallic oxides (such as CO2, SO2, and Cl2O7)?",
+    "question_hi": "अधात्विक ऑक्साइडों (जैसे CO2, SO2 और Cl2O7) की सामान्य प्रकृति कैसी होती है?",
+    "options_en": [
+      "Acidic",
+      "Basic",
+      "Metallic",
+      "Amphoteric"
+    ],
+    "options_hi": [
+      "अम्लीय",
+      "क्षारीय",
+      "धात्विक",
+      "उभयधर्मी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Oxides of non-metals are generally acidic in nature; for instance, CO2 dissolves in water to form carbonic acid (H2CO3).",
+    "explanation_hi": "अधातुओं के ऑक्साइड सामान्यतः अम्लीय प्रकृति के होते हैं; जैसे CO2 जल में घुलकर कार्बोनिक अम्ल बनाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How does the nature of oxides change across Period 3 from Sodium (Na2O) to Chlorine (Cl2O7)?",
+    "question_hi": "आवर्त 3 में सोडियम (Na2O) से क्लोरीन (Cl2O7) की ओर जाने पर ऑक्साइडों की प्रकृति कैसे बदलती है?",
+    "options_en": [
+      "From strongly acidic to strongly basic",
+      "From strongly basic to amphoteric to strongly acidic",
+      "All remain neutral",
+      "All remain strongly basic"
+    ],
+    "options_hi": [
+      "प्रबल अम्लीय से प्रबल क्षारीय की ओर",
+      "प्रबल क्षारीय से उभयधर्मी होते हुए प्रबल अम्लीय की ओर",
+      "सभी उदासीन रहते हैं",
+      "सभी प्रबल क्षारीय रहते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Across a period, metallic character decreases and non-metallic character increases, so oxides change from basic (Na2O, MgO) -> amphoteric (Al2O3) -> acidic (SiO2, P2O5, SO3, Cl2O7).",
+    "explanation_hi": "आवर्त में बाएँ से दाएँ जाने पर धात्विक गुण घटता है, इसलिए ऑक्साइड की प्रकृति प्रबल क्षारीय (Na2O) से उभयधर्मी (Al2O3) होते हुए प्रबल अम्लीय (Cl2O7) हो जाती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following is an amphoteric oxide (reacts with both acids and bases)?",
+    "question_hi": "निम्नलिखित में से कौन-सा एक उभयधर्मी (Amphoteric) ऑक्साइड है (जो अम्ल और क्षार दोनों से क्रिया करता है)?",
+    "options_en": [
+      "Na2O",
+      "CO2",
+      "Al2O3",
+      "SO2"
+    ],
+    "options_hi": [
+      "Na2O",
+      "CO2",
+      "Al2O3",
+      "SO2"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Aluminium oxide (Al2O3) and Zinc oxide (ZnO) are amphoteric oxides, showing both acidic and basic behavior.",
+    "explanation_hi": "एल्युमिनियम ऑक्साइड (Al2O3) और जिंक ऑक्साइड (ZnO) उभयधर्मी ऑक्साइड हैं, जो अम्लीय और क्षारीय दोनों गुण दर्शाते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which element of Group 16 is commonly known as the 'oxygen family' or chalcogens?",
+    "question_hi": "समूह 16 के तत्वों को सामान्यतः किस नाम से जाना जाता है?",
+    "options_en": [
+      "Pnictogens",
+      "Alkali metals",
+      "Halogens",
+      "Chalcogens"
+    ],
+    "options_hi": [
+      "निक्टोजन",
+      "क्षार धातु",
+      "हैलोजन",
+      "चैल्कोजन (ऑक्सीजन परिवार)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Group 16 elements (O, S, Se, Te, Po) are known as chalcogens (ore-forming elements).",
+    "explanation_hi": "समूह 16 के तत्व (O, S, Se, Te, Po) चैल्कोजन (अयस्क बनाने वाले तत्व / ऑक्सीजन परिवार) कहलाते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which non-metal is a liquid at room temperature?",
+    "question_hi": "कमरे के तापमान पर द्रव अवस्था में पाया जाने वाला अधातु कौन-सा है?",
+    "options_en": [
+      "Bromine",
+      "Chlorine",
+      "Mercury",
+      "Iodine"
+    ],
+    "options_hi": [
+      "ब्रोमीन",
+      "क्लोरीन",
+      "पारा (मरकरी)",
+      "आयोडीन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Bromine (Br, Group 17) is the only non-metal that is liquid at room temperature (Mercury is a liquid metal).",
+    "explanation_hi": "ब्रोमीन (Br, समूह 17) कमरे के तापमान पर द्रव अवस्था में पाया जाने वाला एकमात्र अधातु है (जबकि पारा एक द्रव धातु है)।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which metal is a liquid at room temperature?",
+    "question_hi": "कमरे के तापमान पर द्रव अवस्था में पाई जाने वाली धातु कौन-सी है?",
+    "options_en": [
+      "Sodium",
+      "Mercury",
+      "Gallium",
+      "Lead"
+    ],
+    "options_hi": [
+      "सोडियम",
+      "पारा (मरकरी)",
+      "गैलियम",
+      "सीसा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Mercury (Hg) is a liquid metal at room temperature (~25°C). Gallium melts slightly above room temperature (~29.8°C).",
+    "explanation_hi": "पारा (Hg) कमरे के सामान्य तापमान पर द्रव अवस्था में रहने वाली धातु है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why are Group 1 metals (Na, K) stored immersed in kerosene oil?",
+    "question_hi": "समूह 1 की धातुओं (Na, K) को केरोसिन तेल में डुबोकर क्यों रखा जाता है?",
+    "options_en": [
+      "To make them shiny",
+      "To increase their melting point",
+      "Because they are highly reactive and catch fire when exposed to air and moisture",
+      "Because they evaporate in air"
+    ],
+    "options_hi": [
+      "इन्हें चमकदार बनाए रखने के लिए",
+      "इनका गलनांक बढ़ाने के लिए",
+      "क्योंकि ये अत्यंत क्रियाशील होती हैं और हवा व नमी के संपर्क में आने पर आग पकड़ लेती हैं",
+      "क्योंकि ये हवा में वाष्पित हो जाती हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Alkali metals like Na and K react vigorously with oxygen and moisture in air, catching fire; kerosene prevents contact with air and water.",
+    "explanation_hi": "Na और K जैसी क्षार धातुएँ हवा की ऑक्सीजन और नमी से तीव्र अभिक्रिया कर जल उठती हैं, इसलिए इन्हें केरोसिन में रखा जाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following oxides is the MOST acidic: MgO, Al2O3, P2O5, SO3?",
+    "question_hi": "MgO, Al2O3, P2O5 और SO3 में से कौन-सा ऑक्साइड सबसे अधिक अम्लीय है?",
+    "options_en": [
+      "MgO",
+      "Al2O3",
+      "P2O5",
+      "SO3"
+    ],
+    "options_hi": [
+      "MgO",
+      "Al2O3",
+      "P2O5",
+      "SO3"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Across Period 3, non-metallic character increases from Mg -> Al -> P -> S, so the acidity of oxides increases and SO3 is the most acidic here.",
+    "explanation_hi": "आवर्त 3 में बाएँ से दाएँ अधात्विक गुण बढ़ने के साथ ऑक्साइडों की अम्लता बढ़ती है, अतः इनमें SO3 सबसे अधिक अम्लीय है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which oxide among Li2O, Na2O, K2O is the most basic?",
+    "question_hi": "Li2O, Na2O और K2O में से कौन-सा ऑक्साइड सबसे अधिक क्षारीय है?",
+    "options_en": [
+      "K2O",
+      "Na2O",
+      "Li2O",
+      "All are equally basic"
+    ],
+    "options_hi": [
+      "K2O",
+      "Na2O",
+      "Li2O",
+      "सभी समान रूप से क्षारीय हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Metallic character increases down Group 1 (Li < Na < K), so the basicity of their oxides increases down the group: Li2O < Na2O < K2O.",
+    "explanation_hi": "समूह 1 में नीचे जाने पर धात्विक गुण बढ़ता है (Li < Na < K), अतः इनके ऑक्साइडों की क्षारीयता भी बढ़ती है और K2O सबसे अधिक क्षारीय है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following is NOT a noble gas?",
+    "question_hi": "निम्नलिखित में से कौन एक अक्रिय गैस (नोबल गैस) नहीं है?",
+    "options_en": [
+      "Helium",
+      "Hydrogen",
+      "Radon",
+      "Argon"
+    ],
+    "options_hi": [
+      "हीलियम",
+      "हाइड्रोजन",
+      "रेडॉन",
+      "आर्गन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Helium, Argon, and Radon are Group 18 noble gases, whereas Hydrogen is in Group 1 and is reactive.",
+    "explanation_hi": "हीलियम, आर्गन और रेडॉन समूह 18 की अक्रिय गैसें हैं, जबकि हाइड्रोजन समूह 1 का क्रियाशील तत्व है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which noble gas is present in the highest proportion in Earth's dry atmosphere?",
+    "question_hi": "पृथ्वी के शुष्क वायुमंडल में सर्वाधिक मात्रा में पाई जाने वाली अक्रिय गैस कौन-सी है?",
+    "options_en": [
+      "Helium",
+      "Neon",
+      "Argon",
+      "Krypton"
+    ],
+    "options_hi": [
+      "हीलियम",
+      "नियॉन",
+      "आर्गन",
+      "क्रिप्टॉन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Argon (Ar) makes up about 0.93% of dry air, making it the most abundant noble gas in the atmosphere.",
+    "explanation_hi": "आर्गन (Ar) शुष्क वायु का लगभग 0.93% भाग बनाती है और वायुमंडल में सर्वाधिक पाई जाने वाली अक्रिय गैस है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which pair of elements consists of one metal and one metalloid?",
+    "question_hi": "निम्नलिखित में से किस जोड़े में एक धातु और एक उपधातु है?",
+    "options_en": [
+      "Silicon and Germanium",
+      "Chlorine and Bromine",
+      "Carbon and Nitrogen",
+      "Sodium and Silicon"
+    ],
+    "options_hi": [
+      "सिलिकॉन और जर्मेनियम",
+      "क्लोरीन और ब्रोमीन",
+      "कार्बन और नाइट्रोजन",
+      "सोडियम और सिलिकॉन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Sodium (Na) is an alkali metal and Silicon (Si) is a metalloid.",
+    "explanation_hi": "सोडियम (Na) एक क्षार धातु है और सिलिकॉन (Si) एक उपधातु है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How many total elements are known at present in the Modern Periodic Table?",
+    "question_hi": "वर्तमान में आधुनिक आवर्त सारणी में कुल कितने तत्व ज्ञात हैं?",
+    "options_en": [
+      "94",
+      "118",
+      "114",
+      "108"
+    ],
+    "options_hi": [
+      "94",
+      "118",
+      "114",
+      "108"
+    ],
+    "correct_index": 1,
+    "explanation_en": "At present, 118 elements are known (up to Oganesson, Z=118), out of which 94 occur naturally (as noted in NCERT Class 10).",
+    "explanation_hi": "वर्तमान में कुल 118 तत्व ज्ञात हैं (जिनमें से 94 प्राकृतिक रूप से पाए जाते हैं)।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which element is the lightest metal in the Periodic Table?",
+    "question_hi": "आवर्त सारणी में सबसे हल्की धातु कौन-सी है?",
+    "options_en": [
+      "Hydrogen",
+      "Sodium",
+      "Lithium",
+      "Aluminium"
+    ],
+    "options_hi": [
+      "हाइड्रोजन",
+      "सोडियम",
+      "लिथियम",
+      "एल्युमिनियम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Lithium (Li, Z=3) is the lightest solid element and the lightest metal (density ~0.53 g/cm^3).",
+    "explanation_hi": "लिथियम (Li, Z=3) सबसे हल्की धातु है (जबकि हाइड्रोजन एक अधातु गैस है)।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which element has the highest electron affinity (releases most energy on gaining an electron) in the Periodic Table?",
+    "question_hi": "आवर्त सारणी में किस तत्व की इलेक्ट्रॉन बंधुता (Electron Affinity) सबसे अधिक होती है?",
+    "options_en": [
+      "Fluorine",
+      "Neon",
+      "Oxygen",
+      "Chlorine"
+    ],
+    "options_hi": [
+      "फ्लोरीन",
+      "नियॉन",
+      "ऑक्सीजन",
+      "क्लोरीन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Chlorine (Cl) has the highest electron affinity among all elements (slightly higher than F because F's tiny 2p shell causes inter-electronic repulsion).",
+    "explanation_hi": "सभी तत्वों में क्लोरीन (Cl) की इलेक्ट्रॉन बंधुता सर्वाधिक होती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which element X forms a chloride with the formula XCl2, which is a solid with a high melting point? X would most likely be in the same group as:",
+    "question_hi": "कोई तत्व X, XCl2 सूत्र वाला क्लोराइड बनाता है जो एक उच्च गलनांक वाला ठोस है। आवर्त सारणी में यह तत्व संभवतः किस समूह के अंतर्गत होगा?",
+    "options_en": [
+      "Mg",
+      "Na",
+      "Al",
+      "Si"
+    ],
+    "options_hi": [
+      "Mg",
+      "Na",
+      "Al",
+      "Si"
+    ],
+    "correct_index": 0,
+    "explanation_en": "This classic NCERT exercise question tests valency: XCl2 shows valency 2 and ionic solid character, matching Group 2 element Magnesium (MgCl2).",
+    "explanation_hi": "XCl2 सूत्र से पता चलता है कि X की संयोजकता 2 है और यह उच्च गलनांक वाला आयनिक ठोस बनाता है, अतः X समूह 2 के Mg जैसा होगा।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which element has two shells, both of which are completely filled with electrons?",
+    "question_hi": "किस तत्व में दो कोश हैं तथा दोनों इलेक्ट्रॉनों से पूर्णतः पूरित (भरे हुए) हैं?",
+    "options_en": [
+      "Helium",
+      "Neon",
+      "Argon",
+      "Carbon"
+    ],
+    "options_hi": [
+      "हीलियम",
+      "नियॉन",
+      "आर्गन",
+      "कार्बन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Neon (Z=10) has 2 shells (K=2, L=8), both completely filled.",
+    "explanation_hi": "नियॉन (Z=10) में 2 कोश (K=2, L=8) हैं और दोनों पूर्णतः भरे हुए हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which element has the electronic configuration 2, 8, 2?",
+    "question_hi": "किस तत्व का इलेक्ट्रॉनिक विन्यास 2, 8, 2 है?",
+    "options_en": [
+      "Sodium",
+      "Aluminium",
+      "Magnesium",
+      "Calcium"
+    ],
+    "options_hi": [
+      "सोडियम",
+      "एल्युमिनियम",
+      "मैग्नीशियम",
+      "कैल्शियम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Magnesium (Z=12) has electronic configuration 2, 8, 2.",
+    "explanation_hi": "मैग्नीशियम (Z=12) का इलेक्ट्रॉनिक विन्यास 2, 8, 2 होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "An element has a total of three shells, with 3 electrons in its valence shell. Which element is this?",
+    "question_hi": "एक तत्व में कुल तीन कोश हैं तथा संयोजकता कोश में 3 इलेक्ट्रॉन हैं। यह कौन-सा तत्व है?",
+    "options_en": [
+      "Boron",
+      "Silicon",
+      "Gallium",
+      "Aluminium"
+    ],
+    "options_hi": [
+      "बोरॉन",
+      "सिलिकॉन",
+      "गैलियम",
+      "एल्युमिनियम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Three shells with 3 valence electrons gives configuration 2, 8, 3 (Z=13), which is Aluminium (Al).",
+    "explanation_hi": "तीन कोश और संयोजकता कोश में 3 इलेक्ट्रॉन होने से विन्यास 2, 8, 3 (Z=13) बनता है, जो एल्युमिनियम (Al) है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which property do all elements in the same column of the Periodic Table as Boron have in common?",
+    "question_hi": "आवर्त सारणी में बोरॉन के स्तंभ के सभी तत्वों में कौन-सा गुणधर्म समान है?",
+    "options_en": [
+      "All have 3 valence electrons (valency 3)",
+      "All are gases",
+      "All have the same atomic mass",
+      "All are non-metals"
+    ],
+    "options_hi": [
+      "सभी में 3 संयोजकता इलेक्ट्रॉन (संयोजकता 3) हैं",
+      "सभी गैस हैं",
+      "सभी का परमाणु द्रव्यमान समान है",
+      "सभी अधातु हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Boron belongs to Group 13 (B, Al, Ga, In, Tl); all members have 3 valence electrons and show valency 3.",
+    "explanation_hi": "बोरॉन समूह 13 (B, Al, Ga, In, Tl) में है; इस स्तंभ के सभी तत्वों के बाह्यतम कोश में 3 इलेक्ट्रॉन होते हैं (संयोजकता 3)।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which property do all elements in the same column as Fluorine have in common?",
+    "question_hi": "आवर्त सारणी में फ्लोरीन के स्तंभ के सभी तत्वों में कौन-सा गुणधर्म समान है?",
+    "options_en": [
+      "All are metals",
+      "All have 7 valence electrons and valency 1",
+      "All have 2 shells",
+      "All have valency 7"
+    ],
+    "options_hi": [
+      "सभी धातु हैं",
+      "सभी में 7 संयोजकता इलेक्ट्रॉन हैं और संयोजकता 1 है",
+      "सभी में 2 कोश हैं",
+      "सभी की संयोजकता 7 है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Fluorine belongs to Group 17 (halogens); all members (F, Cl, Br, I, At) have 7 valence electrons and valency 1.",
+    "explanation_hi": "फ्लोरीन समूह 17 (हैलोजन) में है; इसके सभी तत्वों में 7 संयोजकता इलेक्ट्रॉन होते हैं और इनकी संयोजकता 1 होती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "An atom has electronic configuration 2, 8, 7. To which of the following elements would it be chemically similar? [N(7), F(9), P(15), Ar(18)]",
+    "question_hi": "एक परमाणु का इलेक्ट्रॉनिक विन्यास 2, 8, 7 है। निम्नलिखित में से किस तत्व के साथ इसकी रासायनिक समानता होगी? [N(7), F(9), P(15), Ar(18)]",
+    "options_en": [
+      "N(7)",
+      "P(15)",
+      "F(9)",
+      "Ar(18)"
+    ],
+    "options_hi": [
+      "N(7)",
+      "P(15)",
+      "F(9)",
+      "Ar(18)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Configuration 2,8,7 has 7 valence electrons (Cl). Among the options, F(9) has configuration 2,7 (also 7 valence electrons), so they belong to Group 17 and are chemically similar.",
+    "explanation_hi": "विन्यास 2,8,7 में 7 संयोजकता इलेक्ट्रॉन हैं। विकल्पों में F(9) का विन्यास 2,7 है (7 संयोजकता इलेक्ट्रॉन), अतः यह इसके रासायनिक गुणों में समान होगा।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In the Periodic Table, element A is in Group 16 Period 2, and element C is below A in Group 16 Period 3. Element B is to the right of A in Group 17 Period 2. Which statement is correct?",
+    "question_hi": "आवर्त सारणी में तत्व A समूह 16 आवर्त 2 में है, तत्व C उसी समूह में आवर्त 3 में A के नीचे है, तथा तत्व B, A के दाईं ओर समूह 17 आवर्त 2 में है। कौन-सा कथन सही है?",
+    "options_en": [
+      "A is a metal",
+      "C is more non-metallic than A",
+      "B has larger atomic size than A",
+      "C is larger in atomic size than A"
+    ],
+    "options_hi": [
+      "A एक धातु है",
+      "C, A से अधिक अधात्विक है",
+      "परमाणु आकार में B, A से बड़ा है",
+      "परमाणु आकार में C, A से बड़ा है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "C (Period 3, Sulphur) is below A (Period 2, Oxygen) in Group 16, so C has 3 shells vs 2 shells and is larger in size than A.",
+    "explanation_hi": "C (आवर्त 3, सल्फर) समूह 16 में A (आवर्त 2, ऑक्सीजन) के नीचे स्थित है, इसलिए C में 3 कोश हैं और इसका परमाणु आकार A से बड़ा है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Nitrogen (Z=7) and Phosphorus (Z=15) belong to Group 15 of the Periodic Table. Which of these will be more electronegative?",
+    "question_hi": "नाइट्रोजन (Z=7) और फॉस्फोरस (Z=15) आवर्त सारणी के समूह 15 के तत्व हैं। इनमें से कौन अधिक विद्युत ऋणात्मक होगा?",
+    "options_en": [
+      "Nitrogen",
+      "Phosphorus",
+      "Both have equal electronegativity",
+      "Neither is electronegative"
+    ],
+    "options_hi": [
+      "नाइट्रोजन",
+      "फॉस्फोरस",
+      "दोनों की विद्युत ऋणात्मकता समान है",
+      "कोई भी विद्युत ऋणात्मक नहीं है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Electronegativity decreases down a group because atomic size increases; Nitrogen (2 shells) is smaller than Phosphorus (3 shells) and thus more electronegative.",
+    "explanation_hi": "समूह में नीचे जाने पर परमाणु आकार बढ़ने से विद्युत ऋणात्मकता घटती है; नाइट्रोजन (2 कोश) फॉस्फोरस (3 कोश) से छोटा होने के कारण अधिक विद्युत ऋणात्मक है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which of the following statements is NOT a correct trend on going from left to right across the periods of the Periodic Table?",
+    "question_hi": "आवर्त सारणी के आवर्तों में बाएँ से दाएँ जाने पर होने वाली प्रवृत्तियों के बारे में कौन-सा कथन सत्य नहीं है?",
+    "options_en": [
+      "The elements become less metallic in nature",
+      "The atoms lose their electrons more easily",
+      "The number of valence electrons increases",
+      "The oxides become more acidic"
+    ],
+    "options_hi": [
+      "तत्वों की धात्विक प्रकृति घटती है",
+      "परमाणु आसानी से इलेक्ट्रॉन का त्याग करते हैं",
+      "संयोजकता इलेक्ट्रॉनों की संख्या बढ़ती है",
+      "इनके ऑक्साइड अधिक अम्लीय हो जाते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "This is a classic NCERT/BSEB MCQ: moving left to right across a period, effective nuclear charge increases, so atoms lose electrons LESS easily (not more easily).",
+    "explanation_hi": "आवर्त में बाएँ से दाएँ जाने पर नाभिकीय आवेश बढ़ने के कारण परमाणु आसानी से इलेक्ट्रॉन नहीं त्यागते, बल्कि इलेक्ट्रॉन त्यागना कठिन हो जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Lithium shows diagonal relationship (similarity in certain chemical properties) with which element of Period 3?",
+    "question_hi": "लिथियम (Li) आवर्त 3 के किस तत्व के साथ विकर्ण संबंध (Diagonal Relationship) दर्शाता है?",
+    "options_en": [
+      "Sodium",
+      "Aluminium",
+      "Magnesium",
+      "Silicon"
+    ],
+    "options_hi": [
+      "सोडियम",
+      "एल्युमिनियम",
+      "मैग्नीशियम",
+      "सिलिकॉन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Period 2 elements show diagonal similarity with Period 3 elements diagonally below to the right: Li resembles Mg, Be resembles Al, and B resembles Si.",
+    "explanation_hi": "आवर्त 2 के तत्व आवर्त 3 में अपने तिरछे (विकर्ण) नीचे दाईं ओर स्थित तत्वों से गुणों में समानता दिखाते हैं: Li का संबंध Mg से और Be का Al से होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which elements are called 'Coinage Metals' in the Modern Periodic Table?",
+    "question_hi": "आधुनिक आवर्त सारणी में किन तत्वों को 'सिक्का धातुएँ' (Coinage Metals) कहा जाता है?",
+    "options_en": [
+      "Li, Na, K",
+      "Zn, Cd, Hg",
+      "Fe, Co, Ni",
+      "Cu, Ag, Au"
+    ],
+    "options_hi": [
+      "Li, Na, K",
+      "Zn, Cd, Hg",
+      "Fe, Co, Ni",
+      "Cu, Ag, Au"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Copper (Cu), Silver (Ag), and Gold (Au) of Group 11 have historically been used to mint coins and are known as coinage metals.",
+    "explanation_hi": "समूह 11 के ताँबा (Cu), चाँदी (Ag) और सोना (Au) का उपयोग पारंपरिक रूप से सिक्के बनाने में होता रहा है, अतः इन्हें सिक्का धातुएँ कहते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If an element X is in Group 13 and element Y is in Group 16, what is the formula of the compound formed between X and Y?",
+    "question_hi": "यदि कोई तत्व X समूह 13 में है और तत्व Y समूह 16 में है, तो X और Y से बनने वाले यौगिक का सूत्र क्या होगा?",
+    "options_en": [
+      "X2Y3",
+      "XY",
+      "X3Y2",
+      "XY2"
+    ],
+    "options_hi": [
+      "X2Y3",
+      "XY",
+      "X3Y2",
+      "XY2"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Group 13 has valency 3 (X^3+) and Group 16 has valency 2 (Y^2-). Crossing valencies gives X2Y3 (like Al2O3).",
+    "explanation_hi": "समूह 13 की संयोजकता 3 और समूह 16 की संयोजकता 2 होती है। संयोजकता बदलने पर सूत्र X2Y3 (जैसे Al2O3) प्राप्त होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which period of the Modern Periodic Table contains elements whose valence electrons are in the M shell (n = 3)?",
+    "question_hi": "आधुनिक आवर्त सारणी के किस आवर्त के तत्वों के संयोजकता इलेक्ट्रॉन M कोश (n = 3) में होते हैं?",
+    "options_en": [
+      "1st period",
+      "3rd period",
+      "2nd period",
+      "4th period"
+    ],
+    "options_hi": [
+      "प्रथम आवर्त",
+      "तृतीय आवर्त",
+      "द्वितीय आवर्त",
+      "चतुर्थ आवर्त"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In the 3rd period (Na to Ar), electrons fill the 3rd shell (M shell, n = 3).",
+    "explanation_hi": "तृतीय आवर्त (Na से Ar) के तत्वों में संयोजकता इलेक्ट्रॉन तीसरे कोश अर्थात M कोश (n = 3) में भरे जाते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In the Modern Periodic Table, how many elements are there in Period 1 and Period 4 respectively?",
+    "question_hi": "आधुनिक आवर्त सारणी में आवर्त 1 और आवर्त 4 में क्रमशः कितने तत्व हैं?",
+    "options_en": [
+      "2 and 8",
+      "8 and 18",
+      "2 and 18",
+      "2 and 32"
+    ],
+    "options_hi": [
+      "2 और 8",
+      "8 और 18",
+      "2 और 18",
+      "2 और 32"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Period 1 has 2 elements (H, He) and Period 4 has 18 elements (K to Kr).",
+    "explanation_hi": "आवर्त 1 में 2 तत्व (H, He) और आवर्त 4 में 18 तत्व (K से Kr तक) होते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which of the following elements belongs to Group 15 and Period 2?",
+    "question_hi": "निम्नलिखित में से कौन-सा तत्व समूह 15 और आवर्त 2 में स्थित है?",
+    "options_en": [
+      "Carbon",
+      "Oxygen",
+      "Phosphorus",
+      "Nitrogen"
+    ],
+    "options_hi": [
+      "कार्बन",
+      "ऑक्सीजन",
+      "फॉस्फोरस",
+      "नाइट्रोजन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Nitrogen (Z=7, configuration 2,5) has 2 shells (Period 2) and 5 valence electrons (Group 15).",
+    "explanation_hi": "नाइट्रोजन (Z=7, विन्यास 2,5) में 2 कोश (आवर्त 2) और 5 संयोजकता इलेक्ट्रॉन (समूह 15) होते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "How does the Modern Periodic Table explain why elements in a group have similar chemical properties?",
+    "question_hi": "आधुनिक आवर्त सारणी यह कैसे स्पष्ट करती है कि एक ही समूह के तत्वों के रासायनिक गुणधर्म समान होते हैं?",
+    "options_en": [
+      "They have the same number of valence electrons in their outermost shell",
+      "They have identical atomic masses",
+      "They have the same number of electron shells",
+      "They have the same density"
+    ],
+    "options_hi": [
+      "उनके सबसे बाहरी कोश में संयोजकता इलेक्ट्रॉनों की संख्या समान होती है",
+      "उनका परमाणु द्रव्यमान एक जैसा होता है",
+      "उनमें इलेक्ट्रॉन कोशों की संख्या समान होती है",
+      "उनका घनत्व समान होता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Chemical properties depend mainly on valence electrons; since all elements in a group have the same valence electron count, their chemical behavior is similar.",
+    "explanation_hi": "रासायनिक गुण मुख्यतः संयोजकता इलेक्ट्रॉनों पर निर्भर करते हैं; एक समूह के सभी तत्वों में संयोजकता इलेक्ट्रॉन समान होने से उनके रासायनिक गुण समान होते हैं।",
+    "batch_number": 10
+  }
+]

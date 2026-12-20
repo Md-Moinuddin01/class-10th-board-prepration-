@@ -1,8 +1,26 @@
 import crypto from "node:crypto";
+import fs from "node:fs";
+import path from "node:path";
 import { getDb } from "./db";
 import { BSEB_CHAPTERS, BSEB_SUBJECTS, OFFICIAL_BSEB_2027_SCHEDULE } from "./syllabus";
-import mathCh1Questions from "./seed-math-ch1.json";
 import bundledPapers from "./bundled-papers.json";
+
+type SeedQuestionEntry = {
+  question_en: string;
+  question_hi: string;
+  options_en: string[];
+  options_hi: string[];
+  correct_index: number;
+  explanation_en: string;
+  explanation_hi: string;
+  batch_number: number;
+};
+
+function loadSeedJson(filename: string): SeedQuestionEntry[] {
+  const fullPath = path.join(/*turbopackIgnore: true*/ process.cwd(), "src", "lib", filename);
+  if (!fs.existsSync(/*turbopackIgnore: true*/ fullPath)) return [];
+  return JSON.parse(fs.readFileSync(/*turbopackIgnore: true*/ fullPath, "utf8")) as SeedQuestionEntry[];
+}
 
 type BundledPaperEntry = {
   file: string;
@@ -53,38 +71,52 @@ export function ensureSeeded(): void {
     }
   }
 
-  const mathCh1Count = (
-    db.prepare("SELECT COUNT(*) as c FROM questions WHERE chapter_id = ?").get("math-core-ch-1") as { c: number }
-  ).c;
+  const seededChapters: Array<[string, string, string, number]> = [
+    ["math-core-ch-1", "math-ch1", "seed-math-ch1.json", 200],
+    ["math-core-ch-2", "math-ch2", "seed-math-ch2.json", 200],
+    ["science-chemistry-ch-1", "chem-ch1", "seed-chem-ch1.json", 200],
+    ["science-chemistry-ch-2", "chem-ch2", "seed-chem-ch2.json", 200],
+    ["science-chemistry-ch-3", "chem-ch3", "seed-chem-ch3.json", 200],
+    ["science-chemistry-ch-4", "chem-ch4", "seed-chem-ch4.json", 200],
+    ["science-chemistry-ch-5", "chem-ch5", "seed-chem-ch5.json", 200],
+  ];
 
-  if (mathCh1Count === 0) {
-    const now = new Date().toISOString();
-    const insertBatch = db.prepare(`
-      INSERT INTO question_batches (id, chapter_id, batch_number, total_generated, duplicates_removed, status, checked_at, published_at, created_at)
-      VALUES (?, ?, ?, ?, 0, 'published', ?, ?, ?)
-    `);
-    const insertQuestion = db.prepare(`
-      INSERT OR IGNORE INTO questions (
-        id, chapter_id, question_en, question_hi, options_en_json, options_hi_json,
-        correct_index, explanation_en, explanation_hi, question_hash, batch_id, status, checked_by, created_at
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'published', 'system-verified', ?)
-    `);
+  const nowSeed = new Date().toISOString();
+  const insertBatch = db.prepare(`
+    INSERT OR IGNORE INTO question_batches (id, chapter_id, batch_number, total_generated, duplicates_removed, status, checked_at, published_at, created_at)
+    VALUES (?, ?, ?, ?, 0, 'published', ?, ?, ?)
+  `);
+  const insertQuestion = db.prepare(`
+    INSERT OR IGNORE INTO questions (
+      id, chapter_id, question_en, question_hi, options_en_json, options_hi_json,
+      correct_index, explanation_en, explanation_hi, question_hash, batch_id, status, checked_by, created_at
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'published', 'system-verified', ?)
+  `);
+
+  for (const [chapterId, prefix, filename, expectedCount] of seededChapters) {
+    const existingCount = (
+      db.prepare("SELECT COUNT(*) as c FROM questions WHERE chapter_id = ?").get(chapterId) as { c: number }
+    ).c;
+    if (existingCount >= expectedCount) continue;
+
+    const rows = loadSeedJson(filename);
+    if (rows.length === 0) continue;
 
     const batchIds = new Map<number, string>();
-    for (let b = 1; b <= 10; b++) {
-      const bId = `batch-math-ch1-${b}`;
-      batchIds.set(b, bId);
-      insertBatch.run(bId, "math-core-ch-1", b, 20, now, now, now);
-    }
-
     db.exec("BEGIN");
     try {
-      for (let i = 0; i < mathCh1Questions.length; i++) {
-        const q = mathCh1Questions[i];
-        const bId = batchIds.get(q.batch_number) ?? "batch-math-ch1-1";
+      for (let b = 1; b <= 10; b++) {
+        const bId = `batch-${prefix}-${b}`;
+        batchIds.set(b, bId);
+        insertBatch.run(bId, chapterId, b, 20, nowSeed, nowSeed, nowSeed);
+      }
+
+      for (let i = 0; i < rows.length; i++) {
+        const q = rows[i];
+        const bId = batchIds.get(q.batch_number) ?? `batch-${prefix}-1`;
         insertQuestion.run(
-          `q-math-ch1-${String(i + 1).padStart(3, "0")}`,
-          "math-core-ch-1",
+          `q-${prefix}-${String(i + 1).padStart(3, "0")}`,
+          chapterId,
           q.question_en,
           q.question_hi,
           JSON.stringify(q.options_en),
@@ -94,7 +126,7 @@ export function ensureSeeded(): void {
           q.explanation_hi,
           normalizeQuestionHash(q.question_en),
           bId,
-          now
+          nowSeed
         );
       }
       db.exec("COMMIT");

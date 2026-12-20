@@ -1,8 +1,45 @@
+import crypto from "node:crypto";
 import { NextResponse } from "next/server";
 import { getCurrentUser } from "@/lib/auth";
 import { getDb, getIstDateString } from "@/lib/db";
 import { ensureSeeded } from "@/lib/seed";
 import { syncUserActivitySnapshot } from "@/lib/activity-store";
+import {
+  hydrateChapterPracticeFromBlob,
+  PracticeSessionItemDetail,
+  syncChapterPracticeToBlob,
+} from "@/lib/practice-store";
+
+function readChapterHistory(userId: string, chapterId: string) {
+  const db = getDb();
+  const rows = db
+    .prepare(
+      `SELECT id, mode, total_questions, correct_count, wrong_count, items_json, completed_at
+       FROM practice_sessions
+       WHERE user_id = ? AND chapter_id = ?
+       ORDER BY completed_at DESC
+       LIMIT 50`
+    )
+    .all(userId, chapterId) as Array<{
+    id: string;
+    mode: string;
+    total_questions: number;
+    correct_count: number;
+    wrong_count: number;
+    items_json: string;
+    completed_at: string;
+  }>;
+
+  return rows.map((r) => ({
+    id: r.id,
+    mode: r.mode === "retry" ? "retry" : "next10",
+    total_questions: r.total_questions,
+    correct_count: r.correct_count,
+    wrong_count: r.wrong_count,
+    items: JSON.parse(r.items_json) as PracticeSessionItemDetail[],
+    completed_at: r.completed_at,
+  }));
+}
 
 export async function GET(
   req: Request,
@@ -15,12 +52,14 @@ export async function GET(
 
   ensureSeeded();
   const { chapterId } = await context.params;
+  await hydrateChapterPracticeFromBlob(user.id, chapterId).catch(() => {});
+
   const url = new URL(req.url);
-  const mode = url.searchParams.get("mode") || "next10"; // next10 | retry | all
+  const mode = url.searchParams.get("mode") || "next10"; // next10 | retry | history
   const setParam = Number(url.searchParams.get("set") || "0");
 
   const db = getDb();
-  const chapter = db
+  const rawChapter = db
     .prepare(
       `SELECT c.*, s.name_en as subject_name_en, s.name_hi as subject_name_hi
        FROM chapters c
@@ -42,9 +81,10 @@ export async function GET(
       }
     | undefined;
 
-  if (!chapter) {
+  if (!rawChapter) {
     return NextResponse.json({ error: "Chapter not found" }, { status: 404 });
   }
+  const chapter = { ...rawChapter };
 
   const totalPublished = (
     db
@@ -99,6 +139,8 @@ export async function GET(
          LIMIT 10`
       )
       .all(user.id, chapterId) as typeof rows;
+  } else if (mode === "history") {
+    rows = [];
   } else if (setParam > 0) {
     const offset = (setParam - 1) * 10;
     rows = db
@@ -114,7 +156,7 @@ export async function GET(
       )
       .all(user.id, chapterId, offset) as typeof rows;
   } else {
-    // next10: prefer unattempted published questions first, otherwise wrap cleanly
+    // next10: STRICTLY unattempted published questions only — never repeat completed questions on reload!
     rows = db
       .prepare(
         `SELECT q.id, q.question_en, q.question_hi, q.options_en_json, q.options_hi_json,
@@ -127,21 +169,6 @@ export async function GET(
          LIMIT 10`
       )
       .all(user.id, chapterId) as typeof rows;
-
-    if (rows.length === 0 && totalPublished > 0) {
-      rows = db
-        .prepare(
-          `SELECT q.id, q.question_en, q.question_hi, q.options_en_json, q.options_hi_json,
-                  q.correct_index, q.explanation_en, q.explanation_hi, q.batch_id,
-                  a.selected_index, a.is_correct, a.needs_retry
-           FROM questions q
-           LEFT JOIN user_question_attempts a ON a.question_id = q.id AND a.user_id = ?
-           WHERE q.chapter_id = ? AND q.status = 'published'
-           ORDER BY a.updated_at ASC
-           LIMIT 10`
-        )
-        .all(user.id, chapterId) as typeof rows;
-    }
   }
 
   const questions = rows.map((r) => ({
@@ -158,6 +185,8 @@ export async function GET(
     needs_retry: r.needs_retry === 1,
   }));
 
+  const history = readChapterHistory(user.id, chapterId);
+
   return NextResponse.json({
     chapter,
     stats: {
@@ -167,8 +196,10 @@ export async function GET(
       correct_count: statsRow.correct_count,
       retry_count: statsRow.retry_count,
       is_completed: chapterProgress?.is_completed === 1,
+      all_completed: totalPublished > 0 && statsRow.answered_count >= totalPublished,
     },
     questions,
+    history,
   });
 }
 
@@ -183,6 +214,8 @@ export async function POST(
 
   ensureSeeded();
   const { chapterId } = await context.params;
+  await hydrateChapterPracticeFromBlob(user.id, chapterId).catch(() => {});
+
   const body = await req.json();
   const db = getDb();
 
@@ -202,6 +235,8 @@ export async function POST(
         "INSERT INTO user_chapter_progress (user_id, chapter_id, is_completed, answered_count, correct_count, last_practiced_at) VALUES (?, ?, ?, 0, 0, ?)"
       ).run(user.id, chapterId, isCompleted, now);
     }
+    await syncChapterPracticeToBlob(user.id, chapterId).catch(() => {});
+    await syncUserActivitySnapshot(user.id).catch(() => {});
     return NextResponse.json({ ok: true, is_completed: isCompleted === 1 });
   }
 
@@ -214,7 +249,53 @@ export async function POST(
       user.id,
       chapterId
     );
+    await syncChapterPracticeToBlob(user.id, chapterId, { isReset: true }).catch(() => {});
+    await syncUserActivitySnapshot(user.id).catch(() => {});
     return NextResponse.json({ ok: true });
+  }
+
+  if (body.action === "complete_session") {
+    const sessionId = String(body.sessionId || crypto.randomUUID()).slice(0, 80);
+    const mode = body.mode === "retry" ? "retry" : "next10";
+    const rawItems = Array.isArray(body.items) ? (body.items as PracticeSessionItemDetail[]) : [];
+    if (rawItems.length === 0) {
+      return NextResponse.json({ error: "Session items required" }, { status: 400 });
+    }
+    const cleanItems = rawItems.slice(0, 20).map((it) => ({
+      questionId: String(it.questionId),
+      question_en: String(it.question_en),
+      question_hi: String(it.question_hi),
+      options_en: Array.isArray(it.options_en) ? it.options_en.map(String) : [],
+      options_hi: Array.isArray(it.options_hi) ? it.options_hi.map(String) : [],
+      correct_index: Number(it.correct_index),
+      selected_index: Number(it.selected_index),
+      is_correct: Boolean(it.is_correct),
+      explanation_en: String(it.explanation_en || ""),
+      explanation_hi: String(it.explanation_hi || ""),
+    }));
+    const correctCount = cleanItems.filter((i) => i.is_correct).length;
+    const wrongCount = cleanItems.length - correctCount;
+    const now = new Date().toISOString();
+
+    db.prepare(`
+      INSERT OR IGNORE INTO practice_sessions (
+        id, user_id, chapter_id, mode, total_questions, correct_count, wrong_count, items_json, completed_at
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+    `).run(
+      sessionId,
+      user.id,
+      chapterId,
+      mode,
+      cleanItems.length,
+      correctCount,
+      wrongCount,
+      JSON.stringify(cleanItems),
+      now
+    );
+
+    await syncChapterPracticeToBlob(user.id, chapterId).catch(() => {});
+    const history = readChapterHistory(user.id, chapterId);
+    return NextResponse.json({ ok: true, history });
   }
 
   const questionId = String(body.questionId ?? "");
@@ -292,6 +373,7 @@ export async function POST(
       questions_answered = study_activity_days.questions_answered + 1
   `).run(user.id, todayIst);
 
+  await syncChapterPracticeToBlob(user.id, chapterId).catch(() => {});
   await syncUserActivitySnapshot(user.id).catch(() => {});
 
   return NextResponse.json({
@@ -304,6 +386,7 @@ export async function POST(
       answered_count: agg.answered_count,
       correct_count: agg.correct_count,
       retry_count: agg.retry_count,
+      all_completed: totalPublished > 0 && agg.answered_count >= totalPublished,
     },
   });
 }

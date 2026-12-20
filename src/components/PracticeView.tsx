@@ -1,7 +1,17 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { ArrowLeft, CheckCircle2, RotateCcw, XCircle, BookOpen, RefreshCw } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import {
+  ArrowLeft,
+  BookOpen,
+  CheckCircle2,
+  ChevronDown,
+  ChevronUp,
+  History,
+  RefreshCw,
+  RotateCcw,
+  XCircle,
+} from "lucide-react";
 import { Lang, UI_TEXT } from "@/lib/i18n";
 import { ProgressRing } from "./ProgressRing";
 
@@ -34,12 +44,36 @@ interface ChapterStats {
   correct_count: number;
   retry_count: number;
   is_completed: boolean;
+  all_completed?: boolean;
 }
 
 interface SetAnswerRecord {
   question: PracticeQuestion;
   selectedIndex: number;
   isCorrect: boolean;
+}
+
+interface HistorySessionItem {
+  questionId: string;
+  question_en: string;
+  question_hi: string;
+  options_en: string[];
+  options_hi: string[];
+  correct_index: number;
+  selected_index: number;
+  is_correct: boolean;
+  explanation_en: string;
+  explanation_hi: string;
+}
+
+interface HistorySession {
+  id: string;
+  mode: "next10" | "retry";
+  total_questions: number;
+  correct_count: number;
+  wrong_count: number;
+  items: HistorySessionItem[];
+  completed_at: string;
 }
 
 export function PracticeView({
@@ -54,29 +88,39 @@ export function PracticeView({
   onProgressUpdated: () => void;
 }) {
   const t = UI_TEXT[lang];
-  const [mode, setMode] = useState<"next10" | "retry">("next10");
+  const [mode, setMode] = useState<"next10" | "retry" | "history">("next10");
   const [chapter, setChapter] = useState<ChapterInfo | null>(null);
   const [stats, setStats] = useState<ChapterStats | null>(null);
   const [questions, setQuestions] = useState<PracticeQuestion[]>([]);
+  const [pastSessions, setPastSessions] = useState<HistorySession[]>([]);
+  const [expandedSessionId, setExpandedSessionId] = useState<string | null>(null);
   const [currentIdx, setCurrentIdx] = useState(0);
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [setHistory, setSetHistory] = useState<SetAnswerRecord[]>([]);
   const [showCheckpoint, setShowCheckpoint] = useState(false);
+  const [sessionSaved, setSessionSaved] = useState(false);
   const [loading, setLoading] = useState(true);
+  const sessionIdRef = useRef<string>("");
 
-  async function loadSet(targetMode: "next10" | "retry") {
+  async function loadSet(targetMode: "next10" | "retry" | "history") {
     setLoading(true);
     setShowCheckpoint(false);
+    setSessionSaved(false);
     setSetHistory([]);
     setCurrentIdx(0);
     setSelectedIdx(null);
+    sessionIdRef.current =
+      typeof crypto !== "undefined" && "randomUUID" in crypto
+        ? crypto.randomUUID()
+        : `sess-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
     try {
       const res = await fetch(`/api/practice/${chapterId}?mode=${targetMode}`);
       const data = await res.json();
       setChapter(data.chapter);
       setStats(data.stats);
       setQuestions(data.questions || []);
+      setPastSessions(data.history || []);
     } finally {
       setLoading(false);
     }
@@ -87,8 +131,44 @@ export function PracticeView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chapterId, mode]);
 
+  async function persistCompletedSession(records: SetAnswerRecord[], sessionMode: "next10" | "retry") {
+    if (records.length === 0) return;
+    try {
+      const res = await fetch(`/api/practice/${chapterId}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          action: "complete_session",
+          sessionId: sessionIdRef.current,
+          mode: sessionMode,
+          items: records.map((r) => ({
+            questionId: r.question.id,
+            question_en: r.question.question_en,
+            question_hi: r.question.question_hi,
+            options_en: r.question.options_en,
+            options_hi: r.question.options_hi,
+            correct_index: r.question.correct_index,
+            selected_index: r.selectedIndex,
+            is_correct: r.isCorrect,
+            explanation_en: r.question.explanation_en,
+            explanation_hi: r.question.explanation_hi,
+          })),
+        }),
+      });
+      if (res.ok) {
+        const data = await res.json();
+        if (Array.isArray(data.history)) {
+          setPastSessions(data.history);
+        }
+        setSessionSaved(true);
+      }
+    } catch {
+      // non-fatal; retryable when View Score clicked
+    }
+  }
+
   async function handleSelectOption(optIdx: number) {
-    if (selectedIdx !== null || submitting) return;
+    if (selectedIdx !== null || submitting || mode === "history") return;
     const q = questions[currentIdx];
     if (!q) return;
 
@@ -105,15 +185,24 @@ export function PracticeView({
       if (data.stats) {
         setStats((prev) => (prev ? { ...prev, ...data.stats } : prev));
       }
-      setSetHistory((prev) => [...prev, { question: q, selectedIndex: optIdx, isCorrect }]);
+      const nextRecords = [...setHistory, { question: q, selectedIndex: optIdx, isCorrect }];
+      setSetHistory(nextRecords);
+
+      // Persist finished 10-question set to History immediately when last question is answered
+      if (nextRecords.length >= questions.length) {
+        await persistCompletedSession(nextRecords, mode);
+      }
       onProgressUpdated();
     } finally {
       setSubmitting(false);
     }
   }
 
-  function handleNext() {
+  async function handleNext() {
     if (currentIdx + 1 >= questions.length) {
+      if (!sessionSaved && setHistory.length > 0 && mode !== "history") {
+        await persistCompletedSession(setHistory, mode);
+      }
       setShowCheckpoint(true);
     } else {
       setCurrentIdx((i) => i + 1);
@@ -132,6 +221,21 @@ export function PracticeView({
     if (res.ok) {
       setStats({ ...stats, is_completed: nextVal });
       onProgressUpdated();
+    }
+  }
+
+  async function handleResetProgress() {
+    setLoading(true);
+    try {
+      await fetch(`/api/practice/${chapterId}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ action: "reset_progress" }),
+      });
+      onProgressUpdated();
+      await loadSet("next10");
+    } finally {
+      setLoading(false);
     }
   }
 
@@ -206,8 +310,8 @@ export function PracticeView({
           </div>
         </div>
 
-        {/* Mode switcher: Practice 10 vs Retry Wrong Answers */}
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, marginTop: 12 }}>
+        {/* Mode switcher: Practice 10 | Retry Wrong | History */}
+        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 6, marginTop: 12 }}>
           <button
             type="button"
             onClick={() => {
@@ -215,10 +319,10 @@ export function PracticeView({
               else setMode("next10");
             }}
             className={mode === "next10" ? "btn-primary" : "btn-secondary"}
-            style={{ minHeight: 42, fontSize: 13 }}
+            style={{ minHeight: 42, fontSize: 12, padding: "6px 8px" }}
           >
-            <BookOpen size={15} />
-            {t.practiceNow}
+            <BookOpen size={14} />
+            <span>{lang === "hi" ? "अभ्यास" : "Practice"}</span>
           </button>
           <button
             type="button"
@@ -228,10 +332,22 @@ export function PracticeView({
               else setMode("retry");
             }}
             className={mode === "retry" ? "btn-primary" : "btn-secondary"}
-            style={{ minHeight: 42, fontSize: 13 }}
+            style={{ minHeight: 42, fontSize: 12, padding: "6px 8px" }}
           >
-            <RotateCcw size={15} />
-            {t.retryWrong} ({stats.retry_count})
+            <RotateCcw size={14} />
+            <span>{lang === "hi" ? "गलत" : "Retry"} ({stats.retry_count})</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              if (mode === "history") loadSet("history");
+              else setMode("history");
+            }}
+            className={mode === "history" ? "btn-primary" : "btn-secondary"}
+            style={{ minHeight: 42, fontSize: 12, padding: "6px 8px" }}
+          >
+            <History size={14} />
+            <span>{lang === "hi" ? "इतिहास" : "History"} ({pastSessions.length})</span>
           </button>
         </div>
       </div>
@@ -252,8 +368,143 @@ export function PracticeView({
         </div>
       ) : null}
 
+      {/* History Tab */}
+      {mode === "history" ? (
+        <section className="glass-card animate-enter" style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+          <h2 style={{ margin: 0, fontSize: 16, fontWeight: 800 }}>
+            {lang === "hi" ? "पूर्ण 10-प्रश्न अभ्यास इतिहास" : "Completed 10-MCQ Session History"}
+          </h2>
+          {pastSessions.length === 0 ? (
+            <p style={{ margin: 0, fontSize: 13, color: "var(--text-secondary)" }}>
+              {lang === "hi"
+                ? "10 प्रश्नों का एक सेट पूरा करने पर आपका परिणाम और उत्तर यहाँ इतिहास में सेव होंगे।"
+                : "Complete a 10-question practice set to see your saved results and question review here."}
+            </p>
+          ) : (
+            pastSessions.map((sess, sIdx) => {
+              const pct = sess.total_questions > 0
+                ? Math.round((sess.correct_count / sess.total_questions) * 100)
+                : 0;
+              const isOpen = expandedSessionId === sess.id;
+              return (
+                <div
+                  key={sess.id}
+                  style={{
+                    padding: 12,
+                    borderRadius: 14,
+                    background: "rgba(15, 23, 42, 0.85)",
+                    border: "1px solid var(--border-subtle)",
+                  }}
+                >
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
+                    <div>
+                      <div style={{ fontSize: 14, fontWeight: 700, color: "#f8fafc" }}>
+                        {lang === "hi" ? `सेट #${pastSessions.length - sIdx}` : `Set #${pastSessions.length - sIdx}`}{" "}
+                        •{" "}
+                        <span style={{ color: pct >= 70 ? "#6ee7b7" : "#fcd34d" }}>
+                          {sess.correct_count}/{sess.total_questions} ({pct}%)
+                        </span>
+                      </div>
+                      <div style={{ fontSize: 11, color: "var(--text-muted)", marginTop: 2 }}>
+                        {sess.mode === "retry"
+                          ? lang === "hi" ? "गलत उत्तर अभ्यास" : "Retry Set"
+                          : lang === "hi" ? "नए 10 MCQ" : "New 10-MCQ Set"}{" "}
+                        • {sess.wrong_count} {lang === "hi" ? "गलतियाँ" : "mistakes"} •{" "}
+                        {new Date(sess.completed_at).toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })} IST
+                      </div>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => setExpandedSessionId(isOpen ? null : sess.id)}
+                      className="btn-secondary"
+                      style={{ minHeight: 34, padding: "4px 10px", fontSize: 11 }}
+                    >
+                      {isOpen ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
+                      <span>{isOpen ? (lang === "hi" ? "बंद करें" : "Hide") : (lang === "hi" ? "देखें" : "Review")}</span>
+                    </button>
+                  </div>
+
+                  {isOpen ? (
+                    <div style={{ display: "flex", flexDirection: "column", gap: 8, marginTop: 10 }}>
+                      {sess.items.map((item, idx) => {
+                        const qText = lang === "hi" ? item.question_hi : item.question_en;
+                        const opts = lang === "hi" ? item.options_hi : item.options_en;
+                        const exp = lang === "hi" ? item.explanation_hi : item.explanation_en;
+                        return (
+                          <div
+                            key={`${sess.id}-${item.questionId}-${idx}`}
+                            style={{
+                              padding: 10,
+                              borderRadius: 10,
+                              background: "rgba(255,255,255,0.03)",
+                              border: item.is_correct
+                                ? "1px solid rgba(16, 185, 129, 0.3)"
+                                : "1px solid rgba(244, 63, 94, 0.35)",
+                              fontSize: 12,
+                            }}
+                          >
+                            <div style={{ fontWeight: 700, marginBottom: 4 }}>
+                              {idx + 1}. {qText}
+                            </div>
+                            <div style={{ color: item.is_correct ? "#6ee7b7" : "#fda4af" }}>
+                              {item.is_correct ? "✓" : "✗"}{" "}
+                              {lang === "hi" ? "आपका उत्तर:" : "Your answer:"}{" "}
+                              {opts[item.selected_index] ?? "—"}
+                            </div>
+                            {!item.is_correct ? (
+                              <div style={{ color: "#6ee7b7", marginTop: 2 }}>
+                                ✓ {lang === "hi" ? "सही उत्तर:" : "Correct:"}{" "}
+                                {opts[item.correct_index] ?? "—"}
+                              </div>
+                            ) : null}
+                            <div style={{ color: "var(--text-secondary)", marginTop: 4 }}>{exp}</div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  ) : null}
+                </div>
+              );
+            })
+          )}
+        </section>
+      ) : null}
+
+      {/* All chapter MCQs completed without repeating */}
+      {stats.total_published > 0 && mode === "next10" && !showCheckpoint && questions.length === 0 ? (
+        <div className="glass-card" style={{ textAlign: "center", padding: 24 }}>
+          <CheckCircle2 size={36} color="#10b981" style={{ marginBottom: 8 }} />
+          <h2 style={{ margin: "0 0 6px", fontSize: 18 }}>
+            {lang === "hi"
+              ? `सभी ${stats.total_published} प्रश्न पूरे हो चुके हैं!`
+              : `All ${stats.total_published} MCQs Completed!`}
+          </h2>
+          <p style={{ margin: "0 0 16px", fontSize: 13, color: "var(--text-secondary)" }}>
+            {lang === "hi"
+              ? "पूरे किए गए प्रश्न दोबारा नहीं दोहराए जाते। आप इतिहास देख सकते हैं या गलत प्रश्नों का अभ्यास कर सकते हैं।"
+              : "Completed questions do not repeat across reloads. You can review History, retry wrong answers, or reset to practice again."}
+          </p>
+          <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+            <button type="button" onClick={() => setMode("history")} className="btn-primary">
+              <History size={16} />
+              {lang === "hi" ? `इतिहास देखें (${pastSessions.length})` : `View History (${pastSessions.length})`}
+            </button>
+            {stats.retry_count > 0 ? (
+              <button type="button" onClick={() => setMode("retry")} className="btn-secondary">
+                <RotateCcw size={16} />
+                {t.retryWrongBtn} ({stats.retry_count})
+              </button>
+            ) : null}
+            <button type="button" onClick={handleResetProgress} className="btn-ghost" style={{ fontSize: 12 }}>
+              <RefreshCw size={14} />
+              {lang === "hi" ? "अध्याय अभ्यास रीसेट करें" : "Reset Chapter Practice to Start Over"}
+            </button>
+          </div>
+        </div>
+      ) : null}
+
       {/* Retry empty */}
-      {stats.total_published > 0 && mode === "retry" && questions.length === 0 ? (
+      {stats.total_published > 0 && mode === "retry" && !showCheckpoint && questions.length === 0 ? (
         <div className="glass-card" style={{ textAlign: "center", padding: 24 }}>
           <CheckCircle2 size={34} color="#10b981" style={{ marginBottom: 8 }} />
           <p style={{ margin: "0 0 12px", fontWeight: 700 }}>
@@ -290,8 +541,15 @@ export function PracticeView({
                     </h2>
                     <p style={{ margin: 0, fontSize: 13, color: "var(--text-secondary)" }}>
                       {t.checkpointScore}: {setCorrect} / {setTotal} •{" "}
-                      {lang === "hi" ? `कुल प्रगति: ${stats.answered_count}/${stats.total_published}` : `Total: ${stats.answered_count}/${stats.total_published}`}
+                      {lang === "hi"
+                        ? `कुल प्रगति: ${stats.answered_count}/${stats.total_published}`
+                        : `Total: ${stats.answered_count}/${stats.total_published}`}
                     </p>
+                    {sessionSaved ? (
+                      <div style={{ marginTop: 4, fontSize: 11, color: "#6ee7b7", fontWeight: 700 }}>
+                        ✓ {lang === "hi" ? "इतिहास में सेव हो गया (दोहराया नहीं जाएगा)" : "Saved to History (won't repeat)"}
+                      </div>
+                    ) : null}
                   </div>
                 </div>
 
@@ -342,6 +600,14 @@ export function PracticeView({
                     <RefreshCw size={16} />
                     {mode === "retry" ? t.retryWrongBtn : t.continueNext10}
                   </button>
+                  <button
+                    type="button"
+                    onClick={() => setMode("history")}
+                    className="btn-secondary"
+                  >
+                    <History size={16} />
+                    {lang === "hi" ? `इतिहास देखें (${pastSessions.length})` : `View History (${pastSessions.length})`}
+                  </button>
                   {stats.retry_count > 0 && mode !== "retry" ? (
                     <button
                       type="button"
@@ -360,7 +626,7 @@ export function PracticeView({
       ) : null}
 
       {/* Active Question Card */}
-      {!showCheckpoint && questions.length > 0 && questions[currentIdx] ? (
+      {mode !== "history" && !showCheckpoint && questions.length > 0 && questions[currentIdx] ? (
         <section className="glass-card animate-enter" aria-live="polite">
           {(() => {
             const q = questions[currentIdx];

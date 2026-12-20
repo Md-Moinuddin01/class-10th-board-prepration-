@@ -128,6 +128,18 @@ function initSchema(db: DatabaseSync) {
       PRIMARY KEY (user_id, study_date)
     );
 
+    CREATE TABLE IF NOT EXISTS practice_sessions (
+      id TEXT PRIMARY KEY,
+      user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      chapter_id TEXT NOT NULL REFERENCES chapters(id) ON DELETE CASCADE,
+      mode TEXT NOT NULL DEFAULT 'next10',
+      total_questions INTEGER NOT NULL,
+      correct_count INTEGER NOT NULL,
+      wrong_count INTEGER NOT NULL,
+      items_json TEXT NOT NULL,
+      completed_at TEXT NOT NULL
+    );
+
     CREATE TABLE IF NOT EXISTS papers (
       id TEXT PRIMARY KEY,
       subject_id TEXT NOT NULL REFERENCES subjects(id) ON DELETE CASCADE,
