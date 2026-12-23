@@ -15,6 +15,7 @@ rules_version = '2';
 //   - lastTab: string (optional, 'home' | 'subjects' | 'papers' | 'calendar' | 'doubt' | 'profile')
 //   - lastChapterId: string (optional, 0..100 chars) - Last practiced chapter ID
 //   - summary: map (optional) - Course completion, score, and streak snapshot
+//   - timing: map (optional) - Total active seconds, open count, and open timestamps
 //   - studyDates: list (optional, max 365 entries) - Practice activity day counts
 //   - createdAt: string (required, immutable ISO timestamp)
 //   - updatedAt: string (required, ISO timestamp)
@@ -83,6 +84,14 @@ service cloud.firestore {
         summary.todayQuestions is number;
     }
 
+    function isValidTiming(timing) {
+      return timing is map &&
+        timing.keys().hasOnly(['activeSeconds', 'openCount', 'openTimestamps']) &&
+        timing.activeSeconds is number && timing.activeSeconds >= 0 &&
+        timing.openCount is number && timing.openCount >= 0 &&
+        (!('openTimestamps' in timing) || (timing.openTimestamps is list && timing.openTimestamps.size() <= 100));
+    }
+
     function isValidUserDoc(userId) {
       let data = request.resource.data;
       return hasRequiredFields(['uid', 'name', 'email', 'preferredLang', 'secondLanguage', 'createdAt', 'updatedAt']) &&
@@ -95,6 +104,7 @@ service cloud.firestore {
           'lastTab',
           'lastChapterId',
           'summary',
+          'timing',
           'studyDates',
           'createdAt',
           'updatedAt'
@@ -107,6 +117,7 @@ service cloud.firestore {
         (!('lastTab' in data) || data.lastTab in ['home', 'subjects', 'papers', 'calendar', 'doubt', 'profile']) &&
         (!('lastChapterId' in data) || data.lastChapterId == null || (data.lastChapterId is string && data.lastChapterId.size() <= 100)) &&
         (!('summary' in data) || isValidSummary(data.summary)) &&
+        (!('timing' in data) || isValidTiming(data.timing)) &&
         (!('studyDates' in data) || (data.studyDates is list && data.studyDates.size() <= 365)) &&
         data.createdAt is string && data.createdAt.size() <= 64 &&
         data.updatedAt is string && data.updatedAt.size() <= 64;

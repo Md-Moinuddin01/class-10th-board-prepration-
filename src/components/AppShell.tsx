@@ -91,6 +91,15 @@ interface DashboardData {
     lastTab?: string;
     lastChapterId?: string;
   };
+  timing?: {
+    activeSeconds: number;
+    openCount: number;
+    openTimestamps: string[];
+  };
+  studyDates?: Array<{
+    studyDate: string;
+    questionsAnswered: number;
+  }>;
 }
 
 function getGreeting(lang: Lang): string {
@@ -240,14 +249,17 @@ export function AppShell({
       const hasStudyDates = Boolean(bundle.userDoc?.studyDates?.length);
       const serverAnswered = dashboard?.summary.totalAnswered ?? 0;
       const fsAnswered = bundle.userDoc?.summary?.totalAnswered ?? 0;
+      const serverSec = dashboard?.timing?.activeSeconds ?? 0;
+      const fsSec = bundle.userDoc?.timing?.activeSeconds ?? 0;
 
-      if (hasChapters || hasStudyDates || fsAnswered > serverAnswered) {
+      if (hasChapters || hasStudyDates || fsAnswered > serverAnswered || fsSec > serverSec) {
         const res = await fetch("/api/practice/restore", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
             lastTab: bundle.userDoc?.lastTab,
             lastChapterId: bundle.userDoc?.lastChapterId,
+            timing: bundle.userDoc?.timing,
             studyDates: bundle.userDoc?.studyDates,
             chapters: bundle.chapterDocs.map((c) => ({
               chapterId: c.chapterId,
@@ -260,7 +272,7 @@ export function AppShell({
 
         if (res?.ok) {
           const restored = await res.json().catch(() => ({}));
-          if ((restored.restoredAttempts ?? 0) > 0 || (restored.restoredChapters ?? 0) > 0) {
+          if ((restored.restoredAttempts ?? 0) > 0 || (restored.restoredChapters ?? 0) > 0 || fsSec > serverSec) {
             const dashRes = await fetch("/api/dashboard", { cache: "no-store" });
             if (dashRes.ok) {
               const d = await dashRes.json();
@@ -275,9 +287,9 @@ export function AppShell({
         }
       }
     })().catch(() => {});
-  }, [user?.id, dashboard?.summary.totalAnswered]);
+  }, [user?.id, dashboard?.summary.totalAnswered, dashboard?.timing?.activeSeconds]);
 
-  // Mirror latest server dashboard summary (course completion, score, streak) to Cloud Firestore
+  // Mirror latest server dashboard summary, timing, & studyDates to Cloud Firestore
   useEffect(() => {
     if (!user?.id || !dashboard) return;
     syncUserSummaryToFirestore({
@@ -288,6 +300,8 @@ export function AppShell({
       lastTab: activeTab,
       lastChapterId: activeChapterId,
       summary: dashboard.summary,
+      timing: dashboard.timing,
+      studyDates: dashboard.studyDates,
     }).catch(() => {});
   }, [
     user?.id,
@@ -295,6 +309,7 @@ export function AppShell({
     dashboard?.summary.totalAnswered,
     dashboard?.summary.totalCorrect,
     dashboard?.summary.studyStreak,
+    dashboard?.timing?.activeSeconds,
   ]);
 
   async function refreshSessionAndDashboard() {
@@ -399,7 +414,25 @@ export function AppShell({
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ event: "heartbeat", addSeconds: 30 }),
-        }).catch(() => {});
+        })
+          .then((r) => (r.ok ? r.json() : null))
+          .then((resData) => {
+            if (resData && typeof resData.activeSeconds === "number") {
+              setDashboard((prev) =>
+                prev
+                  ? {
+                      ...prev,
+                      timing: {
+                        activeSeconds: resData.activeSeconds,
+                        openCount: resData.openCount ?? prev.timing?.openCount ?? 1,
+                        openTimestamps: prev.timing?.openTimestamps ?? [],
+                      },
+                    }
+                  : prev
+              );
+            }
+          })
+          .catch(() => {});
       }
     }, 30_000);
 

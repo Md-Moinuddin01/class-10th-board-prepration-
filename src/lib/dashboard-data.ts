@@ -120,9 +120,35 @@ export async function getDashboardDataForUser(user: AuthUser) {
     .slice(0, 5);
 
   const streakRows = db
-    .prepare("SELECT study_date FROM study_activity_days WHERE user_id = ? ORDER BY study_date DESC")
-    .all(user.id) as Array<{ study_date: string }>;
+    .prepare(
+      "SELECT study_date, questions_answered FROM study_activity_days WHERE user_id = ? ORDER BY study_date DESC LIMIT 365"
+    )
+    .all(user.id) as Array<{ study_date: string; questions_answered: number }>;
   const studyStreak = computeStreak(streakRows.map((r) => r.study_date));
+  const studyDates = streakRows.map((r) => ({
+    studyDate: r.study_date,
+    questionsAnswered: r.questions_answered,
+  }));
+
+  const userTimingRow = db
+    .prepare(
+      "SELECT COALESCE(active_seconds, 0) as active_seconds, COALESCE(active_minutes, 0) as active_minutes, COALESCE(open_count, 0) as open_count, COALESCE(open_timestamps_json, '[]') as open_timestamps_json FROM users WHERE id = ?"
+    )
+    .get(user.id) as
+    | { active_seconds: number; active_minutes: number; open_count: number; open_timestamps_json: string }
+    | undefined;
+  let openTimestamps: string[] = [];
+  try {
+    const parsed = JSON.parse(userTimingRow?.open_timestamps_json || "[]");
+    if (Array.isArray(parsed)) openTimestamps = parsed.filter((x) => typeof x === "string").slice(0, 100);
+  } catch {
+    openTimestamps = [];
+  }
+  const timing = {
+    activeSeconds: Math.max(userTimingRow?.active_seconds || 0, (userTimingRow?.active_minutes || 0) * 60),
+    openCount: Math.max(userTimingRow?.open_count || 0, openTimestamps.length),
+    openTimestamps,
+  };
 
   const todayIst = getIstDateString();
   const todayStats = db
@@ -154,5 +180,7 @@ export async function getDashboardDataForUser(user: AuthUser) {
     subjects,
     chapters,
     resume,
+    timing,
+    studyDates,
   };
 }

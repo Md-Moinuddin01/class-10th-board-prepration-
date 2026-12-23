@@ -63,6 +63,12 @@ export interface FirestoreUserSummary {
   todayQuestions: number;
 }
 
+export interface FirestoreTiming {
+  activeSeconds: number;
+  openCount: number;
+  openTimestamps: string[];
+}
+
 export interface FirestoreAttemptItem {
   questionId: string;
   selectedIndex: number;
@@ -98,6 +104,7 @@ export interface FirestoreUserDoc {
   lastTab?: string;
   lastChapterId?: string | null;
   summary?: FirestoreUserSummary;
+  timing?: FirestoreTiming;
   studyDates?: Array<{ studyDate: string; questionsAnswered: number }>;
   createdAt: string;
   updatedAt: string;
@@ -111,6 +118,7 @@ export async function syncUserSummaryToFirestore(params: {
   lastTab?: string;
   lastChapterId?: string | null;
   summary?: FirestoreUserSummary;
+  timing?: FirestoreTiming;
   studyDates?: Array<{ studyDate: string; questionsAnswered: number }>;
 }): Promise<void> {
   const ctx = await getClientFirestore();
@@ -136,6 +144,15 @@ export async function syncUserSummaryToFirestore(params: {
     if (params.lastTab) payload.lastTab = params.lastTab;
     if (params.lastChapterId !== undefined) payload.lastChapterId = params.lastChapterId;
     if (params.summary) payload.summary = params.summary;
+    if (params.timing) {
+      payload.timing = {
+        activeSeconds: Math.max(0, Number(params.timing.activeSeconds) || 0),
+        openCount: Math.max(0, Number(params.timing.openCount) || 0),
+        openTimestamps: Array.isArray(params.timing.openTimestamps)
+          ? params.timing.openTimestamps.slice(0, 100)
+          : [],
+      };
+    }
     if (params.studyDates && params.studyDates.length > 0) {
       payload.studyDates = params.studyDates.slice(0, 365);
     }

@@ -151,8 +151,55 @@ export async function POST(req: Request) {
 
   const lastTab = typeof body.lastTab === "string" ? body.lastTab.slice(0, 30) : undefined;
   const lastChapterId =
-    typeof body.lastChapterId === "string" ? body.lastChapterId.slice(0, 100) : undefined;
-  if (lastTab || lastChapterId) {
+    body.lastChapterId === null
+      ? null
+      : typeof body.lastChapterId === "string"
+      ? body.lastChapterId.slice(0, 100)
+      : undefined;
+
+  const timing = body.timing as
+    | { activeSeconds?: number; openCount?: number; openTimestamps?: string[] }
+    | undefined;
+  if (timing) {
+    const row = db
+      .prepare(
+        "SELECT COALESCE(active_seconds, 0) as active_seconds, COALESCE(active_minutes, 0) as active_minutes, COALESCE(open_count, 0) as open_count, COALESCE(open_timestamps_json, '[]') as open_timestamps_json FROM users WHERE id = ?"
+      )
+      .get(user.id) as
+      | { active_seconds: number; active_minutes: number; open_count: number; open_timestamps_json: string }
+      | undefined;
+
+    if (row) {
+      const mergedSec = Math.max(
+        row.active_seconds,
+        row.active_minutes * 60,
+        Math.max(0, Number(timing.activeSeconds) || 0)
+      );
+      let existingTs: string[] = [];
+      try {
+        const parsed = JSON.parse(row.open_timestamps_json || "[]");
+        if (Array.isArray(parsed)) existingTs = parsed;
+      } catch {
+        existingTs = [];
+      }
+      const incomingTs = Array.isArray(timing.openTimestamps)
+        ? timing.openTimestamps.filter((x) => typeof x === "string")
+        : [];
+      const mergedTs = Array.from(new Set([...existingTs, ...incomingTs]))
+        .sort((a, b) => (a < b ? 1 : -1))
+        .slice(0, 100);
+      const mergedOpens = Math.max(
+        row.open_count,
+        Math.max(0, Number(timing.openCount) || 0),
+        mergedTs.length
+      );
+      db.prepare(
+        "UPDATE users SET active_seconds = ?, active_minutes = ?, open_count = ?, open_timestamps_json = ? WHERE id = ?"
+      ).run(mergedSec, Math.floor(mergedSec / 60), mergedOpens, JSON.stringify(mergedTs), user.id);
+    }
+  }
+
+  if (lastTab || lastChapterId !== undefined) {
     recordActivityFastSqlite(user.id, { lastTab, lastChapterId });
   }
 

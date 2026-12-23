@@ -88,6 +88,21 @@ interface HistorySession {
   completed_at: string;
 }
 
+interface AnsweredHistoryItem {
+  questionId: string;
+  question_en: string;
+  question_hi: string;
+  options_en: string[];
+  options_hi: string[];
+  correct_index: number;
+  selected_index: number;
+  is_correct: boolean;
+  needs_retry: boolean;
+  explanation_en: string;
+  explanation_hi: string;
+  updated_at: string;
+}
+
 const READY_QUICK_CHAPTERS: Array<{ id: string; en: string; hi: string }> = [
   { id: "math-core-ch-1", en: "Math Ch 1: Real Numbers", hi: "गणित अ. 1: वास्तविक संख्याएँ" },
   { id: "math-core-ch-2", en: "Math Ch 2: Polynomials", hi: "गणित अ. 2: बहुपद" },
@@ -121,6 +136,7 @@ export function PracticeView({
   const [sets, setSets] = useState<ChapterSetInfo[]>([]);
   const [questions, setQuestions] = useState<PracticeQuestion[]>([]);
   const [pastSessions, setPastSessions] = useState<HistorySession[]>([]);
+  const [answeredHistory, setAnsweredHistory] = useState<AnsweredHistoryItem[]>([]);
   const [expandedSessionId, setExpandedSessionId] = useState<string | null>(null);
 
   const [currentIdx, setCurrentIdx] = useState(0);
@@ -171,11 +187,21 @@ export function PracticeView({
         );
         return;
       }
+      const nextQuestions = (data.questions || []) as PracticeQuestion[];
       setChapter(data.chapter);
       setStats(data.stats);
-      setQuestions(data.questions || []);
+      setQuestions(nextQuestions);
       setSets(data.sets || []);
       setPastSessions(data.history || []);
+      setAnsweredHistory(data.answeredHistory || []);
+      if (targetMode === "set") {
+        const firstUnattempted = nextQuestions.findIndex(
+          (q) => q.previous_selected === null || q.previous_selected === undefined
+        );
+        if (firstUnattempted > 0) {
+          setCurrentIdx(firstUnattempted);
+        }
+      }
     } catch {
       setLoadError(
         lang === "hi"
@@ -188,11 +214,47 @@ export function PracticeView({
   }
 
   useEffect(() => {
-    setMode("next10");
+    let initialMode: "next10" | "retry" | "history" | "set" = "next10";
+    let initialSet = 1;
+    if (typeof window !== "undefined") {
+      try {
+        const raw = window.localStorage.getItem(`jauhar_practice_pos_${chapterId}`);
+        if (raw) {
+          const parsed = JSON.parse(raw) as { mode?: string; setNum?: number };
+          if (
+            parsed.mode === "next10" ||
+            parsed.mode === "retry" ||
+            parsed.mode === "history" ||
+            parsed.mode === "set"
+          ) {
+            initialMode = parsed.mode;
+          }
+          if (typeof parsed.setNum === "number" && parsed.setNum >= 1) {
+            initialSet = parsed.setNum;
+          }
+        }
+      } catch {
+        // ignore invalid storage
+      }
+    }
+    setMode(initialMode);
+    setActiveSetNum(initialSet);
     setShowSetsDrawer(false);
-    loadSet("next10", 1);
+    loadSet(initialMode, initialSet);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chapterId]);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    try {
+      window.localStorage.setItem(
+        `jauhar_practice_pos_${chapterId}`,
+        JSON.stringify({ mode, setNum: activeSetNum })
+      );
+    } catch {
+      // ignore quota
+    }
+  }, [chapterId, mode, activeSetNum]);
 
   function switchMode(nextMode: "next10" | "retry" | "history" | "set", setNum = activeSetNum) {
     if (nextMode === "set") {
@@ -241,6 +303,9 @@ export function PracticeView({
           if (Array.isArray(data.history)) {
             setPastSessions(data.history);
           }
+          if (Array.isArray(data.answeredHistory)) {
+            setAnsweredHistory(data.answeredHistory);
+          }
           if (Array.isArray(data.sets)) {
             setSets(data.sets);
           }
@@ -283,6 +348,16 @@ export function PracticeView({
       if (data.stats) {
         setStats((prev) => (prev ? { ...prev, ...data.stats } : prev));
       }
+      if (Array.isArray(data.answeredHistory)) {
+        setAnsweredHistory(data.answeredHistory);
+      }
+      syncChapterToFirestore({
+        chapterId,
+        isCompleted: Boolean(data.stats?.all_completed && data.stats?.retry_count === 0) || Boolean(stats?.is_completed),
+        answeredCount: data.stats?.answered_count ?? stats?.answered_count ?? 0,
+        correctCount: data.stats?.correct_count ?? stats?.correct_count ?? 0,
+        attempts: Array.isArray(data.compactAttempts) ? data.compactAttempts : undefined,
+      }).catch(() => {});
     };
 
     try {
@@ -401,6 +476,24 @@ export function PracticeView({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ action: "reset_progress" }),
       });
+      setAnsweredHistory([]);
+      if (typeof window !== "undefined") {
+        try {
+          window.localStorage.setItem(
+            `jauhar_practice_pos_${chapterId}`,
+            JSON.stringify({ mode: "next10", setNum: 1 })
+          );
+        } catch {
+          // ignore
+        }
+      }
+      syncChapterToFirestore({
+        chapterId,
+        isCompleted: false,
+        answeredCount: 0,
+        correctCount: 0,
+        attempts: [],
+      }).catch(() => {});
       onProgressUpdated();
       setMode("next10");
       await loadSet("next10", 1);
@@ -545,7 +638,7 @@ export function PracticeView({
             style={{ minHeight: 40, fontSize: 11, padding: "6px 4px", gap: 4 }}
           >
             <History size={13} />
-            <span>{lang === "hi" ? "इतिहास" : "History"} ({pastSessions.length})</span>
+            <span>{lang === "hi" ? "इतिहास" : "History"} ({answeredHistory.length})</span>
           </button>
         </div>
 
@@ -660,117 +753,193 @@ export function PracticeView({
 
       {/* History Tab */}
       {mode === "history" ? (
-        <section className="glass-card animate-enter" style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+        <section className="glass-card animate-enter" style={{ display: "flex", flexDirection: "column", gap: 12 }}>
           <h2 style={{ margin: 0, fontSize: 16, fontWeight: 800 }}>
-            {lang === "hi" ? "पूर्ण 10-प्रश्न अभ्यास इतिहास" : "Completed 10-MCQ Session History"}
+            {lang === "hi"
+              ? `पूर्ण प्रश्न इतिहास (${answeredHistory.length})`
+              : `Completed Question History (${answeredHistory.length})`}
           </h2>
-          {pastSessions.length === 0 ? (
+          {pastSessions.length === 0 && answeredHistory.length === 0 ? (
             <p style={{ margin: 0, fontSize: 13, color: "var(--text-secondary)" }}>
               {lang === "hi"
-                ? "10 प्रश्नों का एक सेट पूरा करने पर आपका परिणाम और उत्तर यहाँ इतिहास में सेव होंगे।"
-                : "Complete a 10-question practice set to see your saved results and question review here."}
+                ? "कोई भी प्रश्न हल करने पर वह तुरंत यहाँ इतिहास में जुड़ जाएगा और दोबारा नहीं आएगा।"
+                : "Every question you complete is immediately added here in History and will not repeat in practice."}
             </p>
-          ) : (
-            pastSessions.map((sess, sIdx) => {
-              const pct =
-                sess.total_questions > 0
-                  ? Math.round((sess.correct_count / sess.total_questions) * 100)
-                  : 0;
-              const isOpen = expandedSessionId === sess.id;
-              return (
-                <div
-                  key={sess.id}
-                  style={{
-                    padding: 12,
-                    borderRadius: 14,
-                    background: "rgba(15, 23, 42, 0.85)",
-                    border: "1px solid var(--border-subtle)",
-                  }}
-                >
-                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
-                    <div style={{ minWidth: 0 }}>
-                      <div style={{ fontSize: 14, fontWeight: 700, color: "#f8fafc" }}>
-                        {lang === "hi"
-                          ? `सेट #${pastSessions.length - sIdx}`
-                          : `Set #${pastSessions.length - sIdx}`}{" "}
-                        •{" "}
-                        <span style={{ color: pct >= 70 ? "#6ee7b7" : "#fcd34d" }}>
-                          {sess.correct_count}/{sess.total_questions} ({pct}%)
-                        </span>
-                      </div>
-                      <div style={{ fontSize: 11, color: "var(--text-muted)", marginTop: 2 }}>
-                        {sess.mode === "retry"
-                          ? lang === "hi"
-                            ? "गलत उत्तर अभ्यास"
-                            : "Retry Set"
-                          : sess.mode === "set"
-                          ? lang === "hi"
-                            ? "चयनित सेट"
-                            : "Selected Set"
-                          : lang === "hi"
-                          ? "नए 10 MCQ"
-                          : "New 10-MCQ Set"}{" "}
-                        • {sess.wrong_count} {lang === "hi" ? "गलतियाँ" : "mistakes"} •{" "}
-                        {new Date(sess.completed_at).toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })} IST
-                      </div>
-                    </div>
-                    <button
-                      type="button"
-                      onClick={() => setExpandedSessionId(isOpen ? null : sess.id)}
-                      className="btn-secondary"
-                      style={{ minHeight: 34, padding: "4px 10px", fontSize: 11, flexShrink: 0 }}
-                    >
-                      {isOpen ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
-                      <span>
-                        {isOpen ? (lang === "hi" ? "बंद करें" : "Hide") : lang === "hi" ? "देखें" : "Review"}
-                      </span>
-                    </button>
-                  </div>
+          ) : null}
 
-                  {isOpen ? (
-                    <div style={{ display: "flex", flexDirection: "column", gap: 8, marginTop: 10 }}>
-                      {sess.items.map((item, idx) => {
-                        const qText = lang === "hi" ? item.question_hi : item.question_en;
-                        const opts = lang === "hi" ? item.options_hi : item.options_en;
-                        const exp = lang === "hi" ? item.explanation_hi : item.explanation_en;
-                        return (
-                          <div
-                            key={`${sess.id}-${item.questionId}-${idx}`}
-                            style={{
-                              padding: 10,
-                              borderRadius: 10,
-                              background: "rgba(255,255,255,0.03)",
-                              border: item.is_correct
-                                ? "1px solid rgba(16, 185, 129, 0.3)"
-                                : "1px solid rgba(244, 63, 94, 0.35)",
-                              fontSize: 12,
-                              overflowWrap: "anywhere",
-                            }}
-                          >
-                            <div style={{ fontWeight: 700, marginBottom: 4 }}>
-                              {idx + 1}. {qText}
-                            </div>
-                            <div style={{ color: item.is_correct ? "#6ee7b7" : "#fda4af" }}>
-                              {item.is_correct ? "✓" : "✗"}{" "}
-                              {lang === "hi" ? "आपका उत्तर:" : "Your answer:"}{" "}
-                              {opts[item.selected_index] ?? "—"}
-                            </div>
-                            {!item.is_correct ? (
-                              <div style={{ color: "#6ee7b7", marginTop: 2 }}>
-                                ✓ {lang === "hi" ? "सही उत्तर:" : "Correct:"}{" "}
-                                {opts[item.correct_index] ?? "—"}
-                              </div>
-                            ) : null}
-                            <div style={{ color: "var(--text-secondary)", marginTop: 4 }}>{exp}</div>
-                          </div>
-                        );
-                      })}
+          {pastSessions.length > 0 ? (
+            <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+              <div style={{ fontSize: 12, fontWeight: 700, color: "var(--accent-amber)" }}>
+                {lang === "hi"
+                  ? `10-प्रश्न सेट परिणाम (${pastSessions.length})`
+                  : `Completed 10-MCQ Sets (${pastSessions.length})`}
+              </div>
+              {pastSessions.map((sess, sIdx) => {
+                const pct =
+                  sess.total_questions > 0
+                    ? Math.round((sess.correct_count / sess.total_questions) * 100)
+                    : 0;
+                const isOpen = expandedSessionId === sess.id;
+                return (
+                  <div
+                    key={sess.id}
+                    style={{
+                      padding: 12,
+                      borderRadius: 14,
+                      background: "rgba(15, 23, 42, 0.85)",
+                      border: "1px solid var(--border-subtle)",
+                    }}
+                  >
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
+                      <div style={{ minWidth: 0 }}>
+                        <div style={{ fontSize: 14, fontWeight: 700, color: "#f8fafc" }}>
+                          {lang === "hi"
+                            ? `सेट #${pastSessions.length - sIdx}`
+                            : `Set #${pastSessions.length - sIdx}`}{" "}
+                          •{" "}
+                          <span style={{ color: pct >= 70 ? "#6ee7b7" : "#fcd34d" }}>
+                            {sess.correct_count}/{sess.total_questions} ({pct}%)
+                          </span>
+                        </div>
+                        <div style={{ fontSize: 11, color: "var(--text-muted)", marginTop: 2 }}>
+                          {sess.mode === "retry"
+                            ? lang === "hi"
+                              ? "गलत उत्तर अभ्यास"
+                              : "Retry Set"
+                            : sess.mode === "set"
+                            ? lang === "hi"
+                              ? "चयनित सेट"
+                              : "Selected Set"
+                            : lang === "hi"
+                            ? "नए 10 MCQ"
+                            : "New 10-MCQ Set"}{" "}
+                          • {sess.wrong_count} {lang === "hi" ? "गलतियाँ" : "mistakes"} •{" "}
+                          {new Date(sess.completed_at).toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })} IST
+                        </div>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => setExpandedSessionId(isOpen ? null : sess.id)}
+                        className="btn-secondary"
+                        style={{ minHeight: 34, padding: "4px 10px", fontSize: 11, flexShrink: 0 }}
+                      >
+                        {isOpen ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
+                        <span>
+                          {isOpen ? (lang === "hi" ? "बंद करें" : "Hide") : lang === "hi" ? "देखें" : "Review"}
+                        </span>
+                      </button>
                     </div>
-                  ) : null}
-                </div>
-              );
-            })
-          )}
+
+                    {isOpen ? (
+                      <div style={{ display: "flex", flexDirection: "column", gap: 8, marginTop: 10 }}>
+                        {sess.items.map((item, idx) => {
+                          const qText = lang === "hi" ? item.question_hi : item.question_en;
+                          const opts = lang === "hi" ? item.options_hi : item.options_en;
+                          const exp = lang === "hi" ? item.explanation_hi : item.explanation_en;
+                          return (
+                            <div
+                              key={`${sess.id}-${item.questionId}-${idx}`}
+                              style={{
+                                padding: 10,
+                                borderRadius: 10,
+                                background: "rgba(255,255,255,0.03)",
+                                border: item.is_correct
+                                  ? "1px solid rgba(16, 185, 129, 0.3)"
+                                  : "1px solid rgba(244, 63, 94, 0.35)",
+                                fontSize: 12,
+                                overflowWrap: "anywhere",
+                              }}
+                            >
+                              <div style={{ fontWeight: 700, marginBottom: 4 }}>
+                                {idx + 1}. {qText}
+                              </div>
+                              <div style={{ color: item.is_correct ? "#6ee7b7" : "#fda4af" }}>
+                                {item.is_correct ? "✓" : "✗"}{" "}
+                                {lang === "hi" ? "आपका उत्तर:" : "Your answer:"}{" "}
+                                {opts[item.selected_index] ?? "—"}
+                              </div>
+                              {!item.is_correct ? (
+                                <div style={{ color: "#6ee7b7", marginTop: 2 }}>
+                                  ✓ {lang === "hi" ? "सही उत्तर:" : "Correct:"}{" "}
+                                  {opts[item.correct_index] ?? "—"}
+                                </div>
+                              ) : null}
+                              <div style={{ color: "var(--text-secondary)", marginTop: 4 }}>{exp}</div>
+                            </div>
+                          );
+                        })}
+                      </div>
+                    ) : null}
+                  </div>
+                );
+              })}
+            </div>
+          ) : null}
+
+          {answeredHistory.length > 0 ? (
+            <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+              <div style={{ fontSize: 12, fontWeight: 700, color: "#bef264" }}>
+                {lang === "hi"
+                  ? `सभी हल किए गए प्रश्न (${answeredHistory.length})`
+                  : `All Answered Questions (${answeredHistory.length})`}
+              </div>
+              {answeredHistory.map((item, idx) => {
+                const qText = lang === "hi" ? item.question_hi : item.question_en;
+                const opts = lang === "hi" ? item.options_hi : item.options_en;
+                const exp = lang === "hi" ? item.explanation_hi : item.explanation_en;
+                return (
+                  <div
+                    key={`${item.questionId}-${idx}`}
+                    style={{
+                      padding: 10,
+                      borderRadius: 12,
+                      background: "rgba(15, 23, 42, 0.78)",
+                      border: item.is_correct
+                        ? "1px solid rgba(16, 185, 129, 0.3)"
+                        : "1px solid rgba(244, 63, 94, 0.35)",
+                      fontSize: 12,
+                      overflowWrap: "anywhere",
+                    }}
+                  >
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 6, marginBottom: 4 }}>
+                      <span style={{ fontSize: 10, color: "var(--text-muted)" }}>
+                        #{answeredHistory.length - idx} • {new Date(item.updated_at).toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })} IST
+                      </span>
+                      {item.needs_retry ? (
+                        <span
+                          style={{
+                            fontSize: 10,
+                            fontWeight: 700,
+                            color: "#fda4af",
+                            background: "rgba(244, 63, 94, 0.16)",
+                            padding: "2px 7px",
+                            borderRadius: 999,
+                          }}
+                        >
+                          {lang === "hi" ? "Retry में" : "In Retry"}
+                        </span>
+                      ) : null}
+                    </div>
+                    <div style={{ fontWeight: 700, marginBottom: 4, color: "#f8fafc" }}>
+                      {qText}
+                    </div>
+                    <div style={{ color: item.is_correct ? "#6ee7b7" : "#fda4af" }}>
+                      {item.is_correct ? "✓" : "✗"}{" "}
+                      {lang === "hi" ? "आपका उत्तर:" : "Your answer:"}{" "}
+                      {opts[item.selected_index] ?? "—"}
+                    </div>
+                    {!item.is_correct ? (
+                      <div style={{ color: "#6ee7b7", marginTop: 2 }}>
+                        ✓ {lang === "hi" ? "सही उत्तर:" : "Correct:"}{" "}
+                        {opts[item.correct_index] ?? "—"}
+                      </div>
+                    ) : null}
+                    <div style={{ color: "var(--text-secondary)", marginTop: 4 }}>{exp}</div>
+                  </div>
+                );
+              })}
+            </div>
+          ) : null}
         </section>
       ) : null}
 
