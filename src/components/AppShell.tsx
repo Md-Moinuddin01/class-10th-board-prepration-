@@ -26,6 +26,10 @@ import { Lang, UI_TEXT } from "@/lib/i18n";
 import { AuthUser } from "@/lib/auth";
 import { normalizeWallpaperChoice, WALLPAPER_FOCUS, WALLPAPER_IDS } from "@/lib/wallpapers";
 import { signOutFirebase } from "@/lib/firebase";
+import {
+  loadUserRestoreBundleFromFirestore,
+  syncUserSummaryToFirestore,
+} from "@/lib/firestore-sync";
 import { WallpaperLayer } from "./WallpaperLayer";
 import { InstallAppButton } from "./InstallAppButton";
 import { ProgressRing } from "./ProgressRing";
@@ -83,6 +87,10 @@ interface DashboardData {
     correct_count: number;
     retry_count: number;
   }>;
+  resume?: {
+    lastTab?: string;
+    lastChapterId?: string;
+  };
 }
 
 function getGreeting(lang: Lang): string {
@@ -136,6 +144,9 @@ export function AppShell({
   const settingsDialogRef = useRef<HTMLDialogElement | null>(null);
   const initialDashConsumedRef = useRef<boolean>(Boolean(initialDashboard));
   const appOpenSentForRef = useRef<string | null>(null);
+  const firestoreRestoredForRef = useRef<string | null>(null);
+  const navSyncTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const navRestoredRef = useRef<boolean>(false);
 
   const t = UI_TEXT[lang];
   const weekDays = useMemo(() => getNext6Days(), []);
@@ -144,43 +155,147 @@ export function AppShell({
     document.documentElement.lang = lang === "hi" ? "hi" : "en";
   }, [lang]);
 
-  // Restore last active tab & chapter across page reloads
+  // Restore last active tab & chapter across browser/app closes (localStorage + server resume)
   useEffect(() => {
-    if (!user || typeof window === "undefined") return;
+    if (!user || typeof window === "undefined" || navRestoredRef.current) return;
     try {
-      const saved = window.sessionStorage.getItem("jauhar_nav_state");
-      if (saved) {
-        const parsed = JSON.parse(saved) as { tab?: string; chapterId?: string | null };
+      const localKey = `jauhar_nav_state_${user.id}`;
+      const saved =
+        window.localStorage.getItem(localKey) || window.sessionStorage.getItem("jauhar_nav_state");
+      const source = saved
+        ? (JSON.parse(saved) as { tab?: string; chapterId?: string | null })
+        : dashboard?.resume
+        ? { tab: dashboard.resume.lastTab, chapterId: dashboard.resume.lastChapterId }
+        : null;
+      if (source) {
         if (
-          parsed.tab === "home" ||
-          parsed.tab === "subjects" ||
-          parsed.tab === "papers" ||
-          parsed.tab === "calendar" ||
-          parsed.tab === "doubt" ||
-          parsed.tab === "profile"
+          source.tab === "home" ||
+          source.tab === "subjects" ||
+          source.tab === "papers" ||
+          source.tab === "calendar" ||
+          source.tab === "doubt" ||
+          source.tab === "profile"
         ) {
-          setActiveTab(parsed.tab);
+          setActiveTab(source.tab);
         }
-        if (typeof parsed.chapterId === "string" && parsed.chapterId) {
-          setActiveChapterId(parsed.chapterId);
+        if (typeof source.chapterId === "string" && source.chapterId) {
+          setActiveChapterId(source.chapterId);
         }
+        navRestoredRef.current = true;
       }
     } catch {
       // ignore invalid storage
     }
-  }, [user?.id]);
+  }, [user?.id, dashboard?.resume?.lastTab, dashboard?.resume?.lastChapterId]);
 
   useEffect(() => {
     if (!user || typeof window === "undefined") return;
     try {
-      window.sessionStorage.setItem(
-        "jauhar_nav_state",
+      window.localStorage.setItem(
+        `jauhar_nav_state_${user.id}`,
         JSON.stringify({ tab: activeTab, chapterId: activeChapterId })
       );
     } catch {
       // ignore quota errors
     }
+
+    if (navSyncTimerRef.current) clearTimeout(navSyncTimerRef.current);
+    navSyncTimerRef.current = setTimeout(() => {
+      fetch("/api/activity/ping", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          event: "nav",
+          lastTab: activeTab,
+          lastChapterId: activeChapterId,
+        }),
+      }).catch(() => {});
+
+      syncUserSummaryToFirestore({
+        name: user.name,
+        email: user.email,
+        preferredLang: lang,
+        secondLanguage: user.second_language,
+        lastTab: activeTab,
+        lastChapterId: activeChapterId,
+        summary: dashboard?.summary,
+      }).catch(() => {});
+    }, 350);
+
+    return () => {
+      if (navSyncTimerRef.current) clearTimeout(navSyncTimerRef.current);
+    };
   }, [user?.id, activeTab, activeChapterId]);
+
+  // Restore & sync Cloud Firestore progress + local completion/score/streak on app open
+  useEffect(() => {
+    if (!user?.id || firestoreRestoredForRef.current === user.id) return;
+    firestoreRestoredForRef.current = user.id;
+
+    (async () => {
+      const bundle = await loadUserRestoreBundleFromFirestore();
+      if (!bundle) return;
+
+      const hasChapters = bundle.chapterDocs.length > 0;
+      const hasStudyDates = Boolean(bundle.userDoc?.studyDates?.length);
+      const serverAnswered = dashboard?.summary.totalAnswered ?? 0;
+      const fsAnswered = bundle.userDoc?.summary?.totalAnswered ?? 0;
+
+      if (hasChapters || hasStudyDates || fsAnswered > serverAnswered) {
+        const res = await fetch("/api/practice/restore", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            lastTab: bundle.userDoc?.lastTab,
+            lastChapterId: bundle.userDoc?.lastChapterId,
+            studyDates: bundle.userDoc?.studyDates,
+            chapters: bundle.chapterDocs.map((c) => ({
+              chapterId: c.chapterId,
+              isCompleted: c.isCompleted,
+              attempts: c.attempts,
+              sessions: c.sessions,
+            })),
+          }),
+        }).catch(() => null);
+
+        if (res?.ok) {
+          const restored = await res.json().catch(() => ({}));
+          if ((restored.restoredAttempts ?? 0) > 0 || (restored.restoredChapters ?? 0) > 0) {
+            const dashRes = await fetch("/api/dashboard", { cache: "no-store" });
+            if (dashRes.ok) {
+              const d = await dashRes.json();
+              setDashboard(d);
+              try {
+                window.localStorage.setItem(`jauhar_dash_v1_${user.id}`, JSON.stringify(d));
+              } catch {
+                // ignore
+              }
+            }
+          }
+        }
+      }
+    })().catch(() => {});
+  }, [user?.id, dashboard?.summary.totalAnswered]);
+
+  // Mirror latest server dashboard summary (course completion, score, streak) to Cloud Firestore
+  useEffect(() => {
+    if (!user?.id || !dashboard) return;
+    syncUserSummaryToFirestore({
+      name: user.name,
+      email: user.email,
+      preferredLang: lang,
+      secondLanguage: user.second_language,
+      lastTab: activeTab,
+      lastChapterId: activeChapterId,
+      summary: dashboard.summary,
+    }).catch(() => {});
+  }, [
+    user?.id,
+    dashboard?.summary.completedChapters,
+    dashboard?.summary.totalAnswered,
+    dashboard?.summary.totalCorrect,
+    dashboard?.summary.studyStreak,
+  ]);
 
   async function refreshSessionAndDashboard() {
     const meRes = await fetch("/api/auth/me");
@@ -330,6 +445,7 @@ export function AppShell({
     if (typeof window !== "undefined") {
       try {
         window.sessionStorage.removeItem("jauhar_nav_state");
+        if (user?.id) window.localStorage.removeItem(`jauhar_nav_state_${user.id}`);
       } catch {
         // ignore
       }

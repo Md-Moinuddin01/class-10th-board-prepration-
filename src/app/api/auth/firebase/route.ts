@@ -96,12 +96,11 @@ export async function POST(req: Request) {
 
     seedUserDefaults(user.id);
     recordActivityFastSqlite(user.id, { incrementLogin: true });
-    after(async () => {
-      await syncUserActivitySnapshot(user.id, {
-        incrementLogin: true,
-        alreadyRecordedLocally: true,
-      }).catch(() => {});
-    });
+    // Persist snapshot immediately so Admin sees new Google users without delay
+    await syncUserActivitySnapshot(user.id, {
+      incrementLogin: true,
+      alreadyRecordedLocally: true,
+    }).catch(() => {});
     const { token, expiresAt } = createSession(user.id);
 
     const res = NextResponse.json({ user });

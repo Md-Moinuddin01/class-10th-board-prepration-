@@ -51,6 +51,9 @@ interface AdminUserRow {
   accuracyPct: number;
   studyDaysCount: number;
   pushDevices: number;
+  firebaseUid?: string;
+  lastTab?: string;
+  lastChapterId?: string;
   lastPracticedTitle?: string;
   lastPracticedSubject?: string;
   lastPracticedAt?: string;
@@ -219,6 +222,7 @@ export function AdminView({
     totalUsageMinutes: number;
     totalAppOpens: number;
     totalQuestionsSolved: number;
+    firebaseLiveSyncEnabled?: boolean;
     users: AdminUserRow[];
   } | null>(null);
   const [usersLoading, setUsersLoading] = useState(true);
@@ -287,8 +291,8 @@ export function AdminView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selectedSubject]);
 
-  async function loadUsersAnalytics() {
-    if (typeof window !== "undefined") {
+  async function loadUsersAnalytics(forceFresh = false) {
+    if (!forceFresh && typeof window !== "undefined") {
       try {
         const cached = window.sessionStorage.getItem("jauhar_admin_users_v1");
         if (cached) {
@@ -300,12 +304,12 @@ export function AdminView({
       } catch {
         setUsersLoading(true);
       }
-    } else {
+    } else if (!userStats) {
       setUsersLoading(true);
     }
     setUsersError(null);
     try {
-      const res = await fetch("/api/admin/users");
+      const res = await fetch(forceFresh ? "/api/admin/users?fresh=1" : "/api/admin/users");
       const data = await res.json();
       if (!res.ok) {
         setUsersError(data.error || "Could not load users.");
@@ -740,7 +744,11 @@ export function AdminView({
   const filteredUsers = (userStats?.users || []).filter((u) => {
     const q = userSearch.trim().toLowerCase();
     if (!q) return true;
-    return u.name.toLowerCase().includes(q) || u.email.toLowerCase().includes(q);
+    return (
+      u.name.toLowerCase().includes(q) ||
+      u.email.toLowerCase().includes(q) ||
+      (u.firebaseUid || "").toLowerCase().includes(q)
+    );
   });
 
   return (
@@ -868,6 +876,19 @@ export function AdminView({
                         {selectedProfile.profile.email} • {selectedProfile.profile.role} • 2nd Lang:{" "}
                         {selectedProfile.profile.secondLanguage || "sanskrit"}
                       </div>
+                      {selectedProfile.profile.firebaseUid ? (
+                        <div style={{ fontSize: 11, color: "#7dd3fc", marginTop: 2, wordBreak: "break-all" }}>
+                          Firebase UID: <code>{selectedProfile.profile.firebaseUid}</code>
+                        </div>
+                      ) : null}
+                      {selectedProfile.profile.lastTab || selectedProfile.profile.lastChapterId ? (
+                        <div style={{ fontSize: 11, color: "#bef264", marginTop: 2 }}>
+                          Last screen: <strong>{selectedProfile.profile.lastTab || "home"}</strong>
+                          {selectedProfile.profile.lastChapterId
+                            ? ` • Chapter: ${selectedProfile.profile.lastChapterId}`
+                            : ""}
+                        </div>
+                      ) : null}
                       <div style={{ fontSize: 11, color: "var(--text-muted)", marginTop: 4 }}>
                         Joined: {formatIst(selectedProfile.profile.createdAt)} IST • Last active:{" "}
                         {formatIst(selectedProfile.profile.lastSeenAt)} IST
@@ -1347,11 +1368,11 @@ export function AdminView({
                 <button
                   type="button"
                   disabled={usersLoading}
-                  onClick={loadUsersAnalytics}
+                  onClick={() => loadUsersAnalytics(true)}
                   className="btn-secondary"
                   style={{ minHeight: 34, padding: "4px 10px", fontSize: 12 }}
                 >
-                  {usersLoading ? "Loading..." : "Refresh"}
+                  {usersLoading ? "Syncing..." : "Refresh Live"}
                 </button>
               </div>
 
@@ -1361,7 +1382,7 @@ export function AdminView({
                   type="search"
                   className="field-input"
                   style={{ paddingLeft: 34, minHeight: 40, fontSize: 13 }}
-                  placeholder="Search user by name or email..."
+                  placeholder="Search user by name, email, or Firebase UID..."
                   value={userSearch}
                   onChange={(e) => setUserSearch(e.target.value)}
                 />
@@ -1372,7 +1393,7 @@ export function AdminView({
                   {usersError}{" "}
                   <button
                     type="button"
-                    onClick={loadUsersAnalytics}
+                    onClick={() => loadUsersAnalytics(true)}
                     style={{ background: "transparent", border: 0, color: "#fff", textDecoration: "underline", cursor: "pointer" }}
                   >
                     Retry
@@ -1431,6 +1452,11 @@ export function AdminView({
                           <div style={{ fontSize: 12, color: "var(--text-muted)", wordBreak: "break-all" }}>
                             {u.email}
                           </div>
+                          {u.firebaseUid ? (
+                            <div style={{ fontSize: 10, color: "#7dd3fc", wordBreak: "break-all", marginTop: 1 }}>
+                              UID: {u.firebaseUid}
+                            </div>
+                          ) : null}
                         </button>
                         <button
                           type="button"
@@ -1470,6 +1496,12 @@ export function AdminView({
 
                       <div style={{ fontSize: 11, color: "var(--text-muted)", marginTop: 6 }}>
                         Last opened: {formatIst(latestOpen)} IST
+                        {u.lastTab || u.lastChapterId ? (
+                          <div style={{ color: "#bef264", marginTop: 2 }}>
+                            Last screen: {u.lastTab || "home"}
+                            {u.lastChapterId ? ` • ${u.lastChapterId}` : ""}
+                          </div>
+                        ) : null}
                         {u.lastPracticedTitle ? (
                           <div style={{ color: "#7dd3fc", marginTop: 2 }}>
                             Last history: {u.lastPracticedSubject} • {u.lastPracticedTitle}

@@ -35,6 +35,8 @@ function initSchema(db: DatabaseSync) {
       login_count INTEGER NOT NULL DEFAULT 1,
       open_count INTEGER NOT NULL DEFAULT 0,
       open_timestamps_json TEXT NOT NULL DEFAULT '[]',
+      last_tab TEXT,
+      last_chapter_id TEXT,
       created_at TEXT NOT NULL
     );
 
@@ -211,6 +213,8 @@ function initSchema(db: DatabaseSync) {
     "ALTER TABLE users ADD COLUMN login_count INTEGER NOT NULL DEFAULT 1",
     "ALTER TABLE users ADD COLUMN open_count INTEGER NOT NULL DEFAULT 0",
     "ALTER TABLE users ADD COLUMN open_timestamps_json TEXT NOT NULL DEFAULT '[]'",
+    "ALTER TABLE users ADD COLUMN last_tab TEXT",
+    "ALTER TABLE users ADD COLUMN last_chapter_id TEXT",
   ];
   for (const sql of alterColumns) {
     try {

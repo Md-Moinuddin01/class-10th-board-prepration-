@@ -219,6 +219,27 @@ export async function GET(
 
   const history = readChapterHistory(user.id, chapterId);
   const sets = totalPublished > 0 ? readChapterSets(user.id, chapterId) : [];
+  const compactAttempts = (
+    db
+      .prepare(
+        `SELECT question_id, selected_index, is_correct, updated_at
+         FROM user_question_attempts
+         WHERE user_id = ? AND chapter_id = ?
+         ORDER BY updated_at DESC
+         LIMIT 250`
+      )
+      .all(user.id, chapterId) as Array<{
+      question_id: string;
+      selected_index: number;
+      is_correct: number;
+      updated_at: string;
+    }>
+  ).map((a) => ({
+    questionId: a.question_id,
+    selectedIndex: a.selected_index,
+    isCorrect: a.is_correct === 1,
+    updatedAt: a.updated_at,
+  }));
 
   return NextResponse.json({
     chapter,
@@ -234,6 +255,7 @@ export async function GET(
     questions,
     sets,
     history,
+    compactAttempts,
   });
 }
 
@@ -335,7 +357,28 @@ export async function POST(
     await syncChapterPracticeToBlob(user.id, chapterId).catch(() => {});
     const history = readChapterHistory(user.id, chapterId);
     const sets = readChapterSets(user.id, chapterId);
-    return NextResponse.json({ ok: true, history, sets });
+    const compactAttempts = (
+      db
+        .prepare(
+          `SELECT question_id, selected_index, is_correct, updated_at
+           FROM user_question_attempts
+           WHERE user_id = ? AND chapter_id = ?
+           ORDER BY updated_at DESC
+           LIMIT 250`
+        )
+        .all(user.id, chapterId) as Array<{
+        question_id: string;
+        selected_index: number;
+        is_correct: number;
+        updated_at: string;
+      }>
+    ).map((a) => ({
+      questionId: a.question_id,
+      selectedIndex: a.selected_index,
+      isCorrect: a.is_correct === 1,
+      updatedAt: a.updated_at,
+    }));
+    return NextResponse.json({ ok: true, history, sets, compactAttempts });
   }
 
   const questionId = String(body.questionId ?? "");

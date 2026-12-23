@@ -15,6 +15,7 @@ import {
   XCircle,
 } from "lucide-react";
 import { Lang, UI_TEXT } from "@/lib/i18n";
+import { syncChapterToFirestore } from "@/lib/firestore-sync";
 import { ProgressRing } from "./ProgressRing";
 
 interface PracticeQuestion {
@@ -245,6 +246,16 @@ export function PracticeView({
           }
           setSessionSaved(true);
           onProgressUpdated();
+          if (stats) {
+            syncChapterToFirestore({
+              chapterId,
+              isCompleted: stats.is_completed,
+              answeredCount: stats.answered_count,
+              correctCount: stats.correct_count,
+              attempts: Array.isArray(data.compactAttempts) ? data.compactAttempts : undefined,
+              sessions: Array.isArray(data.history) ? data.history : undefined,
+            }).catch(() => {});
+          }
         }
       } catch {
         // non-fatal; retryable when View Score clicked
@@ -373,6 +384,12 @@ export function PracticeView({
     if (res.ok) {
       setStats({ ...stats, is_completed: nextVal });
       onProgressUpdated();
+      syncChapterToFirestore({
+        chapterId,
+        isCompleted: nextVal,
+        answeredCount: stats.answered_count,
+        correctCount: stats.correct_count,
+      }).catch(() => {});
     }
   }
 

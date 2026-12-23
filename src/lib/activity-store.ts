@@ -3,9 +3,22 @@ import { getDb } from "./db";
 import { listAllPushRecords } from "./push-store";
 import { ensureCoreSeeded, ensureQuestionsSeeded, getSeededQuestionCounts } from "./seed";
 import { hydrateAllUserPracticeFromBlob, PracticeSessionItemDetail } from "./practice-store";
+import { getFirebaseDirectoryUsers } from "./firebase-directory";
 
 const ACTIVITY_PREFIX = "activity/users/";
 const MAX_OPEN_TIMESTAMPS = 100;
+const ADMIN_USERS_CACHE_TTL_MS = 15_000;
+
+declare global {
+  // eslint-disable-next-line no-var
+  var __jauharAdminUsersCache:
+    | { users: AdminUserReport[]; liveSyncEnabled: boolean; expiresAt: number }
+    | undefined;
+}
+
+export function invalidateAdminUsersCache(): void {
+  globalThis.__jauharAdminUsersCache = undefined;
+}
 
 export interface UserActivitySnapshot {
   userId: string;
@@ -27,6 +40,9 @@ export interface UserActivitySnapshot {
   totalCorrect: number;
   accuracyPct: number;
   studyDaysCount: number;
+  firebaseUid?: string;
+  lastTab?: string;
+  lastChapterId?: string;
   lastPracticedTitle?: string;
   lastPracticedSubject?: string;
   lastPracticedAt?: string;
@@ -153,13 +169,15 @@ function computeLocalSnapshot(userId: string): UserActivitySnapshot | null {
   const db = getDb();
   const userRow = db
     .prepare(
-      `SELECT id, name, email, role, second_language, created_at,
+      `SELECT id, name, email, google_id, role, second_language, created_at,
               COALESCE(last_seen_at, created_at) as last_seen_at,
               COALESCE(active_minutes, 0) as active_minutes,
               COALESCE(active_seconds, 0) as active_seconds,
               COALESCE(login_count, 1) as login_count,
               COALESCE(open_count, 0) as open_count,
-              COALESCE(open_timestamps_json, '[]') as open_timestamps_json
+              COALESCE(open_timestamps_json, '[]') as open_timestamps_json,
+              last_tab,
+              last_chapter_id
        FROM users WHERE id = ?`
     )
     .get(userId) as
@@ -167,6 +185,7 @@ function computeLocalSnapshot(userId: string): UserActivitySnapshot | null {
         id: string;
         name: string;
         email: string;
+        google_id: string | null;
         role: "student" | "admin";
         second_language: string;
         created_at: string;
@@ -176,6 +195,8 @@ function computeLocalSnapshot(userId: string): UserActivitySnapshot | null {
         login_count: number;
         open_count: number;
         open_timestamps_json: string;
+        last_tab: string | null;
+        last_chapter_id: string | null;
       }
     | undefined;
 
@@ -255,6 +276,10 @@ function computeLocalSnapshot(userId: string): UserActivitySnapshot | null {
     totalCorrect,
     accuracyPct: totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : 0,
     studyDaysCount: daysRow.c || 0,
+    firebaseUid:
+      userRow.google_id || (userRow.id.startsWith("g-") ? userRow.id.slice(2) : undefined),
+    lastTab: userRow.last_tab || undefined,
+    lastChapterId: userRow.last_chapter_id || undefined,
     lastPracticedTitle: lastWorkRow?.chapter_title,
     lastPracticedSubject: lastWorkRow?.subject_name,
     lastPracticedAt: lastWorkRow?.practiced_at,
@@ -264,7 +289,14 @@ function computeLocalSnapshot(userId: string): UserActivitySnapshot | null {
 /** Fast (<1ms) SQLite update used on hot paths before background Blob sync in `after()`. */
 export function recordActivityFastSqlite(
   userId: string,
-  opts?: { addSeconds?: number; addMinutes?: number; recordOpen?: boolean; incrementLogin?: boolean }
+  opts?: {
+    addSeconds?: number;
+    addMinutes?: number;
+    recordOpen?: boolean;
+    incrementLogin?: boolean;
+    lastTab?: string | null;
+    lastChapterId?: string | null;
+  }
 ): { activeSeconds: number; activeMinutes: number; openCount: number } {
   const db = getDb();
   const now = new Date().toISOString();
@@ -275,7 +307,9 @@ export function recordActivityFastSqlite(
               COALESCE(active_seconds, 0) as active_seconds,
               COALESCE(login_count, 1) as login_count,
               COALESCE(open_count, 0) as open_count,
-              COALESCE(open_timestamps_json, '[]') as open_timestamps_json
+              COALESCE(open_timestamps_json, '[]') as open_timestamps_json,
+              last_tab,
+              last_chapter_id
        FROM users WHERE id = ?`
     )
     .get(userId) as
@@ -285,6 +319,8 @@ export function recordActivityFastSqlite(
         login_count: number;
         open_count: number;
         open_timestamps_json: string;
+        last_tab: string | null;
+        last_chapter_id: string | null;
       }
     | undefined;
 
@@ -305,12 +341,26 @@ export function recordActivityFastSqlite(
     timestamps = [now, ...timestamps].slice(0, MAX_OPEN_TIMESTAMPS);
   }
 
+  const nextTab = opts?.lastTab !== undefined ? opts.lastTab : row.last_tab;
+  const nextChapter = opts?.lastChapterId !== undefined ? opts.lastChapterId : row.last_chapter_id;
+
   db.prepare(
     `UPDATE users
-     SET last_seen_at = ?, active_minutes = ?, active_seconds = ?, login_count = ?, open_count = ?, open_timestamps_json = ?
+     SET last_seen_at = ?, active_minutes = ?, active_seconds = ?, login_count = ?, open_count = ?, open_timestamps_json = ?, last_tab = ?, last_chapter_id = ?
      WHERE id = ?`
-  ).run(now, nextMinutes, nextSeconds, nextLogins, nextOpenCount, JSON.stringify(timestamps), userId);
+  ).run(
+    now,
+    nextMinutes,
+    nextSeconds,
+    nextLogins,
+    nextOpenCount,
+    JSON.stringify(timestamps),
+    nextTab,
+    nextChapter,
+    userId
+  );
 
+  invalidateAdminUsersCache();
   return { activeSeconds: nextSeconds, activeMinutes: nextMinutes, openCount: nextOpenCount };
 }
 
@@ -321,6 +371,8 @@ export async function syncUserActivitySnapshot(
     addMinutes?: number;
     recordOpen?: boolean;
     incrementLogin?: boolean;
+    lastTab?: string | null;
+    lastChapterId?: string | null;
     alreadyRecordedLocally?: boolean;
   }
 ): Promise<UserActivitySnapshot | null> {
@@ -355,15 +407,21 @@ export async function syncUserActivitySnapshot(
   if (
     mergedSeconds > localSnapshot.activeSeconds ||
     mergedOpenCount > localSnapshot.openCount ||
-    mergedTimestamps.length > localSnapshot.openTimestamps.length
+    mergedTimestamps.length > localSnapshot.openTimestamps.length ||
+    (!localSnapshot.lastTab && existingBlob?.lastTab) ||
+    (!localSnapshot.lastChapterId && existingBlob?.lastChapterId)
   ) {
     db.prepare(
-      `UPDATE users SET active_seconds = ?, active_minutes = ?, open_count = ?, open_timestamps_json = ? WHERE id = ?`
+      `UPDATE users SET active_seconds = ?, active_minutes = ?, open_count = ?, open_timestamps_json = ?,
+        last_tab = COALESCE(last_tab, ?), last_chapter_id = COALESCE(last_chapter_id, ?)
+       WHERE id = ?`
     ).run(
       mergedSeconds,
       Math.floor(mergedSeconds / 60),
       mergedOpenCount,
       JSON.stringify(mergedTimestamps),
+      existingBlob?.lastTab || null,
+      existingBlob?.lastChapterId || null,
       userId
     );
   }
@@ -382,6 +440,9 @@ export async function syncUserActivitySnapshot(
         totalAnswered: Math.max(localSnapshot.totalAnswered, existingBlob.totalAnswered),
         totalCorrect: Math.max(localSnapshot.totalCorrect, existingBlob.totalCorrect),
         studyDaysCount: Math.max(localSnapshot.studyDaysCount, existingBlob.studyDaysCount),
+        firebaseUid: localSnapshot.firebaseUid || existingBlob.firebaseUid,
+        lastTab: localSnapshot.lastTab || existingBlob.lastTab,
+        lastChapterId: localSnapshot.lastChapterId !== undefined ? localSnapshot.lastChapterId : existingBlob.lastChapterId,
         lastPracticedTitle: localSnapshot.lastPracticedTitle || existingBlob.lastPracticedTitle,
         lastPracticedSubject: localSnapshot.lastPracticedSubject || existingBlob.lastPracticedSubject,
         lastPracticedAt:
@@ -399,10 +460,49 @@ export async function syncUserActivitySnapshot(
     merged.totalAnswered > 0 ? Math.round((merged.totalCorrect / merged.totalAnswered) * 100) : 0;
 
   await putBlobRecord(merged);
+  invalidateAdminUsersCache();
   return merged;
 }
 
-export async function listAllUserActivities(): Promise<AdminUserReport[]> {
+export async function getResumeStateForUser(userId: string): Promise<{
+  lastTab?: string;
+  lastChapterId?: string;
+}> {
+  const db = getDb();
+  const row = db
+    .prepare("SELECT last_tab, last_chapter_id FROM users WHERE id = ?")
+    .get(userId) as { last_tab: string | null; last_chapter_id: string | null } | undefined;
+  if (row?.last_tab || row?.last_chapter_id) {
+    return {
+      lastTab: row.last_tab || undefined,
+      lastChapterId: row.last_chapter_id || undefined,
+    };
+  }
+  const blob = await getBlobRecord(userId);
+  if (blob?.lastTab || blob?.lastChapterId) {
+    db.prepare(
+      "UPDATE users SET last_tab = COALESCE(last_tab, ?), last_chapter_id = COALESCE(last_chapter_id, ?) WHERE id = ?"
+    ).run(blob.lastTab || null, blob.lastChapterId || null, userId);
+    return { lastTab: blob.lastTab, lastChapterId: blob.lastChapterId };
+  }
+  return {};
+}
+
+export async function listAllUserActivities(opts?: {
+  force?: boolean;
+}): Promise<{ users: AdminUserReport[]; liveSyncEnabled: boolean }> {
+  if (
+    !opts?.force &&
+    globalThis.__jauharAdminUsersCache &&
+    globalThis.__jauharAdminUsersCache.expiresAt > Date.now()
+  ) {
+    return {
+      users: globalThis.__jauharAdminUsersCache.users,
+      liveSyncEnabled: globalThis.__jauharAdminUsersCache.liveSyncEnabled,
+    };
+  }
+
+  ensureCoreSeeded();
   const mergedMap = new Map<string, UserActivitySnapshot>();
 
   const db = getDb();
@@ -413,8 +513,10 @@ export async function listAllUserActivities(): Promise<AdminUserReport[]> {
   }
 
   const pushPromise = listAllPushRecords();
+  const firebaseDirPromise = getFirebaseDirectoryUsers({ force: opts?.force });
 
-  if (blobEnabled()) {
+  const blobPromise = (async () => {
+    if (!blobEnabled()) return [] as Array<UserActivitySnapshot | null>;
     let cursor: string | undefined;
     const blobs: Array<{ pathname: string }> = [];
     do {
@@ -423,7 +525,7 @@ export async function listAllUserActivities(): Promise<AdminUserReport[]> {
       cursor = page.hasMore ? page.cursor : undefined;
     } while (cursor);
 
-    const records = await Promise.all(
+    return Promise.all(
       blobs.map(async (b) => {
         try {
           const res = await get(b.pathname, { access: "private" });
@@ -434,67 +536,118 @@ export async function listAllUserActivities(): Promise<AdminUserReport[]> {
         }
       })
     );
+  })();
 
-    for (const rec of records) {
-      if (!rec) continue;
-      const key = rec.email.toLowerCase();
-      const existing = mergedMap.get(key);
-      const recSeconds = Math.max(rec.activeSeconds || 0, (rec.activeMinutes || 0) * 60);
-      const recTimestamps = rec.openTimestamps || [];
-      const recOpenCount = Math.max(rec.openCount || 0, recTimestamps.length);
+  const [records, pushRecords, firebaseDir] = await Promise.all([
+    blobPromise,
+    pushPromise,
+    firebaseDirPromise,
+  ]);
 
-      if (!existing) {
-        mergedMap.set(key, {
-          ...rec,
-          secondLanguage: rec.secondLanguage === "urdu" ? "urdu" : "sanskrit",
-          activeSeconds: recSeconds,
-          activeMinutes: Math.floor(recSeconds / 60),
-          openCount: recOpenCount,
-          openTimestamps: recTimestamps,
-        });
-      } else {
-        const totalChapters = existing.totalChapters || rec.totalChapters;
-        const completedChapters = Math.max(existing.completedChapters, rec.completedChapters);
-        const totalAnswered = Math.max(existing.totalAnswered, rec.totalAnswered);
-        const totalCorrect = Math.max(existing.totalCorrect, rec.totalCorrect);
-        const preferredUserId =
-          rec.userId.startsWith("admin-") || rec.userId.startsWith("g-") ? rec.userId : existing.userId;
-        const maxSeconds = Math.max(existing.activeSeconds, recSeconds);
-        const mergedTs = mergeTimestamps(existing.openTimestamps, recTimestamps);
-        mergedMap.set(key, {
-          ...existing,
-          userId: preferredUserId,
-          lastSeenAt: existing.lastSeenAt > rec.lastSeenAt ? existing.lastSeenAt : rec.lastSeenAt,
-          activeSeconds: maxSeconds,
-          activeMinutes: Math.floor(maxSeconds / 60),
-          loginCount: Math.max(existing.loginCount, rec.loginCount),
-          openCount: Math.max(existing.openCount, recOpenCount, mergedTs.length),
-          openTimestamps: mergedTs,
-          totalChapters,
-          completedChapters,
-          syllabusPct: totalChapters > 0 ? Math.round((completedChapters / totalChapters) * 100) : 0,
-          totalAnswered,
-          totalCorrect,
-          accuracyPct: totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : 0,
-          studyDaysCount: Math.max(existing.studyDaysCount, rec.studyDaysCount),
-          lastPracticedTitle:
-            (existing.lastPracticedAt || "") >= (rec.lastPracticedAt || "")
-              ? existing.lastPracticedTitle || rec.lastPracticedTitle
-              : rec.lastPracticedTitle,
-          lastPracticedSubject:
-            (existing.lastPracticedAt || "") >= (rec.lastPracticedAt || "")
-              ? existing.lastPracticedSubject || rec.lastPracticedSubject
-              : rec.lastPracticedSubject,
-          lastPracticedAt:
-            (existing.lastPracticedAt || "") >= (rec.lastPracticedAt || "")
-              ? existing.lastPracticedAt
-              : rec.lastPracticedAt,
-        });
-      }
+  for (const rec of records) {
+    if (!rec) continue;
+    const key = rec.email.toLowerCase();
+    const existing = mergedMap.get(key);
+    const recSeconds = Math.max(rec.activeSeconds || 0, (rec.activeMinutes || 0) * 60);
+    const recTimestamps = rec.openTimestamps || [];
+    const recOpenCount = Math.max(rec.openCount || 0, recTimestamps.length);
+
+    if (!existing) {
+      mergedMap.set(key, {
+        ...rec,
+        secondLanguage: rec.secondLanguage === "urdu" ? "urdu" : "sanskrit",
+        activeSeconds: recSeconds,
+        activeMinutes: Math.floor(recSeconds / 60),
+        openCount: recOpenCount,
+        openTimestamps: recTimestamps,
+        firebaseUid: rec.firebaseUid || (rec.userId.startsWith("g-") ? rec.userId.slice(2) : undefined),
+      });
+    } else {
+      const totalChapters = existing.totalChapters || rec.totalChapters;
+      const completedChapters = Math.max(existing.completedChapters, rec.completedChapters);
+      const totalAnswered = Math.max(existing.totalAnswered, rec.totalAnswered);
+      const totalCorrect = Math.max(existing.totalCorrect, rec.totalCorrect);
+      const preferredUserId =
+        rec.userId.startsWith("admin-") || rec.userId.startsWith("g-") ? rec.userId : existing.userId;
+      const maxSeconds = Math.max(existing.activeSeconds, recSeconds);
+      const mergedTs = mergeTimestamps(existing.openTimestamps, recTimestamps);
+      mergedMap.set(key, {
+        ...existing,
+        userId: preferredUserId,
+        lastSeenAt: existing.lastSeenAt > rec.lastSeenAt ? existing.lastSeenAt : rec.lastSeenAt,
+        activeSeconds: maxSeconds,
+        activeMinutes: Math.floor(maxSeconds / 60),
+        loginCount: Math.max(existing.loginCount, rec.loginCount),
+        openCount: Math.max(existing.openCount, recOpenCount, mergedTs.length),
+        openTimestamps: mergedTs,
+        totalChapters,
+        completedChapters,
+        syllabusPct: totalChapters > 0 ? Math.round((completedChapters / totalChapters) * 100) : 0,
+        totalAnswered,
+        totalCorrect,
+        accuracyPct: totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : 0,
+        studyDaysCount: Math.max(existing.studyDaysCount, rec.studyDaysCount),
+        firebaseUid: existing.firebaseUid || rec.firebaseUid || (preferredUserId.startsWith("g-") ? preferredUserId.slice(2) : undefined),
+        lastTab: existing.lastTab || rec.lastTab,
+        lastChapterId: existing.lastChapterId || rec.lastChapterId,
+        lastPracticedTitle:
+          (existing.lastPracticedAt || "") >= (rec.lastPracticedAt || "")
+            ? existing.lastPracticedTitle || rec.lastPracticedTitle
+            : rec.lastPracticedTitle,
+        lastPracticedSubject:
+          (existing.lastPracticedAt || "") >= (rec.lastPracticedAt || "")
+            ? existing.lastPracticedSubject || rec.lastPracticedSubject
+            : rec.lastPracticedSubject,
+        lastPracticedAt:
+          (existing.lastPracticedAt || "") >= (rec.lastPracticedAt || "")
+            ? existing.lastPracticedAt
+            : rec.lastPracticedAt,
+      });
     }
   }
 
-  const pushRecords = await pushPromise;
+  // Merge all Firebase Auth accounts so every Firebase user is always visible in Admin
+  const defaultTotalChapters = (
+    db
+      .prepare("SELECT COUNT(*) as c FROM chapters WHERE subject_id NOT IN ('sanskrit', 'urdu') OR subject_id = 'sanskrit'")
+      .get() as { c: number }
+  ).c;
+
+  for (const fb of firebaseDir.users) {
+    const key = fb.email.toLowerCase();
+    const existing = mergedMap.get(key);
+    if (!existing) {
+      mergedMap.set(key, {
+        userId: fb.userId,
+        name: fb.name,
+        email: fb.email,
+        role: "student",
+        secondLanguage: "sanskrit",
+        createdAt: fb.createdAt,
+        lastSeenAt: fb.lastSignedInAt,
+        activeMinutes: 0,
+        activeSeconds: 0,
+        loginCount: 1,
+        openCount: 1,
+        openTimestamps: [fb.lastSignedInAt],
+        totalChapters: defaultTotalChapters,
+        completedChapters: 0,
+        syllabusPct: 0,
+        totalAnswered: 0,
+        totalCorrect: 0,
+        accuracyPct: 0,
+        studyDaysCount: 0,
+        firebaseUid: fb.uid,
+      });
+    } else {
+      mergedMap.set(key, {
+        ...existing,
+        firebaseUid: existing.firebaseUid || fb.uid,
+        lastSeenAt: existing.lastSeenAt > fb.lastSignedInAt ? existing.lastSeenAt : fb.lastSignedInAt,
+      });
+    }
+  }
+
   const pushMap = new Map<string, number>();
   for (const pr of pushRecords) {
     pushMap.set(pr.userId, pr.subscriptions.length);
@@ -506,14 +659,21 @@ export async function listAllUserActivities(): Promise<AdminUserReport[]> {
   }));
 
   listOut.sort((a, b) => (a.lastSeenAt < b.lastSeenAt ? 1 : -1));
-  return listOut;
+  globalThis.__jauharAdminUsersCache = {
+    users: listOut,
+    liveSyncEnabled: firebaseDir.liveSyncEnabled,
+    expiresAt: Date.now() + ADMIN_USERS_CACHE_TTL_MS,
+  };
+  return { users: listOut, liveSyncEnabled: firebaseDir.liveSyncEnabled };
 }
 
 export async function getDetailedUserActivity(userId: string): Promise<DetailedUserReport | null> {
   ensureCoreSeeded();
 
-  const allUsers = await listAllUserActivities();
-  const profileMatch = allUsers.find((u) => u.userId === userId);
+  const { users: allUsers } = await listAllUserActivities();
+  const profileMatch = allUsers.find(
+    (u) => u.userId === userId || (u.firebaseUid && u.firebaseUid === userId)
+  );
   if (!profileMatch) return null;
 
   const db = getDb();

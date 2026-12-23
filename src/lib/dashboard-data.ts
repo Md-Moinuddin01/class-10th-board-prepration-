@@ -2,6 +2,7 @@ import { AuthUser } from "./auth";
 import { getDb, getIstDateString } from "./db";
 import { ensureCoreSeeded, getSeededQuestionCounts } from "./seed";
 import { hydrateAllUserPracticeFromBlob, hydrateStudyDaysFromBlob } from "./practice-store";
+import { getResumeStateForUser } from "./activity-store";
 
 function computeStreak(dates: string[]): number {
   if (dates.length === 0) return 0;
@@ -23,9 +24,10 @@ function computeStreak(dates: string[]): number {
 
 export async function getDashboardDataForUser(user: AuthUser) {
   ensureCoreSeeded();
-  await Promise.all([
+  const [, , resume] = await Promise.all([
     hydrateAllUserPracticeFromBlob(user.id).catch(() => {}),
     hydrateStudyDaysFromBlob(user.id).catch(() => {}),
+    getResumeStateForUser(user.id).catch(() => ({})),
   ]);
 
   const seededCounts = getSeededQuestionCounts();
@@ -151,5 +153,6 @@ export async function getDashboardDataForUser(user: AuthUser) {
     weakChapters,
     subjects,
     chapters,
+    resume,
   };
 }

@@ -1,0 +1,160 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// Collection: users
+// Document ID: {userId} (Firebase Auth UID)
+// Fields:
+//   - uid: string (required, immutable, matches userId) - Firebase Auth UID
+//   - name: string (required, 1..80 chars) - Student display name
+//   - email: string (required, valid email) - Google account email
+//   - preferredLang: string (required, 'en' | 'hi') - Preferred UI language
+//   - secondLanguage: string (required, 'sanskrit' | 'urdu') - BSEB 2nd language
+//   - lastTab: string (optional, 'home' | 'subjects' | 'papers' | 'calendar' | 'doubt' | 'profile')
+//   - lastChapterId: string (optional, 0..100 chars) - Last practiced chapter ID
+//   - summary: map (optional) - Course completion, score, and streak snapshot
+//   - studyDates: list (optional, max 365 entries) - Practice activity day counts
+//   - createdAt: string (required, immutable ISO timestamp)
+//   - updatedAt: string (required, ISO timestamp)
+//
+// Collection: users/{userId}/chapters
+// Document ID: {chapterId}
+// Fields:
+//   - uid: string (required, immutable, matches userId)
+//   - chapterId: string (required, 1..100 chars, matches document ID)
+//   - isCompleted: bool (required)
+//   - answeredCount: number (required, >= 0)
+//   - correctCount: number (required, >= 0)
+//   - attempts: list (optional, max 250 entries)
+//   - sessions: list (optional, max 100 entries)
+//   - updatedAt: string (required, ISO timestamp)
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function isValidEmail(email) {
+      return email is string &&
+        email.matches("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$");
+    }
+
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    function isValidSummary(summary) {
+      return summary is map &&
+        summary.keys().hasOnly([
+          'totalChapters',
+          'completedChapters',
+          'syllabusPct',
+          'totalAnswered',
+          'totalCorrect',
+          'accuracyPct',
+          'studyStreak',
+          'todayQuestions'
+        ]) &&
+        summary.totalChapters is number &&
+        summary.completedChapters is number &&
+        summary.syllabusPct is number &&
+        summary.totalAnswered is number &&
+        summary.totalCorrect is number &&
+        summary.accuracyPct is number &&
+        summary.studyStreak is number &&
+        summary.todayQuestions is number;
+    }
+
+    function isValidUserDoc(userId) {
+      let data = request.resource.data;
+      return hasRequiredFields(['uid', 'name', 'email', 'preferredLang', 'secondLanguage', 'createdAt', 'updatedAt']) &&
+        hasOnlyAllowedFields([
+          'uid',
+          'name',
+          'email',
+          'preferredLang',
+          'secondLanguage',
+          'lastTab',
+          'lastChapterId',
+          'summary',
+          'studyDates',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.uid == userId &&
+        data.name is string && data.name.size() >= 1 && data.name.size() <= 80 &&
+        isValidEmail(data.email) &&
+        data.preferredLang in ['en', 'hi'] &&
+        data.secondLanguage in ['sanskrit', 'urdu'] &&
+        (!('lastTab' in data) || data.lastTab in ['home', 'subjects', 'papers', 'calendar', 'doubt', 'profile']) &&
+        (!('lastChapterId' in data) || data.lastChapterId == null || (data.lastChapterId is string && data.lastChapterId.size() <= 100)) &&
+        (!('summary' in data) || isValidSummary(data.summary)) &&
+        (!('studyDates' in data) || (data.studyDates is list && data.studyDates.size() <= 365)) &&
+        data.createdAt is string && data.createdAt.size() <= 64 &&
+        data.updatedAt is string && data.updatedAt.size() <= 64;
+    }
+
+    function isValidChapterDoc(userId, chapterId) {
+      let data = request.resource.data;
+      return hasRequiredFields(['uid', 'chapterId', 'isCompleted', 'answeredCount', 'correctCount', 'updatedAt']) &&
+        hasOnlyAllowedFields([
+          'uid',
+          'chapterId',
+          'isCompleted',
+          'answeredCount',
+          'correctCount',
+          'attempts',
+          'sessions',
+          'updatedAt'
+        ]) &&
+        data.uid == userId &&
+        data.chapterId == chapterId &&
+        data.isCompleted is bool &&
+        data.answeredCount is number && data.answeredCount >= 0 &&
+        data.correctCount is number && data.correctCount >= 0 &&
+        (!('attempts' in data) || (data.attempts is list && data.attempts.size() <= 250)) &&
+        (!('sessions' in data) || (data.sessions is list && data.sessions.size() <= 100)) &&
+        data.updatedAt is string && data.updatedAt.size() <= 64;
+    }
+
+    match /users/{userId} {
+      allow read: if isOwner(userId);
+      allow create: if isOwner(userId) && isValidUserDoc(userId);
+      allow update: if isOwner(userId) &&
+        isValidUserDoc(userId) &&
+        areImmutableFieldsUnchanged(['uid', 'createdAt']);
+      allow delete: if false;
+
+      match /chapters/{chapterId} {
+        allow read: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidChapterDoc(userId, chapterId);
+        allow update: if isOwner(userId) &&
+          isValidChapterDoc(userId, chapterId) &&
+          areImmutableFieldsUnchanged(['uid', 'chapterId']);
+        allow delete: if isOwner(userId);
+      }
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -2,13 +2,16 @@ import { NextResponse } from "next/server";
 import { getCurrentUser, isAdminAuthorized } from "@/lib/auth";
 import { listAllUserActivities } from "@/lib/activity-store";
 
-export async function GET() {
+export async function GET(req: Request) {
   const user = await getCurrentUser();
   if (!(await isAdminAuthorized(user))) {
     return NextResponse.json({ error: "Admin access required." }, { status: 403 });
   }
 
-  const users = await listAllUserActivities();
+  const url = new URL(req.url);
+  const fresh = url.searchParams.get("fresh") === "1";
+  const { users, liveSyncEnabled } = await listAllUserActivities({ force: fresh });
+
   const studentCount = users.filter((u) => u.role !== "admin").length;
   const activeSubscribers = users.filter((u) => u.pushDevices > 0).length;
   const totalUsageSeconds = users.reduce((acc, u) => acc + (u.activeSeconds || u.activeMinutes * 60), 0);
@@ -23,6 +26,7 @@ export async function GET() {
     totalUsageMinutes: Math.floor(totalUsageSeconds / 60),
     totalAppOpens,
     totalQuestionsSolved,
+    firebaseLiveSyncEnabled: liveSyncEnabled,
     users,
   });
 }
