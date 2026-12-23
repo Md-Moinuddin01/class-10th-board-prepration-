@@ -36,7 +36,21 @@ export function PapersView({
   const years = Array.from({ length: 13 }, (_, i) => 2026 - i);
 
   async function fetchPapers() {
-    setLoading(true);
+    const cacheKey = `jauhar_papers_v1_${subjectFilter}_${yearFilter}_${sortOrder}`;
+    let hasCached = false;
+    if (typeof window !== "undefined") {
+      try {
+        const cached = window.sessionStorage.getItem(cacheKey);
+        if (cached) {
+          setPapers(JSON.parse(cached));
+          setLoading(false);
+          hasCached = true;
+        }
+      } catch {
+        // ignore cache error
+      }
+    }
+    if (!hasCached) setLoading(true);
     try {
       const qs = new URLSearchParams({
         subjectId: subjectFilter,
@@ -46,7 +60,15 @@ export function PapersView({
       const res = await fetch(`/api/papers?${qs.toString()}`);
       if (res.ok) {
         const data = await res.json();
-        setPapers(data.papers || []);
+        const nextPapers = data.papers || [];
+        setPapers(nextPapers);
+        if (typeof window !== "undefined") {
+          try {
+            window.sessionStorage.setItem(cacheKey, JSON.stringify(nextPapers));
+          } catch {
+            // ignore quota
+          }
+        }
       }
     } finally {
       setLoading(false);

@@ -1,0 +1,4002 @@
+[
+  {
+    "question_en": "Which life process is NOT essential for maintaining the life of an individual organism, yet is necessary for the continuation of a species?",
+    "question_hi": "निम्नलिखित में से कौन सी जैव प्रक्रिया किसी एक जीव के जीवन को बनाए रखने के लिए अनिवार्य नहीं है, परंतु प्रजाति की निरंतरता के लिए आवश्यक है?",
+    "options_en": [
+      "Nutrition",
+      "Respiration",
+      "Reproduction",
+      "Excretion"
+    ],
+    "options_hi": [
+      "पोषण",
+      "श्वसन",
+      "जनन",
+      "उत्सर्जन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Nutrition, respiration, and excretion keep an individual alive, whereas reproduction ensures the continuity of the species across generations.",
+    "explanation_hi": "पोषण, श्वसन और उत्सर्जन जीव को जीवित रखने के लिए आवश्यक हैं, जबकि जनन पीढ़ी-दर-पीढ़ी प्रजाति की निरंतरता बनाए रखता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the basic event in the process of reproduction at the cellular level?",
+    "question_hi": "कोशिकीय स्तर पर जनन की प्रक्रिया की मूल घटना क्या है?",
+    "options_en": [
+      "Creation of a DNA copy",
+      "Breakdown of glucose",
+      "Absorption of water",
+      "Formation of cell wall"
+    ],
+    "options_hi": [
+      "डीएनए (DNA) की प्रतिकृति बनाना",
+      "ग्लूकोज का विखंडन",
+      "जल का अवशोषण",
+      "कोशिका भित्ति का निर्माण"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Reproduction involves creating a copy of DNA (Deoxyribonucleic acid) along with an additional cellular apparatus so each new cell can function independently.",
+    "explanation_hi": "जनन में डीएनए (DNA) की प्रतिकृति बनने के साथ-साथ अतिरिक्त कोशिकीय संगठन का निर्माण होता है ताकि प्रत्येक नई कोशिका स्वतंत्र रूप से कार्य कर सके।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What does the acronym DNA stand for?",
+    "question_hi": "DNA का पूरा नाम क्या है?",
+    "options_en": [
+      "Diribose Nucleic Acid",
+      "Deoxyribose Nitrogen Acid",
+      "Dextrose Nucleic Acid",
+      "Deoxyribonucleic Acid"
+    ],
+    "options_hi": [
+      "डायराइबोज न्यूक्लिक अम्ल",
+      "डीऑक्सीराइबोज नाइट्रोजन अम्ल",
+      "डेक्सट्रोज न्यूक्लिक अम्ल",
+      "डीऑक्सीराइबोन्यूक्लिक अम्ल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "DNA stands for Deoxyribonucleic Acid, the hereditary material present in the chromosomes of a cell's nucleus.",
+    "explanation_hi": "DNA का पूरा नाम डीऑक्सीराइबोन्यूक्लिक अम्ल है, जो कोशिका के केंद्रक में गुणसूत्रों के रूप में पाया जाने वाला आनुवंशिक पदार्थ है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Where is DNA primarily located in a eukaryotic cell?",
+    "question_hi": "यूकैरियोटिक कोशिका में DNA मुख्य रूप से कहाँ स्थित होता है?",
+    "options_en": [
+      "In the Golgi apparatus",
+      "In the chromosomes of the nucleus",
+      "In the cell membrane",
+      "In the vacuoles"
+    ],
+    "options_hi": [
+      "गॉल्जीकाय में",
+      "केंद्रक के गुणसूत्रों में",
+      "कोशिका झिल्ली में",
+      "रिक्तिकाओं में"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The chromosomes inside the nucleus of a cell contain information for inheritance of features in the form of DNA molecules.",
+    "explanation_hi": "कोशिका के केंद्रक में उपस्थित गुणसूत्रों में लक्षणों की वंशागति की सूचना DNA अणुओं के रूप में संचित रहती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why are two DNA copies produced during reproduction similar but not completely identical?",
+    "question_hi": "जनन के दौरान बनने वाली DNA की दो प्रतिकृतियाँ समान होते हुए भी पूर्णतः एक जैसी क्यों नहीं होतीं?",
+    "options_en": [
+      "Because no biochemical reaction is absolutely reliable",
+      "Because cells lack cytoplasm",
+      "Because mitochondria destroy half the DNA",
+      "Because chromosomes dissolve completely"
+    ],
+    "options_hi": [
+      "क्योंकि कोई भी जैव-रासायनिक अभिक्रिया पूर्णतः विश्वसनीय नहीं होती",
+      "क्योंकि कोशिकाओं में कोशिकाद्रव्य नहीं होता",
+      "क्योंकि माइटोकॉन्ड्रिया आधा DNA नष्ट कर देता है",
+      "क्योंकि गुणसूत्र पूरी तरह घुल जाते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "DNA copying relies on biochemical reactions, which are never 100% error-free; minor inaccuracies introduce variations in the newly formed DNA copies.",
+    "explanation_hi": "DNA प्रतिकृति जैव-रासायनिक अभिक्रियाओं पर निर्भर करती है, जो पूर्णतः त्रुटिहीन नहीं होतीं, जिससे नई DNA प्रतिकृतियों में सूक्ष्म विभिन्नताएँ आ जाती हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What happens if a newly formed DNA copy has drastic variations that cannot work with the inherited cellular apparatus?",
+    "question_hi": "यदि नई बनी DNA प्रतिकृति में अत्यधिक विभिन्नताएँ हों जो वंशागत कोशिकीय तंत्र के साथ कार्य न कर सकें, तो क्या होता है?",
+    "options_en": [
+      "The cell becomes immortal",
+      "The cell divides twice as fast",
+      "The cell converts into a virus",
+      "The newborn cell simply dies"
+    ],
+    "options_hi": [
+      "कोशिका अमर हो जाती है",
+      "कोशिका दोगुनी गति से विभाजित होती है",
+      "कोशिका विषाणु में बदल जाती है",
+      "नवजात कोशिका की मृत्यु हो जाती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Drastic errors in DNA copying make the DNA incompatible with the cellular machinery, resulting in the death of the daughter cell.",
+    "explanation_hi": "DNA प्रतिकृति में अत्यधिक त्रुटियाँ होने पर वह कोशिकीय तंत्र के साथ तालमेल नहीं बिठा पाती, जिससे नई कोशिका मर जाती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why is DNA copying accompanied by the creation of an additional cellular apparatus?",
+    "question_hi": "DNA प्रतिकृति के साथ एक अतिरिक्त कोशिकीय तंत्र का निर्माण क्यों आवश्यक होता है?",
+    "options_en": [
+      "To store extra fat",
+      "To allow the two DNA copies to separate into two viable daughter cells",
+      "To stop cell division",
+      "To prevent protein synthesis"
+    ],
+    "options_hi": [
+      "अतिरिक्त वसा संचय के लिए",
+      "ताकि DNA की दोनों प्रतिकृतियाँ अलग होकर दो जीवित संतति कोशिकाएँ बना सकें",
+      "कोशिका विभाजन रोकने के लिए",
+      "प्रोटीन संश्लेषण रोकने के लिए"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A DNA copy alone cannot survive outside a cell; hence, organelles and cellular machinery must also be duplicated before cell separation.",
+    "explanation_hi": "DNA की प्रतिकृति अकेले जीवित नहीं रह सकती; इसलिए कोशिका विभाजन से पहले कोशिकांगों और अन्य कोशिकीय तंत्र का निर्माण भी आवश्यक होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why is variation beneficial to a species over time, even though it may not always help an individual?",
+    "question_hi": "विभिन्नता किसी एकल जीव के लिए भले ही सदैव उपयोगी न हो, परंतु समष्टि (प्रजाति) के लिए समय के साथ लाभदायक क्यों होती है?",
+    "options_en": [
+      "It stops DNA replication",
+      "It prevents organisms from reproducing",
+      "It helps some individuals survive sudden changes in the ecological niche",
+      "It reduces the population size immediately"
+    ],
+    "options_hi": [
+      "यह DNA प्रतिकृति को रोक देती है",
+      "यह जीवों को जनन करने से रोकती है",
+      "यह पारिस्थितिक निकेत में अचानक होने वाले परिवर्तनों में कुछ जीवों को जीवित रहने में सहायता करती है",
+      "यह आबादी को तुरंत घटा देती है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "If a niche changes drastically (such as a rise in water temperature), variations allow at least a few variants to survive and continue the species.",
+    "explanation_hi": "यदि निकेत में अचानक बड़ा परिवर्तन (जैसे जल के तापमान में वृद्धि) आ जाए, तो विभिन्नता वाले कुछ जीव जीवित बच जाते हैं और प्रजाति का अस्तित्व बना रहता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In the NCERT example, if water temperature increases due to global warming, which bacteria in a population are most likely to survive?",
+    "question_hi": "NCERT के उदाहरण के अनुसार, यदि वैश्विक ऊष्मण के कारण जल का तापमान बढ़ जाए, तो जीवाणुओं की समष्टि में से किसके जीवित रहने की संभावना सर्वाधिक होगी?",
+    "options_en": [
+      "Only the largest bacteria",
+      "Bacteria without any DNA",
+      "Bacteria that stopped reproducing",
+      "Heat-resistant variants present in the population"
+    ],
+    "options_hi": [
+      "केवल सबसे बड़े जीवाणु",
+      "बिना DNA वाले जीवाणु",
+      "जनन बंद कर चुके जीवाणु",
+      "समष्टि में उपस्थित ऊष्मा-प्रतिरोधी विभिन्नता वाले जीवाणु"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A few heat-resistant variants generated by DNA copying variations can withstand higher temperatures and survive.",
+    "explanation_hi": "DNA प्रतिकृति में आई विभिन्नताओं के कारण उत्पन्न कुछ ऊष्मा-प्रतिरोधी जीवाणु बढ़े हुए तापमान को सहन कर जीवित बच जाएँगे।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "DNA in the cell nucleus serves as the information source for making which class of biomolecules?",
+    "question_hi": "कोशिका के केंद्रक में स्थित DNA किस प्रकार के जैव अणुओं के निर्माण का सूचना स्रोत है?",
+    "options_en": [
+      "Lipids",
+      "Proteins",
+      "Cellulose",
+      "Starch"
+    ],
+    "options_hi": [
+      "लिपिड (वसा)",
+      "प्रोटीन",
+      "सेलुलोज",
+      "स्टार्च (मंड)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "DNA carries genetic instructions for synthesizing proteins; altered DNA produces altered proteins, leading to modified body designs.",
+    "explanation_hi": "DNA प्रोटीन संश्लेषण के लिए सूचना स्रोत होता है; सूचना बदलने पर भिन्न प्रोटीन बनते हैं जिससे शारीरिक अभिकल्प में परिवर्तन आता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the specific place where a population of organisms lives and reproduces called?",
+    "question_hi": "वह विशिष्ट स्थान जहाँ जीवों की कोई समष्टि निवास करती है और जनन करती है, क्या कहलाता है?",
+    "options_en": [
+      "Zygote",
+      "Spore",
+      "Niche",
+      "Gamete"
+    ],
+    "options_hi": [
+      "युग्मनज",
+      "बीजाणु",
+      "निकेत (Niche)",
+      "युग्मक"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Populations of organisms fill well-defined places, or niches, in the ecosystem using their ability to reproduce.",
+    "explanation_hi": "जीवों की समष्टि अपनी जनन क्षमता का उपयोग कर पारितंत्र में एक सुनिश्चित स्थान या निकेत (Niche) ग्रहण करती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which statement correctly describes the consistency of DNA copying?",
+    "question_hi": "DNA प्रतिकृति की सटीकता के संबंध में कौन सा कथन सही है?",
+    "options_en": [
+      "It keeps the basic body design consistent while introducing subtle variations",
+      "It happens without any enzymes",
+      "It completely changes the species in one generation",
+      "It occurs only in multicellular animals"
+    ],
+    "options_hi": [
+      "यह मूल शारीरिक अभिकल्प को बनाए रखते हुए सूक्ष्म विभिन्नताएँ उत्पन्न करती है",
+      "यह बिना किसी एंजाइम के होती है",
+      "यह एक ही पीढ़ी में प्रजाति को पूरी तरह बदल देती है",
+      "यह केवल बहुकोशिकीय जंतुओं में होती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Consistent DNA copying preserves the body design for a stable niche, while slight inaccuracies provide raw material for evolution.",
+    "explanation_hi": "DNA प्रतिकृति की सुसंगति मूल शारीरिक अभिकल्प को स्थिर रखती है, जबकि सूक्ष्म त्रुटियाँ जैव विकास का आधार बनती हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is an example of asexual reproduction?",
+    "question_hi": "निम्नलिखित में से कौन अलैंगिक जनन का एक उदाहरण है?",
+    "options_en": [
+      "Pollination in hibiscus",
+      "Budding in Hydra",
+      "Internal fertilization in humans",
+      "Seed formation in pea"
+    ],
+    "options_hi": [
+      "गुड़हल में परागण",
+      "हाइड्रा में मुकुलन",
+      "मनुष्य में आंतरिक निषेचन",
+      "मटर में बीज निर्माण"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Budding in Hydra involves a single parent and no gamete fusion, making it a mode of asexual reproduction.",
+    "explanation_hi": "हाइड्रा में मुकुलन केवल एक जनक द्वारा होता है और इसमें युग्मकों का संलयन नहीं होता, अतः यह अलैंगिक जनन है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "How many parents are involved in asexual reproduction?",
+    "question_hi": "अलैंगिक जनन में कितने जनक भाग लेते हैं?",
+    "options_en": [
+      "At least three organisms",
+      "Always four parents",
+      "Only a single parent",
+      "Two parents of opposite sexes"
+    ],
+    "options_hi": [
+      "कम से कम तीन जीव",
+      "सदैव चार जनक",
+      "केवल एक जनक",
+      "विपरीत लिंग के दो जनक"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Asexual reproduction produces new individuals from a single parent without the involvement of sex cells (gametes).",
+    "explanation_hi": "अलैंगिक जनन में युग्मकों के बिना केवल एक ही जनक से नई संतति उत्पन्न होती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why do organisms of the same species look similar to one another?",
+    "question_hi": "एक ही प्रजाति के जीव आपस में दिखने में समान क्यों होते हैं?",
+    "options_en": [
+      "Because their body designs are similar due to similar DNA blueprints",
+      "Because they lack variations",
+      "Because they eat identical food",
+      "Because they live in the same house"
+    ],
+    "options_hi": [
+      "क्योंकि समान DNA ब्लूप्रिंट के कारण उनके शारीरिक अभिकल्प समान होते हैं",
+      "क्योंकि उनमें कोई विभिन्नता नहीं होती",
+      "क्योंकि वे एक जैसा भोजन करते हैं",
+      "क्योंकि वे एक ही स्थान पर रहते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Reproduction transmits similar DNA blueprints for body design from parents to offspring, making individuals of a species look similar.",
+    "explanation_hi": "जनन के द्वारा जनक से संतति में समान DNA ब्लूप्रिंट स्थानांतरित होता है, जिससे एक ही प्रजाति के जीव समान दिखाई देते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which term describes the differences shown by individuals of a species due to inaccuracies in DNA copying?",
+    "question_hi": "DNA प्रतिकृति की अपूर्णता के कारण एक ही प्रजाति के जीवों में दिखने वाले अंतर को क्या कहते हैं?",
+    "options_en": [
+      "Metamorphosis",
+      "Transpiration",
+      "Fermentation",
+      "Variation"
+    ],
+    "options_hi": [
+      "कायांतरण",
+      "वाष्पोत्सर्जन",
+      "किण्वन",
+      "विभिन्नता (Variation)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Variations are the subtle differences among individuals of the same species arising from DNA copying errors and genetic recombination.",
+    "explanation_hi": "DNA प्रतिकृति की त्रुटियों तथा आनुवंशिक पुनर्संयोजन से एक ही प्रजाति के जीवों में उत्पन्न अंतर को विभिन्नता कहते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following factors can drastically alter a niche beyond the control of organisms?",
+    "question_hi": "निम्नलिखित में से कौन से कारक जीवों के नियंत्रण से परे जाकर उनके निकेत को तेजी से बदल सकते हैं?",
+    "options_en": [
+      "Daily photosynthesis",
+      "Regular excretion",
+      "Changes in Earth's temperature, water levels, or meteorite hits",
+      "Normal mitotic division"
+    ],
+    "options_hi": [
+      "दैनिक प्रकाश संश्लेषण",
+      "नियमित उत्सर्जन",
+      "पृथ्वी के तापमान में परिवर्तन, जल स्तर में बदलाव या उल्कापिंड की टक्कर",
+      "सामान्य समसूत्री विभाजन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Environmental shifts such as temperature rise, water level change, or asteroid impacts can radically alter niches.",
+    "explanation_hi": "पृथ्वी के तापमान में बदलाव, जल स्तर में परिवर्तन या उल्कापिंड टकराने जैसी घटनाएँ निकेत को पूरी तरह बदल सकती हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which type of reproduction generates greater variation in offspring?",
+    "question_hi": "किस प्रकार के जनन से संतति में अधिक विभिन्नताएँ उत्पन्न होती हैं?",
+    "options_en": [
+      "Spore formation",
+      "Binary fission",
+      "Budding",
+      "Sexual reproduction"
+    ],
+    "options_hi": [
+      "बीजाणु समासंघ",
+      "द्विखंडन",
+      "मुकुलन",
+      "लैंगिक जनन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Sexual reproduction combines DNA from two different individuals, generating significantly greater genetic variation than asexual reproduction.",
+    "explanation_hi": "लैंगिक जनन में दो भिन्न जीवों का DNA संयोजित होता है, जिससे अलैंगिक जनन की तुलना में कहीं अधिक विभिन्नताएँ उत्पन्न होती हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What would happen if an entire population of organisms was completely identical with zero variation and the environment changed suddenly?",
+    "question_hi": "यदि किसी जीव की पूरी समष्टि बिना किसी विभिन्नता के पूर्णतः एक जैसी हो और पर्यावरण अचानक बदल जाए, तो क्या होगा?",
+    "options_en": [
+      "The entire population could be wiped out",
+      "All organisms would instantly mutate beneficially",
+      "They would turn into plants",
+      "Their lifespan would double"
+    ],
+    "options_hi": [
+      "पूरी समष्टि नष्ट हो सकती है",
+      "सभी जीवों में तुरंत लाभदायक उत्परिवर्तन हो जाएगा",
+      "वे पौधों में बदल जाएँगे",
+      "उनकी आयु दोगुनी हो जाएगी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Without variation, all individuals share the exact same vulnerability; a sudden unfavourable environmental change could wipe out the entire population.",
+    "explanation_hi": "विभिन्नता के अभाव में सभी जीवों की सहनशीलता समान होगी, अतः प्रतिकूल पर्यावरणीय बदलाव से पूरी समष्टि समाप्त हो सकती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which process creates the raw material for biological evolution?",
+    "question_hi": "कौन सी प्रक्रिया जैव विकास के लिए कच्चा माल (आधार) प्रदान करती है?",
+    "options_en": [
+      "Transportation of minerals",
+      "Accumulation of variations during reproduction",
+      "Breathing in oxygen",
+      "Digestion of proteins"
+    ],
+    "options_hi": [
+      "खनिजों का परिवहन",
+      "जनन के दौरान विभिन्नताओं का संचयन",
+      "ऑक्सीजन का अंतःश्वसन",
+      "प्रोटीन का पाचन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The inbuilt tendency for variation during reproduction forms the basis for evolution over successive generations.",
+    "explanation_hi": "जनन के दौरान विभिन्नताओं के उत्पन्न होने और संचित होने की प्रवृत्ति ही पीढ़ियों के बाद जैव विकास का आधार बनती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which mode of asexual reproduction is most commonly seen in unicellular organisms like Amoeba?",
+    "question_hi": "अमीबा जैसे एककोशिकीय जीवों में अलैंगिक जनन की कौन सी विधि सर्वाधिक सामान्य है?",
+    "options_en": [
+      "Fragmentation",
+      "Grafting",
+      "Spore formation",
+      "Binary fission"
+    ],
+    "options_hi": [
+      "खंडन",
+      "रोपण",
+      "बीजाणु समासंघ",
+      "द्विखंडन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Unicellular organisms like Amoeba reproduce commonly by binary fission, where one cell divides into two equal halves.",
+    "explanation_hi": "अमीबा जैसे एककोशिकीय जीव सामान्यतः द्विखंडन द्वारा जनन करते हैं, जिसमें एक कोशिका दो समान भागों में विभाजित हो जाती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In Amoeba, along which plane does cell division occur during binary fission?",
+    "question_hi": "अमीबा में द्विखंडन के दौरान कोशिका विभाजन किस तल में होता है?",
+    "options_en": [
+      "Only transverse plane",
+      "Any plane",
+      "Only diagonal plane",
+      "Only longitudinal plane"
+    ],
+    "options_hi": [
+      "केवल अनुप्रस्थ तल में",
+      "किसी भी तल में",
+      "केवल विकर्ण तल में",
+      "केवल अनुदैर्ध्य तल में"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Because Amoeba has an irregular shape and lacks definite body organization, splitting of the two cells during division can take place in any plane.",
+    "explanation_hi": "अमीबा का आकार अनियमित होने के कारण विभाजन के समय कोशिका किसी भी तल से दो भागों में विभक्त हो सकती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which protozoan causes Kala-azar and divides by binary fission in a definite orientation?",
+    "question_hi": "काला-जार (Kala-azar) रोग उत्पन्न करने वाला कौन सा प्रोटोजोआ एक निश्चित अभिविन्यास में द्विखंडन द्वारा विभाजित होता है?",
+    "options_en": [
+      "Leishmania",
+      "Euglena",
+      "Plasmodium",
+      "Paramecium"
+    ],
+    "options_hi": [
+      "लेश्मानिया",
+      "यूग्लीना",
+      "प्लाज्मोडियम",
+      "पैरामीशियम"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Leishmania, the causative agent of Kala-azar, has a whip-like flagellum at one end, so binary fission occurs strictly in a definite longitudinal orientation.",
+    "explanation_hi": "काला-जार के रोगाणु लेश्मानिया के एक सिरे पर कोड़े जैसी सूक्ष्म संरचना (कशाभिका) होती है, अतः इसमें द्विखंडन एक निश्चित अनुदैर्ध्य तल में होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why does binary fission in Leishmania take place in a definite orientation?",
+    "question_hi": "लेश्मानिया में द्विखंडन एक निश्चित तल में ही क्यों होता है?",
+    "options_en": [
+      "It lives inside plant leaves",
+      "It has a hard silica shell",
+      "It has a whip-like structure at one end of the cell",
+      "It possesses multiple nuclei"
+    ],
+    "options_hi": [
+      "यह पौधों की पत्तियों के भीतर रहता है",
+      "इस पर कठोर सिलिका का आवरण होता है",
+      "इसकी कोशिका के एक सिरे पर कोड़े जैसी संरचना होती है",
+      "इसमें अनेक केंद्रक होते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Leishmania shows organized body symmetry with a flagellum at one end, restricting binary fission to a longitudinal plane.",
+    "explanation_hi": "लेश्मानिया में एक सिरे पर कोड़े जैसी संरचना होने से इसकी शारीरिक संरचना सुव्यवस्थित होती है, इसलिए विभाजन निश्चित तल में होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which organism reproduces by multiple fission?",
+    "question_hi": "निम्नलिखित में से कौन सा जीव बहुखंडन (Multiple fission) द्वारा जनन करता है?",
+    "options_en": [
+      "Spirogyra",
+      "Plasmodium",
+      "Yeast",
+      "Hydra"
+    ],
+    "options_hi": [
+      "स्पाइरोगाइरा",
+      "प्लाज्मोडियम",
+      "यीस्ट",
+      "हाइड्रा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Plasmodium (the malarial parasite) divides into many daughter cells simultaneously through multiple fission.",
+    "explanation_hi": "मलेरिया परजीवी प्लाज्मोडियम बहुखंडन द्वारा एक साथ अनेक संतति कोशिकाओं में विभाजित हो जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What disease is caused by Plasmodium?",
+    "question_hi": "प्लाज्मोडियम (Plasmodium) के कारण कौन सा रोग होता है?",
+    "options_en": [
+      "Malaria",
+      "Cholera",
+      "Kala-azar",
+      "Tuberculosis"
+    ],
+    "options_hi": [
+      "मलेरिया",
+      "हैजा",
+      "काला-जार",
+      "क्षय रोग (टी.बी.)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Plasmodium is a single-celled parasitic protozoan that causes malaria in humans.",
+    "explanation_hi": "प्लाज्मोडियम एक एककोशिकीय परजीवी प्रोटोजोआ है जो मनुष्य में मलेरिया रोग उत्पन्न करता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "During binary fission in Amoeba, which part divides first?",
+    "question_hi": "अमीबा में द्विखंडन के दौरान सबसे पहले किस भाग का विभाजन होता है?",
+    "options_en": [
+      "Pseudopodia",
+      "Contractile vacuole",
+      "Nucleus",
+      "Cell membrane"
+    ],
+    "options_hi": [
+      "कूटपाद (Pseudopodia)",
+      "संकुचनशील धानी",
+      "केंद्रक (Nucleus)",
+      "कोशिका झिल्ली"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In binary fission, nuclear division (karyokinesis) occurs first, followed by division of the cytoplasm (cytokinesis).",
+    "explanation_hi": "द्विखंडन में पहले केंद्रक लंबा होकर दो भागों में बँटता है (केंद्रक विभाजन) और उसके बाद कोशिकाद्रव्य का विभाजन होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "How many daughter cells are formed from a single parent cell in binary fission?",
+    "question_hi": "द्विखंडन में एक जनक कोशिका से कितनी संतति कोशिकाएँ बनती हैं?",
+    "options_en": [
+      "Four",
+      "Hundreds",
+      "One",
+      "Two"
+    ],
+    "options_hi": [
+      "चार",
+      "सैकड़ों",
+      "एक",
+      "दो"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The word 'binary' means two; in binary fission, one parent cell splits into two daughter cells.",
+    "explanation_hi": "द्विखंडन में एक जनक कोशिका विभाजित होकर दो समान संतति कोशिकाओं का निर्माण करती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "How does multiple fission differ from binary fission?",
+    "question_hi": "बहुखंडन, द्विखंडन से किस प्रकार भिन्न है?",
+    "options_en": [
+      "It produces many daughter cells simultaneously inside a protective cyst",
+      "It occurs only in flowering plants",
+      "It requires two parents",
+      "It produces gametes"
+    ],
+    "options_hi": [
+      "इसमें एक सुरक्षात्मक पुटी के भीतर एक साथ अनेक संतति कोशिकाएँ बनती हैं",
+      "यह केवल पुष्पी पादपों में होता है",
+      "इसमें दो जनकों की आवश्यकता होती है",
+      "इसमें युग्मक बनते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In multiple fission, the nucleus divides repeatedly inside a cyst to produce many daughter cells simultaneously, whereas binary fission yields two cells.",
+    "explanation_hi": "बहुखंडन में एक सुरक्षात्मक आवरण (पुटी) के भीतर केंद्रक कई बार विभाजित होकर एक साथ अनेक संतति कोशिकाएँ बनाता है, जबकि द्विखंडन से दो कोशिकाएँ बनती हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which of the following is NOT an organism that reproduces primarily by fission?",
+    "question_hi": "निम्नलिखित में से कौन सा जीव मुख्य रूप से विखंडन (Fission) द्वारा जनन नहीं करता है?",
+    "options_en": [
+      "Amoeba",
+      "Leishmania",
+      "Rhizopus",
+      "Plasmodium"
+    ],
+    "options_hi": [
+      "अमीबा",
+      "लेश्मानिया",
+      "राइजोपस",
+      "प्लाज्मोडियम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Rhizopus (bread mould) reproduces by spore formation, whereas Amoeba, Leishmania, and Plasmodium reproduce by fission.",
+    "explanation_hi": "राइजोपस (कवक) बीजाणु समासंघ द्वारा जनन करता है, जबकि अमीबा, लेश्मानिया और प्लाज्मोडियम विखंडन द्वारा जनन करते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What protective covering is often formed around Plasmodium or Amoeba during unfavourable conditions before multiple fission?",
+    "question_hi": "प्रतिकूल परिस्थितियों में बहुखंडन से पहले प्लाज्मोडियम या अमीबा के चारों ओर बनने वाला सुरक्षात्मक आवरण क्या कहलाता है?",
+    "options_en": [
+      "Placenta",
+      "Testa",
+      "Pollen coat",
+      "Cyst"
+    ],
+    "options_hi": [
+      "अपरा (प्लेसेंटा)",
+      "बीजचोल (टेस्टा)",
+      "पराग आवरण",
+      "पुटी (Cyst)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A tough protective wall called a cyst surrounds the cell during multiple fission and ruptures when conditions become favourable.",
+    "explanation_hi": "बहुखंडन के समय कोशिका के चारों ओर एक कठोर सुरक्षात्मक भित्ति बनती है जिसे पुटी (Cyst) कहते हैं; अनुकूल समय आने पर यह फट जाती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which organism reproduces by transverse binary fission?",
+    "question_hi": "कौन सा जीव अनुप्रस्थ द्विखंडन (Transverse binary fission) द्वारा जनन करता है?",
+    "options_en": [
+      "Bryophyllum",
+      "Paramecium",
+      "Planaria",
+      "Yeast"
+    ],
+    "options_hi": [
+      "ब्रायोफिलम",
+      "पैरामीशियम",
+      "प्लेनेरिया",
+      "यीस्ट"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Paramecium divides transversely across its body axis during binary fission.",
+    "explanation_hi": "पैरामीशियम शरीर के अनुप्रस्थ अक्ष के अनुदिश विभाजित होकर अनुप्रस्थ द्विखंडन द्वारा जनन करता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which of the following is true about binary fission in bacteria?",
+    "question_hi": "जीवाणुओं में द्विखंडन के संबंध में कौन सा कथन सत्य है?",
+    "options_en": [
+      "It involves fusion of sperm and ovum",
+      "It forms seeds",
+      "It is a rapid mode of asexual reproduction",
+      "It happens only once in ten years"
+    ],
+    "options_hi": [
+      "इसमें शुक्राणु और अंडाणु का संलयन होता है",
+      "इसमें बीज बनते हैं",
+      "यह अलैंगिक जनन की एक तीव्र विधि है",
+      "यह दस वर्षों में केवल एक बार होता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Bacteria replicate their DNA and divide rapidly by binary fission, doubling their population quickly under favourable conditions.",
+    "explanation_hi": "जीवाणु अपने DNA की प्रतिकृति बनाकर तेजी से द्विखंडन करते हैं, जिससे अनुकूल परिस्थितियों में उनकी संख्या शीघ्रता से दोगुनी होती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In binary fission, what happens to the parent individual after division completes?",
+    "question_hi": "द्विखंडन पूरा होने के बाद जनक जीव का क्या होता है?",
+    "options_en": [
+      "The parent turns into a spore",
+      "The parent grows wings",
+      "The parent dies leaving a skeleton",
+      "The parent body splits and ceases to exist as a separate entity, becoming two daughter cells"
+    ],
+    "options_hi": [
+      "जनक बीजाणु में बदल जाता है",
+      "जनक के पंख उग आते हैं",
+      "जनक कंकाल छोड़कर मर जाता है",
+      "जनक शरीर विभाजित होकर दो संतति कोशिकाओं में बदल जाता है और उसका स्वतंत्र अस्तित्व समाप्त हो जाता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In unicellular fission, the entire parent cell divides into two daughter cells; hence there is no natural death of the parent body.",
+    "explanation_hi": "एककोशिकीय विखंडन में संपूर्ण जनक कोशिका दो संतति कोशिकाओं में बँट जाती है, इसलिए जनक का अलग से अस्तित्व शेष नहीं रहता।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "A student observes a slide showing one parent cell enclosing many tiny daughter nuclei inside a cyst. Which organism is it most likely to be?",
+    "question_hi": "एक छात्र स्लाइड पर देखता है कि एक जनक कोशिका के भीतर पुटी के अंदर अनेक छोटे संतति केंद्रक हैं। यह संभवतः कौन सा जीव है?",
+    "options_en": [
+      "Hydra",
+      "Plasmodium",
+      "Leishmania",
+      "Spirogyra"
+    ],
+    "options_hi": [
+      "हाइड्रा",
+      "प्लाज्मोडियम",
+      "लेश्मानिया",
+      "स्पाइरोगाइरा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Multiple nuclei enclosed within a parent cyst is the characteristic stage of multiple fission in Plasmodium.",
+    "explanation_hi": "एक जनक पुटी के भीतर अनेक संतति केंद्रकों का दिखना प्लाज्मोडियम में बहुखंडन की विशिष्ट अवस्था है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the correct sequence of events in binary fission of Amoeba?",
+    "question_hi": "अमीबा में द्विखंडन की घटनाओं का सही क्रम क्या है?",
+    "options_en": [
+      "Nucleus elongates and divides -> Cytoplasm constricts and divides -> Two daughter Amoebae form",
+      "Cytoplasm divides -> Nucleus elongates -> Two daughter Amoebae form",
+      "Formation of bud -> Nucleus disappears -> Daughter cell forms",
+      "Cyst formation -> Spore release -> Germination"
+    ],
+    "options_hi": [
+      "केंद्रक का लंबा होकर विभाजित होना -> कोशिकाद्रव्य का संकुचन व विभाजन -> दो संतति अमीबा बनना",
+      "कोशिकाद्रव्य विभाजन -> केंद्रक का लंबा होना -> दो संतति अमीबा बनना",
+      "मुकुल बनना -> केंद्रक लुप्त होना -> संतति कोशिका बनना",
+      "पुटी निर्माण -> बीजाणु मोचन -> अंकुरण"
+    ],
+    "correct_index": 0,
+    "explanation_en": "First the nucleus stretches and divides into two nuclei, then the cytoplasm pinches inward to form two independent daughter Amoebae.",
+    "explanation_hi": "पहले केंद्रक लंबा होकर दो भागों में बँटता है, फिर कोशिकाद्रव्य बीच से संकुचित होकर विभाजित होता है और दो अमीबा बनते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which disease-causing organism uses longitudinal binary fission?",
+    "question_hi": "निम्नलिखित में से कौन सा रोगजनक जीव अनुदैर्ध्य द्विखंडन करता है?",
+    "options_en": [
+      "Rhizopus",
+      "Planaria",
+      "Plasmodium",
+      "Leishmania"
+    ],
+    "options_hi": [
+      "राइजोपस",
+      "प्लेनेरिया",
+      "प्लाज्मोडियम",
+      "लेश्मानिया"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Leishmania has an elongated body with a flagellum at one end and divides longitudinally.",
+    "explanation_hi": "लेश्मानिया का शरीर लंबा होता है जिसके एक सिरे पर कशाभिका होती है, और यह अनुदैर्ध्य द्विखंडन करता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why can't complex multicellular organisms like humans reproduce simply by cell-by-cell fission?",
+    "question_hi": "मनुष्य जैसे जटिल बहुकोशिकीय जीव केवल कोशिका-दर-कोशिका विभाजन द्वारा जनन क्यों नहीं कर सकते?",
+    "options_en": [
+      "Because their specialized cells are organized into tissues and organs in specific positions",
+      "Because they have no cytoplasm",
+      "Because they lack DNA",
+      "Because their cells do not divide"
+    ],
+    "options_hi": [
+      "क्योंकि उनकी विशिष्टीकृत कोशिकाएँ निश्चित स्थानों पर ऊतकों और अंगों के रूप में संगठित होती हैं",
+      "क्योंकि उनमें कोशिकाद्रव्य नहीं होता",
+      "क्योंकि उनमें DNA नहीं होता",
+      "क्योंकि उनकी कोशिकाएँ विभाजित नहीं होतीं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In complex multicellular organisms, specialized cells form tissues and organs at fixed locations, so simple splitting cannot generate a whole organism.",
+    "explanation_hi": "जटिल बहुकोशिकीय जीवों में विशिष्ट कार्य करने वाली कोशिकाएँ ऊतकों और अंगों में व्यवस्थित होती हैं, अतः साधारण कोशिका विभाजन से नया पूर्ण जीव नहीं बन सकता।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In Plasmodium, when are the daughter cells released from the parent cell?",
+    "question_hi": "प्लाज्मोडियम में जनक कोशिका से संतति कोशिकाएँ कब मुक्त होती हैं?",
+    "options_en": [
+      "Immediately after DNA copying before nuclear division",
+      "When the protective cyst wall ruptures",
+      "Only during winter",
+      "After pollination"
+    ],
+    "options_hi": [
+      "केंद्रक विभाजन से पहले DNA प्रतिकृति के तुरंत बाद",
+      "जब सुरक्षात्मक पुटी की भित्ति फट जाती है",
+      "केवल शीत ऋतु में",
+      "परागण के बाद"
+    ],
+    "correct_index": 1,
+    "explanation_en": "After repeated nuclear divisions form many daughter cells, the cyst breaks open and releases all daughter cells at once.",
+    "explanation_hi": "अनेक संतति कोशिकाएँ बन जाने के बाद पुटी भित्ति फट जाती है और सभी संतति कोशिकाएँ एक साथ मुक्त हो जाती हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which pair correctly matches the organism with its mode of fission?",
+    "question_hi": "निम्नलिखित में से कौन सा युग्म जीव और उसके विखंडन के प्रकार का सही मिलान करता है?",
+    "options_en": [
+      "Leishmania — Fragmentation",
+      "Yeast — Binary fission",
+      "Plasmodium — Multiple fission",
+      "Amoeba — Multiple fission only"
+    ],
+    "options_hi": [
+      "लेश्मानिया — खंडन",
+      "यीस्ट — द्विखंडन",
+      "प्लाज्मोडियम — बहुखंडन",
+      "अमीबा — केवल बहुखंडन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Plasmodium divides by multiple fission; Amoeba and Leishmania divide by binary fission; Yeast reproduces mainly by budding.",
+    "explanation_hi": "प्लाज्मोडियम बहुखंडन द्वारा जनन करता है; अमीबा और लेश्मानिया द्विखंडन द्वारा तथा यीस्ट मुख्यतः मुकुलन द्वारा जनन करता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which green filamentous alga reproduces by fragmentation upon maturation?",
+    "question_hi": "कौन सा हरा तंतुमय शैवाल परिपक्व होने पर खंडन (Fragmentation) द्वारा जनन करता है?",
+    "options_en": [
+      "Spirogyra",
+      "Amoeba",
+      "Plasmodium",
+      "Yeast"
+    ],
+    "options_hi": [
+      "स्पाइरोगाइरा",
+      "अमीबा",
+      "प्लाज्मोडियम",
+      "यीस्ट"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Spirogyra is a simple multicellular alga whose filament breaks into smaller pieces upon maturation, each growing into a new individual.",
+    "explanation_hi": "स्पाइरोगाइरा एक सरल बहुकोशिकीय शैवाल है जिसका तंतु परिपक्व होने पर छोटे-छोटे टुकड़ों में टूट जाता है और प्रत्येक टुकड़ा नए जीव में विकसित होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which organisms are classic textbook examples of reproduction by regeneration?",
+    "question_hi": "पुनरुद्भवन (Regeneration) द्वारा जनन के पाठ्यपुस्तक के प्रमुख उदाहरण कौन से जीव हैं?",
+    "options_en": [
+      "Rhizopus and Mucor",
+      "Rose and Jasmine",
+      "Hydra and Planaria",
+      "Amoeba and Leishmania"
+    ],
+    "options_hi": [
+      "राइजोपस और म्यूकर",
+      "गुलाब और चमेली",
+      "हाइड्रा और प्लेनेरिया",
+      "अमीबा और लेश्मानिया"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Simple animals like Hydra and Planaria can be cut into several pieces, and each piece can regenerate into a complete organism.",
+    "explanation_hi": "हाइड्रा तथा प्लेनेरिया जैसे सरल प्राणियों को यदि कई टुकड़ों में काट दिया जाए, तो प्रत्येक टुकड़ा विकसित होकर पूर्ण जीव का निर्माण कर लेता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How is regeneration carried out in organisms like Planaria?",
+    "question_hi": "प्लेनेरिया जैसे जीवों में पुनरुद्भवन (Regeneration) किस प्रकार संपन्न होता है?",
+    "options_en": [
+      "By fusion of male and female gametes",
+      "By specialized cells that proliferate and differentiate into various cell types and tissues",
+      "By forming seeds",
+      "By releasing spores into the air"
+    ],
+    "options_hi": [
+      "नर एवं मादा युग्मकों के संलयन द्वारा",
+      "विशिष्ट कोशिकाओं द्वारा जो प्रचुरोद्भवन (विभाजन) कर विभिन्न प्रकार की कोशिकाओं और ऊतकों में विभेदित हो जाती हैं",
+      "बीज बनाकर",
+      "वायु में बीजाणु छोड़कर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Regeneration is carried out by specialized cells that divide rapidly to make a mass of cells, which then undergo organized differentiation.",
+    "explanation_hi": "पुनरुद्भवन विशिष्ट कोशिकाओं द्वारा होता है जो विभाजित होकर कोशिकाओं का समूह बनाती हैं और फिर क्रमिक रूप से विभिन्न कोशिकाओं व ऊतकों में परिवर्तित हो जाती हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why is regeneration NOT considered the primary normal mode of reproduction for most organisms?",
+    "question_hi": "अधिकांश जीवों के लिए पुनरुद्भवन को जनन की सामान्य विधि क्यों नहीं माना जाता है?",
+    "options_en": [
+      "Because regeneration requires sunlight",
+      "Because it happens only in dead organisms",
+      "Because it creates non-living cells",
+      "Because organisms do not depend on being accidentally cut up to reproduce"
+    ],
+    "options_hi": [
+      "क्योंकि पुनरुद्भवन के लिए सूर्य के प्रकाश की आवश्यकता होती है",
+      "क्योंकि यह केवल मृत जीवों में होता है",
+      "क्योंकि इससे निर्जीव कोशिकाएँ बनती हैं",
+      "क्योंकि कोई भी जीव जनन के लिए काटे जाने या चोट लगने पर निर्भर नहीं रहता"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Most organisms would not normally wait to be cut or injured in order to reproduce; hence regeneration is not the same as regular reproduction.",
+    "explanation_hi": "कोई भी जीव जनन करने के लिए किसी के द्वारा काटे जाने की प्रतीक्षा नहीं करता, अतः पुनरुद्भवन सामान्य जनन के समान नहीं है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which unicellular fungus reproduces by budding?",
+    "question_hi": "कौन सा एककोशिकीय कवक मुकुलन (Budding) द्वारा जनन करता है?",
+    "options_en": [
+      "Spirogyra",
+      "Plasmodium",
+      "Yeast",
+      "Rhizopus"
+    ],
+    "options_hi": [
+      "स्पाइरोगाइरा",
+      "प्लाज्मोडियम",
+      "यीस्ट",
+      "राइजोपस"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Yeast is a unicellular fungus that produces small buds which grow, detach, and form new yeast cells.",
+    "explanation_hi": "यीस्ट एक एककोशिकीय कवक है जो छोटे-छोटे मुकुल (कलिका) उत्पन्न करता है, जो बढ़कर अलग हो जाते हैं और नई यीस्ट कोशिका बनाते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In Hydra, how does a bud develop and become a new independent organism?",
+    "question_hi": "हाइड्रा में मुकुल (Bud) कैसे विकसित होकर एक नया स्वतंत्र जीव बनता है?",
+    "options_en": [
+      "By burying itself in soil",
+      "Repeated cell division at one specific site forms an outgrowth that matures and detaches",
+      "By breaking the tentacle into spores",
+      "By swallowing another Hydra"
+    ],
+    "options_hi": [
+      "मिट्टी में दब जाने से",
+      "एक निश्चित स्थान पर बार-बार कोशिका विभाजन से एक उभार बनता है, जो परिपक्व होकर जनक से अलग हो जाता है",
+      "स्पर्शकों के बीजाणुओं में टूटने से",
+      "दूसरे हाइड्रा को निगलने से"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Hydra uses regenerative cells for reproduction by budding: a bud develops as an outgrowth due to repeated cell division at one specific site and detaches once mature.",
+    "explanation_hi": "हाइड्रा में मुकुलन के दौरान एक विशिष्ट स्थान पर बार-बार कोशिका विभाजन से एक उभार (मुकुल) बनता है, जो पूर्ण जीव में विकसित होकर जनक से अलग हो जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the key difference between fragmentation in Spirogyra and regeneration in Planaria?",
+    "question_hi": "स्पाइरोगाइरा में खंडन तथा प्लेनेरिया में पुनरुद्भवन के बीच मुख्य अंतर क्या है?",
+    "options_en": [
+      "Fragmentation occurs in animals only",
+      "Regeneration occurs only in algae",
+      "Fragmentation requires two sexes",
+      "Fragmentation is a natural breakdown of simple filaments on maturity, whereas regeneration repairs or rebuilds cut parts using specialized cells"
+    ],
+    "options_hi": [
+      "खंडन केवल जंतुओं में होता है",
+      "पुनरुद्भवन केवल शैवालों में होता है",
+      "खंडन के लिए दो लिंग आवश्यक हैं",
+      "खंडन परिपक्वता पर सरल तंतुओं के स्वतः टूटने से होता है, जबकि पुनरुद्भवन विशिष्ट कोशिकाओं द्वारा कटे हुए भागों से पूरा जीव बनाता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Spirogyra simply breaks into fragments upon maturity, while Planaria possesses specialized regenerative cells capable of differentiating into missing body tissues.",
+    "explanation_hi": "स्पाइरोगाइरा परिपक्व होने पर छोटे टुकड़ों में टूट जाता है, जबकि प्लेनेरिया में विशिष्ट पुनरुद्भवन कोशिकाएँ कटे भाग से संपूर्ण शरीर के ऊतक बनाती हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why does fragmentation NOT work in complex multicellular organisms like mammals?",
+    "question_hi": "स्तनधारियों जैसे जटिल बहुकोशिकीय जीवों में खंडन द्वारा जनन क्यों संभव नहीं है?",
+    "options_en": [
+      "Their bodies are made of specialized organs and organ systems with division of labour",
+      "They live on land",
+      "They lack protein",
+      "Their cells have no nuclei"
+    ],
+    "options_hi": [
+      "उनका शरीर श्रम-विभाजन वाले विशिष्टीकृत अंगों और अंग तंत्रों से बना होता है",
+      "वे थल पर रहते हैं",
+      "उनमें प्रोटीन की कमी होती है",
+      "उनकी कोशिकाओं में केंद्रक नहीं होता"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In complex organisms, cells are organized into specialized tissues and organs, so a random piece cannot grow into a whole organism.",
+    "explanation_hi": "जटिल जीवों में कोशिकाएँ विशिष्ट ऊतकों और अंगों में संगठित रहती हैं, इसलिए शरीर का कोई एक टुकड़ा पूरे जीव का निर्माण नहीं कर सकता।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "During budding in Yeast, sometimes a chain of buds is formed. Why does this happen?",
+    "question_hi": "यीस्ट में मुकुलन के दौरान कभी-कभी मुकुलों की एक श्रृंखला बन जाती है। ऐसा क्यों होता है?",
+    "options_en": [
+      "Because the cell wall dissolves",
+      "New buds begin to form before the previous bud detaches from the parent cell",
+      "Because Yeast undergoes multiple fission",
+      "Because Yeast forms flowers"
+    ],
+    "options_hi": [
+      "क्योंकि कोशिका भित्ति घुल जाती है",
+      "पिछले मुकुल के जनक कोशिका से अलग होने से पहले ही नए मुकुल बनने लगते हैं",
+      "क्योंकि यीस्ट में बहुखंडन होता है",
+      "क्योंकि यीस्ट में फूल लगते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In favourable sugar solutions, Yeast buds rapidly so a new bud starts growing on a bud before separation, forming a chain.",
+    "explanation_hi": "अनुकूल शर्करा विलयन में यीस्ट तेजी से मुकुलन करता है, जिससे एक मुकुल के अलग होने से पहले ही उस पर नया मुकुल उग आता है और श्रृंखला बन जाती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which statement is true regarding the genetic makeup of a bud produced by Hydra?",
+    "question_hi": "हाइड्रा द्वारा उत्पन्न मुकुल की आनुवंशिक संरचना के बारे में कौन सा कथन सत्य है?",
+    "options_en": [
+      "It has half the chromosomes of the parent",
+      "It belongs to a different species",
+      "It has DNA from two Hydra parents",
+      "It is genetically identical (barring minor DNA copy errors) to the parent Hydra"
+    ],
+    "options_hi": [
+      "इसमें जनक के आधे गुणसूत्र होते हैं",
+      "यह एक भिन्न प्रजाति का होता है",
+      "इसमें दो जनक हाइड्रा का DNA होता है",
+      "यह आनुवंशिक रूप से जनक हाइड्रा के समान होता है (सूक्ष्म DNA त्रुटियों को छोड़कर)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Budding is an asexual process involving mitotic divisions from a single parent, so the offspring is nearly identical to the parent.",
+    "explanation_hi": "मुकुलन एक अलैंगिक प्रक्रिया है जो एकल जनक की कोशिकाओं के विभाजन से होती है, अतः संतति आनुवंशिक रूप से जनक के समान होती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In Planaria, if a worm is cut horizontally into three pieces (head, middle, tail), how many Planaria will develop under favourable conditions?",
+    "question_hi": "यदि एक प्लेनेरिया को क्षैतिज रूप से तीन टुकड़ों (सिर, मध्य भाग, पूँछ) में काटा जाए, तो अनुकूल परिस्थितियों में कितने प्लेनेरिया विकसित होंगे?",
+    "options_en": [
+      "Three complete Planaria",
+      "Two",
+      "None",
+      "Only one (from the head)"
+    ],
+    "options_hi": [
+      "तीन पूर्ण प्लेनेरिया",
+      "दो",
+      "एक भी नहीं",
+      "केवल एक (सिर वाले भाग से)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Each cut piece of Planaria contains regenerative cells that can regenerate the missing parts, yielding three complete individuals.",
+    "explanation_hi": "प्लेनेरिया के प्रत्येक कटे टुकड़े में पुनरुद्भवन कोशिकाएँ होती हैं जो लुप्त भागों को पुनः बनाकर तीन पूर्ण प्लेनेरिया विकसित कर लेती हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which type of cells enable Hydra to perform both regeneration and budding?",
+    "question_hi": "किस प्रकार की कोशिकाएँ हाइड्रा को पुनरुद्भवन और मुकुलन दोनों करने में सक्षम बनाती हैं?",
+    "options_en": [
+      "Sieve tube cells",
+      "Guard cells",
+      "Regenerative cells",
+      "Red blood cells"
+    ],
+    "options_hi": [
+      "चालनी नलिका कोशिकाएँ",
+      "रक्षी कोशिकाएँ",
+      "पुनर्योजी (पुनरुद्भवन) कोशिकाएँ",
+      "लाल रक्त कोशिकाएँ"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Hydra uses its regenerative cells for budding at a specific site as well as for regenerating cut body parts.",
+    "explanation_hi": "हाइड्रा अपने शरीर में उपस्थित पुनर्योजी कोशिकाओं का उपयोग मुकुलन तथा कटे भागों के पुनरुद्भवन दोनों के लिए करता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the scientific term for the ordered changes that proliferating regenerative cells undergo to form specialized tissues?",
+    "question_hi": "पुनरुद्भवन के दौरान विभाजित होती कोशिकाओं के समूह में विभिन्न ऊतक बनाने हेतु होने वाले व्यवस्थित परिवर्तनों को क्या कहते हैं?",
+    "options_en": [
+      "Translocation",
+      "Fermentation",
+      "Emulsification",
+      "Development (Differentiation)"
+    ],
+    "options_hi": [
+      "स्थानांतरण",
+      "किण्वन",
+      "पायसीकरण",
+      "परिवर्धन / विभेदन (Development)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "From the mass of dividing cells, different cells undergo organized changes to become various cell types and tissues in a process called development.",
+    "explanation_hi": "विभाजित होती कोशिकाओं के समूह में से विभिन्न कोशिकाएँ एक व्यवस्थित क्रम में विशिष्ट ऊतकों में बदलती हैं, जिसे परिवर्धन (Development) कहते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which of the following is a flatworm famous for its extraordinary power of regeneration?",
+    "question_hi": "निम्नलिखित में से कौन सा चपटाकृमि अपनी असाधारण पुनरुद्भवन क्षमता के लिए प्रसिद्ध है?",
+    "options_en": [
+      "Planaria",
+      "Ascaris",
+      "Tapeworm",
+      "Earthworm"
+    ],
+    "options_hi": [
+      "प्लेनेरिया",
+      "एस्केरिस",
+      "फीताकृमि",
+      "केंचुआ"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Planaria is a free-living flatworm (Platyhelminthes) studied in Class 10 Biology for regeneration.",
+    "explanation_hi": "प्लेनेरिया एक स्वतंत्रजीवी चपटाकृमि है जिसे कक्षा 10 के पाठ्यक्रम में पुनरुद्भवन के उदाहरण के रूप में पढ़ाया जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In an activity to observe Yeast budding in the lab, which medium is mixed with Yeast granules?",
+    "question_hi": "प्रयोगशाला में यीस्ट के मुकुलन का अवलोकन करने के लिए यीस्ट चूर्ण को किस घोल में मिलाया जाता है?",
+    "options_en": [
+      "Cooking oil",
+      "Pure hydrochloric acid",
+      "10% sugar solution",
+      "Salt crystals only"
+    ],
+    "options_hi": [
+      "खाना पकाने का तेल",
+      "शुद्ध हाइड्रोक्लोरिक अम्ल",
+      "10% शर्करा (चीनी) का घोल",
+      "केवल नमक के क्रिस्टल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In NCERT Activity 8.1, Yeast is added to a 10% sugar solution and kept warm for 1–2 hours so Yeast feeds on sugar and buds rapidly.",
+    "explanation_hi": "NCERT क्रियाकलाप के अनुसार यीस्ट को 10% चीनी के घोल में डालकर गर्म स्थान पर रखने से वह पोषण पाकर तेजी से मुकुलन करता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which aquatic organism reproduces by fragmentation when its filament breaks?",
+    "question_hi": "निम्नलिखित में से कौन सा जलीय जीव अपने तंतु के टूटने पर खंडन विधि से जनन करता है?",
+    "options_en": [
+      "Paramecium",
+      "Spirogyra",
+      "Leishmania",
+      "Plasmodium"
+    ],
+    "options_hi": [
+      "पैरामीशियम",
+      "स्पाइरोगाइरा",
+      "लेश्मानिया",
+      "प्लाज्मोडियम"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Spirogyra is a filamentous green alga found in ponds that reproduces asexually by fragmentation.",
+    "explanation_hi": "स्पाइरोगाइरा तालाबों में पाया जाने वाला तंतुमय हरा शैवाल है जो खंडन द्वारा अलैंगिक जनन करता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "If a lizard regrows a lost tail, is this considered reproduction by regeneration?",
+    "question_hi": "यदि किसी छिपकली की टूटी हुई पूँछ वापस उग आती है, तो क्या इसे पुनरुद्भवन द्वारा जनन माना जाएगा?",
+    "options_en": [
+      "No, because only a lost organ is repaired and no new individual is produced",
+      "Yes, because the tail becomes a new lizard",
+      "No, because lizards are plants",
+      "Yes, because two lizards are formed"
+    ],
+    "options_hi": [
+      "नहीं, क्योंकि इससे केवल खोए हुए अंग की मरम्मत होती है और कोई नया जीव नहीं बनता",
+      "हाँ, क्योंकि पूँछ से नई छिपकली बन जाती है",
+      "नहीं, क्योंकि छिपकलियाँ पादप हैं",
+      "हाँ, क्योंकि इससे दो छिपकलियाँ बनती हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Regrowing a tail restores a body part (morphallaxis/epimorphosis repair), whereas reproduction requires creating a new organism.",
+    "explanation_hi": "पूँछ का वापस उगना केवल क्षतिग्रस्त अंग की मरम्मत है; इससे नया जीव नहीं बनता, अतः यह जनन नहीं है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the small bulbous projection emerging from a yeast cell during reproduction called?",
+    "question_hi": "जनन के समय यीस्ट कोशिका से निकलने वाले छोटे बल्ब जैसे उभार को क्या कहते हैं?",
+    "options_en": [
+      "Cotyledon",
+      "Bud",
+      "Sporangium",
+      "Rhizoid"
+    ],
+    "options_hi": [
+      "बीजपत्र",
+      "मुकुल (Bud)",
+      "बीजाणुधानी",
+      "मूलाभास"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The small outgrowth formed on a yeast or Hydra parent is called a bud.",
+    "explanation_hi": "यीस्ट या हाइड्रा के जनक शरीर पर बनने वाले छोटे उभार को मुकुल (Bud) कहते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which single-celled organism reproduces by budding rather than binary fission?",
+    "question_hi": "कौन सा एककोशिकीय जीव द्विखंडन के बजाय मुकुलन द्वारा जनन करता है?",
+    "options_en": [
+      "Amoeba",
+      "Leishmania",
+      "Yeast",
+      "Bacteria"
+    ],
+    "options_hi": [
+      "अमीबा",
+      "लेश्मानिया",
+      "यीस्ट",
+      "जीवाणु"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Yeast is a unicellular fungus that reproduces by asymmetric budding, unlike Amoeba or bacteria which divide by binary fission.",
+    "explanation_hi": "यीस्ट एक एककोशिकीय कवक है जो असमान मुकुलन द्वारा जनन करता है, जबकि अमीबा और जीवाणु द्विखंडन करते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which condition is essential for a Spirogyra fragment to grow into a new individual?",
+    "question_hi": "स्पाइरोगाइरा के एक खंड को नए जीव में विकसित होने के लिए कौन सी स्थिति आवश्यक है?",
+    "options_en": [
+      "It must be fertilized by pollen",
+      "It must form a protective cyst first",
+      "It must be dried in an oven",
+      "The filament must be mature and have sufficient water, light, and nutrients"
+    ],
+    "options_hi": [
+      "इसे परागकण द्वारा निषेचित होना चाहिए",
+      "इसे पहले पुटी बनानी चाहिए",
+      "इसे ओवन में सुखाया जाना चाहिए",
+      "तंतु परिपक्व होना चाहिए तथा पर्याप्त जल, प्रकाश और पोषक तत्व उपलब्ध होने चाहिए"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Upon maturation, Spirogyra breaks into fragments, and in pond water with light and minerals each fragment grows by cell division.",
+    "explanation_hi": "परिपक्व होने पर स्पाइरोगाइरा टूटता है और जल, प्रकाश व खनिजों की उपस्थिति में प्रत्येक खंड कोशिका विभाजन द्वारा नया तंतु बनाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In Bryophyllum, new plantlets develop from buds present along which part of the plant?",
+    "question_hi": "ब्रायोफिलम (पत्थरचट्टा) में नए पौधे पादप के किस भाग पर उपस्थित कलिकाओं से विकसित होते हैं?",
+    "options_en": [
+      "Root tips",
+      "Notches along the leaf margins",
+      "Petals of the flower",
+      "Stem nodes only"
+    ],
+    "options_hi": [
+      "जड़ के सिरों पर",
+      "पत्ती के किनारों (कोर) के खाँचों में",
+      "फूल की पंखुड़ियों पर",
+      "केवल तने की पर्वसंधियों पर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In Bryophyllum, adventitious buds produced in the notches along the leaf margin fall onto moist soil and develop into new plants.",
+    "explanation_hi": "ब्रायोफिलम की पत्ती के किनारों के खाँचों में कलिकाएँ उत्पन्न होती हैं, जो नम मिट्टी पर गिरकर नए पौधे में विकसित हो जाती हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which part of a potato tuber gives rise to new shoots when planted in soil?",
+    "question_hi": "आलू के कंद को मिट्टी में बोने पर उसके किस भाग से नए प्ररोह निकलते हैं?",
+    "options_en": [
+      "Starch granules inside",
+      "True roots",
+      "Smooth peel between eyes",
+      "Notches or 'eyes' containing buds"
+    ],
+    "options_hi": [
+      "भीतर के स्टार्च कण",
+      "सच्ची जड़ें",
+      "आँखों के बीच का चिकना छिलका",
+      "कलिकाओं वाले खाँचे या 'आँखें'"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A potato is an underground modified stem whose notches ('eyes') contain axillary buds capable of growing into new plants.",
+    "explanation_hi": "आलू एक भूमिगत रूपांतरित तना है जिसके खाँचों ('आँखों') में कलिकाएँ होती हैं जो नए पौधे के रूप में उगती हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which of the following plants is commonly propagated through stem cuttings?",
+    "question_hi": "निम्नलिखित में से किस पौधे का प्रवर्धन सामान्यतः तने की कलम (Stem cutting) द्वारा किया जाता है?",
+    "options_en": [
+      "Bryophyllum only",
+      "Wheat and Rice",
+      "Rose and Sugarcane",
+      "Mustard and Pea"
+    ],
+    "options_hi": [
+      "केवल ब्रायोफिलम",
+      "गेहूँ और धान",
+      "गुलाब और गन्ना",
+      "सरसों और मटर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Rose, sugarcane, and grapes are widely propagated artificially using stem cuttings.",
+    "explanation_hi": "गुलाब, गन्ना और अंगूर का कृत्रिम कायिक प्रवर्धन प्रायः तने की कलम काटकर रोपने से किया जाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which method of vegetative propagation is used in Jasmine by bending a lower branch into moist soil?",
+    "question_hi": "चमेली (Jasmine) में निचली शाखा को झुकाकर नम मिट्टी में दबाकर किया जाने वाला कायिक प्रवर्धन क्या कहलाता है?",
+    "options_en": [
+      "Layering",
+      "Grafting",
+      "Spore formation",
+      "Tissue culture"
+    ],
+    "options_hi": [
+      "दाब कलम (Layering)",
+      "रोपण (Grafting)",
+      "बीजाणु समासंघ",
+      "ऊतक संवर्धन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In layering, a flexible lower branch is bent down and covered with moist soil while still attached to the parent; once roots form, it is separated.",
+    "explanation_hi": "दाब कलम (Layering) में पौधे की एक निचली शाखा को जनक पौधे से जुड़े रहते हुए ही झुकाकर नम मिट्टी से ढक दिया जाता है; जड़ें निकलने पर उसे काटकर अलग कर देते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In grafting, what are the rooted supporting plant and the upper shoot joined to it called respectively?",
+    "question_hi": "रोपण (Grafting) में जड़ युक्त आधार पौधे और उस पर जोड़े जाने वाले ऊपरी तने के भाग को क्रमशः क्या कहते हैं?",
+    "options_en": [
+      "Plumule and Radicle",
+      "Anther and Filament",
+      "Scion and Stock",
+      "Stock and Scion"
+    ],
+    "options_hi": [
+      "प्रांकुर और मूलांकुर",
+      "परागकोश और तंतु",
+      "कलम (Scion) और स्कंध (Stock)",
+      "स्कंध (Stock) और कलम (Scion)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The rooted plant providing water and minerals is called the stock, and the desired upper twig grafted onto it is called the scion.",
+    "explanation_hi": "जड़ वाला पौधा जो जल और खनिज प्रदान करता है उसे स्कंध (Stock) तथा उस पर जोड़ी जाने वाली वांछित टहनी को कलम (Scion) कहते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which of the following is a major advantage of vegetative propagation?",
+    "question_hi": "कायिक प्रवर्धन (Vegetative propagation) का एक प्रमुख लाभ क्या है?",
+    "options_en": [
+      "It requires insects for pollination",
+      "It creates maximum genetic variation",
+      "Plants raised can bear flowers and fruits earlier than those produced from seeds",
+      "It always produces taller trees only"
+    ],
+    "options_hi": [
+      "इसमें परागण के लिए कीटों की आवश्यकता होती है",
+      "इससे अधिकतम आनुवंशिक विभिन्नता उत्पन्न होती है",
+      "इससे उगाए गए पौधों में बीज से उगाए गए पौधों की अपेक्षा कम समय में फूल और फल आ जाते हैं",
+      "इससे केवल लंबे वृक्ष ही उगते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Vegetatively propagated plants mature faster, bear flowers and fruits earlier, and remain genetically similar to the parent plant.",
+    "explanation_hi": "कायिक प्रवर्धन से उगे पौधों में बीज वाले पौधों की तुलना में जल्दी फूल और फल आते हैं तथा वे जनक के गुणों को यथावत बनाए रखते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why is vegetative propagation essential for crops like banana, seedless grapes, rose, and jasmine?",
+    "question_hi": "केला, बीजरहित अंगूर, गुलाब और चमेली जैसे पौधों के लिए कायिक प्रवर्धन क्यों अनिवार्य है?",
+    "options_en": [
+      "Because they have lost the capacity to produce viable seeds",
+      "Because they do not perform photosynthesis",
+      "Because their leaves cannot breathe",
+      "Because they grow only in seawater"
+    ],
+    "options_hi": [
+      "क्योंकि इन्होंने बीज उत्पन्न करने की क्षमता खो दी है",
+      "क्योंकि ये प्रकाश संश्लेषण नहीं करते",
+      "क्योंकि इनकी पत्तियाँ श्वसन नहीं करतीं",
+      "क्योंकि ये केवल समुद्री जल में उगते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Plants such as banana, orange, rose, and jasmine have lost or greatly reduced their ability to produce seeds, so vegetative propagation is used.",
+    "explanation_hi": "केला, संतरा, गुलाब और चमेली जैसे पौधे बीज उत्पन्न करने की क्षमता खो चुके हैं, इसलिए इनका प्रवर्धन कायिक विधियों से ही संभव है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which plant propagates naturally through its fleshy adventitious roots?",
+    "question_hi": "निम्नलिखित में से कौन सा पौधा अपनी मांसल जड़ों द्वारा प्राकृतिक कायिक प्रवर्धन करता है?",
+    "options_en": [
+      "Ginger",
+      "Sweet potato (Shakarkand)",
+      "Bryophyllum",
+      "Potato"
+    ],
+    "options_hi": [
+      "अदरक",
+      "शकरकंद (Sweet potato)",
+      "ब्रायोफिलम",
+      "आलू"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Sweet potato and Dahlia propagate naturally through buds present on their tuberous roots, whereas potato and ginger are modified stems.",
+    "explanation_hi": "शकरकंद और डहेलिया अपनी कंदीय जड़ों से नए पौधे उगाते हैं, जबकि आलू और अदरक रूपांतरित तने हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the unorganized mass of dividing cells formed during plant tissue culture called?",
+    "question_hi": "पादप ऊतक संवर्धन (Tissue culture) के दौरान विभाजित होती कोशिकाओं के असंगठित समूह को क्या कहते हैं?",
+    "options_en": [
+      "Rhizome",
+      "Zygote",
+      "Callus",
+      "Endosperm"
+    ],
+    "options_hi": [
+      "प्रकंद",
+      "युग्मनज",
+      "कैलस (Callus)",
+      "भ्रूणपोष"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In tissue culture, cells taken from the growing tip of a plant divide rapidly in an artificial nutrient medium to form a small mass of cells called a callus.",
+    "explanation_hi": "ऊतक संवर्धन में पौधे के वर्धी भाग से ली गई कोशिकाएँ कृत्रिम पोषक माध्यम में विभाजित होकर कोशिकाओं का एक गुच्छा बनाती हैं, जिसे कैलस (Callus) कहते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In tissue culture, why is the callus transferred to another medium containing plant hormones?",
+    "question_hi": "ऊतक संवर्धन में कैलस को पादप हार्मोन युक्त दूसरे माध्यम में क्यों स्थानांतरित किया जाता है?",
+    "options_en": [
+      "To stimulate growth and differentiation into root and shoot plantlets",
+      "To kill bacteria only",
+      "To turn the plant into seeds",
+      "To dry out the cells"
+    ],
+    "options_hi": [
+      "जड़ और प्ररोह के विकास तथा विभेदन को प्रेरित करने के लिए",
+      "केवल जीवाणुओं को मारने के लिए",
+      "पौधे को बीजों में बदलने के लिए",
+      "कोशिकाओं को सुखाने के लिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Growth hormones (like auxins and cytokinins) in the second medium induce the callus to differentiate into tiny plantlets.",
+    "explanation_hi": "दूसरे माध्यम में उपस्थित वृद्धि हार्मोन कैलस की कोशिकाओं में जड़ व तने के विभेदन और नए छोटे पौधों (Plantlets) के विकास को प्रेरित करते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which plants are commonly grown on a commercial scale using tissue culture (micropropagation)?",
+    "question_hi": "ऊतक संवर्धन (सूक्ष्म प्रवर्धन) तकनीक का उपयोग व्यावसायिक स्तर पर सामान्यतः किन पौधों को उगाने में किया जाता है?",
+    "options_en": [
+      "Only marine algae",
+      "Ornamental plants like orchids and chrysanthemum",
+      "Only cactus",
+      "Only wild grasses"
+    ],
+    "options_hi": [
+      "केवल समुद्री शैवाल",
+      "सजावटी पौधे जैसे ऑर्किड और गुलदाउदी",
+      "केवल नागफनी",
+      "केवल जंगली घास"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Tissue culture produces many disease-free ornamental plants (such as orchids, carnations, and chrysanthemums) rapidly from a single parent.",
+    "explanation_hi": "ऊतक संवर्धन द्वारा एक ही जनक से कम समय में अनेक रोग-मुक्त सजावटी पौधे (जैसे ऑर्किड, गुलदाउदी) तैयार किए जाते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which statement is true about plants produced by vegetative propagation?",
+    "question_hi": "कायिक प्रवर्धन द्वारा उत्पन्न पौधों के संबंध में कौन सा कथन सत्य है?",
+    "options_en": [
+      "They require cross-pollination to survive",
+      "Every plant shows completely new fruit colour",
+      "They always grow weaker than spore-grown plants",
+      "All plants produced are genetically similar enough to the parent plant to retain all its desired characteristics"
+    ],
+    "options_hi": [
+      "जीवित रहने के लिए उन्हें पर-परागण की आवश्यकता होती है",
+      "प्रत्येक पौधे में फल का रंग बिल्कुल नया होता है",
+      "वे सदैव बीजाणु वाले पौधों से कमजोर होते हैं",
+      "उत्पन्न सभी पौधे आनुवंशिक रूप से जनक पौधे के समान होते हैं और उसके सभी गुण बनाए रखते हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Because vegetative propagation involves mitotic division without genetic recombination, offspring retain the parent's exact traits.",
+    "explanation_hi": "कायिक प्रवर्धन में आनुवंशिक पुनर्संयोजन नहीं होता, इसलिए सभी नए पौधे आनुवंशिक रूप से जनक के समान होते हैं और उसके वांछित गुणों को बनाए रखते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which part of a plant is usually taken to initiate tissue culture?",
+    "question_hi": "ऊतक संवर्धन प्रारंभ करने के लिए सामान्यतः पौधे के किस भाग से ऊतक या कोशिकाएँ ली जाती हैं?",
+    "options_en": [
+      "Growing tip of the shoot (meristem)",
+      "Dead bark",
+      "Dry seed coat",
+      "Old fallen petals"
+    ],
+    "options_hi": [
+      "पौधे का वर्धी शिखर (विभज्योतक भाग)",
+      "मृत छाल",
+      "सूखा बीजचोल",
+      "पुरानी गिरी हुई पंखुड़ियाँ"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Cells or tissue are removed from the actively dividing growing tip of a plant because they divide rapidly and are usually virus-free.",
+    "explanation_hi": "ऊतक संवर्धन के लिए पौधे के वर्धी शिखर से कोशिकाएँ ली जाती हैं क्योंकि वे तेजी से विभाजित होती हैं और प्रायः रोग-मुक्त होती हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Ginger and turmeric propagate vegetatively through which underground structure?",
+    "question_hi": "अदरक और हल्दी किस भूमिगत संरचना द्वारा कायिक जनन करते हैं?",
+    "options_en": [
+      "Leaf notch",
+      "Rhizome (underground stem)",
+      "Sporangium",
+      "Tap root"
+    ],
+    "options_hi": [
+      "पत्ती का खाँचा",
+      "प्रकंद (भूमिगत तना)",
+      "बीजाणुधानी",
+      "मूसला जड़"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Ginger and turmeric have underground stems called rhizomes bearing nodes and buds that sprout into new plants.",
+    "explanation_hi": "अदरक और हल्दी में प्रकंद नामक भूमिगत तना होता है जिसकी पर्वसंधियों पर उपस्थित कलिकाओं से नए पौधे उगते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the main disadvantage of vegetative propagation if a disease strikes a plantation?",
+    "question_hi": "यदि किसी बागान में कोई रोग फैल जाए, तो कायिक प्रवर्धन की मुख्य हानि क्या होती है?",
+    "options_en": [
+      "It makes fruits poisonous",
+      "It stops plants from producing oxygen",
+      "It converts stems into roots",
+      "Since all plants are genetically identical, the entire crop may be equally susceptible to the disease"
+    ],
+    "options_hi": [
+      "यह फलों को विषैला बना देता है",
+      "यह पौधों को ऑक्सीजन बनाने से रोकता है",
+      "यह तनों को जड़ों में बदल देता है",
+      "चूँकि सभी पौधे आनुवंशिक रूप से समान होते हैं, अतः पूरी फसल रोग के प्रति समान रूप से संवेदनशील हो सकती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Lack of genetic variation in clones means if one plant is vulnerable to a pathogen, the entire crop can be affected.",
+    "explanation_hi": "आनुवंशिक विभिन्नता न होने के कारण यदि एक पौधा किसी रोग के प्रति संवेदनशील है, तो पूरी फसल प्रभावित हो सकती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which three vegetative parts of a plant are used in natural or artificial vegetative propagation?",
+    "question_hi": "पौधे के वे कौन से तीन कायिक भाग हैं जिनका उपयोग कायिक प्रवर्धन में किया जाता है?",
+    "options_en": [
+      "Flower, fruit, and seed",
+      "Pollen, ovule, and stigma",
+      "Root, stem, and leaves",
+      "Sepal, petal, and anther"
+    ],
+    "options_hi": [
+      "फूल, फल और बीज",
+      "परागकण, बीजांड और वर्तिकाग्र",
+      "जड़, तना और पत्तियाँ",
+      "बाह्यदल, पंखुड़ी और परागकोश"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Root, stem, and leaves are the vegetative parts of a plant, whereas flowers are the reproductive parts.",
+    "explanation_hi": "जड़, तना और पत्तियाँ पौधे के कायिक भाग हैं, जबकि फूल लैंगिक जनन अंग है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If you place a money-plant stem cutting with at least one leaf/node in a jar of water, what happens after a few days?",
+    "question_hi": "यदि आप मनी-प्लांट के तने की एक कलम (जिसमें कम से कम एक पत्ती/गाँठ हो) को पानी से भरे जार में रखें, तो कुछ दिनों बाद क्या होता है?",
+    "options_en": [
+      "It produces flowers immediately without roots",
+      "Roots grow from the submerged node and new leaves sprout",
+      "It dissolves into water",
+      "It turns into a mushroom"
+    ],
+    "options_hi": [
+      "बिना जड़ों के तुरंत फूल निकल आते हैं",
+      "डूबी हुई पर्वसंधि (गाँठ) से जड़ें निकल आती हैं और नई पत्तियाँ उगती हैं",
+      "यह पानी में घुल जाता है",
+      "यह मशरूम में बदल जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In NCERT Activity 8.5, money-plant cuttings containing nodes develop adventitious roots in water and grow new shoots.",
+    "explanation_hi": "NCERT क्रियाकलाप के अनुसार मनी-प्लांट की गाँठ युक्त टहनी को पानी में रखने पर उससे जड़ें निकलती हैं और नया पौधा विकसित होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why must a stem cutting of money-plant or sugarcane include at least one node?",
+    "question_hi": "मनी-प्लांट या गन्ने की कलम में कम से कम एक पर्वसंधि (गाँठ/Node) का होना क्यों आवश्यक है?",
+    "options_en": [
+      "Without a node, water evaporates faster",
+      "Internodes contain chloroplasts only",
+      "Nodes contain meristematic buds that can grow into roots and shoots",
+      "Nodes store only air"
+    ],
+    "options_hi": [
+      "गाँठ के बिना पानी तेजी से वाष्पित होता है",
+      "पर्वों में केवल हरितलवक होता है",
+      "पर्वसंधियों पर ऐसी कलिकाएँ होती हैं जो जड़ और प्ररोह के रूप में विकसित हो सकती हैं",
+      "गाँठें केवल वायु संचित करती हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Cuttings without nodes lack buds and generally fail to sprout into new plants.",
+    "explanation_hi": "गाँठ (पर्वसंधि) पर ही कक्षस्थ कलिकाएँ होती हैं, जिनके बिना कलम से नया पौधा विकसित नहीं हो पाता।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which technique allows combining the disease-resistant root system of one plant with the high-quality fruit variety of another?",
+    "question_hi": "कौन सी तकनीक एक पौधे के रोग-प्रतिरोधी जड़ तंत्र को दूसरे पौधे की उच्च गुणवत्ता वाली फल किस्म के साथ जोड़ने की सुविधा देती है?",
+    "options_en": [
+      "Fragmentation",
+      "Binary fission",
+      "Spore formation",
+      "Grafting"
+    ],
+    "options_hi": [
+      "खंडन",
+      "द्विखंडन",
+      "बीजाणु समासंघ",
+      "रोपण (Grafting)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Grafting joins a sturdy, disease-resistant stock with a scion bearing desirable fruits or flowers, as in mango and apple.",
+    "explanation_hi": "रोपण द्वारा एक मजबूत व रोग-प्रतिरोधी स्कंध (Stock) पर उत्तम फल या फूल देने वाली कलम (Scion) को जोड़ा जाता है, जैसे आम और सेब में।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Onion and garlic multiply vegetatively by which modified structure?",
+    "question_hi": "प्याज और लहसुन किस रूपांतरित संरचना द्वारा कायिक जनन करते हैं?",
+    "options_en": [
+      "Bulb (compressed stem with fleshy scale leaves)",
+      "Sporangium",
+      "Tendril",
+      "Leaf margin notch"
+    ],
+    "options_hi": [
+      "शल्ककंद (Bulb - मांसल शल्कपत्रों वाला संघनित तना)",
+      "बीजाणुधानी",
+      "प्रतान",
+      "पत्ती का खाँचा"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Onion and garlic are underground bulbs containing terminal and axillary buds that grow into new plants.",
+    "explanation_hi": "प्याज और लहसुन शल्ककंद (Bulb) होते हैं जिनमें उपस्थित कलिकाओं से नए पौधे विकसित होते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which organism grows as cottony thread-like hyphae on moist stale bread and reproduces by spore formation?",
+    "question_hi": "नम बासी ब्रेड (रोटी) पर रुई जैसे धागों के रूप में उगने वाला कौन सा जीव बीजाणु समासंघ (Spore formation) द्वारा जनन करता है?",
+    "options_en": [
+      "Spirogyra",
+      "Amoeba",
+      "Rhizopus (Bread mould)",
+      "Hydra"
+    ],
+    "options_hi": [
+      "स्पाइरोगाइरा",
+      "अमीबा",
+      "राइजोपस (ब्रेड मोल्ड/कवक)",
+      "हाइड्रा"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Rhizopus is a fungus commonly known as bread mould that produces microscopic spores inside sporangia.",
+    "explanation_hi": "राइजोपस एक कवक (ब्रेड मोल्ड) है जो बीजाणुधानी के भीतर सूक्ष्म बीजाणु बनाकर जनन करता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In Rhizopus, what are the tiny blob-on-a-stick structures involved in reproduction called?",
+    "question_hi": "राइजोपस में तंतुओं के सिरों पर स्थित सूक्ष्म गोल गुच्छ (blob-on-a-stick) जैसी संरचनाएँ क्या कहलाती हैं?",
+    "options_en": [
+      "Sporangia",
+      "Buds",
+      "Gametangia",
+      "Anthers"
+    ],
+    "options_hi": [
+      "बीजाणुधानी (Sporangia)",
+      "मुकुल",
+      "युग्मकधानी",
+      "परागकोश"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The tiny spherical blobs at the tips of erect hyphae in Rhizopus are called sporangia, which contain spores.",
+    "explanation_hi": "राइजोपस के ऊर्ध्व कवक तंतुओं के सिरे पर बनी गोल संरचनाओं को बीजाणुधानी (Sporangia) कहते हैं, जिनमें बीजाणु होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Are the hyphae of Rhizopus reproductive or non-reproductive parts?",
+    "question_hi": "राइजोपस के कवक तंतु (Hyphae) जनन भाग हैं या अजनन भाग?",
+    "options_en": [
+      "Roots are reproductive parts",
+      "Hyphae are flowers",
+      "Spores are non-reproductive parts",
+      "Thread-like hyphae are non-reproductive parts; sporangia are reproductive parts"
+    ],
+    "options_hi": [
+      "जड़ें जनन भाग हैं",
+      "कवक तंतु फूल हैं",
+      "बीजाणु अजनन भाग हैं",
+      "धागे जैसी संरचना (कवक तंतु) अजनन भाग हैं; बीजाणुधानी जनन भाग है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "According to NCERT, the thread-like structures (hyphae) developing on bread are non-reproductive parts, while the blob-on-a-stick sporangia contain reproductive spores.",
+    "explanation_hi": "NCERT के अनुसार ब्रेड पर उगने वाले धागे जैसे कवक तंतु अजनन भाग होते हैं, जबकि सिरों पर बनी बीजाणुधानी में जनन करने वाले बीजाणु होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How do spores of Rhizopus survive unfavourable conditions such as heat and dryness?",
+    "question_hi": "राइजोपस के बीजाणु गर्मी और सूखे जैसी प्रतिकूल परिस्थितियों में कैसे जीवित रहते हैं?",
+    "options_en": [
+      "They swim away in air",
+      "They are covered by thick walls that protect them until they come into contact with a moist surface",
+      "They photosynthesize",
+      "They form seeds"
+    ],
+    "options_hi": [
+      "वे हवा में तैरते हैं",
+      "वे एक मोटी भित्ति से ढके होते हैं जो नम सतह के संपर्क में आने तक उनकी रक्षा करती है",
+      "वे प्रकाश संश्लेषण करते हैं",
+      "वे बीज बनाते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Each spore has a thick protective coat that shields it from desiccation and heat until it lands on a moist nutrient surface.",
+    "explanation_hi": "प्रत्येक बीजाणु के चारों ओर एक मोटी सुरक्षात्मक भित्ति होती है जो नम सतह मिलने तक प्रतिकूल परिस्थितियों से उसकी रक्षा करती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which condition triggers a Rhizopus spore to germinate and grow into a new mycelium?",
+    "question_hi": "राइजोपस के बीजाणु के अंकुरण और नए कवकजाल में विकसित होने के लिए कौन सी परिस्थिति आवश्यक है?",
+    "options_en": [
+      "Contact with a moist surface containing organic nutrients",
+      "Direct boiling in water",
+      "Absence of oxygen and moisture",
+      "Extreme freezing dry ice"
+    ],
+    "options_hi": [
+      "कार्बनिक पोषकों से युक्त किसी नम सतह के संपर्क में आना",
+      "पानी में सीधे उबालना",
+      "ऑक्सीजन और नमी का पूर्ण अभाव",
+      "अत्यधिक जमी हुई सूखी बर्फ"
+    ],
+    "correct_index": 0,
+    "explanation_en": "When a spore lands on a moist organic surface like damp bread, it absorbs moisture, breaks its thick coat, and grows into new hyphae.",
+    "explanation_hi": "जब बीजाणु गीली ब्रेड जैसी किसी नम सतह पर गिरता है, तो वह नमी सोखकर अंकुरित होता है और नए कवक तंतु बनाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Besides fungi like Rhizopus, which plant group also reproduces commonly via spores?",
+    "question_hi": "राइजोपस जैसे कवकों के अतिरिक्त किस पादप समूह में बीजाणुओं द्वारा जनन सामान्य है?",
+    "options_en": [
+      "Wheat and Maize",
+      "Mango and Pea",
+      "Rose and Hibiscus",
+      "Ferns and Mosses"
+    ],
+    "options_hi": [
+      "गेहूँ और मक्का",
+      "आम और मटर",
+      "गुलाब और गुड़हल",
+      "फर्न और मॉस"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Non-flowering plants like ferns and mosses produce spores in sporangia for reproduction.",
+    "explanation_hi": "फर्न और मॉस जैसे अपुष्पी पादप भी बीजाणुधानी में बनने वाले बीजाणुओं द्वारा जनन करते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which of the following is common to binary fission, budding, fragmentation, vegetative propagation, and spore formation?",
+    "question_hi": "द्विखंडन, मुकुलन, खंडन, कायिक प्रवर्धन और बीजाणु समासंघ में कौन सी बात समान है?",
+    "options_en": [
+      "All require two opposite sexes",
+      "All depend on only a single individual to create a new generation (asexual reproduction)",
+      "All produce fruits and seeds",
+      "All involve meiosis of gametes"
+    ],
+    "options_hi": [
+      "इन सभी में दो विपरीत लिंगों की आवश्यकता होती है",
+      "ये सभी नई पीढ़ी के निर्माण के लिए केवल एक ही जीव पर निर्भर करते हैं (अलैंगिक जनन)",
+      "ये सभी फल और बीज बनाते हैं",
+      "इन सभी में युग्मकों का अर्धसूत्री विभाजन होता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "All five modes are forms of asexual reproduction in which a single parent produces offspring without gamete fusion.",
+    "explanation_hi": "ये पाँचों अलैंगिक जनन की विधियाँ हैं, जिनमें एक ही जनक बिना युग्मकों के संलयन के नई संतति उत्पन्न करता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why did sexual reproduction evolve as a distinct mode of reproduction in higher organisms?",
+    "question_hi": "उच्च जीवों में एक विशिष्ट जनन विधि के रूप में लैंगिक जनन का विकास क्यों हुआ?",
+    "options_en": [
+      "To stop organisms from adapting",
+      "To produce fewer cells per organism",
+      "To combine variations from two different individuals and accelerate diversity",
+      "To eliminate all DNA from cells"
+    ],
+    "options_hi": [
+      "जीवों के अनुकूलन को रोकने के लिए",
+      "प्रति जीव कम कोशिकाएँ बनाने के लिए",
+      "दो भिन्न जीवों की विभिन्नताओं को संयोजित करने और विविधता बढ़ाने के लिए",
+      "कोशिकाओं से सारा DNA हटाने के लिए"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Combining DNA from two individuals creates novel combinations of variations, aiding survival and evolution in changing environments.",
+    "explanation_hi": "दो भिन्न जीवों के DNA के संयोजन से विभिन्नताओं के नए संयोजन बनते हैं, जो बदलते पर्यावरण में अनुकूलन व विकास में सहायक होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What problem would arise if two germ cells fused with the full normal (diploid) number of chromosomes?",
+    "question_hi": "यदि दो जनन कोशिकाएँ (युग्मक) सामान्य द्विगुणित गुणसूत्रों की पूरी संख्या के साथ संलयित हो जाएँ, तो क्या समस्या होगी?",
+    "options_en": [
+      "The organism would lose its cell membrane",
+      "The zygote would have zero DNA",
+      "DNA would turn into starch",
+      "Each new generation would have double the previous amount of DNA"
+    ],
+    "options_hi": [
+      "जीव की कोशिका झिल्ली नष्ट हो जाएगी",
+      "युग्मनज में DNA शून्य हो जाएगा",
+      "DNA स्टार्च में बदल जाएगा",
+      "प्रत्येक नई पीढ़ी में DNA की मात्रा पिछली पीढ़ी से दोगुनी होती जाएगी"
+    ],
+    "correct_index": 3,
+    "explanation_en": "If gametes had the full chromosome set, fusion would double DNA every generation until cells could no longer function.",
+    "explanation_hi": "यदि युग्मकों में गुणसूत्रों की पूरी संख्या हो, तो संलयन से हर पीढ़ी में DNA दोगुना होता जाएगा, जिससे कोशिकीय नियंत्रण असंभव हो जाएगा।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How do sexually reproducing organisms solve the problem of doubling DNA across generations?",
+    "question_hi": "लैंगिक जनन करने वाले जीव पीढ़ी-दर-पीढ़ी DNA के दोगुने होने की समस्या का समाधान कैसे करते हैं?",
+    "options_en": [
+      "They destroy the nucleus after fertilization",
+      "Specialized germ-cells undergo meiosis to carry only half the number of chromosomes and DNA",
+      "They divide only by binary fission",
+      "They double their body size every generation"
+    ],
+    "options_hi": [
+      "वे निषेचन के बाद केंद्रक नष्ट कर देते हैं",
+      "विशिष्ट जनन कोशिकाएँ अर्धसूत्री विभाजन द्वारा गुणसूत्रों और DNA की मात्रा को आधा कर लेती हैं",
+      "वे केवल द्विखंडन करते हैं",
+      "वे हर पीढ़ी में शरीर का आकार दोगुना करते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Specialized reproductive organs produce germ-cells (gametes) through meiosis with half the chromosome number (haploid), restoring the full diploid number upon fertilization.",
+    "explanation_hi": "विशिष्ट जनन अंग अर्धसूत्री विभाजन द्वारा आधे गुणसूत्रों वाले युग्मक बनाते हैं, जिससे निषेचन के बाद गुणसूत्रों की मूल संख्या पुनः स्थापित हो जाती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In sexually reproducing organisms, what are the two types of gametes usually specialized as?",
+    "question_hi": "लैंगिक जनन करने वाले जीवों में दो प्रकार के युग्मक सामान्यतः किस रूप में विशिष्टीकृत होते हैं?",
+    "options_en": [
+      "Two identical spores",
+      "Two leaf buds",
+      "One large food-storing non-motile female gamete and one small motile male gamete",
+      "Both large and immobile gametes"
+    ],
+    "options_hi": [
+      "दो समान बीजाणु",
+      "दो पर्ण कलिकाएँ",
+      "एक बड़ा भोजन-संग्रही अचल मादा युग्मक तथा एक छोटा गतिशील नर युग्मक",
+      "दोनों बड़े और अचल युग्मक"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In complex organisms, the female gamete is large and stores food, while the male gamete is smaller and usually motile.",
+    "explanation_hi": "जटिल जीवों में मादा युग्मक बड़ा और भोजन संचित करने वाला होता है, जबकि नर युग्मक छोटा और प्रायः गतिशील होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which term describes the single diploid cell formed immediately after fusion of male and female gametes?",
+    "question_hi": "नर और मादा युग्मकों के संलयन के तुरंत बाद बनने वाली एकल द्विगुणित कोशिका को क्या कहते हैं?",
+    "options_en": [
+      "Zygote",
+      "Gamete",
+      "Spore",
+      "Bud"
+    ],
+    "options_hi": [
+      "युग्मनज (Zygote)",
+      "युग्मक",
+      "बीजाणु",
+      "मुकुल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Fusion of haploid male and female gametes produces a diploid zygote, which divides to form the embryo.",
+    "explanation_hi": "अगुणित नर और मादा युग्मकों के संलयन से द्विगुणित युग्मनज (Zygote) बनता है, जो विभाजित होकर भ्रूण का निर्माण करता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why are spores advantageous for fungi compared to simple vegetative cells?",
+    "question_hi": "साधारण कायिक कोशिकाओं की तुलना में कवकों के लिए बीजाणु क्यों लाभदायक होते हैं?",
+    "options_en": [
+      "Spores need blood to survive",
+      "Spores are produced in huge numbers, light enough to disperse by air, and protected by thick walls",
+      "Spores are heavier than stones",
+      "Spores grow only inside animal stomachs"
+    ],
+    "options_hi": [
+      "बीजाणुओं को जीवित रहने के लिए रक्त चाहिए",
+      "बीजाणु अत्यधिक संख्या में बनते हैं, हवा में फैलने हेतु हल्के होते हैं और मोटी भित्ति से सुरक्षित रहते हैं",
+      "बीजाणु पत्थरों से भारी होते हैं",
+      "बीजाणु केवल जंतुओं के आमाशय में उगते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Spore formation ensures wide dispersal and survival during harsh dry spells thanks to protective thick walls.",
+    "explanation_hi": "मोटी भित्ति के कारण बीजाणु प्रतिकूल परिस्थितियों में सुरक्षित रहते हैं और हल्के होने से हवा द्वारा दूर-दूर तक फैल जाते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "On moist bread kept in a cool, dark place, what colour do Rhizopus sporangia usually appear once spores mature?",
+    "question_hi": "ठंडे और अंधेरे स्थान पर रखी नम ब्रेड पर बीजाणुओं के परिपक्व होने पर राइजोपस की बीजाणुधानियाँ सामान्यतः किस रंग की दिखाई देती हैं?",
+    "options_en": [
+      "Fluorescent pink",
+      "Metallic silver",
+      "Black or dark brown",
+      "Bright neon blue"
+    ],
+    "options_hi": [
+      "गुलाबी रंग की",
+      "चमकीले चाँदी जैसे रंग की",
+      "काली या गहरे भूरे रंग की",
+      "चमकीले नीले रंग की"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Mature sporangia of bread mould (Rhizopus) appear as tiny black pinheads on white cottony hyphae.",
+    "explanation_hi": "ब्रेड मोल्ड (राइजोपस) के सफेद रुई जैसे कवक तंतुओं पर परिपक्व बीजाणुधानियाँ छोटे काले बिंदुओं के समान दिखाई देती हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which cell division reduces the chromosome number by half during gamete formation?",
+    "question_hi": "युग्मक निर्माण के दौरान कौन सा कोशिका विभाजन गुणसूत्रों की संख्या को आधा कर देता है?",
+    "options_en": [
+      "Meiosis",
+      "Budding",
+      "Mitosis",
+      "Binary fission"
+    ],
+    "options_hi": [
+      "अर्धसूत्री विभाजन (Meiosis)",
+      "मुकुलन",
+      "समसूत्री विभाजन (Mitosis)",
+      "द्विखंडन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Meiosis (reduction division) halves the chromosome number in germ cells so that fertilization restores the species-specific chromosome count.",
+    "explanation_hi": "अर्धसूत्री विभाजन जनन कोशिकाओं में गुणसूत्रों की संख्या को आधा कर देता है, जिससे निषेचन के बाद प्रजाति के गुणसूत्रों की संख्या स्थिर रहती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which statement correctly differentiates asexual from sexual reproduction?",
+    "question_hi": "अलैंगिक और लैंगिक जनन के बीच सही अंतर कौन सा कथन स्पष्ट करता है?",
+    "options_en": [
+      "Asexual reproduction occurs only in mammals",
+      "Sexual reproduction creates identical clones",
+      "Asexual reproduction always requires pollination",
+      "Asexual reproduction involves one parent and no gamete fusion; sexual reproduction involves two gametes and creates more variation"
+    ],
+    "options_hi": [
+      "अलैंगिक जनन केवल स्तनधारियों में होता है",
+      "लैंगिक जनन से हूबहू क्लोन बनते हैं",
+      "अलैंगिक जनन के लिए सदैव परागण आवश्यक है",
+      "अलैंगिक जनन में एक जनक होता है और युग्मक संलयन नहीं होता; लैंगिक जनन में दो युग्मक मिलते हैं और अधिक विभिन्नता आती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Asexual reproduction uses a single parent without gamete fusion, whereas sexual reproduction combines gametes from two parents (or two sexes) and generates variation.",
+    "explanation_hi": "अलैंगिक जनन एक जनक द्वारा बिना युग्मक संलयन के होता है, जबकि लैंगिक जनन में दो युग्मकों का संलयन होता है जिससे अधिक विभिन्नता उत्पन्न होती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If a human somatic (body) cell has 46 chromosomes, how many chromosomes are present in a human sperm or ovum?",
+    "question_hi": "यदि मनुष्य की कायिक (शारीरिक) कोशिका में 46 गुणसूत्र होते हैं, तो मनुष्य के शुक्राणु या अंडाणु में कितने गुणसूत्र होंगे?",
+    "options_en": [
+      "92",
+      "12",
+      "23",
+      "46"
+    ],
+    "options_hi": [
+      "92",
+      "12",
+      "23",
+      "46"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Human gametes (sperm and ovum) are haploid and contain half the somatic chromosome number, i.e., 23 chromosomes.",
+    "explanation_hi": "मानव युग्मक (शुक्राणु और अंडाणु) अगुणित होते हैं और उनमें कायिक कोशिका के आधे अर्थात् 23 गुणसूत्र होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "When two haploid gametes each having 'n' chromosomes fuse, what is the chromosome number of the resulting zygote?",
+    "question_hi": "जब 'n' गुणसूत्रों वाले दो अगुणित युग्मक संलयित होते हैं, तो बनने वाले युग्मनज में गुणसूत्रों की संख्या क्या होती है?",
+    "options_en": [
+      "4n",
+      "n",
+      "3n",
+      "2n"
+    ],
+    "options_hi": [
+      "4n",
+      "n",
+      "3n",
+      "2n"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Fusion of two haploid (n) gametes restores the diploid (2n) chromosome number in the zygote.",
+    "explanation_hi": "दो अगुणित (n) युग्मकों के संलयन से युग्मनज में गुणसूत्रों की द्विगुणित (2n) संख्या पुनः स्थापित हो जाती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which of the following is NOT an advantage of asexual reproduction?",
+    "question_hi": "निम्नलिखित में से कौन अलैंगिक जनन का लाभ नहीं है?",
+    "options_en": [
+      "Generation of high genetic variation for rapid evolution",
+      "Rapid multiplication from a single parent",
+      "Preservation of useful parent traits",
+      "No need to find a mate"
+    ],
+    "options_hi": [
+      "तीव्र जैव विकास हेतु उच्च आनुवंशिक विभिन्नता का निर्माण",
+      "एक ही जनक से तीव्र गुणन",
+      "जनक के उपयोगी गुणों का संरक्षण",
+      "साथी खोजने की आवश्यकता नहीं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "High genetic variation is a characteristic advantage of sexual reproduction, whereas asexual reproduction produces low variation.",
+    "explanation_hi": "उच्च आनुवंशिक विभिन्नता लैंगिक जनन की विशेषता है; अलैंगिक जनन में विभिन्नता बहुत कम होती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which organism reproduces through spores formed in a sporangium at the tip of hyphae?",
+    "question_hi": "कौन सा जीव कवक तंतु के सिरे पर बनी बीजाणुधानी में उत्पन्न बीजाणुओं द्वारा जनन करता है?",
+    "options_en": [
+      "Leishmania",
+      "Rhizopus",
+      "Rose",
+      "Planaria"
+    ],
+    "options_hi": [
+      "लेश्मानिया",
+      "राइजोपस",
+      "गुलाब",
+      "प्लेनेरिया"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Rhizopus forms sporangia at the tips of upright hyphae; each sporangium releases spores that grow into new fungi.",
+    "explanation_hi": "राइजोपस में ऊर्ध्व कवक तंतु के सिरे पर बीजाणुधानी बनती है जिसमें उत्पन्न बीजाणुओं से नए कवक बनते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which organ contains the reproductive parts of an angiosperm (flowering plant)?",
+    "question_hi": "आवृतबीजी (पुष्पी) पादप के किस अंग में जनन भाग स्थित होते हैं?",
+    "options_en": [
+      "Leaf",
+      "Tap root",
+      "Bark",
+      "Flower"
+    ],
+    "options_hi": [
+      "पत्ती",
+      "मूसला जड़",
+      "छाल",
+      "पुष्प (फूल)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In angiosperms, the flower is the specialized reproductive organ bearing male (stamens) and/or female (pistil/carpel) parts.",
+    "explanation_hi": "आवृतबीजी पौधों में पुष्प (फूल) विशिष्ट जनन अंग होता है जिसमें नर (पुंकेसर) और/या मादा (स्त्रीकेसर) जननांग होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which four whorls typically make up a complete flower?",
+    "question_hi": "एक पूर्ण पुष्प में सामान्यतः कौन से चार चक्र होते हैं?",
+    "options_en": [
+      "Anther, pollen, fruit, and seed",
+      "Sepals, petals, stamens, and pistil (carpel)",
+      "Xylem, phloem, cortex, and pith",
+      "Roots, stems, leaves, and buds"
+    ],
+    "options_hi": [
+      "परागकोश, परागकण, फल और बीज",
+      "बाह्यदल, पंखुड़ी (दल), पुंकेसर और स्त्रीकेसर",
+      "जाइलम, फ्लोएम, वल्कुट और मज्जा",
+      "जड़, तना, पत्ती और कलिका"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The four floral parts from outside to inside are sepals (calyx), petals (corolla), stamens (androecium), and pistil/carpel (gynoecium).",
+    "explanation_hi": "पुष्प के चार प्रमुख भाग बाहर से भीतर की ओर क्रमशः बाह्यदल, पंखुड़ी, पुंकेसर और स्त्रीकेसर होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which part of a flower is the male reproductive organ?",
+    "question_hi": "पुष्प का कौन सा भाग नर जननांग होता है?",
+    "options_en": [
+      "Stamen",
+      "Ovary",
+      "Pistil (Carpel)",
+      "Sepal"
+    ],
+    "options_hi": [
+      "पुंकेसर (Stamen)",
+      "अंडाशय",
+      "स्त्रीकेसर (Pistil)",
+      "बाह्यदल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The stamen is the male reproductive part of a flower, consisting of a filament and an anther.",
+    "explanation_hi": "पुंकेसर पुष्प का नर जननांग है, जो तंतु और परागकोश से मिलकर बना होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which two parts compose a stamen?",
+    "question_hi": "एक पुंकेसर किन दो भागों से मिलकर बना होता है?",
+    "options_en": [
+      "Stigma and Style",
+      "Ovary and Ovule",
+      "Filament and Anther",
+      "Sepal and Petal"
+    ],
+    "options_hi": [
+      "वर्तिकाग्र और वर्तिका",
+      "अंडाशय और बीजांड",
+      "तंतु (Filament) और परागकोश (Anther)",
+      "बाह्यदल और पंखुड़ी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A stamen consists of a stalk called the filament and a bilobed head called the anther where pollen grains are produced.",
+    "explanation_hi": "पुंकेसर में एक डंठल जैसा तंतु (Filament) और शीर्ष पर परागकोश (Anther) होता है, जहाँ परागकण बनते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Where are pollen grains produced in a flower?",
+    "question_hi": "पुष्प में परागकणों का निर्माण कहाँ होता है?",
+    "options_en": [
+      "Stigma",
+      "Anther",
+      "Sepal",
+      "Ovary"
+    ],
+    "options_hi": [
+      "वर्तिकाग्र में",
+      "परागकोश (Anther) में",
+      "बाह्यदल में",
+      "अंडाशय में"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The anther produces yellowish powdery pollen grains that contain the male germ-cells.",
+    "explanation_hi": "परागकोश में पीले रंग के चूर्ण जैसे परागकण बनते हैं, जिनमें नर जनन कोशिकाएँ होती हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which part of a flower is the female reproductive organ?",
+    "question_hi": "पुष्प का कौन सा भाग मादा जननांग होता है?",
+    "options_en": [
+      "Pistil (Carpel)",
+      "Petal",
+      "Stamen",
+      "Anther"
+    ],
+    "options_hi": [
+      "स्त्रीकेसर (अंडप / Pistil)",
+      "पंखुड़ी",
+      "पुंकेसर",
+      "परागकोश"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The pistil (or carpel) lies at the centre of the flower and is the female reproductive part.",
+    "explanation_hi": "स्त्रीकेसर पुष्प के केंद्र में स्थित होता है और यह पुष्प का मादा जननांग है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the three parts of a pistil (carpel) from bottom to top?",
+    "question_hi": "नीचे से ऊपर की ओर स्त्रीकेसर (अंडप) के तीन भाग कौन से हैं?",
+    "options_en": [
+      "Stigma, Anther, and Filament",
+      "Sepal, Petal, and Ovule",
+      "Ovary, Style, and Stigma",
+      "Radicle, Plumule, and Cotyledon"
+    ],
+    "options_hi": [
+      "वर्तिकाग्र, परागकोश और तंतु",
+      "बाह्यदल, पंखुड़ी और बीजांड",
+      "अंडाशय, वर्तिका और वर्तिकाग्र",
+      "मूलांकुर, प्रांकुर और बीजपत्र"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A pistil has a swollen basal ovary, a middle elongated tube called the style, and a sticky terminal tip called the stigma.",
+    "explanation_hi": "स्त्रीकेसर के आधार पर फूला हुआ अंडाशय, मध्य में लंबी नली जैसी वर्तिका और शीर्ष पर चिपचिपा वर्तिकाग्र होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which part of the pistil is swollen at the base and contains ovules?",
+    "question_hi": "स्त्रीकेसर का कौन सा भाग आधार पर फूला हुआ होता है और जिसमें बीजांड (Ovules) होते हैं?",
+    "options_en": [
+      "Stigma",
+      "Filament",
+      "Style",
+      "Ovary"
+    ],
+    "options_hi": [
+      "वर्तिकाग्र",
+      "तंतु",
+      "वर्तिका",
+      "अंडाशय (Ovary)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The swollen bottom part of the pistil is the ovary; inside it lie ovules, each containing an egg cell.",
+    "explanation_hi": "स्त्रीकेसर का निचला फूला हुआ भाग अंडाशय होता है, जिसके भीतर बीजांड होते हैं और प्रत्येक बीजांड में एक अंड कोशिका होती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which sticky terminal part of the pistil receives pollen grains during pollination?",
+    "question_hi": "परागण के समय स्त्रीकेसर का कौन सा चिपचिपा शीर्ष भाग परागकणों को ग्रहण करता है?",
+    "options_en": [
+      "Stigma",
+      "Sepal",
+      "Ovary",
+      "Anther"
+    ],
+    "options_hi": [
+      "वर्तिकाग्र (Stigma)",
+      "बाह्यदल",
+      "अंडाशय",
+      "परागकोश"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The stigma at the tip of the style is often sticky so that pollen grains adhere to it easily.",
+    "explanation_hi": "वर्तिका के शीर्ष पर स्थित वर्तिकाग्र प्रायः चिपचिपा होता है ताकि परागकण उस पर आसानी से चिपक सकें।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is a flower called when it contains EITHER stamens OR pistil, but not both?",
+    "question_hi": "जब किसी पुष्प में या तो केवल पुंकेसर या केवल स्त्रीकेसर उपस्थित हो (दोनों नहीं), तो उसे क्या कहते हैं?",
+    "options_en": [
+      "Bisexual flower",
+      "Complete flower",
+      "Unisexual flower",
+      "Sterile flower"
+    ],
+    "options_hi": [
+      "उभयलिंगी पुष्प",
+      "पूर्ण पुष्प",
+      "एकलिंगी पुष्प (Unisexual flower)",
+      "बंध्य पुष्प"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A flower having only stamens or only pistil is called a unisexual flower.",
+    "explanation_hi": "जिस पुष्प में केवल पुंकेसर अथवा केवल स्त्रीकेसर में से कोई एक जननांग होता है, उसे एकलिंगी पुष्प कहते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which pair of plants bears unisexual flowers?",
+    "question_hi": "निम्नलिखित में से पौधों का कौन सा युग्म एकलिंगी पुष्प धारण करता है?",
+    "options_en": [
+      "Pea and Rose",
+      "China rose and Petunia",
+      "Hibiscus and Mustard",
+      "Papaya and Watermelon"
+    ],
+    "options_hi": [
+      "मटर और गुलाब",
+      "चाइना रोज और पिटूनिया",
+      "गुड़हल और सरसों",
+      "पपीता और तरबूज"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Papaya and watermelon are NCERT examples of plants with unisexual flowers.",
+    "explanation_hi": "NCERT के अनुसार पपीता और तरबूज एकलिंगी पुष्प वाले पौधों के उदाहरण हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which pair of plants bears bisexual (hermaphrodite) flowers having both stamens and pistil?",
+    "question_hi": "निम्नलिखित में से किस युग्म के पौधों में उभयलिंगी पुष्प (पुंकेसर और स्त्रीकेसर दोनों) पाए जाते हैं?",
+    "options_en": [
+      "Date palm and Papaya",
+      "Hibiscus and Mustard",
+      "Papaya and Watermelon",
+      "Cucumber and Maize"
+    ],
+    "options_hi": [
+      "खजूर और पपीता",
+      "गुड़हल और सरसों",
+      "पपीता और तरबूज",
+      "खीरा और मक्का"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Hibiscus (China rose) and mustard flowers contain both stamens and pistil, making them bisexual.",
+    "explanation_hi": "गुड़हल और सरसों के फूलों में पुंकेसर तथा स्त्रीकेसर दोनों उपस्थित होते हैं, अतः ये उभयलिंगी पुष्प हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the main function of brightly coloured petals in many flowers?",
+    "question_hi": "अनेक फूलों में चमकीली रंगीन पंखुड़ियों (दलों) का मुख्य कार्य क्या होता है?",
+    "options_en": [
+      "To absorb mineral salts from soil",
+      "To store starch underground",
+      "To attract insects and birds for pollination",
+      "To synthesize chlorophyll for roots"
+    ],
+    "options_hi": [
+      "मिट्टी से खनिज लवण अवशोषित करना",
+      "भूमिगत रूप से स्टार्च संचित करना",
+      "परागण के लिए कीटों और पक्षियों को आकर्षित करना",
+      "जड़ों के लिए क्लोरोफिल बनाना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Brightly coloured petals (and nectar/scent) attract pollinating agents such as bees, butterflies, and birds.",
+    "explanation_hi": "चमकीली पंखुड़ियाँ (तथा मकरंद व सुगंध) मधुमक्खियों, तितलियों और पक्षियों जैसे परागण कारकों को आकर्षित करती हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the primary role of the green outer sepals in a flower bud?",
+    "question_hi": "पुष्प की कली अवस्था में बाहर स्थित हरे बाह्यदलों (Sepals) का मुख्य कार्य क्या होता है?",
+    "options_en": [
+      "To form the fruit wall",
+      "To release pollen grains",
+      "To produce female gametes",
+      "To protect the inner floral parts during the bud stage"
+    ],
+    "options_hi": [
+      "फल की भित्ति बनाना",
+      "परागकण मुक्त करना",
+      "मादा युग्मक बनाना",
+      "कली अवस्था में पुष्प के भीतरी भागों की रक्षा करना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Sepals form the outermost green whorl (calyx) that encloses and protects the unopened flower bud.",
+    "explanation_hi": "बाह्यदल पुष्प का सबसे बाहरी हरा चक्र है जो कली की अवस्था में भीतरी कोमल भागों को ढककर उनकी रक्षा करता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Where is the female gamete (egg cell) located inside the flower?",
+    "question_hi": "पुष्प के भीतर मादा युग्मक (अंड कोशिका) कहाँ स्थित होती है?",
+    "options_en": [
+      "Inside the filament",
+      "Inside the ovule within the ovary",
+      "Inside the anther sac",
+      "On the tip of the sepal"
+    ],
+    "options_hi": [
+      "पुंकेसर के तंतु में",
+      "अंडाशय के भीतर स्थित बीजांड में",
+      "परागकोश की थैली में",
+      "बाह्यदल के सिरे पर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The ovary contains one or more ovules, and each ovule houses a female germ-cell (egg cell).",
+    "explanation_hi": "अंडाशय में एक या अधिक बीजांड होते हैं, और प्रत्येक बीजांड के अंदर एक मादा जनन कोशिका (अंड कोशिका) होती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which elongated part connects the stigma to the ovary in a pistil?",
+    "question_hi": "स्त्रीकेसर में कौन सा लंबा भाग वर्तिकाग्र को अंडाशय से जोड़ता है?",
+    "options_en": [
+      "Style",
+      "Filament",
+      "Pedicel",
+      "Thalamus"
+    ],
+    "options_hi": [
+      "वर्तिका (Style)",
+      "तंतु",
+      "पुष्पवृंत",
+      "पुष्पासन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The style is the middle elongated tube connecting the receptive stigma at the top to the basal ovary.",
+    "explanation_hi": "वर्तिका मध्य का लंबा नलिकाकार भाग है जो ऊपर स्थित वर्तिकाग्र को नीचे अंडाशय से जोड़ता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If all stamens are removed from a bisexual flower before anther dehiscence, can it still form a fruit if pollinated from another flower?",
+    "question_hi": "यदि किसी उभयलिंगी पुष्प से परागकोश फटने से पहले सभी पुंकेसर हटा दिए जाएँ, तो क्या दूसरे पुष्प के परागकण मिलने पर वह फल बना सकता है?",
+    "options_en": [
+      "No, because ovary turns into leaf",
+      "Yes, because sepals produce seeds directly",
+      "No, because petals fall off instantly",
+      "Yes, because the pistil (carpel) is still intact to receive foreign pollen"
+    ],
+    "options_hi": [
+      "नहीं, क्योंकि अंडाशय पत्ती में बदल जाता है",
+      "हाँ, क्योंकि बाह्यदल सीधे बीज बनाते हैं",
+      "नहीं, क्योंकि पंखुड़ियाँ तुरंत गिर जाती हैं",
+      "हाँ, क्योंकि अन्य पुष्प के परागकण ग्रहण करने के लिए स्त्रीकेसर अभी भी सुरक्षित है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Removing stamens (emasculation) only removes the male part; the intact pistil can undergo cross-pollination and fertilization to form seeds and fruit.",
+    "explanation_hi": "पुंकेसर हटाने से केवल नर भाग हटता है; सुरक्षित स्त्रीकेसर पर पर-परागण और निषेचन द्वारा बीज व फल बन सकते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why are pollen grains usually produced in much larger numbers than ovules in flowering plants?",
+    "question_hi": "पुष्पी पादपों में परागकण सामान्यतः बीजांडों की तुलना में बहुत अधिक संख्या में क्यों बनते हैं?",
+    "options_en": [
+      "Because many pollen grains are lost during transfer to the stigma",
+      "Because pollen grains convert into leaves",
+      "Because pollen grains are eaten by roots",
+      "Because each ovule needs 1000 pollen grains to fuse"
+    ],
+    "options_hi": [
+      "क्योंकि वर्तिकाग्र तक स्थानांतरण के दौरान बहुत से परागकण नष्ट या व्यर्थ हो जाते हैं",
+      "क्योंकि परागकण पत्तियों में बदल जाते हैं",
+      "क्योंकि जड़ें परागकणों को खा जाती हैं",
+      "क्योंकि एक बीजांड के संलयन हेतु 1000 परागकण चाहिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Transfer of pollen by wind, water, or animals entails heavy loss, so plants produce vast numbers of pollen grains to ensure fertilization.",
+    "explanation_hi": "वायु, जल या कीटों द्वारा परागकणों के स्थानांतरण में अधिकांश परागकण नष्ट हो जाते हैं, अतः निषेचन सुनिश्चित करने के लिए ये बड़ी संख्या में बनते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which term refers collectively to all the stamens of a flower?",
+    "question_hi": "पुष्प के सभी पुंकेसरों के समूह (चक्र) को सामूहिक रूप से क्या कहा जाता है?",
+    "options_en": [
+      "Gynoecium",
+      "Androecium",
+      "Calyx",
+      "Corolla"
+    ],
+    "options_hi": [
+      "जायांग (Gynoecium)",
+      "पुमंग (Androecium)",
+      "बाह्यदलपुंज",
+      "दलपुंज"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Androecium is the male floral whorl composed of stamens, while gynoecium is the female whorl of carpels/pistils.",
+    "explanation_hi": "पुमंग (Androecium) पुंकेसरों का नर चक्र है, जबकि जायांग (Gynoecium) स्त्रीकेसरों का मादा चक्र है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which of the following flowers cannot perform self-pollination?",
+    "question_hi": "निम्नलिखित में से कौन सा पुष्प स्व-परागण (Self-pollination) नहीं कर सकता है?",
+    "options_en": [
+      "A bisexual flower such as mustard",
+      "A bisexual flower such as hibiscus",
+      "A unisexual flower such as papaya",
+      "A bisexual flower such as pea"
+    ],
+    "options_hi": [
+      "उभयलिंगी पुष्प जैसे सरसों",
+      "उभयलिंगी पुष्प जैसे गुड़हल",
+      "एकलिंगी पुष्प जैसे पपीता",
+      "उभयलिंगी पुष्प जैसे मटर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A unisexual flower possesses either stamens or pistil, so pollen must come from another flower (cross-pollination).",
+    "explanation_hi": "एकलिंगी पुष्प में केवल नर या केवल मादा जननांग होता है, इसलिए उसमें स्व-परागण संभव नहीं है और पर-परागण ही होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the transfer of pollen grains from the anther to the stigma of a flower called?",
+    "question_hi": "किसी पुष्प के परागकोश से परागकणों का वर्तिकाग्र तक स्थानांतरण क्या कहलाता है?",
+    "options_en": [
+      "Pollination",
+      "Fertilization",
+      "Germination",
+      "Transpiration"
+    ],
+    "options_hi": [
+      "परागण (Pollination)",
+      "निषेचन (Fertilization)",
+      "अंकुरण",
+      "वाष्पोत्सर्जन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Pollination is the transfer of pollen grains from the anther to the stigma prior to fertilization.",
+    "explanation_hi": "निषेचन से पूर्व परागकोश से परागकणों के वर्तिकाग्र तक पहुँचने की प्रक्रिया को परागण कहते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the difference between self-pollination and cross-pollination?",
+    "question_hi": "स्व-परागण और पर-परागण के बीच क्या अंतर है?",
+    "options_en": [
+      "Self-pollination forms fruits without seeds",
+      "Cross-pollination occurs only in fungi",
+      "Self-pollination occurs within the same flower, while cross-pollination occurs between two different flowers",
+      "Self-pollination needs wind, cross-pollination needs roots"
+    ],
+    "options_hi": [
+      "स्व-परागण से बिना बीज के फल बनते हैं",
+      "पर-परागण केवल कवकों में होता है",
+      "स्व-परागण एक ही पुष्प में होता है, जबकि पर-परागण दो अलग-अलग पुष्पों के बीच होता है",
+      "स्व-परागण में वायु चाहिए, पर-परागण में जड़ें"
+    ],
+    "correct_index": 2,
+    "explanation_en": "If pollen lands on the stigma of the same flower, it is self-pollination; if it is transferred from one flower to another, it is cross-pollination.",
+    "explanation_hi": "यदि परागकण उसी पुष्प के वर्तिकाग्र पर गिरते हैं तो स्व-परागण और यदि एक पुष्प से दूसरे पुष्प पर जाते हैं तो पर-परागण कहलाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which external agents help in cross-pollination between flowers?",
+    "question_hi": "दो पुष्पों के बीच पर-परागण कराने में कौन से बाह्य कारक (अभिकर्मक) सहायता करते हैं?",
+    "options_en": [
+      "Sunlight and moonlight",
+      "Wind, water, and animals (such as insects and birds)",
+      "Soil bacteria and earthworms only",
+      "Xylem and phloem vessels"
+    ],
+    "options_hi": [
+      "सूर्य का प्रकाश और चंद्रमा का प्रकाश",
+      "वायु, जल तथा प्राणी (जैसे कीट और पक्षी)",
+      "केवल मृदा जीवाणु और केंचुए",
+      "जाइलम और फ्लोएम वाहिकाएँ"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Abiotic agents (wind, water) and biotic agents (insects, birds, bats) carry pollen from one flower to another.",
+    "explanation_hi": "वायु, जल तथा कीट, पक्षी जैसे प्राणी परागकणों को एक पुष्प से दूसरे पुष्प तक ले जाकर पर-परागण में सहायता करते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "After a compatible pollen grain lands on the stigma, what structure grows out of it to reach the ovule?",
+    "question_hi": "उपयुक्त परागकण के वर्तिकाग्र पर गिरने के बाद बीजांड तक पहुँचने के लिए उससे कौन सी संरचना निकलती है?",
+    "options_en": [
+      "Root hair",
+      "Flagellum",
+      "Tendril",
+      "Pollen tube"
+    ],
+    "options_hi": [
+      "मूल रोम",
+      "कशाभिका",
+      "प्रतान",
+      "पराग नलिका (Pollen tube)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A pollen tube grows out of the pollen grain and travels down through the style to reach the ovule inside the ovary.",
+    "explanation_hi": "परागकण से एक पराग नलिका विकसित होती है जो वर्तिका से होते हुए अंडाशय में स्थित बीजांड तक पहुँचती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "The growth of the pollen tube towards the ovule is an example of which plant movement?",
+    "question_hi": "पराग नलिका का बीजांड की ओर वृद्धि करना किस प्रकार की पादप गति का उदाहरण है?",
+    "options_en": [
+      "Geotropism",
+      "Thigmotropism",
+      "Chemotropism",
+      "Phototropism"
+    ],
+    "options_hi": [
+      "गुरुत्वानुवर्तन",
+      "स्पर्शानुवर्तन",
+      "रसायनानुवर्तन (Chemotropism)",
+      "प्रकाशानुवर्तन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The pollen tube grows downward through the style in response to chemical signals secreted by the ovule, demonstrating chemotropism.",
+    "explanation_hi": "पराग नलिका बीजांड द्वारा स्रावित रासायनिक पदार्थों के आकर्षण के कारण वर्तिका में नीचे की ओर बढ़ती है, जो रसायनानुवर्तन का उदाहरण है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In a flowering plant, after fertilization, which part develops into the seed?",
+    "question_hi": "पुष्पी पादप में निषेचन के पश्चात कौन सा भाग बीज (Seed) में विकसित होता है?",
+    "options_en": [
+      "Stigma",
+      "Ovule",
+      "Ovary",
+      "Petal"
+    ],
+    "options_hi": [
+      "वर्तिकाग्र",
+      "बीजांड (Ovule)",
+      "अंडाशय",
+      "पंखुड़ी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "After fertilization, the zygote divides to form an embryo inside the ovule, and the ovule develops a tough coat and becomes a seed.",
+    "explanation_hi": "निषेचन के बाद बीजांड में भ्रूण बनता है और बीजांड एक कठोर आवरण विकसित करके बीज में परिवर्तित हो जाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In a flowering plant, which part grows rapidly and ripens to form the fruit after fertilization?",
+    "question_hi": "निषेचन के बाद पुष्प का कौन सा भाग तेजी से बढ़कर पकता है और फल (Fruit) बनाता है?",
+    "options_en": [
+      "Anther",
+      "Sepal",
+      "Style",
+      "Ovary"
+    ],
+    "options_hi": [
+      "परागकोश",
+      "बाह्यदल",
+      "वर्तिका",
+      "अंडाशय (Ovary)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Following fertilization, the ovary swells and ripens into a fruit enclosing the seeds.",
+    "explanation_hi": "निषेचन के पश्चात अंडाशय तेजी से वृद्धि करता है और परिपक्व होकर फल बन जाता है, जिसके भीतर बीज होते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What usually happens to the petals, sepals, stamens, style, and stigma after fertilization in most flowers?",
+    "question_hi": "अधिकांश पुष्पों में निषेचन के बाद पंखुड़ियाँ, बाह्यदल, पुंकेसर, वर्तिका और वर्तिकाग्र का सामान्यतः क्या होता है?",
+    "options_en": [
+      "They shrivel and fall off",
+      "They turn into pollen grains",
+      "They swell into extra seeds",
+      "They grow into roots"
+    ],
+    "options_hi": [
+      "वे मुरझाकर गिर जाते हैं",
+      "वे परागकण बन जाते हैं",
+      "वे अतिरिक्त बीजों में फूल जाते हैं",
+      "वे जड़ों में बदल जाते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Once fertilization occurs, petals, sepals, stamens, style, and stigma have completed their functions and usually dry up and fall off.",
+    "explanation_hi": "निषेचन के बाद बाह्यदल, पंखुड़ी, पुंकेसर, वर्तिका और वर्तिकाग्र प्रायः सूखकर झड़ जाते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What does a mature seed contain inside its protective seed coat?",
+    "question_hi": "एक परिपक्व बीज के सुरक्षात्मक आवरण के भीतर क्या उपस्थित होता है?",
+    "options_en": [
+      "Mature fruits",
+      "The future plant (embryo) and stored food in cotyledons",
+      "Pollen tubes only",
+      "Only empty air"
+    ],
+    "options_hi": [
+      "परिपक्व फल",
+      "भावी पौधा (भ्रूण) और बीजपत्रों में संचित भोजन",
+      "केवल पराग नलिकाएँ",
+      "केवल खाली हवा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A seed contains the embryo (with plumule and radicle) and food reserves stored in cotyledons (or endosperm) for early growth.",
+    "explanation_hi": "बीज के भीतर भावी पौधा (भ्रूण) तथा प्रारंभिक वृद्धि के लिए बीजपत्रों में संचित भोजन होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "During seed germination, which part of the embryo develops into the future root?",
+    "question_hi": "बीज अंकुरण के दौरान भ्रूण का कौन सा भाग भावी जड़ (Root) के रूप में विकसित होता है?",
+    "options_en": [
+      "Plumule",
+      "Cotyledon",
+      "Seed coat",
+      "Radicle"
+    ],
+    "options_hi": [
+      "प्रांकुर (Plumule)",
+      "बीजपत्र",
+      "बीजचोल",
+      "मूलांकुर (Radicle)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In a germinating seed, the radicle grows downward to form the root system.",
+    "explanation_hi": "अंकुरण के समय भ्रूण का मूलांकुर (Radicle) नीचे की ओर बढ़कर जड़ तंत्र का निर्माण करता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "During seed germination, which part of the embryo grows into the future shoot (stem and leaves)?",
+    "question_hi": "बीज अंकुरण के समय भ्रूण का कौन सा भाग भावी प्ररोह (तना और पत्तियाँ) बनाता है?",
+    "options_en": [
+      "Plumule",
+      "Testa",
+      "Hilum",
+      "Radicle"
+    ],
+    "options_hi": [
+      "प्रांकुर (Plumule)",
+      "बीजचोल",
+      "नाभिका",
+      "मूलांकुर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The plumule is the embryonic shoot tip that grows upward to produce the stem and leaves.",
+    "explanation_hi": "प्रांकुर (Plumule) भ्रूण का वह भाग है जो ऊपर की ओर बढ़कर तना और पत्तियाँ (प्ररोह) बनाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the role of cotyledons during the germination of soaked Bengal gram (chana) seeds?",
+    "question_hi": "भीगे हुए चने के बीज के अंकुरण के दौरान बीजपत्रों (Cotyledons) की क्या भूमिका होती है?",
+    "options_en": [
+      "They absorb sunlight before leaves appear",
+      "They perform pollination",
+      "They store food and supply nutrients to the growing embryo",
+      "They anchor the tree in wind"
+    ],
+    "options_hi": [
+      "वे पत्तियों के आने से पहले प्रकाश संश्लेषण करते हैं",
+      "वे परागण करते हैं",
+      "वे भोजन संचित करते हैं और बढ़ते हुए भ्रूण को पोषण प्रदान करते हैं",
+      "वे हवा में पेड़ को स्थिर रखते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Cotyledons serve as food stores that nourish the developing radicle and plumule until green leaves can photosynthesize.",
+    "explanation_hi": "बीजपत्र संचित भोजन के भंडार होते हैं जो हरी पत्तियाँ बनने तक बढ़ते हुए मूलांकुर और प्रांकुर को पोषण देते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the process of development of a seedling from a seed under appropriate conditions called?",
+    "question_hi": "उपयुक्त परिस्थितियों में बीज के नवोद्भिद (नन्हे पौधे) में विकसित होने की प्रक्रिया को क्या कहते हैं?",
+    "options_en": [
+      "Pollination",
+      "Fragmentation",
+      "Ovulation",
+      "Germination"
+    ],
+    "options_hi": [
+      "परागण",
+      "खंडन",
+      "अंडोत्सर्ग",
+      "अंकुरण (Germination)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Germination is the process by which the dormant embryo inside a seed resumes growth into a seedling when water, oxygen, and warmth are available.",
+    "explanation_hi": "जल, ऑक्सीजन और उपयुक्त ताप मिलने पर बीज में उपस्थित भ्रूण का नवोद्भिद (पौधे) में विकसित होना अंकुरण कहलाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which set of conditions is essential for normal seed germination?",
+    "question_hi": "बीज के सामान्य अंकुरण के लिए निम्नलिखित में से किन परिस्थितियों का समूह आवश्यक है?",
+    "options_en": [
+      "Water, oxygen, and suitable temperature",
+      "Pollen, nectar, and insects",
+      "Dry air and sub-zero frost",
+      "Darkness, boiling water, and salt"
+    ],
+    "options_hi": [
+      "जल (नमी), ऑक्सीजन और उपयुक्त तापमान",
+      "परागकण, मकरंद और कीट",
+      "शुष्क हवा और शून्य से नीचे का पाला",
+      "अंधेरा, उबलता पानी और नमक"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Seeds require moisture to activate enzymes, oxygen for respiration, and appropriate warmth to germinate.",
+    "explanation_hi": "अंकुरण के लिए एंजाइमों की सक्रियता हेतु जल, श्वसन हेतु ऑक्सीजन तथा उपयुक्त तापमान अनिवार्य होते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "How does a male germ-cell inside a pollen grain reach the female germ-cell inside the ovule?",
+    "question_hi": "परागकण में स्थित नर जनन कोशिका बीजांड के भीतर स्थित मादा जनन कोशिका तक कैसे पहुँचती है?",
+    "options_en": [
+      "Through the green sepals",
+      "By swimming through xylem vessels",
+      "Through the pollen tube growing down the style into the ovary",
+      "By flying in the wind directly into the ovary"
+    ],
+    "options_hi": [
+      "हरे बाह्यदलों के माध्यम से",
+      "जाइलम वाहिकाओं में तैरकर",
+      "वर्तिका से होकर अंडाशय की ओर बढ़ती हुई पराग नलिका द्वारा",
+      "हवा में उड़कर सीधे अंडाशय में प्रवेश करके"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The pollen grain germinates on the stigma to form a pollen tube that carries the male germ-cell through the style to the ovule.",
+    "explanation_hi": "वर्तिकाग्र पर अंकुरित परागकण से निकली पराग नलिका नर जनन कोशिका को वर्तिका से होते हुए बीजांड तक ले जाती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the correct chronological order of reproductive events in a flowering plant?",
+    "question_hi": "पुष्पी पादप में लैंगिक जनन की घटनाओं का सही कालानुक्रमिक क्रम क्या है?",
+    "options_en": [
+      "Fertilization -> Pollination -> Seed formation -> Flower opening",
+      "Pollination -> Fertilization -> Embryo formation -> Seed and Fruit formation",
+      "Germination -> Pollination -> Fertilization -> Gamete formation",
+      "Seed formation -> Pollination -> Fertilization -> Embryo"
+    ],
+    "options_hi": [
+      "निषेचन -> परागण -> बीज निर्माण -> फूल खिलना",
+      "परागण -> निषेचन -> भ्रूण निर्माण -> बीज और फल का निर्माण",
+      "अंकुरण -> परागण -> निषेचन -> युग्मक निर्माण",
+      "बीज निर्माण -> परागण -> निषेचन -> भ्रूण"
+    ],
+    "correct_index": 1,
+    "explanation_en": "First pollen reaches the stigma (pollination), then gametes fuse (fertilization), forming a zygote/embryo, after which the ovule becomes seed and ovary becomes fruit.",
+    "explanation_hi": "पहले परागकण वर्तिकाग्र पर आते हैं (परागण), फिर युग्मकों का संलयन (निषेचन) होता है, भ्रूण बनता है और अंततः बीजांड बीज तथा अंडाशय फल में बदलता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why are wind-pollinated flowers (such as maize or grasses) generally dull-coloured and without nectar?",
+    "question_hi": "वायु-परागित पुष्प (जैसे मक्का या घास) सामान्यतः फीके रंग के और मकरंद-रहित क्यों होते हैं?",
+    "options_en": [
+      "Because they do not need to attract insects or birds for pollination",
+      "Because they do not form pollen grains",
+      "Because they live only underwater",
+      "Because they have no DNA"
+    ],
+    "options_hi": [
+      "क्योंकि उन्हें परागण के लिए कीटों या पक्षियों को आकर्षित करने की आवश्यकता नहीं होती",
+      "क्योंकि वे परागकण नहीं बनाते",
+      "क्योंकि वे केवल पानी के नीचे उगते हैं",
+      "क्योंकि उनमें DNA नहीं होता"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Wind-pollinated flowers rely on air currents rather than animals, so they invest energy in producing abundant light pollen instead of bright petals or nectar.",
+    "explanation_hi": "वायु-परागित पुष्प हवा पर निर्भर करते हैं, अतः वे आकर्षक पंखुड़ियों या मकरंद पर ऊर्जा खर्च करने के बजाय भारी मात्रा में हल्के परागकण बनाते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which structure protects the ovule's developing embryo after turning into a seed?",
+    "question_hi": "बीज बनने के बाद विकासशील भ्रूण की रक्षा कौन सी संरचना करती है?",
+    "options_en": [
+      "Pollen tube",
+      "Tough seed coat",
+      "Stigma",
+      "Anther wall"
+    ],
+    "options_hi": [
+      "पराग नलिका",
+      "कठोर बीजावरण (Seed coat)",
+      "वर्तिकाग्र",
+      "परागकोश भित्ति"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The ovule develops a tough outer seed coat that protects the enclosed embryo against mechanical injury and drying.",
+    "explanation_hi": "बीजांड के चारों ओर एक कठोर बीजावरण बन जाता है जो भीतर के भ्रूण को यांत्रिक क्षति और सूखने से बचाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "When a Bengal gram (chana) seed is split open after soaking overnight, the tiny miniature plant axis seen between the two cotyledons is the:",
+    "question_hi": "रात भर भिगोए गए चने के बीज को खोलने पर दोनों बीजपत्रों के बीच दिखने वाली नन्हे पौधे की अक्ष क्या कहलाती है?",
+    "options_en": [
+      "Sporangium",
+      "Anther",
+      "Embryo (with plumule and radicle)",
+      "Ovary wall"
+    ],
+    "options_hi": [
+      "बीजाणुधानी",
+      "परागकोश",
+      "भ्रूण (प्रांकुर और मूलांकुर सहित)",
+      "अंडाशय भित्ति"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Soaked dicot seeds like gram clearly reveal two fleshy cotyledons attached to the embryonic axis bearing a plumule and a radicle.",
+    "explanation_hi": "भीगे हुए चने को खोलने पर दो मांसल बीजपत्रों के बीच भ्रूण स्पष्ट दिखता है, जिसके ऊपरी सिरे पर प्रांकुर और निचले सिरे पर मूलांकुर होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In flowering plants, why is cross-pollination often favoured by nature over self-pollination?",
+    "question_hi": "पुष्पी पादपों में प्रकृति द्वारा स्व-परागण की अपेक्षा पर-परागण को प्रायः अधिक महत्व क्यों दिया जाता है?",
+    "options_en": [
+      "It eliminates the need for ovaries",
+      "It stops fruit ripening",
+      "It makes plants stop growing roots",
+      "It mixes genetic traits from two different plants, increasing genetic diversity in seeds"
+    ],
+    "options_hi": [
+      "यह अंडाशय की आवश्यकता समाप्त करता है",
+      "यह फल पकने को रोकता है",
+      "यह पौधों की जड़ों का बढ़ना रोकता है",
+      "यह दो अलग-अलग पौधों के आनुवंशिक गुणों को मिलाता है, जिससे बीजों में विविधता बढ़ती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Cross-pollination combines DNA from two different parent plants, generating healthier, more adaptable offspring.",
+    "explanation_hi": "पर-परागण से दो भिन्न पौधों का DNA संयोजित होता है, जिससे संतति में आनुवंशिक विविधता और अनुकूलन क्षमता बढ़ती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the period during adolescence when the rate of general body growth slows down and reproductive tissues begin to mature called?",
+    "question_hi": "किशोरावस्था की वह अवधि जब सामान्य शारीरिक वृद्धि की दर धीमी होने लगती है और जनन ऊतक परिपक्व होना प्रारंभ करते हैं, क्या कहलाती है?",
+    "options_en": [
+      "Menopause",
+      "Puberty",
+      "Gestation",
+      "Infancy"
+    ],
+    "options_hi": [
+      "रजोनिवृत्ति",
+      "यौवनारंभ (Puberty)",
+      "गर्भावस्था",
+      "शैशवावस्था"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Puberty is the stage of human development during adolescence when sexual maturity begins and reproductive organs start functioning.",
+    "explanation_hi": "यौवनारंभ (Puberty) किशोरावस्था की वह अवस्था है जब सामान्य शारीरिक वृद्धि धीमी पड़ती है और जनन अंग परिपक्व होकर कार्य करना आरंभ करते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which change during puberty is common to BOTH boys and girls?",
+    "question_hi": "यौवनारंभ के दौरान कौन सा परिवर्तन लड़कों और लड़कियों दोनों में समान रूप से दिखाई देता है?",
+    "options_en": [
+      "Deepening of voice and beard growth",
+      "Beginning of menstruation",
+      "Enlargement of breasts",
+      "Growth of hair in armpits and genital area, and oily skin/pimples"
+    ],
+    "options_hi": [
+      "आवाज का भारी होना और दाढ़ी-मूँछ निकलना",
+      "रजोधर्म (मासिक धर्म) का प्रारंभ",
+      "स्तनों के आकार में वृद्धि",
+      "बगल तथा जननांग क्षेत्र में बालों का उगना और त्वचा का तैलीय होकर मुँहासे निकलना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Appearance of pubic and axillary hair, increased oil secretion leading to pimples, and heightened self-awareness occur in both boys and girls.",
+    "explanation_hi": "बगल और जननांग के पास बालों का आना, त्वचा का तैलीय होना व मुँहासे निकलना लड़कों और लड़कियों दोनों में होने वाले सामान्य परिवर्तन हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which secondary sexual changes are specific to boys during puberty?",
+    "question_hi": "यौवनारंभ के दौरान लड़कों में होने वाले विशिष्ट द्वितीयक लैंगिक परिवर्तन कौन से हैं?",
+    "options_en": [
+      "Loss of muscle mass",
+      "Development of mammary glands and menstruation",
+      "Growth of facial hair (beard and moustache) and cracking/deepening of voice",
+      "Broadening of pelvic hips only"
+    ],
+    "options_hi": [
+      "मांसपेशियों के द्रव्यमान में कमी",
+      "स्तन ग्रंथियों का विकास और रजोधर्म",
+      "चेहरे पर दाढ़ी-मूँछ उगना तथा आवाज का फटना/भारी होना",
+      "केवल श्रोणि (कूल्हों) का चौड़ा होना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Under the influence of testosterone, boys develop facial hair, broader shoulders, and a deeper voice.",
+    "explanation_hi": "टेस्टोस्टेरोन हार्मोन के प्रभाव से लड़कों में दाढ़ी-मूँछ उगती है, कंधे चौड़े होते हैं और आवाज भारी होने लगती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which organ produces the male germ-cells (sperms) in humans?",
+    "question_hi": "मनुष्य में नर जनन कोशिकाओं (शुक्राणुओं) का निर्माण किस अंग में होता है?",
+    "options_en": [
+      "Testes",
+      "Prostate gland",
+      "Vas deferens",
+      "Urinary bladder"
+    ],
+    "options_hi": [
+      "वृषण (Testes)",
+      "प्रोस्टेट ग्रंथि",
+      "शुक्रवाहिनी",
+      "मूत्राशय"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A pair of testes are the primary male reproductive organs where sperms are formed.",
+    "explanation_hi": "एक जोड़ी वृषण (Testes) मुख्य नर जननांग हैं, जिनमें शुक्राणुओं का निर्माण होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why are the testes located outside the abdominal cavity in the scrotum?",
+    "question_hi": "मनुष्य में वृषण उदर गुहा के बाहर वृषणकोश (Scrotum) में क्यों स्थित होते हैं?",
+    "options_en": [
+      "To expose sperms to sunlight",
+      "To connect directly to the stomach",
+      "Because there is no space inside the abdomen",
+      "Because sperm formation requires a temperature lower than the normal internal body temperature"
+    ],
+    "options_hi": [
+      "शुक्राणुओं को सूर्य का प्रकाश देने के लिए",
+      "सीधे आमाशय से जुड़ने के लिए",
+      "क्योंकि उदर के भीतर जगह नहीं होती",
+      "क्योंकि शुक्राणु निर्माण के लिए शरीर के सामान्य आंतरिक तापमान से कम तापमान की आवश्यकता होती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Spermatogenesis requires a temperature about 2–2.5 °C lower than core body temperature (37 °C), which is maintained inside the scrotum.",
+    "explanation_hi": "शुक्राणु उत्पादन के लिए शरीर के सामान्य तापमान (37 °C) से लगभग 2–2.5 °C कम ताप आवश्यक होता है, जो वृषणकोश में बना रहता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which male sex hormone is secreted by the testes?",
+    "question_hi": "वृषण द्वारा स्रावित नर लिंग हार्मोन कौन सा है?",
+    "options_en": [
+      "Insulin",
+      "Estrogen",
+      "Testosterone",
+      "Progesterone"
+    ],
+    "options_hi": [
+      "इंसुलिन",
+      "एस्ट्रोजेन",
+      "टेस्टोस्टेरोन (Testosterone)",
+      "प्रोजेस्टेरोन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Testes secrete testosterone, which regulates sperm formation and brings about secondary sexual changes in boys at puberty.",
+    "explanation_hi": "वृषण टेस्टोस्टेरोन हार्मोन स्रावित करते हैं, जो शुक्राणु निर्माण को नियंत्रित करता है और लड़कों में यौवनारंभ के लक्षण लाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which tube delivers sperms from the testes towards the urethra?",
+    "question_hi": "कौन सी नलिका वृषण से शुक्राणुओं को मूत्रमार्ग की ओर ले जाती है?",
+    "options_en": [
+      "Vas deferens",
+      "Fallopian tube",
+      "Ureter",
+      "Trachea"
+    ],
+    "options_hi": [
+      "शुक्रवाहिनी (Vas deferens)",
+      "डिंबवाहिनी (फैलोपियन ट्यूब)",
+      "मूत्रवाहिनी",
+      "श्वासनली"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The vas deferens carries sperms from each testis upward, loops over the urinary bladder, and joins the duct from the seminal vesicle to enter the urethra.",
+    "explanation_hi": "शुक्रवाहिनी प्रत्येक वृषण से शुक्राणुओं को ले जाकर मूत्राशय के ऊपर से घूमती हुई शुक्राशय की वाहिनी से मिलकर मूत्रमार्ग में खुलती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which glands add their fluid secretions to sperms along the vas deferens path to provide nutrition and ease transport?",
+    "question_hi": "शुक्रवाहिनी के मार्ग में कौन सी ग्रंथियाँ शुक्राणुओं में अपना तरल स्राव मिलाती हैं ताकि उन्हें पोषण और परिवहन में सुगमता मिले?",
+    "options_en": [
+      "Salivary glands and Pancreas",
+      "Prostate gland and Seminal vesicles",
+      "Pituitary and Pineal glands",
+      "Thyroid and Adrenal glands"
+    ],
+    "options_hi": [
+      "लार ग्रंथियाँ और अग्न्याशय",
+      "प्रोस्टेट ग्रंथि और शुक्राशय (Seminal vesicles)",
+      "पीयूष और पीनियल ग्रंथि",
+      "थायरॉयड और एड्रिनल ग्रंथि"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The seminal vesicles and prostate gland secrete seminal fluid that nourishes sperms and provides a liquid medium for swimming.",
+    "explanation_hi": "शुक्राशय और प्रोस्टेट ग्रंथि अपने स्राव शुक्राणुओं में मिलाती हैं, जिससे शुक्राणुओं को पोषण मिलता है और उनका स्थानांतरण आसान होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In human males, which passage serves as a common route for BOTH urine and semen?",
+    "question_hi": "नर मनुष्य में कौन सा मार्ग मूत्र और वीर्य (शुक्राणु) दोनों के बाहर निकलने का उभयनिष्ठ मार्ग है?",
+    "options_en": [
+      "Rectum",
+      "Ureter",
+      "Urethra",
+      "Vas deferens"
+    ],
+    "options_hi": [
+      "मलाशय",
+      "मूत्रवाहिनी",
+      "मूत्रमार्ग (Urethra)",
+      "शुक्रवाहिनी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The urethra passes through the penis and acts as a common passage for both urine from the bladder and semen from the reproductive tract.",
+    "explanation_hi": "मूत्रमार्ग शिश्न से होकर गुजरता है और मूत्राशय से मूत्र तथा जनन मार्ग से वीर्य दोनों के निष्कासन का साझा मार्ग है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What are the main structural parts of a human sperm cell?",
+    "question_hi": "मानव शुक्राणु कोशिका के प्रमुख संरचनात्मक भाग कौन से हैं?",
+    "options_en": [
+      "Head containing genetic material and a long tail for swimming",
+      "Root hair and chloroplast",
+      "Two cotyledons and a plumule",
+      "Thick cellulose wall and vacuole"
+    ],
+    "options_hi": [
+      "आनुवंशिक पदार्थ युक्त शीर्ष (Head) और तैरने के लिए एक लंबी पूँछ (Tail)",
+      "मूल रोम और हरितलवक",
+      "दो बीजपत्र और एक प्रांकुर",
+      "मोटी सेलुलोज भित्ति और धानी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sperms are tiny motile bodies consisting mainly of genetic material (nucleus in the head) and a long tail that helps them swim toward the female germ-cell.",
+    "explanation_hi": "शुक्राणु सूक्ष्म गतिशील कोशिकाएँ हैं जिनमें मुख्यतः आनुवंशिक पदार्थ (शीर्ष में) और एक लंबी पूँछ होती है जो उन्हें मादा युग्मक की ओर तैरने में मदद करती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is semen composed of?",
+    "question_hi": "वीर्य (Semen) किससे मिलकर बना होता है?",
+    "options_en": [
+      "Urine and digestive enzymes",
+      "Sperms plus secretions from seminal vesicles and prostate gland",
+      "Estrogen and bile juice",
+      "Red blood cells and platelets"
+    ],
+    "options_hi": [
+      "मूत्र और पाचक एंजाइम",
+      "शुक्राणु तथा शुक्राशय व प्रोस्टेट ग्रंथि के स्राव",
+      "एस्ट्रोजेन और पित्त रस",
+      "लाल रक्त कोशिकाएँ और बिंबाणु"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Sperms suspended in the nutrient-rich fluid secreted by the seminal vesicles and prostate gland form semen.",
+    "explanation_hi": "शुक्राशय और प्रोस्टेट ग्रंथि द्वारा स्रावित पोषक तरल में तैरते हुए शुक्राणु मिलकर वीर्य (Semen) बनाते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why does the body invest less energy in general height/tissue growth once puberty begins?",
+    "question_hi": "यौवनारंभ होने के बाद शरीर सामान्य लंबाई और ऊतक वृद्धि में तुलनात्मक रूप से कम ऊर्जा क्यों लगाता है?",
+    "options_en": [
+      "Because DNA disappears",
+      "Because bones completely melt",
+      "Because digestion stops",
+      "Because resources are redirected toward maturation of reproductive tissues and sexual maturity"
+    ],
+    "options_hi": [
+      "क्योंकि DNA लुप्त हो जाता है",
+      "क्योंकि हड्डियाँ पूरी तरह घुल जाती हैं",
+      "क्योंकि पाचन बंद हो जाता है",
+      "क्योंकि शरीर के संसाधन जनन ऊतकों के परिपक्वन और लैंगिक परिपक्वता की ओर मोड़ दिए जाते हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In early adolescence, rapid somatic growth occurs; as it nears completion, energy shifts to maturing the specialized reproductive organs.",
+    "explanation_hi": "प्रारंभिक किशोरावस्था में तीव्र शारीरिक वृद्धि के बाद ऊर्जा का उपयोग जनन ऊतकों और अंगों को परिपक्व बनाने में होने लगता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "At roughly what age does puberty generally begin in humans?",
+    "question_hi": "मनुष्यों में यौवनारंभ (Puberty) सामान्यतः किस आयु के आसपास प्रारंभ होता है?",
+    "options_en": [
+      "Around 10–14 years (early teenage)",
+      "At 2 years of age",
+      "At 35 years of age",
+      "At 60 years of age"
+    ],
+    "options_hi": [
+      "लगभग 10–14 वर्ष (प्रारंभिक किशोरावस्था) में",
+      "2 वर्ष की आयु में",
+      "35 वर्ष की आयु में",
+      "60 वर्ष की आयु में"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Puberty generally starts between 10 and 12 years in girls and 12 to 14 years in boys.",
+    "explanation_hi": "यौवनारंभ सामान्यतः लड़कियों में 10–12 वर्ष तथा लड़कों में 12–14 वर्ष की आयु के आसपास शुरू होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which organ transfers semen into the female reproductive tract?",
+    "question_hi": "नर शरीर का कौन सा अंग वीर्य को मादा जनन मार्ग में पहुँचाता है?",
+    "options_en": [
+      "Prostate",
+      "Penis",
+      "Ureter",
+      "Scrotum"
+    ],
+    "options_hi": [
+      "प्रोस्टेट",
+      "शिश्न (Penis)",
+      "मूत्रवाहिनी",
+      "वृषणकोश"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The penis is the external male copulatory organ containing the urethra that delivers semen into the vagina.",
+    "explanation_hi": "शिश्न (Penis) बाह्य नर जननांग है जिसमें मूत्रमार्ग होता है और जो वीर्य को मादा योनि में पहुँचाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why are all changes of puberty NOT sudden and simultaneous in everyone?",
+    "question_hi": "यौवनारंभ के सभी परिवर्तन सभी व्यक्तियों में एक साथ और अचानक क्यों नहीं होते?",
+    "options_en": [
+      "Because chromosomes change every month",
+      "Because hormones work only in summer",
+      "Because only tall people undergo puberty",
+      "They happen gradually over months and years at varying individual rates"
+    ],
+    "options_hi": [
+      "क्योंकि हर महीने गुणसूत्र बदलते हैं",
+      "क्योंकि हार्मोन केवल गर्मियों में कार्य करते हैं",
+      "क्योंकि केवल लंबे लोगों में यौवनारंभ होता है",
+      "ये अलग-अलग व्यक्तियों में भिन्न गति से महीनों और वर्षों में धीरे-धीरे होते हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Pubertal changes occur slowly and gradually, and the exact timing and pattern vary naturally from person to person.",
+    "explanation_hi": "यौवनारंभ के परिवर्तन धीरे-धीरे होते हैं और प्रत्येक व्यक्ति में इनके प्रारंभ होने का समय व गति प्राकृतिक रूप से भिन्न होती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which gland in the human male is unpaired and surrounds the urethra just below the urinary bladder?",
+    "question_hi": "मानव नर में मूत्राशय के ठीक नीचे मूत्रमार्ग को घेरने वाली एकल (अयुग्मित) ग्रंथि कौन सी है?",
+    "options_en": [
+      "Testis",
+      "Seminal vesicle",
+      "Prostate gland",
+      "Ovary"
+    ],
+    "options_hi": [
+      "वृषण",
+      "शुक्राशय",
+      "प्रोस्टेट ग्रंथि",
+      "अंडाशय"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Humans have one prostate gland (unpaired) located below the bladder, whereas testes and seminal vesicles are paired.",
+    "explanation_hi": "मनुष्य में मूत्राशय के नीचे एक प्रोस्टेट ग्रंथि होती है, जबकि वृषण और शुक्राशय जोड़े में पाए जाते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What does the tail of a human sperm enable it to do?",
+    "question_hi": "मानव शुक्राणु की पूँछ उसे क्या करने में सक्षम बनाती है?",
+    "options_en": [
+      "Anchor permanently to the testis",
+      "Swim through the female reproductive tract toward the egg",
+      "Digest food inside the uterus",
+      "Photosynthesize glucose"
+    ],
+    "options_hi": [
+      "वृषण से स्थायी रूप से चिपके रहना",
+      "मादा जनन मार्ग में अंडाणु की ओर तैरकर जाना",
+      "गर्भाशय में भोजन पचाना",
+      "ग्लूकोज का प्रकाश संश्लेषण करना"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The whip-like tail (flagellum) propels the sperm forward through liquid semen and female tract secretions to reach the ovum.",
+    "explanation_hi": "शुक्राणु की पूँछ इसे तरल माध्यम में तैरते हुए मादा जनन पथ से अंडाणु तक पहुँचने में सहायता करती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which of the following is NOT part of the human male reproductive system?",
+    "question_hi": "निम्नलिखित में से कौन मानव नर जनन तंत्र का भाग नहीं है?",
+    "options_en": [
+      "Scrotum",
+      "Vas deferens",
+      "Fallopian tube",
+      "Prostate gland"
+    ],
+    "options_hi": [
+      "वृषणकोश",
+      "शुक्रवाहिनी",
+      "डिंबवाहिनी (फैलोपियन ट्यूब)",
+      "प्रोस्टेट ग्रंथि"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The Fallopian tube (oviduct) is part of the female reproductive system, whereas the other three belong to the male system.",
+    "explanation_hi": "डिंबवाहिनी (फैलोपियन ट्यूब) मादा जनन तंत्र का भाग है, जबकि अन्य तीनों नर जनन तंत्र के भाग हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "When does sperm production typically begin in human males?",
+    "question_hi": "मानव नर में शुक्राणुओं का निर्माण सामान्यतः कब प्रारंभ होता है?",
+    "options_en": [
+      "Immediately at birth",
+      "Only after age 40",
+      "During embryonic stage",
+      "At puberty"
+    ],
+    "options_hi": [
+      "जन्म के तुरंत बाद",
+      "केवल 40 वर्ष की आयु के बाद",
+      "भ्रूण अवस्था के दौरान",
+      "यौवनारंभ (Puberty) पर"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Testes remain inactive until puberty, when hormonal signals trigger testosterone secretion and sperm production.",
+    "explanation_hi": "वृषण यौवनारंभ पर सक्रिय होते हैं, जब हार्मोन के प्रभाव से टेस्टोस्टेरोन का स्राव और शुक्राणु निर्माण शुरू होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How does the scrotum help maintain optimal temperature for testes on hot vs cold days?",
+    "question_hi": "गर्म और ठंडे दिनों में वृषणकोश वृषणों के लिए उपयुक्त तापमान कैसे बनाए रखता है?",
+    "options_en": [
+      "By relaxing and hanging away from the body when warm, and contracting closer to the body when cold",
+      "By pumping cold air from the lungs",
+      "By turning testes into ovaries",
+      "By secreting sweat inside the bladder"
+    ],
+    "options_hi": [
+      "गर्मी में शिथिल होकर शरीर से दूर लटककर तथा ठंड में सिकुड़कर शरीर के पास आकर",
+      "फेफड़ों से ठंडी हवा पंप करके",
+      "वृषणों को अंडाशय में बदलकर",
+      "मूत्राशय के अंदर पसीना स्रावित करके"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The muscular wall of the scrotum adjusts the distance of testes from the warm body cavity to keep temperature 2–2.5 °C below body temperature.",
+    "explanation_hi": "वृषणकोश की पेशियाँ गर्मी में फैलकर वृषणों को शरीर से दूर रखती हैं और ठंड में सिकुड़कर शरीर के करीब ले आती हैं, जिससे तापमान नियंत्रित रहता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Where are the female germ-cells (eggs/ova) produced in humans?",
+    "question_hi": "मनुष्य में मादा जनन कोशिकाओं (अंडाणुओं) का निर्माण कहाँ होता है?",
+    "options_en": [
+      "Uterus",
+      "Fallopian tubes",
+      "Ovaries",
+      "Vagina"
+    ],
+    "options_hi": [
+      "गर्भाशय में",
+      "डिंबवाहिनी में",
+      "अंडाशय (Ovaries) में",
+      "योनि में"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A pair of ovaries located in the lower abdomen produce eggs (ova) and female sex hormones.",
+    "explanation_hi": "उदर के निचले हिस्से में स्थित एक जोड़ी अंडाशय अंडाणुओं का निर्माण करते हैं और मादा हार्मोन स्रावित करते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "When are the thousands of immature eggs first present in the ovaries of a human female?",
+    "question_hi": "मादा मनुष्य के अंडाशय में हजारों अपरिपक्व अंडाणु सबसे पहले कब से उपस्थित रहते हैं?",
+    "options_en": [
+      "Already present at the time of birth",
+      "Created during pregnancy only",
+      "Formed from food after puberty",
+      "Formed only at age 25"
+    ],
+    "options_hi": [
+      "लड़की के जन्म के समय से ही उपस्थित रहते हैं",
+      "केवल गर्भावस्था के दौरान बनते हैं",
+      "यौवनारंभ के बाद भोजन से बनते हैं",
+      "केवल 25 वर्ष की आयु में बनते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "When a girl is born, her ovaries already contain thousands of immature eggs; at puberty, some of these start maturing one every month.",
+    "explanation_hi": "लड़की के जन्म के समय ही उसके अंडाशय में हजारों अपरिपक्व अंड होते हैं; यौवनारंभ पर इनमें से प्रतिमाह एक अंडाणु परिपक्व होने लगता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How often is a mature egg normally released by one of the two ovaries in an adult human female?",
+    "question_hi": "एक वयस्क महिला में दोनों अंडाशयों में से किसी एक द्वारा परिपक्व अंडाणु सामान्यतः कितने समय में एक बार मुक्त किया जाता है?",
+    "options_en": [
+      "Two eggs every hour",
+      "Ten eggs every day",
+      "One egg every year",
+      "One egg every month (approx. 28 days)"
+    ],
+    "options_hi": [
+      "प्रति घंटे दो अंडाणु",
+      "प्रतिदिन दस अंडाणु",
+      "प्रति वर्ष एक अंडाणु",
+      "प्रति माह एक अंडाणु (लगभग 28 दिनों में)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Typically, one ovary releases a single mature ovum once every menstrual cycle (about every 28 days).",
+    "explanation_hi": "सामान्यतः दोनों में से किसी एक अंडाशय द्वारा प्रति माह (लगभग 28 दिनों के चक्र में) एक परिपक्व अंडाणु छोड़ा जाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Where does fertilization of the egg by the sperm normally occur in the human female reproductive system?",
+    "question_hi": "मानव मादा जनन तंत्र में शुक्राणु द्वारा अंडाणु का निषेचन सामान्यतः कहाँ होता है?",
+    "options_en": [
+      "Uterus",
+      "Oviduct (Fallopian tube)",
+      "Vagina",
+      "Cervix"
+    ],
+    "options_hi": [
+      "गर्भाशय",
+      "अंडवाहिका / डिंबवाहिनी (Fallopian tube)",
+      "योनि",
+      "ग्रीवा (Cervix)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Sperms travel upward through the vagina and uterus into the oviduct (Fallopian tube), where fertilization takes place.",
+    "explanation_hi": "शुक्राणु योनि और गर्भाशय से होते हुए अंडवाहिका (डिंबवाहिनी) में पहुँचते हैं, जहाँ अंडाणु का निषेचन होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which elastic bag-like structure is formed by the union of the two oviducts to hold and nourish the developing embryo?",
+    "question_hi": "दोनों अंडवाहिकाओं के आपस में मिलने से बनने वाली कौन सी लचीली थैलीनुमा संरचना विकासशील भ्रूण को धारण और पोषित करती है?",
+    "options_en": [
+      "Uterus (Womb)",
+      "Bladder",
+      "Scrotum",
+      "Ovary"
+    ],
+    "options_hi": [
+      "गर्भाशय (Uterus)",
+      "मूत्राशय",
+      "वृषणकोश",
+      "अंडाशय"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The two oviducts unite into an elastic, muscular bag-like organ called the uterus, which opens into the vagina through the cervix.",
+    "explanation_hi": "दोनों अंडवाहिकाएँ संयुक्त होकर एक लचीली थैलीनुमा संरचना बनाती हैं जिसे गर्भाशय कहते हैं; यह ग्रीवा द्वारा योनि में खुलता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the narrow lower opening of the uterus that leads into the vagina called?",
+    "question_hi": "गर्भाशय का वह संकरा निचला भाग जो योनि में खुलता है, क्या कहलाता है?",
+    "options_en": [
+      "Urethra",
+      "Oviduct",
+      "Placenta",
+      "Cervix"
+    ],
+    "options_hi": [
+      "मूत्रमार्ग",
+      "अंडवाहिका",
+      "अपरा (प्लेसेंटा)",
+      "ग्रीवा (Cervix)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The uterus opens into the vagina through a narrow neck-like muscular passage called the cervix.",
+    "explanation_hi": "गर्भाशय ग्रीवा (Cervix) नामक संकरे भाग द्वारा योनि में खुलता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the process in which the dividing ball of embryonic cells attaches to the thickened lining of the uterus called?",
+    "question_hi": "विभाजित होते भ्रूण का गर्भाशय की मोटी भीतरी परत (अंतःस्तर) में स्थापित होने की प्रक्रिया क्या कहलाती है?",
+    "options_en": [
+      "Ovulation",
+      "Implantation",
+      "Menstruation",
+      "Pollination"
+    ],
+    "options_hi": [
+      "अंडोत्सर्ग",
+      "रोपण / अंतरोपण (Implantation)",
+      "रजोधर्म",
+      "परागण"
+    ],
+    "correct_index": 1,
+    "explanation_en": "After fertilization, the zygote divides repeatedly to form an embryo, which moves down and gets implanted in the thickened uterine lining.",
+    "explanation_hi": "निषेचन के बाद युग्मनज विभाजित होकर भ्रूण बनाता है और गर्भाशय की मोटी परत में आरोपित (Implant) हो जाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which special disc-like tissue embedded in the uterine wall connects the developing embryo to the mother's blood supply?",
+    "question_hi": "गर्भाशय की भित्ति में धँसा हुआ कौन सा विशेष तश्तरीनुमा ऊतक विकासशील भ्रूण को माँ के रक्त से जोड़ता है?",
+    "options_en": [
+      "Ovule",
+      "Endosperm",
+      "Placenta",
+      "Corpus luteum"
+    ],
+    "options_hi": [
+      "बीजांड",
+      "भ्रूणपोष",
+      "अपरा / प्लेसेंटा (Placenta)",
+      "कॉर्पस ल्यूटियम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The embryo receives nutrition, oxygen, and removes wastes through a special disc-shaped tissue called the placenta.",
+    "explanation_hi": "भ्रूण को माँ के रुधिर से पोषण व ऑक्सीजन प्राप्त करने और अपशिष्ट हटाने के लिए एक विशेष तश्तरीनुमा संरचना होती है जिसे प्लेसेंटा (अपरा) कहते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "On the embryo's side of the placenta, what finger-like projections increase the surface area for exchange of materials?",
+    "question_hi": "प्लेसेंटा में भ्रूण की ओर उँगली जैसी कौन सी संरचनाएँ होती हैं जो पदार्थों के आदान-प्रदान का पृष्ठीय क्षेत्रफल बढ़ाती हैं?",
+    "options_en": [
+      "Cilia",
+      "Alveoli",
+      "Nephrons",
+      "Villi"
+    ],
+    "options_hi": [
+      "पक्ष्माभ",
+      "कूपिकाएँ",
+      "वृक्काणु",
+      "प्रवर्ध / रसांकुर (Villi)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The placenta contains villi on the embryo's side and blood spaces on the mother's side, providing a large surface area for glucose and oxygen transfer.",
+    "explanation_hi": "प्लेसेंटा में भ्रूण के ऊतक में प्रवर्ध (Villi) होते हैं और माँ के ऊतक में रक्त स्थान होते हैं, जिससे ग्लूकोज और ऑक्सीजन के स्थानांतरण के लिए विशाल क्षेत्र मिलता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which substances pass from the mother's blood to the embryo across the placenta?",
+    "question_hi": "प्लेसेंटा के माध्यम से माँ के रक्त से भ्रूण में कौन से पदार्थ स्थानांतरित होते हैं?",
+    "options_en": [
+      "Carbon dioxide and urea",
+      "Glucose, oxygen, and nutrients",
+      "Undigested solid food",
+      "Sperm cells"
+    ],
+    "options_hi": [
+      "कार्बन डाइऑक्साइड और यूरिया",
+      "ग्लूकोज, ऑक्सीजन और पोषक तत्व",
+      "अपचित ठोस भोजन",
+      "शुक्राणु कोशिकाएँ"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The placenta transfers glucose, oxygen, and other nutrients from maternal blood to the foetus, while foetal wastes pass back into maternal blood.",
+    "explanation_hi": "प्लेसेंटा माँ के रक्त से ग्लूकोज, ऑक्सीजन व पोषक तत्व भ्रूण को पहुँचाता है और भ्रूण के अपशिष्ट पदार्थ माँ के रक्त में भेज देता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How are metabolic wastes produced by the developing foetus removed?",
+    "question_hi": "विकासशील भ्रूण द्वारा उत्पन्न उपापचयी अपशिष्ट पदार्थ कैसे बाहर निकाले जाते हैं?",
+    "options_en": [
+      "Passed out through the embryo's lungs",
+      "Converted into bone",
+      "Transferred across the placenta into the mother's blood for disposal",
+      "Stored permanently inside the uterus"
+    ],
+    "options_hi": [
+      "भ्रूण के फेफड़ों से बाहर निकलते हैं",
+      "हड्डी में बदल जाते हैं",
+      "प्लेसेंटा के माध्यम से माँ के रक्त में स्थानांतरित होकर उत्सर्जित होते हैं",
+      "गर्भाशय में स्थायी रूप से संचित रहते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Waste substances generated by the embryo diffuse across the placenta into the mother's bloodstream to be excreted by her kidneys and lungs.",
+    "explanation_hi": "भ्रूण द्वारा बने अपशिष्ट पदार्थ प्लेसेंटा के जरिए माँ के रक्त में चले जाते हैं जहाँ से माँ के अंग उन्हें उत्सर्जित करते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the approximate duration of human pregnancy (gestation) from fertilization to childbirth?",
+    "question_hi": "मनुष्य में निषेचन से शिशु के जन्म तक की गर्भावस्था (Gestation) की अवधि लगभग कितनी होती है?",
+    "options_en": [
+      "About 9 months (around 40 weeks)",
+      "About 18 months",
+      "About 3 months",
+      "About 21 days"
+    ],
+    "options_hi": [
+      "लगभग 9 महीने (करीब 40 सप्ताह)",
+      "लगभग 18 महीने",
+      "लगभग 3 महीने",
+      "लगभग 21 दिन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The development of a human child inside the mother's body takes approximately nine months.",
+    "explanation_hi": "माँ के शरीर के भीतर मानव शिशु के पूर्ण विकास में लगभग 9 महीने का समय लगता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How is a human baby finally delivered out of the uterus at the end of gestation?",
+    "question_hi": "गर्भावस्था के अंत में शिशु का जन्म गर्भाशय से बाहर कैसे होता है?",
+    "options_en": [
+      "Dissolution of the uterus wall",
+      "Rhythmic contractions of the muscles in the uterus",
+      "Surgical rupture of ovaries",
+      "Expansion of the stomach"
+    ],
+    "options_hi": [
+      "गर्भाशय की भित्ति के घुलने से",
+      "गर्भाशय की पेशियों के लयबद्ध संकुचन के कारण",
+      "अंडाशय के फटने से",
+      "आमाशय के फैलने से"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Childbirth occurs as a result of strong rhythmic contractions of the uterine muscles pushing the baby out through the cervix and vagina.",
+    "explanation_hi": "गर्भाशय की पेशियों के लयबद्ध संकुचन से शिशु ग्रीवा व योनि के रास्ते बाहर जन्म लेता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which female sex hormones are produced by the ovaries?",
+    "question_hi": "अंडाशय द्वारा कौन से मादा लिंग हार्मोन उत्पन्न किए जाते हैं?",
+    "options_en": [
+      "Thyroxine and Insulin",
+      "Auxin and Gibberellin",
+      "Estrogen and Progesterone",
+      "Testosterone and Adrenaline"
+    ],
+    "options_hi": [
+      "थायरॉक्सिन और इंसुलिन",
+      "ऑक्सिन और जिबरेलिन",
+      "एस्ट्रोजेन और प्रोजेस्टेरोन",
+      "टेस्टोस्टेरोन और एड्रेनालिन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Ovaries secrete estrogen (regulating female secondary sexual traits and egg maturation) and progesterone (maintaining the uterine lining for pregnancy).",
+    "explanation_hi": "अंडाशय एस्ट्रोजेन और प्रोजेस्टेरोन हार्मोन का स्राव करते हैं जो मादा लक्षणों, अंड परिपक्वन और गर्भाशय के अस्तर को बनाए रखते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why does the lining of the uterus become thick and spongy with rich blood supply every month?",
+    "question_hi": "गर्भाशय की भीतरी परत प्रत्येक माह मोटी, स्पंजी और रुधिर वाहिकाओं से भरपूर क्यों हो जाती है?",
+    "options_en": [
+      "To prepare to receive and nourish a fertilized egg if pregnancy occurs",
+      "To produce sperms",
+      "To digest undigested food",
+      "To store excess urine"
+    ],
+    "options_hi": [
+      "यदि निषेचन हो जाए, तो निषेचित अंडे को ग्रहण करने और पोषित करने की तैयारी के लिए",
+      "शुक्राणु बनाने के लिए",
+      "अपचित भोजन को पचाने के लिए",
+      "अतिरिक्त मूत्र संचित करने के लिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The uterus prepares itself every month with a thick, blood-rich lining to nourish the embryo in case fertilization happens.",
+    "explanation_hi": "गर्भाशय हर महीने निषेचित अंडे (भ्रूण) को पोषण देने की तैयारी में अपना आंतरिक स्तर मोटा और रक्त-संपन्न बना लेता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How long does an unfertilized human egg survive after ovulation?",
+    "question_hi": "अंडोत्सर्ग के बाद एक अनिषेचित मानव अंडाणु लगभग कितने समय तक जीवित रहता है?",
+    "options_en": [
+      "About one month",
+      "About one year",
+      "About 5 minutes",
+      "About one day (24 hours)"
+    ],
+    "options_hi": [
+      "लगभग एक महीना",
+      "लगभग एक वर्ष",
+      "लगभग 5 मिनट",
+      "लगभग एक दिन (24 घंटे)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "An egg released from the ovary remains viable for fertilization for roughly one day.",
+    "explanation_hi": "अंडाशय से मुक्त होने के बाद अंडाणु लगभग एक दिन (24 घंटे) तक निषेचन के योग्य रहता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the developmental stage formed immediately when the zygote undergoes repeated cell divisions to become a multicellular ball?",
+    "question_hi": "युग्मनज के बार-बार कोशिका विभाजन से बनने वाली बहुकोशिकीय अवस्था क्या कहलाती है जो गर्भाशय में आरोपित होती है?",
+    "options_en": [
+      "Ovule",
+      "Sporangium",
+      "Embryo",
+      "Gamete"
+    ],
+    "options_hi": [
+      "बीजांड",
+      "बीजाणुधानी",
+      "भ्रूण (Embryo)",
+      "युग्मक"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The zygote divides repeatedly to form an embryo, which gets implanted in the lining of the uterus.",
+    "explanation_hi": "युग्मनज विभाजित होकर कोशिकाओं की गेंद जैसा भ्रूण (Embryo) बनाता है जो गर्भाशय के अस्तर में रोपित होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which statement correctly compares the human egg and human sperm?",
+    "question_hi": "मानव अंडाणु और मानव शुक्राणु की तुलना करने वाला सही कथन कौन सा है?",
+    "options_en": [
+      "The egg has 46 chromosomes while sperm has 23",
+      "The sperm is larger and immobile",
+      "Both have tails and swim",
+      "The egg is larger, non-motile, and contains food stores; the sperm is much smaller and motile"
+    ],
+    "options_hi": [
+      "अंडाणु में 46 और शुक्राणु में 23 गुणसूत्र होते हैं",
+      "शुक्राणु बड़ा और अचल होता है",
+      "दोनों में पूँछ होती है और दोनों तैरते हैं",
+      "अंडाणु बड़ा, अचल और भोजन-संग्रही होता है; शुक्राणु बहुत छोटा और गतिशील होता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both human egg and sperm are haploid (23 chromosomes), but the egg is large with nutrient reserves whereas the sperm is tiny and flagellated.",
+    "explanation_hi": "मानव अंडाणु और शुक्राणु दोनों अगुणित (23 गुणसूत्र) होते हैं, परंतु अंडाणु बड़ा व पोषण युक्त अचल होता है जबकि शुक्राणु छोटा व गतिशील होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which structure connects the foetus directly to the placenta?",
+    "question_hi": "कौन सी नलिका जैसी संरचना भ्रूण को सीधे प्लेसेंटा से जोड़ती है?",
+    "options_en": [
+      "Umbilical cord",
+      "Vas deferens",
+      "Fallopian tube",
+      "Ureter"
+    ],
+    "options_hi": [
+      "नाभि रज्जु (Umbilical cord)",
+      "शुक्रवाहिनी",
+      "डिंबवाहिनी",
+      "मूत्रवाहिनी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The umbilical cord contains blood vessels linking the foetus to the placenta.",
+    "explanation_hi": "नाभि रज्जु (Umbilical cord) रक्त वाहिकाओं से युक्त संरचना है जो भ्रूण को प्लेसेंटा से जोड़ती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What happens if fertilization occurs while an egg is in the oviduct?",
+    "question_hi": "यदि अंडवाहिका में उपस्थित अंडाणु का निषेचन हो जाए, तो क्या होता है?",
+    "options_en": [
+      "The oviduct turns into a testis",
+      "A zygote is formed, divides into an embryo, implants in the uterus, and menstruation stops temporarily",
+      "The egg dissolves immediately",
+      "Menstruation happens the very next day"
+    ],
+    "options_hi": [
+      "अंडवाहिका वृषण में बदल जाती है",
+      "युग्मनज बनता है, भ्रूण में विभाजित होकर गर्भाशय में रोपित होता है और अस्थायी रूप से रजोधर्म रुक जाता है",
+      "अंडाणु तुरंत घुल जाता है",
+      "अगले ही दिन रजोधर्म हो जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Successful fertilization leads to embryo implantation and preservation of the thickened uterine lining, pausing menstruation throughout pregnancy.",
+    "explanation_hi": "निषेचन सफल होने पर युग्मनज भ्रूण बनकर गर्भाशय में रोपित हो जाता है और गर्भाशय का अस्तर बना रहता है, जिससे गर्भावस्था तक रजोधर्म रुक जाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What happens in a human female if the mature egg is NOT fertilized?",
+    "question_hi": "यदि महिला के शरीर में परिपक्व अंडाणु का निषेचन नहीं होता है, तो क्या होता है?",
+    "options_en": [
+      "The egg turns into a seed",
+      "The uterus permanently shrinks to zero",
+      "A baby still develops without sperm",
+      "The thickened uterine lining slowly breaks down and comes out through the vagina as blood and mucous"
+    ],
+    "options_hi": [
+      "अंडाणु बीज में बदल जाता है",
+      "गर्भाशय स्थायी रूप से सिकुड़कर समाप्त हो जाता है",
+      "बिना शुक्राणु के ही शिशु विकसित हो जाता है",
+      "गर्भाशय की मोटी परत धीरे-धीरे टूटकर योनि मार्ग से रक्त एवं म्यूकस के रूप में बाहर निकलती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "When the egg is not fertilized, the thick spongy lining of the uterus is no longer needed, so it breaks down and exits through the vagina during menstruation.",
+    "explanation_hi": "अंडाणु का निषेचन न होने पर गर्भाशय की मोटी परत की आवश्यकता नहीं रहती, अतः वह टूटकर योनि से रक्त व श्लेष्मा (म्यूकस) के रूप में बाहर निकलती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the monthly cycle of breakdown and shedding of the uterine lining as blood and mucous called?",
+    "question_hi": "गर्भाशय की परत के टूटकर रक्त एवं म्यूकस के रूप में बाहर निकलने के मासिक चक्र को क्या कहते हैं?",
+    "options_en": [
+      "Implantation",
+      "Menstruation",
+      "Lactation",
+      "Gestation"
+    ],
+    "options_hi": [
+      "अंतरोपण",
+      "रजोधर्म / ऋतुस्राव (Menstruation)",
+      "स्तनपान",
+      "गर्भावस्था"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Menstruation occurs roughly every month (about 28 days) and usually lasts for about two to eight days.",
+    "explanation_hi": "रजोधर्म (Menstruation) लगभग हर महीने होता है और इसका स्राव प्रायः दो से आठ दिनों तक चलता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the typical duration of bleeding during a menstrual period?",
+    "question_hi": "मासिक धर्म (रजोधर्म) के दौरान रक्तस्राव की सामान्य अवधि कितनी होती है?",
+    "options_en": [
+      "About 2 to 8 days",
+      "Only 10 minutes",
+      "About 28 days continuously",
+      "About 6 months"
+    ],
+    "options_hi": [
+      "लगभग 2 से 8 दिन",
+      "केवल 10 मिनट",
+      "लगभग 28 दिन लगातार",
+      "लगभग 6 महीने"
+    ],
+    "correct_index": 0,
+    "explanation_en": "As stated in NCERT Class 10, menstruation takes place roughly every month and usually lasts for about two to eight days.",
+    "explanation_hi": "NCERT के अनुसार ऋतुस्राव की अवधि लगभग दो से आठ दिनों की होती है और यह चक्र हर महीने दोहराया जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What are the first occurrence of menstruation at puberty and its permanent stoppage around age 45–50 called respectively?",
+    "question_hi": "यौवनारंभ पर प्रथम रजोधर्म तथा लगभग 45–50 वर्ष की आयु में इसका स्थायी रूप से बंद होना क्रमशः क्या कहलाता है?",
+    "options_en": [
+      "Menopause and Menarche",
+      "Ovulation and Implantation",
+      "Menarche and Menopause",
+      "Gestation and Parturition"
+    ],
+    "options_hi": [
+      "रजोनिवृत्ति और रजोदर्शन",
+      "अंडोत्सर्ग और अंतरोपण",
+      "रजोदर्शन (Menarche) और रजोनिवृत्ति (Menopause)",
+      "गर्भावस्था और प्रसव"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Menarche marks the onset of menstruation at puberty, whereas menopause is its natural permanent cessation around 45–50 years.",
+    "explanation_hi": "प्रथम मासिक धर्म को रजोदर्शन (Menarche) तथा लगभग 45–50 वर्ष की आयु में इसके स्थायी रूप से रुकने को रजोनिवृत्ति (Menopause) कहते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which pair of sexually transmitted diseases (STDs) is caused by BACTERIA?",
+    "question_hi": "निम्नलिखित में से यौन संचारित रोगों (STDs) का कौन सा युग्म जीवाणु (Bacteria) द्वारा होता है?",
+    "options_en": [
+      "Malaria and Kala-azar",
+      "Gonorrhoea and Syphilis",
+      "AIDS and Syphilis",
+      "HIV-AIDS and Warts"
+    ],
+    "options_hi": [
+      "मलेरिया और काला-जार",
+      "गोनोरिया (सुजाक) और सिफलिस",
+      "एड्स और सिफलिस",
+      "HIV-एड्स और मस्सा (Warts)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Gonorrhoea and syphilis are bacterial STDs, whereas warts and HIV-AIDS are viral infections.",
+    "explanation_hi": "गोनोरिया और सिफलिस जीवाणु जनित यौन संचारित रोग हैं, जबकि मस्सा (Warts) और HIV-एड्स विषाणु जनित रोग हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which pair of sexually transmitted diseases (STDs) is caused by VIRUSES?",
+    "question_hi": "निम्नलिखित में से यौन संचारित रोगों (STDs) का कौन सा युग्म विषाणु (Virus) द्वारा होता है?",
+    "options_en": [
+      "Warts and HIV-AIDS",
+      "Tuberculosis and Syphilis",
+      "Gonorrhoea and Syphilis",
+      "Typhoid and Cholera"
+    ],
+    "options_hi": [
+      "मस्सा (Warts) और HIV-एड्स",
+      "क्षय रोग और सिफलिस",
+      "गोनोरिया और सिफलिस",
+      "टाइफाइड और हैजा"
+    ],
+    "correct_index": 0,
+    "explanation_en": "HIV-AIDS (caused by HIV) and genital warts (caused by HPV) are viral sexually transmitted infections.",
+    "explanation_hi": "HIV-एड्स और जननांग मस्सा (Warts) विषाणु के संक्रमण से होने वाले यौन संचारित रोग हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which contraceptive method ALSO provides protection against sexually transmitted diseases like HIV-AIDS?",
+    "question_hi": "कौन सी गर्भनिरोधक विधि HIV-एड्स जैसे यौन संचारित रोगों से भी सुरक्षा प्रदान करती है?",
+    "options_en": [
+      "Oral contraceptive pills",
+      "Copper-T (IUCD)",
+      "Condom (mechanical barrier)",
+      "Tubectomy"
+    ],
+    "options_hi": [
+      "गर्भनिरोधक गोलियाँ (Oral pills)",
+      "कॉपर-टी (IUCD)",
+      "कंडोम (यांत्रिक अवरोध)",
+      "ट्यूबेक्टॉमी (महिला नसबंदी)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Condoms act as a physical barrier preventing contact of body fluids, thereby preventing both pregnancy and transmission of many STDs.",
+    "explanation_hi": "कंडोम यांत्रिक अवरोध का कार्य करता है जो शारीरिक द्रवों के संपर्क को रोकता है, जिससे गर्भधारण के साथ-साथ यौन रोगों से भी बचाव होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "How do oral contraceptive pills prevent pregnancy?",
+    "question_hi": "मुख से ली जाने वाली गर्भनिरोधक गोलियाँ (Oral pills) गर्भधारण को कैसे रोकती हैं?",
+    "options_en": [
+      "By killing all red blood cells",
+      "By removing the uterus",
+      "By physically blocking the vas deferens",
+      "By changing the hormonal balance of the body so that eggs are not released"
+    ],
+    "options_hi": [
+      "सभी लाल रक्त कोशिकाओं को नष्ट करके",
+      "गर्भाशय को हटाकर",
+      "शुक्रवाहिनी को भौतिक रूप से अवरुद्ध करके",
+      "शरीर के हार्मोनल संतुलन को बदलकर, जिससे अंडाणुओं का मोचन (अंडोत्सर्ग) रुक जाता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Oral pills alter hormone levels so ovulation does not occur and fertilization cannot take place; however, they can have side-effects.",
+    "explanation_hi": "गर्भनिरोधक गोलियाँ शरीर में हार्मोन का संतुलन बदल देती हैं जिससे अंडोत्सर्ग नहीं होता, यद्यपि इनके कुछ दुष्प्रभाव भी हो सकते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Where is a Copper-T or loop (IUCD) placed in the female body to prevent pregnancy?",
+    "question_hi": "गर्भधारण रोकने के लिए कॉपर-टी या लूप (IUCD) को महिला के शरीर में कहाँ स्थापित किया जाता है?",
+    "options_en": [
+      "Inside the uterus",
+      "Inside the stomach",
+      "Inside the ovary",
+      "Inside the Fallopian tube"
+    ],
+    "options_hi": [
+      "गर्भाशय (Uterus) के अंदर",
+      "आमाशय के अंदर",
+      "अंडाशय के अंदर",
+      "डिंबवाहिनी के अंदर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Intra-uterine contraceptive devices (IUCDs) like Copper-T or loops are placed in the uterus to prevent implantation and suppress sperm motility.",
+    "explanation_hi": "कॉपर-टी या लूप जैसी अंतःगर्भाशयी युक्तियाँ (IUCD) गर्भाशय में लगाई जाती हैं जो भ्रूण के रोपण को रोकती हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the surgical method of contraception in males called, and which structure is blocked?",
+    "question_hi": "पुरुषों में शल्यक्रिया द्वारा अपनाई जाने वाली स्थायी गर्भनिरोधक विधि क्या कहलाती है और इसमें किस भाग को अवरुद्ध किया जाता है?",
+    "options_en": [
+      "Tubectomy; blocking the Fallopian tubes",
+      "Vasectomy; removing the urinary bladder",
+      "Vasectomy; blocking the vas deferens",
+      "Tubectomy; blocking the urethra"
+    ],
+    "options_hi": [
+      "ट्यूबेक्टॉमी; डिंबवाहिनी को अवरुद्ध करना",
+      "वैसेक्टॉमी; मूत्राशय को हटाना",
+      "वैसेक्टॉमी (पुरुष नसबंदी); शुक्रवाहिनी को अवरुद्ध करना",
+      "ट्यूबेक्टॉमी; मूत्रमार्ग को बंद करना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In vasectomy, the vas deferens in males is cut and tied so sperms cannot travel out into semen.",
+    "explanation_hi": "पुरुष नसबंदी (Vasectomy) में शुक्रवाहिनी को काटकर बाँध दिया जाता है, जिससे शुक्राणुओं का स्थानांतरण रुक जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the surgical method of contraception in females called, and which structure is blocked?",
+    "question_hi": "महिलाओं में शल्यक्रिया द्वारा अपनाई जाने वाली स्थायी गर्भनिरोधक विधि क्या कहलाती है और इसमें किस भाग को अवरुद्ध किया जाता है?",
+    "options_en": [
+      "Tubectomy; removing the ovaries",
+      "Hysterectomy; blocking the cervix only",
+      "Vasectomy; blocking the vas deferens",
+      "Tubectomy; blocking the Fallopian tubes (oviducts)"
+    ],
+    "options_hi": [
+      "ट्यूबेक्टॉमी; अंडाशयों को निकालना",
+      "हिस्टेरेक्टॉमी; केवल ग्रीवा को बंद करना",
+      "वैसेक्टॉमी; शुक्रवाहिनी को अवरुद्ध करना",
+      "ट्यूबेक्टॉमी (महिला नसबंदी); डिंबवाहिनी (अंडवाहिका) को अवरुद्ध करना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In tubectomy, the Fallopian tubes (oviducts) in females are blocked so the egg cannot reach the site of fertilization or uterus.",
+    "explanation_hi": "महिला नसबंदी (Tubectomy) में अंडवाहिकाओं (डिंबवाहिनियों) को काटकर बाँध दिया जाता है ताकि अंडाणु गर्भाशय तक न पहुँच सके और निषेचन न हो।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which contraceptive method belongs to the 'mechanical barrier' category?",
+    "question_hi": "निम्नलिखित में से कौन सी गर्भनिरोधक विधि 'यांत्रिक अवरोध' (Mechanical barrier) की श्रेणी में आती है?",
+    "options_en": [
+      "Tubectomy",
+      "Condom and vaginal diaphragm/covering",
+      "Oral hormonal pills",
+      "Vasectomy"
+    ],
+    "options_hi": [
+      "ट्यूबेक्टॉमी",
+      "कंडोम तथा योनि को ढकने वाला डायाफ्राम/आवरण",
+      "मुख से ली जाने वाली हार्मोनल गोलियाँ",
+      "वैसेक्टॉमी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Mechanical barriers such as condoms on the penis or coverings worn in the vagina physically block sperm from reaching the egg.",
+    "explanation_hi": "शिश्न पर पहना जाने वाला कंडोम या योनि में रखा जाने वाला आवरण (डायाफ्राम) शुक्राणुओं को अंडाणु तक पहुँचने से रोकने वाले यांत्रिक अवरोध हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why can surgical methods of contraception sometimes cause infections if not done properly?",
+    "question_hi": "यदि शल्यक्रिया द्वारा गर्भनिरोधन उचित सावधानी से न किया जाए, तो संक्रमण क्यों हो सकता है?",
+    "options_en": [
+      "Because it removes all white blood cells",
+      "Because it uses oral pills",
+      "Because surgery involves cutting body tissues under non-sterile conditions",
+      "Because it destroys the stomach"
+    ],
+    "options_hi": [
+      "क्योंकि इससे सभी श्वेत रक्त कोशिकाएँ हट जाती हैं",
+      "क्योंकि इसमें गोलियाँ खाई जाती हैं",
+      "क्योंकि शल्यक्रिया में शरीर के ऊतकों को काटा जाता है और असंक्रमित उपकरण न होने पर संक्रमण हो सकता है",
+      "क्योंकि यह आमाशय को नष्ट करता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "While surgical methods are safe long-term, improper sterilization during surgery can lead to infections or complications.",
+    "explanation_hi": "यद्यपि शल्य तकनीकें दीर्घकालिक रूप से सुरक्षित हैं, परंतु उचित रोगाणुहीन (Sterile) व्यवस्था न होने पर शल्यक्रिया के दौरान संक्रमण का खतरा हो सकता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why is prenatal sex determination banned by law in India?",
+    "question_hi": "भारत में जन्म-पूर्व लिंग निर्धारण (भ्रूण के लिंग की जाँच) पर कानून द्वारा प्रतिबंध क्यों लगाया गया है?",
+    "options_en": [
+      "Because babies have no sex before birth",
+      "To increase population rapidly",
+      "Because ultrasound waves cannot detect boys",
+      "To prevent illegal female foeticide and maintain a healthy male-female sex ratio"
+    ],
+    "options_hi": [
+      "क्योंकि जन्म से पहले शिशु का कोई लिंग नहीं होता",
+      "जनसंख्या को तेजी से बढ़ाने के लिए",
+      "क्योंकि अल्ट्रासाउंड लड़कों का पता नहीं लगा सकता",
+      "अवैध कन्या भ्रूण हत्या को रोकने और समाज में स्वस्थ नर-मादा लिंगानुपात बनाए रखने के लिए"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Misuse of ultrasound for sex-selective abortion (female foeticide) severely skews the child sex ratio; hence prenatal sex determination is legally prohibited.",
+    "explanation_hi": "मादा भ्रूण हत्या के लिए प्रसव-पूर्व लिंग परीक्षण के दुरुपयोग से लिंगानुपात बिगड़ रहा था, इसलिए कानून द्वारा इस पर पूर्ण प्रतिबंध है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What possible side-effect can Copper-T (IUCD) cause in some women?",
+    "question_hi": "कुछ महिलाओं में कॉपर-टी (IUCD) के उपयोग से क्या संभावित दुष्प्रभाव हो सकता है?",
+    "options_en": [
+      "Permanent stoppage of heartbeat",
+      "Irritation of the uterus",
+      "Instant growth of facial beard",
+      "Loss of eyesight"
+    ],
+    "options_hi": [
+      "हृदय की धड़कन का स्थायी रूप से रुकना",
+      "गर्भाशय में उत्तेजना या जलन (Irritation)",
+      "चेहरे पर तुरंत दाढ़ी उग आना",
+      "दृष्टि की हानि"
+    ],
+    "correct_index": 1,
+    "explanation_en": "NCERT notes that contraceptive devices like Copper-T placed in the uterus can sometimes cause irritation of the uterus.",
+    "explanation_hi": "NCERT के अनुसार गर्भाशय में स्थापित कॉपर-टी जैसी युक्तियों से कभी-कभी गर्भाशय में उत्तेजना (जलन) हो सकती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why does the government emphasize family planning and spacing between children?",
+    "question_hi": "सरकार परिवार नियोजन और बच्चों के जन्म के बीच अंतराल रखने पर जोर क्यों देती है?",
+    "options_en": [
+      "To protect the health of the mother and child and improve living standards",
+      "To stop all human reproduction forever",
+      "To eliminate puberty",
+      "To increase hereditary diseases"
+    ],
+    "options_hi": [
+      "माँ और शिशु के स्वास्थ्य की रक्षा करने तथा जीवन स्तर को बेहतर बनाने के लिए",
+      "मानव जनन को हमेशा के लिए बंद करने के लिए",
+      "यौवनारंभ को समाप्त करने के लिए",
+      "आनुवंशिक रोगों को बढ़ाने के लिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Frequent pregnancies adversely affect maternal health; family planning ensures better maternal recovery, child care, and sustainable population size.",
+    "explanation_hi": "बार-बार गर्भधारण से माँ के स्वास्थ्य पर प्रतिकूल प्रभाव पड़ता है; परिवार नियोजन से माता-शिशु का स्वास्थ्य सुरक्षित रहता है और जीवन स्तर सुधरता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What does the acronym HIV stand for?",
+    "question_hi": "HIV का पूर्ण रूप क्या है?",
+    "options_en": [
+      "High Infection Vector",
+      "Hepatic Immunity Virus",
+      "Human Intestinal Virus",
+      "Human Immunodeficiency Virus"
+    ],
+    "options_hi": [
+      "हाई इन्फेक्शन वेक्टर",
+      "हेपेटिक इम्यूनिटी वायरस",
+      "ह्यूमन इंटेस्टाइनल वायरस",
+      "ह्यूमन इम्यूनोडेफिशिएंसी वायरस (Human Immunodeficiency Virus)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "HIV stands for Human Immunodeficiency Virus, which weakens the immune system and causes AIDS.",
+    "explanation_hi": "HIV का पूर्ण रूप ह्यूमन इम्यूनोडेफिशिएंसी वायरस है, जो प्रतिरक्षा तंत्र को कमजोर कर एड्स (AIDS) उत्पन्न करता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which contraceptive method prevents sperms from entering the female reproductive tract altogether?",
+    "question_hi": "कौन सी गर्भनिरोधक विधि शुक्राणुओं को मादा जनन मार्ग में प्रवेश करने से ही रोक देती है?",
+    "options_en": [
+      "Using a condom",
+      "Performing tubectomy",
+      "Taking oral pills",
+      "Inserting a Copper-T"
+    ],
+    "options_hi": [
+      "कंडोम का उपयोग",
+      "ट्यूबेक्टॉमी कराना",
+      "गर्भनिरोधक गोलियाँ लेना",
+      "कॉपर-टी लगवाना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A condom retains semen inside the sheath so sperms never enter the vagina.",
+    "explanation_hi": "कंडोम वीर्य को अपने भीतर ही रोक लेता है, जिससे शुक्राणु योनि या मादा जनन मार्ग में प्रवेश नहीं कर पाते।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why should a person consult a qualified doctor before taking oral contraceptive pills?",
+    "question_hi": "गर्भनिरोधक गोलियाँ लेने से पहले योग्य चिकित्सक से परामर्श क्यों लेना चाहिए?",
+    "options_en": [
+      "Because they contain live Plasmodium",
+      "Because they alter hormonal balance and may cause side-effects",
+      "Because they dissolve the bones",
+      "Because they are taken only by males"
+    ],
+    "options_hi": [
+      "क्योंकि इनमें जीवित प्लाज्मोडियम होता है",
+      "क्योंकि ये हार्मोनल संतुलन को बदलती हैं और इनके दुष्प्रभाव हो सकते हैं",
+      "क्योंकि ये हड्डियों को गला देती हैं",
+      "क्योंकि ये केवल पुरुषों द्वारा ली जाती हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Since oral pills contain synthetic hormones that alter the menstrual cycle, medical guidance helps minimize adverse side-effects.",
+    "explanation_hi": "मुख से ली जाने वाली गोलियाँ शरीर का हार्मोन संतुलन बदलती हैं और दुष्प्रभाव डाल सकती हैं, अतः चिकित्सकीय सलाह आवश्यक है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which statement correctly sums up the concept of 'reproductive health'?",
+    "question_hi": "'जनन स्वास्थ्य' (Reproductive health) की अवधारणा को कौन सा कथन सही ढंग से स्पष्ट करता है?",
+    "options_en": [
+      "Avoiding medical care during pregnancy",
+      "Banning marriage altogether",
+      "Physical, emotional, and social well-being in all matters relating to the reproductive system and its safe functioning",
+      "Merely producing as many offspring as possible"
+    ],
+    "options_hi": [
+      "गर्भावस्था के दौरान चिकित्सा देखभाल से बचना",
+      "विवाह पर पूर्ण प्रतिबंध लगाना",
+      "जनन तंत्र और उसके सुरक्षित कार्यों से संबंधित सभी मामलों में शारीरिक, भावनात्मक और सामाजिक कल्याण",
+      "केवल अधिक से अधिक संतान उत्पन्न करना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Reproductive health encompasses freedom from STDs, safe motherhood, awareness of contraception, and responsible sexual behaviour.",
+    "explanation_hi": "जनन स्वास्थ्य में यौन रोगों से बचाव, सुरक्षित मातृत्व, गर्भनिरोधन की जानकारी और जिम्मेदार व्यवहार सहित पूर्ण शारीरिक व मानसिक कल्याण शामिल है।",
+    "batch_number": 10
+  }
+]

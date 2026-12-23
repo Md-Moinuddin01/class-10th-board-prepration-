@@ -1,9 +1,10 @@
 import { get, list, put } from "@vercel/blob";
 import { getDb } from "./db";
+import { ensureQuestionsSeeded } from "./seed";
 
 const PRACTICE_PREFIX = "practice/users/";
 const STUDY_DAYS_FILE = "_study_days.json";
-const HYDRATE_TTL_MS = 4000;
+const HYDRATE_TTL_MS = 15000;
 
 export interface PracticeAttemptRecord {
   questionId: string;
@@ -83,6 +84,7 @@ function markChapterHydrated(userId: string, chapterId: string): void {
     globalThis.__jauharPracticeHydratedAt = new Map();
   }
   globalThis.__jauharPracticeHydratedAt.set(hydratedKey(userId, chapterId), Date.now());
+  globalThis.__jauharAllPracticeHydratedAt?.set(userId, Date.now());
 }
 
 async function readBlobChapter(userId: string, chapterId: string): Promise<ChapterPracticeBlob | null> {
@@ -98,6 +100,9 @@ async function readBlobChapter(userId: string, chapterId: string): Promise<Chapt
 }
 
 function applyBlobToSqlite(userId: string, chapterId: string, data: ChapterPracticeBlob): void {
+  if (data.attempts && data.attempts.length > 0) {
+    ensureQuestionsSeeded(chapterId);
+  }
   const db = getDb();
 
   const upsertAttempt = db.prepare(`

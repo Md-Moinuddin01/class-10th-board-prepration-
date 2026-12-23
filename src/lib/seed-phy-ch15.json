@@ -1,0 +1,4002 @@
+[
+  {
+    "question_en": "What is an 'ecosystem'?",
+    "question_hi": "'पारितंत्र' (इकोसिस्टम) क्या है?",
+    "options_en": [
+      "Only the non-living soil and water of a mountain",
+      "A group of only animals living in a zoo",
+      "A self-sustaining functional unit comprising all interacting living organisms (biotic) and non-living physical factors (abiotic) of an area",
+      "A single species population without surroundings"
+    ],
+    "options_hi": [
+      "केवल पहाड़ की निर्जीव मिट्टी और पानी",
+      "केवल चिड़ियाघर में रहने वाले जंतुओं का समूह",
+      "किसी क्षेत्र के सभी परस्पर क्रिया करने वाले जीवों (जैव) और निर्जीव भौतिक कारकों (अजैव) की एक आत्मनिर्भर कार्यात्मक इकाई",
+      "परिवेश के बिना केवल एक प्रजाति की आबादी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "An ecosystem consists of interacting biotic components (plants, animals, microbes) and abiotic components (temperature, rain, soil, air).",
+    "explanation_hi": "पारितंत्र में किसी क्षेत्र के सभी जैव घटक (जीव-जंतु, पौधे, सूक्ष्मजीव) और अजैव घटक (ताप, वर्षा, वायु, मृदा) परस्पर क्रिया करते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Who coined the term 'ecosystem' in 1935?",
+    "question_hi": "1935 में 'पारितंत्र' (इकोसिस्टम) शब्द का प्रतिपादन किसने किया था?",
+    "options_en": [
+      "Ernst Haeckel",
+      "Charles Darwin",
+      "Gregor Mendel",
+      "A.G. Tansley"
+    ],
+    "options_hi": [
+      "अर्न्स्ट हेकेल",
+      "चार्ल्स डार्विन",
+      "ग्रेगर मेंडल",
+      "ए.जी. टैन्सले"
+    ],
+    "correct_index": 3,
+    "explanation_en": "British ecologist Arthur George Tansley introduced the term 'ecosystem' in 1935.",
+    "explanation_hi": "ब्रिटिश पारिस्थितिकीविद ए.जी. टैन्सले ने 1935 में 'इकोसिस्टम' (पारितंत्र) शब्द दिया था।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is a NATURAL ecosystem?",
+    "question_hi": "निम्नलिखित में से कौन-सा एक प्राकृतिक पारितंत्र है?",
+    "options_en": [
+      "Forest / Pond / Lake",
+      "Aquarium",
+      "Kitchen garden",
+      "Crop field"
+    ],
+    "options_hi": [
+      "वन / तालाब / झील",
+      "जलजीवशाला (एक्वेरियम)",
+      "किचन गार्डन",
+      "फसल का खेत"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Forests, ponds, lakes, rivers, deserts, and oceans are natural ecosystems; gardens, crop fields, and aquariums are artificial (man-made).",
+    "explanation_hi": "वन, तालाब, झील और समुद्र प्राकृतिक पारितंत्र हैं, जबकि खेत, बगीचा और एक्वेरियम मानव-निर्मित (कृत्रिम) पारितंत्र हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is an ARTIFICIAL (man-made) ecosystem?",
+    "question_hi": "निम्नलिखित में से कौन-सा एक कृत्रिम (मानव-निर्मित) पारितंत्र है?",
+    "options_en": [
+      "Alpine tundra",
+      "Tropical rainforest",
+      "Coral reef",
+      "Crop field and Aquarium"
+    ],
+    "options_hi": [
+      "अल्पाइन टुंड्रा",
+      "उष्णकटिबंधीय वर्षावन",
+      "प्रवाल भित्ति",
+      "फसल का खेत और एक्वेरियम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Crop fields, gardens, and aquariums are designed and maintained by humans, making them artificial ecosystems.",
+    "explanation_hi": "फसल के खेत, बगीचे और एक्वेरियम मानव द्वारा बनाए व प्रबंधित किए जाते हैं, अतः ये कृत्रिम पारितंत्र हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which group consists ONLY of abiotic components of an ecosystem?",
+    "question_hi": "निम्नलिखित में से किस समूह में केवल पारितंत्र के अजैव (निर्जीव) घटक शामिल हैं?",
+    "options_en": [
+      "Algae, water, fish, and snails",
+      "Temperature, rainfall, wind, soil, and minerals",
+      "Plants, bacteria, fungi, and earthworms",
+      "Sunlight, grass, deer, and lion"
+    ],
+    "options_hi": [
+      "शैवाल, जल, मछली और घोंघे",
+      "तापमान, वर्षा, पवन, मृदा और खनिज",
+      "पौधे, जीवाणु, कवक और केंचुए",
+      "सूर्य का प्रकाश, घास, हिरण और शेर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Abiotic factors are physical and chemical non-living environmental conditions such as light, temperature, water, wind, soil, and minerals.",
+    "explanation_hi": "ताप, वर्षा, हवा, मिट्टी और खनिज पारितंत्र के अजैव (निर्जीव) भौतिक घटक हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is a BIOTIC component of a pond ecosystem?",
+    "question_hi": "तालाब के पारितंत्र का निम्नलिखित में से कौन-सा एक जैव घटक है?",
+    "options_en": [
+      "Water temperature",
+      "Phytoplankton and fishes",
+      "Bottom mud minerals",
+      "Dissolved oxygen"
+    ],
+    "options_hi": [
+      "जल का तापमान",
+      "पादपप्लवक (फाइटोप्लैंकटन) और मछलियाँ",
+      "तली की मिट्टी के खनिज",
+      "जल में घुलित ऑक्सीजन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Living organisms like algae, phytoplankton, aquatic plants, insects, frogs, and fish form the biotic component.",
+    "explanation_hi": "शैवाल, पादपप्लवक, जलीय पौधे और मछलियाँ जैसे जीवित प्राणी पारितंत्र के जैव घटक हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why does an aquarium need periodic cleaning, whereas a natural pond or lake usually does not?",
+    "question_hi": "एक एक्वेरियम को समय-समय पर साफ करने की आवश्यकता क्यों होती है, जबकि प्राकृतिक तालाब या झील को सामान्यतः नहीं होती?",
+    "options_en": [
+      "A pond has no living organisms",
+      "An aquarium lacks natural decomposers and complete self-sustaining nutrient recycling",
+      "Aquarium glass produces toxic waste",
+      "Ponds receive zero waste from fishes"
+    ],
+    "options_hi": [
+      "तालाब में कोई जीव नहीं होता",
+      "एक्वेरियम में प्राकृतिक अपघटकों और पूर्ण स्व-पोषी पोषक चक्रण का अभाव होता है",
+      "एक्वेरियम का काँच विषैला कचरा बनाता है",
+      "तालाब में मछलियाँ कोई अपशिष्ट नहीं छोड़तीं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A natural pond has abundant microorganisms (decomposers) that break down waste and recycle nutrients, unlike a small artificial aquarium.",
+    "explanation_hi": "प्राकृतिक तालाब में अपघटक सूक्ष्मजीव प्रचुर होते हैं जो अपशिष्ट का पुनर्चक्रण कर देते हैं, जबकि छोटे एक्वेरियम में यह तंत्र अपूर्ण होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In an aquarium, why are green aquatic plants (like Hydrilla) kept along with fish?",
+    "question_hi": "एक्वेरियम में मछलियों के साथ हरे जलीय पौधे (जैसे हाइड्रिला) क्यों रखे जाते हैं?",
+    "options_en": [
+      "They release oxygen during photosynthesis and absorb CO₂ released by fish, also providing food",
+      "They block all light from entering",
+      "They turn water into salt",
+      "They eat all the fish"
+    ],
+    "options_hi": [
+      "वे प्रकाश-संश्लेषण में ऑक्सीजन छोड़ते हैं, मछलियों की CO₂ सोखते हैं और भोजन भी प्रदान करते हैं",
+      "वे सारा प्रकाश रोक देते हैं",
+      "वे पानी को नमक में बदल देते हैं",
+      "वे सारी मछलियों को खा जाते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Aquatic plants maintain dissolved oxygen levels and form the producer base of the miniature aquarium ecosystem.",
+    "explanation_hi": "जलीय पौधे प्रकाश-संश्लेषण द्वारा जल में ऑक्सीजन बनाए रखते हैं और उत्पादक के रूप में कार्य करते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the largest natural ecosystem on Earth?",
+    "question_hi": "पृथ्वी पर सबसे बड़ा प्राकृतिक पारितंत्र कौन-सा है?",
+    "options_en": [
+      "Oceans (marine ecosystem)",
+      "Freshwater pond",
+      "Desert",
+      "Grassland"
+    ],
+    "options_hi": [
+      "महासागर (समुद्री पारितंत्र)",
+      "मीठे पानी का तालाब",
+      "मरुस्थल",
+      "घास का मैदान"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Oceans cover over 70% of Earth's surface and constitute the largest single natural ecosystem.",
+    "explanation_hi": "महासागर पृथ्वी की 70% से अधिक सतह को ढँकते हैं और सबसे बड़ा प्राकृतिक पारितंत्र हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which term describes the entire zone of Earth where life exists (land, water, and air combined)?",
+    "question_hi": "पृथ्वी के संपूर्ण जीवन-धारक क्षेत्र (स्थल, जल और वायु के संगम) को क्या कहा जाता है?",
+    "options_en": [
+      "Hydrosphere only",
+      "Lithosphere only",
+      "Stratosphere",
+      "Biosphere"
+    ],
+    "options_hi": [
+      "केवल जलमंडल",
+      "केवल स्थलमंडल",
+      "समतापमंडल",
+      "जैवमंडल (बायोस्फीयर)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The biosphere is the global ecological system integrating all living beings and their relationships with lithosphere, hydrosphere, and atmosphere.",
+    "explanation_hi": "जैवमंडल पृथ्वी का वह संपूर्ण क्षेत्र है जहाँ स्थल, जल और वायु मिलकर जीवन को संभव बनाते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why is a garden considered an ecosystem?",
+    "question_hi": "एक बगीचे को पारितंत्र क्यों माना जाता है?",
+    "options_en": [
+      "It is built with brick walls",
+      "It has no soil or insects",
+      "It has only ornamental flowers",
+      "It contains interacting biotic communities (plants, insects, frogs, birds) and abiotic factors (soil, water, sunlight)"
+    ],
+    "options_hi": [
+      "यह ईंट की दीवारों से घिरा होता है",
+      "इसमें मिट्टी और कीट नहीं होते",
+      "इसमें केवल सजावटी फूल होते हैं",
+      "इसमें परस्पर क्रिया करने वाले जैव समुदाय (पौधे, कीट, मेंढक, पक्षी) और अजैव कारक (मृदा, जल, सूर्य प्रकाश) दोनों होते हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "All plants, insects, soil microbes, birds, and non-living factors in a garden interact continuously to form an artificial ecosystem.",
+    "explanation_hi": "बगीचे में पौधे, कीट, पक्षी, सूक्ष्मजीव जैसे जैव घटक तथा मिट्टी, पानी व धूप जैसे अजैव घटक परस्पर क्रिया करते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which abiotic factor directly controls the rate of photosynthesis in terrestrial ecosystems?",
+    "question_hi": "स्थलीय पारितंत्रों में कौन-सा अजैव कारक सीधे प्रकाश-संश्लेषण की दर को नियंत्रित करता है?",
+    "options_en": [
+      "Wind speed only",
+      "Magnetic field of Earth",
+      "Sunlight (light intensity) and temperature",
+      "Soil pH alone"
+    ],
+    "options_hi": [
+      "केवल पवन की गति",
+      "पृथ्वी का चुंबकीय क्षेत्र",
+      "सूर्य का प्रकाश (तीव्रता) और तापमान",
+      "केवल मृदा का pH"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Sunlight provides photons for photosynthesis and temperature governs photosynthetic enzyme activity.",
+    "explanation_hi": "सूर्य प्रकाश ऊर्जा प्रदान करता है और तापमान प्रकाश-संश्लेषण के एंजाइमों की सक्रियता को नियंत्रित करता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is an example of an aquatic ecosystem?",
+    "question_hi": "निम्नलिखित में से कौन जलीय पारितंत्र का उदाहरण है?",
+    "options_en": [
+      "Grassland",
+      "Estuary / River / Marine reef",
+      "Coniferous forest",
+      "Thar Desert"
+    ],
+    "options_hi": [
+      "घास का मैदान",
+      "नदीमुख (एस्चुअरी) / नदी / समुद्री भित्ति",
+      "शंकुधारी वन",
+      "थार मरुस्थल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Rivers, lakes, ponds, wetlands, estuaries, and oceans are aquatic ecosystems.",
+    "explanation_hi": "नदी, झील, तालाब, नदीमुख और महासागर जलीय पारितंत्र के उदाहरण हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which human activity turns a natural forest ecosystem into a simplified artificial agro-ecosystem?",
+    "question_hi": "कौन-सी मानवीय गतिविधि एक प्राकृतिक वन पारितंत्र को सरल कृत्रिम कृषि-पारितंत्र में बदल देती है?",
+    "options_en": [
+      "Clearing forests for monoculture crop farming",
+      "Natural rainfall",
+      "Watching birds with binoculars",
+      "Protecting wildlife sanctuaries"
+    ],
+    "options_hi": [
+      "एकल फसल खेती के लिए वनों की कटाई करना",
+      "प्राकृतिक वर्षा होना",
+      "दूरबीन से पक्षियों को देखना",
+      "वन्यजीव अभयारण्यों की रक्षा करना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Replacing diverse native forests with single-crop fields drastically simplifies food webs and requires human inputs.",
+    "explanation_hi": "विविध वनों को काटकर एक ही फसल उगाने से प्राकृतिक खाद्य जाल सरल और मानव-निर्भर कृषि पारितंत्र में बदल जाता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What happens to an ecosystem if all abiotic factors like water and sunlight remain, but all living organisms are removed?",
+    "question_hi": "यदि किसी स्थान पर जल और सूर्य प्रकाश जैसे अजैव कारक रहें, किंतु सभी जीव समाप्त हो जाएँ, तो क्या वह पारितंत्र कहलाएगा?",
+    "options_en": [
+      "Yes, water alone is a consumer",
+      "Yes, sunlight counts as a living producer",
+      "Yes, rocks alone form a biotic ecosystem",
+      "No, because an ecosystem requires interaction between biotic and abiotic components"
+    ],
+    "options_hi": [
+      "हाँ, अकेला पानी एक उपभोक्ता है",
+      "हाँ, सूर्य प्रकाश एक जीवित उत्पादक है",
+      "हाँ, केवल चट्टानें ही जैव पारितंत्र बनाती हैं",
+      "नहीं, क्योंकि पारितंत्र के लिए जैव और अजैव घटकों के बीच पारस्परिक क्रिया आवश्यक है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both living (biotic) and non-living (abiotic) components interacting together are essential to constitute an ecosystem.",
+    "explanation_hi": "पारितंत्र के निर्माण के लिए जैव (जीवित) और अजैव (निर्जीव) दोनों घटकों की परस्पर अंतःक्रिया अनिवार्य है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which scientist coined the term 'Ecology'?",
+    "question_hi": "'पारिस्थितिकी' (इकोलॉजी) शब्द का प्रतिपादन किस वैज्ञानिक ने किया था?",
+    "options_en": [
+      "Robert Hooke",
+      "Charles Elton",
+      "Ernst Haeckel",
+      "Louis Pasteur"
+    ],
+    "options_hi": [
+      "रॉबर्ट हुक",
+      "चार्ल्स एल्टन",
+      "अर्न्स्ट हेकेल",
+      "लुई पाश्चर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "German biologist Ernst Haeckel coined the term 'ecology' (Oekologie) in 1866.",
+    "explanation_hi": "जर्मन जीवविज्ञानी अर्न्स्ट हेकेल ने 1866 में 'इकोलॉजी' (पारिस्थितिकी) शब्द दिया था।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which pair correctly represents one biotic and one abiotic component of a grassland?",
+    "question_hi": "घास के मैदान के एक जैव और एक अजैव घटक का सही युग्म कौन-सा है?",
+    "options_en": [
+      "Deer (biotic) and Lion (abiotic)",
+      "Rain (biotic) and Wind (abiotic)",
+      "Sunlight (biotic) and Grass (abiotic)",
+      "Grasshopper (biotic) and Soil moisture (abiotic)"
+    ],
+    "options_hi": [
+      "हिरण (जैव) और शेर (अजैव)",
+      "वर्षा (जैव) और पवन (अजैव)",
+      "सूर्य प्रकाश (जैव) और घास (अजैव)",
+      "टिड्डा (जैव) और मृदा नमी (अजैव)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Grasshopper is a living consumer (biotic), while soil moisture is a physical non-living factor (abiotic).",
+    "explanation_hi": "टिड्डा एक जीवित उपभोक्ता (जैव घटक) है, जबकि मिट्टी की नमी एक निर्जीव भौतिक कारक (अजैव घटक) है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why is a crop field considered less stable than a natural forest?",
+    "question_hi": "फसल के खेत को प्राकृतिक वन की तुलना में कम स्थिर क्यों माना जाता है?",
+    "options_en": [
+      "It receives too much sunlight",
+      "It has no soil minerals",
+      "It has very low species diversity, simple food chains, and depends on human care (fertilisers, irrigation)",
+      "It has too many decomposers"
+    ],
+    "options_hi": [
+      "इसमें बहुत अधिक धूप पड़ती है",
+      "इसमें मिट्टी के खनिज नहीं होते",
+      "इसमें प्रजातियों की विविधता बहुत कम होती है, खाद्य शृंखलाएँ सरल होती हैं और यह मानव देखभाल पर निर्भर रहता है",
+      "इसमें बहुत अधिक अपघटक होते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Natural forests have complex food webs and self-regulation; monoculture crops are vulnerable to pests without human intervention.",
+    "explanation_hi": "प्राकृतिक वनों में जटिल खाद्य जाल व उच्च जैव विविधता होती है, जबकि खेत में कम विविधता के कारण यह मानव देखभाल के बिना स्थिर नहीं रहता।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which abiotic factor is most critical for determining whether an area develops into a desert, grassland, or rainforest?",
+    "question_hi": "किसी क्षेत्र में मरुस्थल, घास का मैदान या वर्षावन बनेगा, यह निर्धारित करने वाला सबसे महत्वपूर्ण अजैव कारक कौन-सा है?",
+    "options_en": [
+      "Annual rainfall and temperature",
+      "Soil colour alone",
+      "Moonlight duration",
+      "Rock hardness"
+    ],
+    "options_hi": [
+      "वार्षिक वर्षा और तापमान",
+      "केवल मिट्टी का रंग",
+      "चाँदनी की अवधि",
+      "चट्टान की कठोरता"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Precipitation (rainfall) and temperature patterns primarily govern biome distribution across Earth.",
+    "explanation_hi": "वार्षिक वर्षा की मात्रा और तापमान मुख्य रूप से किसी क्षेत्र की वनस्पति और पारितंत्र का प्रकार तय करते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the functional relationship between biotic and abiotic components in an ecosystem?",
+    "question_hi": "किसी पारितंत्र में जैव और अजैव घटकों के बीच कार्यात्मक संबंध क्या है?",
+    "options_en": [
+      "Biotic organisms create new abiotic atoms from nothing",
+      "Continuous exchange of energy and cycling of nutrients between them",
+      "They remain completely isolated from each other",
+      "Abiotic factors consume biotic organisms"
+    ],
+    "options_hi": [
+      "जैव घटक शून्य से नए परमाणु बनाते हैं",
+      "उनके बीच ऊर्जा का निरंतर आदान-प्रदान और पोषक तत्वों का चक्रण",
+      "वे एक-दूसरे से पूरी तरह अलग रहते हैं",
+      "अजैव कारक जैव जीवों को खाते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Living organisms take up abiotic nutrients/energy and return matter back through respiration, excretion, and decomposition.",
+    "explanation_hi": "जैव घटक अजैव घटकों से ऊर्जा और खनिज लेते हैं तथा श्वसन, उत्सर्जन व अपघटन द्वारा पदार्थों को वापस वातावरण में लौटाते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which organisms are called 'producers' in an ecosystem?",
+    "question_hi": "पारितंत्र में किन जीवों को 'उत्पादक' कहा जाता है?",
+    "options_en": [
+      "Earthworms feeding on soil humus",
+      "Fungi that grow on dead bread",
+      "Animals that hunt other animals",
+      "Green plants and certain blue-green algae (cyanobacteria) that synthesise organic food by photosynthesis"
+    ],
+    "options_hi": [
+      "मृदा ह्यूमस खाने वाले केंचुए",
+      "बासी रोटी पर उगने वाले कवक",
+      "अन्य जंतुओं का शिकार करने वाले जंतु",
+      "हरे पौधे और कुछ नील-हरित शैवाल जो प्रकाश-संश्लेषण द्वारा कार्बनिक भोजन बनाते हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Producers (autotrophs) trap solar energy in chlorophyll to convert inorganic CO₂ and water into carbohydrates.",
+    "explanation_hi": "स्वपोषी हरे पौधे और नील-हरित शैवाल सौर ऊर्जा का उपयोग कर प्रकाश-संश्लेषण से भोजन बनाते हैं, अतः इन्हें उत्पादक कहते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the biological term for organisms that depend directly or indirectly on producers for food?",
+    "question_hi": "उन जीवों के लिए जैविक शब्द क्या है जो भोजन के लिए प्रत्यक्ष या अप्रत्यक्ष रूप से उत्पादकों पर निर्भर रहते हैं?",
+    "options_en": [
+      "Chemosynthesizers",
+      "Autotrophs",
+      "Consumers (heterotrophs)",
+      "Phototrophs"
+    ],
+    "options_hi": [
+      "रसायन-संश्लेषक",
+      "स्वपोषी",
+      "उपभोक्ता (विषमपोषी)",
+      "प्रकाश-पोषी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Animals and other non-photosynthetic organisms that consume food made by producers are consumers (heterotrophs).",
+    "explanation_hi": "जो जीव उत्पादकों द्वारा बनाए गए भोजन पर प्रत्यक्ष या परोक्ष रूप से निर्भर रहते हैं, उन्हें उपभोक्ता (विषमपोषी) कहते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which category of consumers feeds directly on green plants?",
+    "question_hi": "उपभोक्ताओं की कौन-सी श्रेणी सीधे हरे पौधों को खाती है?",
+    "options_en": [
+      "Secondary carnivores",
+      "Decomposers",
+      "Top predators",
+      "Herbivores (primary consumers)"
+    ],
+    "options_hi": [
+      "द्वितीयक मांसाहारी",
+      "अपघटक",
+      "शीर्ष परभक्षी",
+      "शाकाहारी (प्राथमिक उपभोक्ता)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Herbivores such as deer, cow, goat, grasshopper, and rabbit feed directly on plants and are primary consumers.",
+    "explanation_hi": "हिरण, गाय, बकरी और टिड्डा जैसे शाकाहारी सीधे पौधों को खाते हैं और प्राथमिक उपभोक्ता कहलाते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which organisms are classified as 'decomposers'?",
+    "question_hi": "किन जीवों को 'अपघटक' (डीकंपोज़र) के रूप में वर्गीकृत किया जाता है?",
+    "options_en": [
+      "Saprophytic bacteria and fungi",
+      "Tigers and eagles",
+      "Goats and cows",
+      "Green algae and mosses"
+    ],
+    "options_hi": [
+      "मृतजीवी जीवाणु और कवक",
+      "बाघ और चील",
+      "बकरी और गाय",
+      "हरे शैवाल और मॉस"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Microorganisms comprising bacteria and fungi break down dead remains and waste products into simple inorganic substances.",
+    "explanation_hi": "मृतजीवी जीवाणु और कवक मृत जीवों व अपशिष्ट पदार्थों के जटिल कार्बनिक अणुओं को सरल अकार्बनिक पदार्थों में तोड़ते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why are decomposers vital to an ecosystem?",
+    "question_hi": "किसी पारितंत्र के लिए अपघटक अत्यंत महत्वपूर्ण क्यों होते हैं?",
+    "options_en": [
+      "They act as natural cleaners and replenish mineral nutrients back into soil/water for plants",
+      "They capture sunlight for photosynthesis",
+      "They prevent rainfall",
+      "They produce plastic from dead leaves"
+    ],
+    "options_hi": [
+      "वे प्राकृतिक सफाईकर्मी का काम करते हैं और पौधों के लिए मिट्टी/पानी में खनिज पोषकों की पुनः पूर्ति करते हैं",
+      "वे प्रकाश-संश्लेषण के लिए धूप पकड़ते हैं",
+      "वे वर्षा को रोकते हैं",
+      "वे सूखी पत्तियों से प्लास्टिक बनाते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Without decomposers, dead bodies and garbage would pile up, and soil nutrients would never be recycled for plant uptake.",
+    "explanation_hi": "अपघटकों के बिना मृत अवशेषों का ढेर लग जाएगा और मिट्टी में खनिज लवणों का प्राकृतिक पुनर्चक्रण रुक जाएगा।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What would happen to an ecosystem if all decomposers were completely eliminated?",
+    "question_hi": "यदि किसी पारितंत्र से सभी अपघटकों को पूरी तरह समाप्त कर दिया जाए, तो क्या होगा?",
+    "options_en": [
+      "Energy would flow backward",
+      "Dead organic matter would accumulate and mineral nutrient recycling to plants would stop",
+      "Herbivores would start photosynthesising",
+      "Soil fertility would increase forever"
+    ],
+    "options_hi": [
+      "ऊर्जा उल्टी दिशा में बहने लगेगी",
+      "मृत कार्बनिक पदार्थ जमा होते जाएँगे और पौधों के लिए खनिज पोषकों का चक्रण रुक जाएगा",
+      "शाकाहारी जीव प्रकाश-संश्लेषण करने लगेंगे",
+      "मृदा की उर्वरता सदा के लिए बढ़ जाएगी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Decomposers unlock nutrients bound in dead remains; without them, biogeochemical cycles halt and ecosystems collapse.",
+    "explanation_hi": "अपघटक न रहने पर मृत जीवों के शरीर विघटित नहीं होंगे और पौधों को खनिज पोषक तत्व मिलना बंद हो जाएगा।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which of the following is an OMNIVORE?",
+    "question_hi": "निम्नलिखित में से कौन एक सर्वाहारी (ओमनीवोर) जीव है?",
+    "options_en": [
+      "Tiger",
+      "Human / Crow / Bear",
+      "Deer",
+      "Cow"
+    ],
+    "options_hi": [
+      "बाघ",
+      "मनुष्य / कौआ / भालू",
+      "हिरण",
+      "गाय"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Omnivores eat both plant products and animal flesh (e.g., humans, crows, bears, cockroaches).",
+    "explanation_hi": "सर्वाहारी जीव पादप और जंतु दोनों प्रकार का भोजन करते हैं, जैसे मनुष्य, कौआ और भालू।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "A tapeworm living inside the human intestine and deriving nutrition without killing the host immediately is an example of a:",
+    "question_hi": "मानव आंत में रहकर पोषक को तुरंत मारे बिना उससे पोषण प्राप्त करने वाला फीताकृमि (टेपवर्म) किसका उदाहरण है?",
+    "options_en": [
+      "Producer",
+      "Parasite",
+      "Decomposer",
+      "Top herbivore"
+    ],
+    "options_hi": [
+      "उत्पादक",
+      "परजीवी (पैरासाइट)",
+      "अपघटक",
+      "शीर्ष शाकाहारी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Parasites (like tapeworms, lice, Cuscuta) obtain nutrition directly from a living host organism while harming it.",
+    "explanation_hi": "फीताकृमि, जूँ और अमरबेल जैसे परजीवी जीवित पोषी के शरीर से भोजन प्राप्त करते हैं और उसे हानि पहुँचाते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In an aquatic ecosystem, which tiny floating organisms act as the primary producers?",
+    "question_hi": "जलीय पारितंत्र में कौन-से सूक्ष्म तैरते हुए जीव प्राथमिक उत्पादक का कार्य करते हैं?",
+    "options_en": [
+      "Zooplankton",
+      "Small fishes",
+      "Water beetles",
+      "Phytoplankton (microscopic algae)"
+    ],
+    "options_hi": [
+      "प्राणिप्लवक (ज़ूप्लैंकटन)",
+      "छोटी मछलियाँ",
+      "जल भृंग",
+      "पादपप्लवक (फाइटोप्लैंकटन / सूक्ष्म शैवाल)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Microscopic photosynthetic phytoplankton convert solar energy into food in ponds, lakes, and oceans.",
+    "explanation_hi": "तालाबों, झीलों और समुद्र में सूक्ष्म प्रकाश-संश्लेषी पादपप्लवक मुख्य उत्पादक होते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which group consists exclusively of carnivores?",
+    "question_hi": "निम्नलिखित में से किस समूह में केवल मांसाहारी जीव शामिल हैं?",
+    "options_en": [
+      "Lion, snake, hawk, frog",
+      "Grass, goat, human, crow",
+      "Mushroom, bacteria, cactus, goat",
+      "Deer, rabbit, cow, sheep"
+    ],
+    "options_hi": [
+      "शेर, साँप, बाज, मेंढक",
+      "घास, बकरी, मनुष्य, कौआ",
+      "मशरूम, जीवाणु, कैक्टस, बकरी",
+      "हिरण, खरगोश, गाय, भेड़"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Lions, snakes, hawks, and insect-eating frogs feed exclusively on other animals.",
+    "explanation_hi": "शेर, साँप, बाज और मेंढक केवल अन्य जंतुओं को खाते हैं, अतः ये मांसाहारी हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "How do decomposers obtain their nutrition?",
+    "question_hi": "अपघटक अपना पोषण किस प्रकार प्राप्त करते हैं?",
+    "options_en": [
+      "By absorbing nitrogen gas directly from air only",
+      "By performing photosynthesis in sunlight",
+      "By swallowing whole living deer",
+      "By secreting digestive enzymes onto dead organic matter outside their bodies and absorbing digested nutrients"
+    ],
+    "options_hi": [
+      "केवल हवा से नाइट्रोजन गैस सोखकर",
+      "सूर्य प्रकाश में प्रकाश-संश्लेषण करके",
+      "जीवित हिरण को निगलकर",
+      "मृत कार्बनिक पदार्थों पर बाहर पाचक एंजाइम स्रावित करके और पचे हुए पोषकों को अवशोषित करके"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Saprophytic bacteria and fungi digest dead matter externally with enzymes and absorb simple soluble molecules.",
+    "explanation_hi": "मृतजीवी कवक और जीवाणु मृत पदार्थों पर एंजाइम स्रावित कर उन्हें सरल अणुओं में तोड़ते हैं और फिर अवशोषित करते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which organisms are NOT eaten by herbivores but consume herbivores?",
+    "question_hi": "कौन-से जीव शाकाहारियों द्वारा नहीं खाए जाते बल्कि शाकाहारियों को खाते हैं?",
+    "options_en": [
+      "Phytoplankton",
+      "Decomposers only",
+      "Producers",
+      "Primary carnivores (secondary consumers)"
+    ],
+    "options_hi": [
+      "पादपप्लवक",
+      "केवल अपघटक",
+      "उत्पादक",
+      "प्राथमिक मांसाहारी (द्वितीयक उपभोक्ता)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Primary carnivores (such as frogs eating grasshoppers, or foxes eating rabbits) are secondary consumers.",
+    "explanation_hi": "प्राथमिक मांसाहारी (जैसे टिड्डे को खाने वाला मेंढक) शाकाहारियों को खाते हैं और द्वितीयक उपभोक्ता कहलाते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which pair of organisms belongs to the same category of nutrition (both are autotrophs)?",
+    "question_hi": "निम्नलिखित में से जीवों का कौन-सा युग्म समान पोषण वर्ग (दोनों स्वपोषी) से संबंधित है?",
+    "options_en": [
+      "Grass and Grasshopper",
+      "Mango tree and Blue-green algae",
+      "Mushroom and Amoeba",
+      "Cuscuta and Bread mould"
+    ],
+    "options_hi": [
+      "घास और टिड्डा",
+      "आम का वृक्ष और नील-हरित शैवाल",
+      "मशरूम और अमीबा",
+      "अमरबेल और ब्रेड मोल्ड"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Both green trees and blue-green algae (cyanobacteria) contain chlorophyll and photosynthesise; Cuscuta is parasitic and mushroom is saprophytic.",
+    "explanation_hi": "आम का वृक्ष और नील-हरित शैवाल दोनों प्रकाश-संश्लेषण करने वाले स्वपोषी हैं, जबकि अमरबेल परजीवी और मशरूम मृतजीवी है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What role does an earthworm play in soil ecosystems?",
+    "question_hi": "मृदा पारितंत्र में केंचुआ क्या भूमिका निभाता है?",
+    "options_en": [
+      "Primary producer making glucose from sunlight",
+      "Detritivore that breaks down dead plant fragments and aerates soil, aiding decomposers",
+      "Top carnivore hunting snakes",
+      "Ozone-depleting organism"
+    ],
+    "options_hi": [
+      "धूप से ग्लूकोज बनाने वाला प्राथमिक उत्पादक",
+      "अपरदहारी जो मृत पादप टुकड़ों को तोड़ता है और मिट्टी को हवादार बनाकर अपघटकों की मदद करता है",
+      "साँपों का शिकार करने वाला शीर्ष मांसाहारी",
+      "ओज़ोन क्षरण करने वाला जीव"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Earthworms ingest decaying organic debris, fragmenting it and enriching soil humus and fertility.",
+    "explanation_hi": "केंचुए सड़े-गले कार्बनिक पदार्थों को खाकर तोड़ते हैं और मिट्टी को भुरभुरा व उपजाऊ बनाते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In a forest ecosystem, if all deer are killed by excessive hunting, what will happen immediately to the grass and tiger populations?",
+    "question_hi": "वन पारितंत्र में यदि अत्यधिक शिकार से सभी हिरण मर जाएँ, तो घास और बाघों की संख्या पर तुरंत क्या प्रभाव पड़ेगा?",
+    "options_en": [
+      "Grass will grow abundantly while tigers will starve and decrease in number",
+      "Both grass and tigers will disappear instantly",
+      "Both grass and tigers will increase",
+      "Tigers will start eating grass"
+    ],
+    "options_hi": [
+      "घास अत्यधिक बढ़ेगी जबकि बाघ भोजन के अभाव में घट जाएँगे",
+      "घास और बाघ दोनों तुरंत गायब हो जाएँगे",
+      "घास और बाघ दोनों बढ़ेंगे",
+      "बाघ घास खाना शुरू कर देंगे"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Removing primary consumers (deer) relieves grazing pressure on producers (grass) and starves secondary consumers (tigers).",
+    "explanation_hi": "हिरणों के समाप्त होने से घास चरने वाला कोई नहीं रहेगा (घास बढ़ेगी), परंतु बाघों को भोजन न मिलने से उनकी संख्या घटेगी।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why are green plants placed at the base of every terrestrial food chain?",
+    "question_hi": "प्रत्येक स्थलीय खाद्य शृंखला के आधार पर हरे पौधों को क्यों रखा जाता है?",
+    "options_en": [
+      "Because they decompose dead animals",
+      "Because they eat insects",
+      "Because they are the heaviest objects",
+      "Because only they can convert solar energy into chemical energy of food for all other organisms"
+    ],
+    "options_hi": [
+      "क्योंकि वे मृत जंतुओं का अपघटन करते हैं",
+      "क्योंकि वे कीटों को खाते हैं",
+      "क्योंकि वे सबसे भारी होते हैं",
+      "क्योंकि केवल वे ही सौर ऊर्जा को भोजन की रासायनिक ऊर्जा में बदलकर अन्य सभी जीवों को ऊर्जा देते हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Autotrophs are the sole entry point for solar energy into biological food chains.",
+    "explanation_hi": "केवल स्वपोषी हरे पौधे ही सौर ऊर्जा को ग्रहण करके रासायनिक भोजन के रूप में खाद्य शृंखला में प्रविष्ट कराते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which term refers to organisms like vultures and hyenas that feed on dead animal carcasses?",
+    "question_hi": "गिद्ध और लकड़बग्घे जैसे उन जीवों को क्या कहा जाता है जो मृत जंतुओं के शव खाते हैं?",
+    "options_en": [
+      "Parasites",
+      "Producers",
+      "Herbivores",
+      "Scavengers"
+    ],
+    "options_hi": [
+      "परजीवी",
+      "उत्पादक",
+      "शाकाहारी",
+      "अपमार्जक (स्कैवेंजर्स)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Scavengers consume dead carcasses, helping clean the environment before microbial decomposers finish mineralization.",
+    "explanation_hi": "गिद्ध और लकड़बग्घे जैसे अपमार्जक मृत पशुओं के शव खाकर पर्यावरण की सफाई में सहायता करते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "If you prepare a self-sustaining sealed glass jar ecosystem (terrarium), which three living groups MUST be included?",
+    "question_hi": "यदि आप एक स्व-पोषी सीलबंद काँच के जार में पारितंत्र (टेरैरियम) बनाते हैं, तो उसमें कौन-से तीन जीवित समूह अवश्य होने चाहिए?",
+    "options_en": [
+      "Only plastic plants and water",
+      "Producers and top carnivores without decomposers",
+      "Only lions and tigers",
+      "Producers, consumers, and decomposers"
+    ],
+    "options_hi": [
+      "केवल प्लास्टिक के पौधे और पानी",
+      "अपघटकों के बिना केवल उत्पादक और शीर्ष मांसाहारी",
+      "केवल शेर और बाघ",
+      "उत्पादक, उपभोक्ता और अपघटक"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Producers capture light, consumers circulate energy, and decomposers recycle nutrients and CO₂.",
+    "explanation_hi": "स्व-पोषी पारितंत्र के लिए उत्पादक (भोजन व O₂ हेतु), उपभोक्ता और अपघटक (पोषक चक्रण हेतु) तीनों का होना आवश्यक है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which organism is a secondary consumer in the food chain: Maize -> Mouse -> Snake -> Peacock?",
+    "question_hi": "खाद्य शृंखला 'मक्का -> चूहा -> साँप -> मोर' में द्वितीयक उपभोक्ता कौन-सा जीव है?",
+    "options_en": [
+      "Maize",
+      "Peacock",
+      "Snake",
+      "Mouse"
+    ],
+    "options_hi": [
+      "मक्का",
+      "मोर",
+      "साँप",
+      "चूहा"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Maize = Producer, Mouse = Primary consumer, Snake = Secondary consumer, Peacock = Tertiary consumer.",
+    "explanation_hi": "मक्का उत्पादक है, चूहा प्राथमिक उपभोक्ता है, साँप द्वितीयक उपभोक्ता है और मोर तृतीयक उपभोक्ता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why is a fungus like Mucor or Agaricus (mushroom) NOT classified as a producer despite growing on soil like plants?",
+    "question_hi": "म्यूकर या मशरूम (कवक) पौधों की तरह मिट्टी/लकड़ी पर उगने के बावजूद उत्पादक क्यों नहीं कहलाते?",
+    "options_en": [
+      "They lack chlorophyll and cannot perform photosynthesis; they absorb nutrients as saprophytes (decomposers)",
+      "They hunt mice at night",
+      "They grow only underwater",
+      "They breathe helium"
+    ],
+    "options_hi": [
+      "इनमें क्लोरोफिल नहीं होता और ये प्रकाश-संश्लेषण नहीं कर सकते; ये मृतजीवी (अपघटक) के रूप में पोषण लेते हैं",
+      "ये रात में चूहों का शिकार करते हैं",
+      "ये केवल पानी के अंदर उगते हैं",
+      "ये हीलियम गैस लेते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Fungi lack chlorophyll and obtain nutrition by breaking down dead organic matter.",
+    "explanation_hi": "कवकों में पर्णहरित (क्लोरोफिल) नहीं होता; वे मृत कार्बनिक पदार्थों से पोषण लेने वाले अपघटक होते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is a 'food chain'?",
+    "question_hi": "'खाद्य शृंखला' (आहार शृंखला) क्या है?",
+    "options_en": [
+      "A linear sequence of organisms in which each organism eats the previous one and is eaten by the next, transferring food energy",
+      "A random collection of unrelated bacteria",
+      "A chain made of steel in kitchens",
+      "A list of abiotic factors in soil"
+    ],
+    "options_hi": [
+      "जीवों की एक रेखीय शृंखला जिसमें एक जीव दूसरे को खाता है और खाद्य ऊर्जा का स्थानांतरण होता है",
+      "असंबंधित जीवाणुओं का समूह",
+      "रसोई में स्टील से बनी जंजीर",
+      "मिट्टी के अजैव कारकों की सूची"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A food chain shows the step-by-step pathway of 'who eats whom' and how energy flows from producers to consumers.",
+    "explanation_hi": "खाद्य शृंखला जीवों की वह शृंखला है जो दर्शाती है कि पारितंत्र में कौन-सा जीव किसका भोजन बनता है और ऊर्जा कैसे प्रवाहित होती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which of the following constitutes a valid terrestrial food chain? (NCERT Exercise)",
+    "question_hi": "निम्नलिखित में से कौन-सा एक सही स्थलीय खाद्य शृंखला का निर्माण करता है? (NCERT)",
+    "options_en": [
+      "Grass -> Fish -> Goat",
+      "Goat -> Cow -> Elephant",
+      "Grass -> Wheat -> Mango",
+      "Grass -> Goat -> Human"
+    ],
+    "options_hi": [
+      "घास -> मछली -> बकरी",
+      "बकरी -> गाय -> हाथी",
+      "घास -> गेहूँ -> आम",
+      "घास -> बकरी -> मानव"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Grass (producer) is eaten by goat (herbivore), which is consumed by human (omnivore/carnivore).",
+    "explanation_hi": "घास (उत्पादक) को बकरी (शाकाहारी) खाती है और बकरी को मानव (उपभोक्ता) खाता है; यही सही आहार शृंखला है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which food chain represents a typical grassland ecosystem?",
+    "question_hi": "निम्नलिखित में से कौन-सी खाद्य शृंखला घास के मैदान के पारितंत्र का सही उदाहरण है?",
+    "options_en": [
+      "Tiger -> Deer -> Grass",
+      "Phytoplankton -> Zooplankton -> Whale -> Grass",
+      "Grass -> Grasshopper -> Frog -> Snake -> Eagle",
+      "Algae -> Lion -> Goat"
+    ],
+    "options_hi": [
+      "बाघ -> हिरण -> घास",
+      "पादपप्लवक -> प्राणिप्लवक -> व्हेल -> घास",
+      "घास -> टिड्डा -> मेंढक -> साँप -> चील",
+      "शैवाल -> शेर -> बकरी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Grass (producer) -> Grasshopper (T2) -> Frog (T3) -> Snake (T4) -> Eagle (T5) is a classic grassland food chain.",
+    "explanation_hi": "घास -> टिड्डा -> मेंढक -> साँप -> चील घास के मैदान की एक मानक खाद्य शृंखला है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which food chain correctly represents a pond ecosystem?",
+    "question_hi": "तालाब के पारितंत्र को सही ढंग से दर्शाने वाली खाद्य शृंखला कौन-सी है?",
+    "options_en": [
+      "Grass -> Lion -> Eagle",
+      "Tree -> Giraffe -> Tiger",
+      "Moss -> Polar bear -> Seal",
+      "Aquatic plants/Algae -> Small aquatic insects -> Small fish -> Crane/Heron"
+    ],
+    "options_hi": [
+      "घास -> शेर -> चील",
+      "वृक्ष -> जिराफ -> बाघ",
+      "मॉस -> ध्रुवीय भालू -> सील",
+      "जलीय पौधे/शैवाल -> छोटे जलीय कीट -> छोटी मछली -> बगुला"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In a pond, algae/plants are eaten by larvae/insects, which are eaten by small fish, then larger fish or water birds like cranes.",
+    "explanation_hi": "तालाब में शैवाल/जलीय पौधों को कीट/लार्वा खाते हैं, उन्हें छोटी मछलियाँ और मछलियों को बगुला खाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is a 'food web'?",
+    "question_hi": "'खाद्य जाल' (आहार जाल) क्या है?",
+    "options_en": [
+      "A spider's silk web only",
+      "A cage for keeping snakes",
+      "A network of many interconnected food chains operating in an ecosystem",
+      "A single straight line of 3 organisms"
+    ],
+    "options_hi": [
+      "केवल मकड़ी का रेशमी जाला",
+      "साँप रखने का पिंजरा",
+      "किसी पारितंत्र में परस्पर जुड़ी हुई अनेक खाद्य शृंखलाओं का जाल",
+      "3 जीवों की एक सीधी रेखा"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In nature, an organism is generally eaten by two or more other kinds of organisms, creating a branching network called a food web.",
+    "explanation_hi": "प्रकृति में एक जीव कई अन्य जीवों का भोजन हो सकता है, जिससे अनेक आहार शृंखलाएँ आपस में जुड़कर एक खाद्य जाल बनाती हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why is a food web MORE stable than a single isolated food chain?",
+    "question_hi": "एक अकेली खाद्य शृंखला की तुलना में खाद्य जाल अधिक स्थिर क्यों होता है?",
+    "options_en": [
+      "Because organisms have alternative food choices if one prey species declines",
+      "Because no energy is lost in a food web",
+      "Because food webs have no producers",
+      "Because predators stop eating meat"
+    ],
+    "options_hi": [
+      "क्योंकि एक प्रजाति की संख्या घटने पर जीवों के पास भोजन के वैकल्पिक स्रोत उपलब्ध रहते हैं",
+      "क्योंकि खाद्य जाल में ऊर्जा की कोई हानि नहीं होती",
+      "क्योंकि खाद्य जाल में उत्पादक नहीं होते",
+      "क्योंकि परभक्षी मांस खाना बंद कर देते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Cross-linked feeding pathways buffer the ecosystem against population fluctuations of any single species.",
+    "explanation_hi": "खाद्य जाल में वैकल्पिक भोजन मार्ग होने के कारण किसी एक प्रजाति के कम होने पर भी पूरा पारितंत्र नष्ट नहीं होता।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In the food chain: Plants -> Deer -> Lion, what happens if all lions are removed?",
+    "question_hi": "खाद्य शृंखला 'पौधे -> हिरण -> शेर' में यदि सभी शेर हटा दिए जाएँ, तो क्या होगा?",
+    "options_en": [
+      "Nothing changes in the forest",
+      "Deer population increases rapidly, leading to overgrazing and eventual decline of plants (and then deer)",
+      "Plants increase endlessly",
+      "Decomposers become lions"
+    ],
+    "options_hi": [
+      "जंगल में कोई बदलाव नहीं होगा",
+      "हिरणों की संख्या तेजी से बढ़ेगी, जिससे अत्यधिक चराई के कारण पौधे नष्ट होने लगेंगे",
+      "पौधे अनंत रूप से बढ़ते जाएँगे",
+      "अपघटक शेर बन जाएँगे"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Without top predators (lions), deer overpopulate and overgraze vegetation, disrupting ecosystem balance.",
+    "explanation_hi": "शेरों के न रहने से हिरणों की आबादी अनियंत्रित रूप से बढ़ेगी और वे सारी वनस्पति चरकर असंतुलन पैदा कर देंगे।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In a food web, can a single organism occupy more than one trophic level?",
+    "question_hi": "क्या एक ही जीव किसी खाद्य जाल में एक से अधिक पोषी स्तरों पर आ सकता है?",
+    "options_en": [
+      "Yes, because animals can photosynthesise",
+      "Yes, for example a sparrow is a primary consumer when eating seeds and a secondary consumer when eating insects",
+      "No, only plants can occupy multiple levels",
+      "No, every organism is permanently locked to one level"
+    ],
+    "options_hi": [
+      "हाँ, क्योंकि जंतु प्रकाश-संश्लेषण कर सकते हैं",
+      "हाँ, उदाहरण के लिए गौरैया बीज खाने पर प्राथमिक उपभोक्ता और कीड़े खाने पर द्वितीयक उपभोक्ता होती है",
+      "नहीं, केवल पौधे कई स्तरों पर रहते हैं",
+      "नहीं, हर जीव सदैव एक ही स्तर पर रहता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Omnivores and flexible feeders (like humans, sparrows, or bears) occupy different trophic levels depending on which food chain path is traced.",
+    "explanation_hi": "मनुष्य या गौरैया जैसे जीव विभिन्न खाद्य शृंखलाओं में अलग-अलग पोषी स्तर (शाकाहारी या मांसाहारी) पर हो सकते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Arrange the following in the correct order of a food chain: Snake, Grass, Eagle, Frog, Grasshopper.",
+    "question_hi": "निम्नलिखित को सही खाद्य शृंखला के क्रम में व्यवस्थित कीजिए: साँप, घास, चील, मेंढक, टिड्डा।",
+    "options_en": [
+      "Grasshopper -> Grass -> Snake -> Frog -> Eagle",
+      "Grass -> Frog -> Grasshopper -> Eagle -> Snake",
+      "Grass -> Grasshopper -> Frog -> Snake -> Eagle",
+      "Eagle -> Snake -> Frog -> Grasshopper -> Grass"
+    ],
+    "options_hi": [
+      "टिड्डा -> घास -> साँप -> मेंढक -> चील",
+      "घास -> मेंढक -> टिड्डा -> चील -> साँप",
+      "घास -> टिड्डा -> मेंढक -> साँप -> चील",
+      "चील -> साँप -> मेंढक -> टिड्डा -> घास"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Producer (Grass) -> Primary consumer (Grasshopper) -> Secondary (Frog) -> Tertiary (Snake) -> Quaternary/Top (Eagle).",
+    "explanation_hi": "सही क्रम है: घास (उत्पादक) -> टिड्डा -> मेंढक -> साँप -> चील (शीर्ष उपभोक्ता)।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which direction does the arrow '->' point in a standard food chain diagram (e.g., Grass -> Deer)?",
+    "question_hi": "मानक खाद्य शृंखला आरेख (जैसे घास -> हिरण) में तीर '->' किस दिशा को दर्शाता है?",
+    "options_en": [
+      "Who chases whom away",
+      "Flow of water downward",
+      "Direction of wind",
+      "Direction of energy and food flow ('is eaten by')"
+    ],
+    "options_hi": [
+      "कौन किसे भगाता है",
+      "पानी के नीचे बहने की दिशा",
+      "हवा की दिशा",
+      "ऊर्जा और भोजन के प्रवाह की दिशा ('किसके द्वारा खाया जाता है')"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Arrows in food chains always point from the organism being eaten to the organism eating it, showing energy transfer direction.",
+    "explanation_hi": "खाद्य शृंखला में तीर खाए जाने वाले जीव से खाने वाले जीव की ओर होता है, जो ऊर्जा स्थानांतरण की दिशा दर्शाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In an aquatic food chain: Phytoplankton -> Zooplankton -> Small Fish -> Big Fish -> Shark, which organism is the tertiary consumer?",
+    "question_hi": "जलीय खाद्य शृंखला 'पादपप्लवक -> प्राणिप्लवक -> छोटी मछली -> बड़ी मछली -> शार्क' में तृतीयक उपभोक्ता कौन है?",
+    "options_en": [
+      "Big Fish",
+      "Small Fish",
+      "Shark",
+      "Zooplankton"
+    ],
+    "options_hi": [
+      "बड़ी मछली",
+      "छोटी मछली",
+      "शार्क",
+      "प्राणिप्लवक"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Phytoplankton (Producer, T1) -> Zooplankton (Primary consumer, T2) -> Small Fish (Secondary, T3) -> Big Fish (Tertiary, T4) -> Shark (Quaternary, T5).",
+    "explanation_hi": "पादपप्लवक (उत्पादक) -> प्राणिप्लवक (प्राथमिक) -> छोटी मछली (द्वितीयक) -> बड़ी मछली (तृतीयक उपभोक्ता)।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which food chain is usually shorter in length?",
+    "question_hi": "सामान्यतः कौन-सी खाद्य शृंखला लंबाई में छोटी होती है?",
+    "options_en": [
+      "Chains inside an aquarium with 12 predators",
+      "Chains with 25 trophic levels",
+      "Chains with no producers",
+      "Grazing food chains in nature rarely exceed 4 to 5 steps"
+    ],
+    "options_hi": [
+      "12 परभक्षियों वाले एक्वेरियम की शृंखलाएँ",
+      "25 पोषी स्तरों वाली शृंखलाएँ",
+      "बिना उत्पादक वाली शृंखलाएँ",
+      "प्रकृति में चारण खाद्य शृंखलाएँ प्रायः 4 से 5 चरणों से अधिक नहीं होतीं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Because ~90% energy is lost at every transfer, very little usable energy remains after 3 or 4 consumer steps.",
+    "explanation_hi": "प्रत्येक चरण पर लगभग 90% ऊर्जा नष्ट हो जाने के कारण 4–5 चरणों के बाद बहुत कम ऊर्जा बचती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "If pesticides kill all frogs in a paddy field food chain (Paddy -> Grasshopper -> Frog -> Snake), what immediate problem will farmers face?",
+    "question_hi": "यदि धान के खेत की खाद्य शृंखला (धान -> टिड्डा -> मेंढक -> साँप) में कीटनाशक से सभी मेंढक मर जाएँ, तो किसानों को तुरंत क्या समस्या होगी?",
+    "options_en": [
+      "Earthworms will fly away",
+      "Grasshopper population will explode and destroy the paddy crop",
+      "Snakes will eat paddy grains",
+      "Paddy yield will double automatically"
+    ],
+    "options_hi": [
+      "केंचुए उड़ जाएँगे",
+      "टिड्डों की संख्या अत्यधिक बढ़ जाएगी और वे धान की फसल नष्ट कर देंगे",
+      "साँप धान के दाने खाने लगेंगे",
+      "धान की उपज स्वतः दोगुनी हो जाएगी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Frogs act as natural biological control over insect pests; removing frogs causes grasshopper outbreaks.",
+    "explanation_hi": "मेंढक टिड्डों को नियंत्रित रखते हैं; मेंढकों के मरने से टिड्डों की संख्या विस्फोटक रूप से बढ़कर फसल बर्बाद कर देगी।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which of the following statements about food chains is FALSE?",
+    "question_hi": "खाद्य शृंखलाओं के बारे में निम्नलिखित में से कौन-सा कथन असत्य है?",
+    "options_en": [
+      "Energy flows unidirectionally along a food chain",
+      "Every step in a food chain creates brand new solar energy",
+      "Organisms at higher levels are generally fewer in total biomass/energy",
+      "Every food chain starts with producers"
+    ],
+    "options_hi": [
+      "खाद्य शृंखला में ऊर्जा एकदिशीय प्रवाहित होती है",
+      "खाद्य शृंखला का प्रत्येक चरण नई सौर ऊर्जा उत्पन्न करता है",
+      "उच्च स्तरों पर उपलब्ध ऊर्जा सामान्यतः कम होती जाती है",
+      "प्रत्येक खाद्य शृंखला उत्पादकों से शुरू होती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Consumers do not create energy; they only transfer and dissipate the chemical energy initially fixed by producers.",
+    "explanation_hi": "उपभोक्ता नई ऊर्जा उत्पन्न नहीं करते, वे केवल उत्पादकों द्वारा संचित ऊर्जा का स्थानांतरण करते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which food chain ends directly with a human as a primary consumer?",
+    "question_hi": "निम्नलिखित में से किस खाद्य शृंखला में मानव सीधे प्राथमिक उपभोक्ता है?",
+    "options_en": [
+      "Grass -> Cow -> Human",
+      "Wheat -> Human",
+      "Algae -> Fish -> Human",
+      "Grass -> Goat -> Tiger"
+    ],
+    "options_hi": [
+      "घास -> गाय -> मानव",
+      "गेहूँ -> मानव",
+      "शैवाल -> मछली -> मानव",
+      "घास -> बकरी -> बाघ"
+    ],
+    "correct_index": 1,
+    "explanation_en": "When humans eat plant foods (wheat, rice, vegetables, fruits) directly, they act as primary consumers (herbivores at T2).",
+    "explanation_hi": "जब मनुष्य सीधे गेहूँ, चावल या सब्जियाँ खाते हैं, तो वे प्राथमिक उपभोक्ता (शाकाहारी स्तर) पर होते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In a desert ecosystem: Cactus -> Desert Rat -> Rattlesnake -> Hawk. Which organism has the largest population/biomass normally?",
+    "question_hi": "मरुस्थलीय पारितंत्र 'कैक्टस -> मरुस्थलीय चूहा -> रैटलस्नेक -> बाज' में सामान्यतः किस जीव की कुल ऊर्जा/जैवभार सर्वाधिक होगा?",
+    "options_en": [
+      "Cactus (producers)",
+      "Hawk",
+      "Desert Rat",
+      "Rattlesnake"
+    ],
+    "options_hi": [
+      "कैक्टस (उत्पादक)",
+      "बाज",
+      "मरुस्थलीय चूहा",
+      "रैटलस्नेक"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Producers always form the broad base with maximum energy and biomass compared to higher trophic levels.",
+    "explanation_hi": "उत्पादक (कैक्टस) सदैव आधार पर होते हैं और उनमें संचित ऊर्जा व जैवभार सर्वाधिक होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What connects every trophic level of a food web back to the abiotic mineral pool?",
+    "question_hi": "खाद्य जाल के प्रत्येक पोषी स्तर को वापस अजैव खनिज भंडार से कौन जोड़ता है?",
+    "options_en": [
+      "Decomposers (bacteria and fungi)",
+      "Primary herbivores",
+      "Sunlight rays",
+      "Top predators"
+    ],
+    "options_hi": [
+      "अपघटक (जीवाणु और कवक)",
+      "प्राथमिक शाकाहारी",
+      "सूर्य की किरणें",
+      "शीर्ष परभक्षी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Decomposers act on dead remains from ALL trophic levels (T1, T2, T3, T4) to return inorganic nutrients to soil and air.",
+    "explanation_hi": "अपघटक सभी पोषी स्तरों के मृत अवशेषों को विघटित कर खनिज तत्वों को पुनः मिट्टी और वायु में लौटाते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which term describes a food chain that begins with dead organic matter rather than living green plants?",
+    "question_hi": "जीवित हरे पौधों के बजाय मृत कार्बनिक पदार्थों से प्रारंभ होने वाली खाद्य शृंखला को क्या कहते हैं?",
+    "options_en": [
+      "Photovoltaic chain",
+      "Grazing food chain",
+      "Parasitic chain",
+      "Detritus food chain"
+    ],
+    "options_hi": [
+      "फोटोवोल्टीय शृंखला",
+      "चारण (ग्रेज़िंग) खाद्य शृंखला",
+      "परजीवी शृंखला",
+      "अपरद (डेट्राइटस) खाद्य शृंखला"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Detritus food chains start from dead leaves/organic matter eaten by detritivores and decomposers.",
+    "explanation_hi": "मृत पत्तियों और कार्बनिक अपशिष्ट से शुरू होने वाली खाद्य शृंखला को अपरद (डेट्राइटस) खाद्य शृंखला कहते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In an ecosystem, why is the number of individuals generally greater at lower trophic levels than at higher trophic levels?",
+    "question_hi": "पारितंत्र में सामान्यतः निचले पोषी स्तरों पर जीवों की संख्या ऊपरी पोषी स्तरों की अपेक्षा अधिक क्यों होती है?",
+    "options_en": [
+      "Because producers do not reproduce",
+      "Because sunlight kills top predators",
+      "Because predators are heavier than trees",
+      "Because energy availability decreases sharply at each successive trophic level"
+    ],
+    "options_hi": [
+      "क्योंकि उत्पादक प्रजनन नहीं करते",
+      "क्योंकि धूप शीर्ष परभक्षियों को मार देती है",
+      "क्योंकि परभक्षी पेड़ों से भारी होते हैं",
+      "क्योंकि प्रत्येक अगले पोषी स्तर पर ऊर्जा की उपलब्धता तेजी से घटती जाती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Due to 90% energy loss at each step, less energy is left to support large populations at higher trophic levels.",
+    "explanation_hi": "प्रत्येक स्तर पर 90% ऊर्जा व्यय हो जाने के कारण उच्च पोषी स्तरों पर बहुत कम जीवों का भरण-पोषण हो पाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which of these is a correct 4-step forest food chain?",
+    "question_hi": "निम्नलिखित में से कौन-सी 4-चरणीय वन खाद्य शृंखला सही है?",
+    "options_en": [
+      "Tiger -> Jackal -> Deer -> Tree leaves",
+      "Soil -> Jackal -> Tree -> Deer",
+      "Tree leaves -> Deer -> Jackal -> Tiger",
+      "Tree leaves -> Tiger -> Deer -> Jackal"
+    ],
+    "options_hi": [
+      "बाघ -> सियार -> हिरण -> पेड़ की पत्तियाँ",
+      "मिट्टी -> सियार -> पेड़ -> हिरण",
+      "पेड़ की पत्तियाँ -> हिरण -> सियार -> बाघ",
+      "पेड़ की पत्तियाँ -> बाघ -> हिरण -> सियार"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Producers (tree leaves) -> Herbivore (deer) -> Small carnivore (jackal) -> Top carnivore (tiger).",
+    "explanation_hi": "उत्पादक (पत्तियाँ) -> शाकाहारी (हिरण) -> प्राथमिक मांसाहारी (सियार) -> शीर्ष मांसाहारी (बाघ)।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is a 'trophic level'?",
+    "question_hi": "'पोषी स्तर' (ट्रॉफिक लेवल) क्या होता है?",
+    "options_en": [
+      "The depth of roots in soil",
+      "Each step or level of a food chain where transfer of food/energy takes place",
+      "The height of a forest tree",
+      "The pH level of pond water"
+    ],
+    "options_hi": [
+      "मिट्टी में जड़ों की गहराई",
+      "खाद्य शृंखला का प्रत्येक चरण या स्तर जहाँ भोजन/ऊर्जा का स्थानांतरण होता है",
+      "वन के वृक्ष की ऊँचाई",
+      "तालाब के पानी का pH स्तर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Each feeding step in a food chain represents a trophic level: T1 (producers), T2 (primary consumers), T3 (secondary), T4 (tertiary).",
+    "explanation_hi": "खाद्य शृंखला के प्रत्येक चरण को पोषी स्तर कहते हैं, जहाँ भोजन और ऊर्जा का स्थानांतरण होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which organisms always occupy the FIRST trophic level (T1)?",
+    "question_hi": "प्रथम पोषी स्तर (T1) पर सदैव कौन-से जीव आते हैं?",
+    "options_en": [
+      "Autotrophs (producers / green plants)",
+      "Top carnivores",
+      "Herbivores",
+      "Small carnivores"
+    ],
+    "options_hi": [
+      "स्वपोषी (उत्पादक / हरे पौधे)",
+      "शीर्ष मांसाहारी",
+      "शाकाहारी",
+      "लघु मांसाहारी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Producers fix solar energy and invariably occupy the first trophic level (T1).",
+    "explanation_hi": "स्वपोषी उत्पादक (हरे पौधे) सदैव प्रथम पोषी स्तर (T1) का निर्माण करते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which trophic level is occupied by herbivores (primary consumers) like rabbits and deer?",
+    "question_hi": "खरगोश और हिरण जैसे शाकाहारी (प्राथमिक उपभोक्ता) किस पोषी स्तर पर आते हैं?",
+    "options_en": [
+      "Fourth trophic level (T4)",
+      "Third trophic level (T3)",
+      "First trophic level (T1)",
+      "Second trophic level (T2)"
+    ],
+    "options_hi": [
+      "चतुर्थ पोषी स्तर (T4)",
+      "तृतीय पोषी स्तर (T3)",
+      "प्रथम पोषी स्तर (T1)",
+      "द्वितीय पोषी स्तर (T2)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "T1 = Producers; T2 = Herbivores / Primary consumers; T3 = Small carnivores / Secondary consumers; T4 = Larger carnivores / Tertiary consumers.",
+    "explanation_hi": "T1 उत्पादक होते हैं और शाकाहारी (प्राथमिक उपभोक्ता) द्वितीय पोषी स्तर (T2) पर आते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Small carnivores (secondary consumers such as frogs or lizards) occupy which trophic level?",
+    "question_hi": "लघु मांसाहारी (द्वितीयक उपभोक्ता जैसे मेंढक या छिपकली) किस पोषी स्तर पर आते हैं?",
+    "options_en": [
+      "Second trophic level (T2)",
+      "First trophic level (T1)",
+      "Third trophic level (T3)",
+      "Fifth trophic level (T5)"
+    ],
+    "options_hi": [
+      "द्वितीय पोषी स्तर (T2)",
+      "प्रथम पोषी स्तर (T1)",
+      "तृतीय पोषी स्तर (T3)",
+      "पंचम पोषी स्तर (T5)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Herbivores are at T2, and small carnivores that eat herbivores form the third trophic level (T3).",
+    "explanation_hi": "शाकाहारियों को खाने वाले छोटे मांसाहारी (द्वितीयक उपभोक्ता) तृतीय पोषी स्तर (T3) पर आते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Larger (top) carnivores or tertiary consumers occupy which trophic level?",
+    "question_hi": "बड़े (शीर्ष) मांसाहारी या तृतीयक उपभोक्ता किस पोषी स्तर पर आते हैं?",
+    "options_en": [
+      "Second trophic level (T2)",
+      "Zero trophic level",
+      "First trophic level (T1)",
+      "Fourth trophic level (T4)"
+    ],
+    "options_hi": [
+      "द्वितीय पोषी स्तर (T2)",
+      "शून्य पोषी स्तर",
+      "प्रथम पोषी स्तर (T1)",
+      "चतुर्थ पोषी स्तर (T4)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In a standard 4-level food chain, larger carnivores / tertiary consumers occupy T4.",
+    "explanation_hi": "चार पोषी स्तरों वाली मानक खाद्य शृंखला में बड़े मांसाहारी (तृतीयक उपभोक्ता) चतुर्थ पोषी स्तर (T4) पर आते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why do food chains generally consist of only three or four trophic levels?",
+    "question_hi": "खाद्य शृंखलाओं में सामान्यतः केवल तीन या चार पोषी स्तर ही क्यों होते हैं?",
+    "options_en": [
+      "Because animals refuse to eat beyond four steps",
+      "Because decomposers stop chains at level 4",
+      "Because the loss of energy at each step is so great (~90%) that very little usable energy remains after four trophic levels",
+      "Because producers cannot grow above 4 metres"
+    ],
+    "options_hi": [
+      "क्योंकि जंतु चार चरणों के बाद खाना बंद कर देते हैं",
+      "क्योंकि अपघटक चौथे स्तर पर रोक लगा देते हैं",
+      "क्योंकि प्रत्येक चरण पर ऊर्जा का ह्रास इतना अधिक (~90%) होता है कि चार पोषी स्तरों के बाद बहुत कम उपयोगी ऊर्जा बचती है",
+      "क्योंकि उत्पादक 4 मीटर से ऊँचे नहीं उगते"
+    ],
+    "correct_index": 2,
+    "explanation_en": "NCERT explicitly notes that great energy loss at each step leaves negligible usable energy after 3–4 trophic levels.",
+    "explanation_hi": "प्रत्येक स्तर पर ऊर्जा का भारी ह्रास होने के कारण चौथे पोषी स्तर के बाद बहुत कम उपयोगी ऊर्जा शेष बचती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the shape of the Pyramid of Energy in EVERY natural ecosystem?",
+    "question_hi": "प्रत्येक प्राकृतिक पारितंत्र में ऊर्जा का पिरामिड किस आकार का होता है?",
+    "options_en": [
+      "Always upright (broad base at T1, tapering upward)",
+      "Always inverted",
+      "Spindle-shaped",
+      "Flat horizontal rectangle"
+    ],
+    "options_hi": [
+      "सदैव सीधा (T1 पर चौड़ा आधार और ऊपर की ओर संकरा)",
+      "सदैव उल्टा",
+      "तर्कुरूपी (स्पिंडल आकार)",
+      "सपाट क्षैतिज आयत"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Because energy decreases at each trophic transfer (10% law) and never flows backward, the pyramid of energy is ALWAYS upright.",
+    "explanation_hi": "प्रत्येक अगले पोषी स्तर पर ऊर्जा घटती जाती है (10% नियम), इसलिए ऊर्जा का पिरामिड सदैव सीधा (अपराइट) होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In an aquatic ecosystem (like an ocean), which pyramid can sometimes be INVERTED?",
+    "question_hi": "जलीय पारितंत्र (जैसे समुद्र) में कौन-सा पारिस्थितिक पिरामिड कभी-कभी उल्टा हो सकता है?",
+    "options_en": [
+      "None; all pyramids are identical",
+      "Pyramid of biomass (small biomass of fast-reproducing phytoplankton supports larger biomass of fish)",
+      "Pyramid of energy",
+      "Both energy and solar constant pyramids"
+    ],
+    "options_hi": [
+      "कोई नहीं; सभी पिरामिड समान होते हैं",
+      "जैवभार (बायोमास) का पिरामिड",
+      "ऊर्जा का पिरामिड",
+      "ऊर्जा और सौर स्थिरांक दोनों के पिरामिड"
+    ],
+    "correct_index": 1,
+    "explanation_en": "While the pyramid of energy is always upright, biomass of rapidly dividing phytoplankton at any instant can be less than that of fishes.",
+    "explanation_hi": "ऊर्जा का पिरामिड सदैव सीधा रहता है, किंतु समुद्र में तीव्र प्रजनन वाले पादपप्लवकों के कारण जैवभार का पिरामिड उल्टा हो सकता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In a single large tree ecosystem (Tree -> Birds -> Parasites on birds), what is the shape of the Pyramid of Numbers?",
+    "question_hi": "एक विशाल वृक्ष के पारितंत्र (वृक्ष -> पक्षी -> पक्षियों पर परजीवी) में संख्या का पिरामिड कैसा होगा?",
+    "options_en": [
+      "Zero at the top",
+      "Perfectly square",
+      "Strictly upright",
+      "Inverted (1 tree supports many birds, which support even more parasites)"
+    ],
+    "options_hi": [
+      "शीर्ष पर शून्य",
+      "पूर्णतः वर्गाकार",
+      "पूर्णतः सीधा",
+      "उल्टा (1 वृक्ष पर अनेक पक्षी और उन पर और अधिक परजीवी)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "One single tree (T1) supports hundreds of herbivorous birds (T2) and thousands of lice/parasites (T3), giving an inverted pyramid of numbers.",
+    "explanation_hi": "एक अकेला वृक्ष (T1) अनेक पक्षियों और उन पर पलने वाले हजारों परजीवियों को सहारा देता है, अतः संख्या का पिरामिड उल्टा बनता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which organism belongs to the THIRD trophic level in: Grass -> Insect -> Frog -> Snake?",
+    "question_hi": "खाद्य शृंखला 'घास -> कीट -> मेंढक -> साँप' में कौन-सा जीव तृतीय पोषी स्तर (T3) पर है?",
+    "options_en": [
+      "Insect",
+      "Grass",
+      "Frog",
+      "Snake"
+    ],
+    "options_hi": [
+      "कीट",
+      "घास",
+      "मेंढक",
+      "साँप"
+    ],
+    "correct_index": 2,
+    "explanation_en": "T1 = Grass, T2 = Insect, T3 = Frog, T4 = Snake.",
+    "explanation_hi": "T1 = घास, T2 = कीट, T3 = मेंढक, T4 = साँप।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If humans eat vegetables and fruits, which trophic level do they occupy?",
+    "question_hi": "जब मनुष्य सब्जियाँ और फल खाते हैं, तो वे किस पोषी स्तर पर होते हैं?",
+    "options_en": [
+      "T1 (First trophic level)",
+      "T3 (Third trophic level)",
+      "T4 (Fourth trophic level)",
+      "T2 (Second trophic level)"
+    ],
+    "options_hi": [
+      "T1 (प्रथम पोषी स्तर)",
+      "T3 (तृतीय पोषी स्तर)",
+      "T4 (चतुर्थ पोषी स्तर)",
+      "T2 (द्वितीय पोषी स्तर)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Vegetables and fruits are producers (T1); eating them directly places humans at T2 (primary consumers).",
+    "explanation_hi": "फल व सब्जियाँ उत्पादक (T1) हैं; इन्हें सीधे खाने पर मनुष्य द्वितीय पोषी स्तर (T2) पर होते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If humans eat mutton from a goat that ate grass, which trophic level are the humans on?",
+    "question_hi": "यदि मनुष्य घास खाने वाली बकरी का मांस खाते हैं, तो मनुष्य किस पोषी स्तर पर आते हैं?",
+    "options_en": [
+      "T3 (Third trophic level)",
+      "T2 (Second trophic level)",
+      "T5 (Fifth trophic level)",
+      "T1 (First trophic level)"
+    ],
+    "options_hi": [
+      "T3 (तृतीय पोषी स्तर)",
+      "T2 (द्वितीय पोषी स्तर)",
+      "T5 (पंचम पोषी स्तर)",
+      "T1 (प्रथम पोषी स्तर)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Grass (T1) -> Goat (T2) -> Human (T3).",
+    "explanation_hi": "घास (T1) -> बकरी (T2) -> मानव (T3)।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Who first proposed the concept of ecological pyramids in 1927?",
+    "question_hi": "1927 में पारिस्थितिक पिरामिड की अवधारणा सर्वप्रथम किसने प्रस्तुत की थी?",
+    "options_en": [
+      "Charles Elton",
+      "A.G. Tansley",
+      "Lindeman",
+      "Gregor Mendel"
+    ],
+    "options_hi": [
+      "चार्ल्स एल्टन",
+      "ए.जी. टैन्सले",
+      "लिंडमैन",
+      "ग्रेगर मेंडल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Ecological pyramids (Eltonian pyramids) were developed by British ecologist Charles Elton.",
+    "explanation_hi": "पारिस्थितिक पिरामिड (एल्टोनियन पिरामिड) की अवधारणा चार्ल्स एल्टन ने प्रस्तुत की थी।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why is vegetarian food (eating plants directly) more energy-efficient for supporting a large human population than a meat-heavy diet?",
+    "question_hi": "अधिक मानव जनसंख्या के भरण-पोषण के लिए मांसाहार की तुलना में शाकाहार अधिक ऊर्जा-दक्ष क्यों है?",
+    "options_en": [
+      "Livestock create extra sunlight",
+      "Eating at T2 avoids the 90% energy loss that occurs when feeding crops to livestock first",
+      "Plants have 0% water",
+      "Meat contains no protein"
+    ],
+    "options_hi": [
+      "पशु अतिरिक्त सूर्य प्रकाश बनाते हैं",
+      "T2 पर सीधे पौधे खाने से वह 90% ऊर्जा हानि बच जाती है जो पशुओं को चारा खिलाने में होती है",
+      "पौधों में 0% पानी होता है",
+      "मांस में कोई प्रोटीन नहीं होता"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Shortening the food chain (Plant -> Human vs Plant -> Animal -> Human) preserves ~10 times more available dietary energy.",
+    "explanation_hi": "सीधे पौधे खाने से खाद्य शृंखला छोटी रहती है और बीच के पोषी स्तर में होने वाली 90% ऊर्जा हानि बच जाती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which statement is TRUE about organisms at T1 compared to T4?",
+    "question_hi": "T4 की तुलना में T1 पर स्थित जीवों के बारे में कौन-सा कथन सत्य है?",
+    "options_en": [
+      "T1 organisms are top predators",
+      "T1 organisms capture solar energy directly and hold the maximum total energy in the ecosystem",
+      "T4 organisms perform photosynthesis",
+      "T4 organisms hold 1000 times more energy than T1"
+    ],
+    "options_hi": [
+      "T1 के जीव शीर्ष परभक्षी होते हैं",
+      "T1 के जीव सीधे सौर ऊर्जा ग्रहण करते हैं और पारितंत्र में सर्वाधिक कुल ऊर्जा रखते हैं",
+      "T4 के जीव प्रकाश-संश्लेषण करते हैं",
+      "T4 के जीवों में T1 से 1000 गुना अधिक ऊर्जा होती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Total energy stored at T1 is far greater than at T2, T3, or T4.",
+    "explanation_hi": "T1 (उत्पादकों) में संचित कुल ऊर्जा T2, T3 और T4 की तुलना में सर्वाधिक होती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In a food chain: Algae -> Water flea -> Small fish -> Kingfisher, if a toxin enters water, which trophic level suffers worst?",
+    "question_hi": "खाद्य शृंखला 'शैवाल -> जल पिस्सू -> छोटी मछली -> किंगफिशर' में यदि पानी में कोई विषैला रसायन मिल जाए, तो किस पोषी स्तर को सर्वाधिक नुकसान होगा?",
+    "options_en": [
+      "T1 (Algae)",
+      "T4 (Kingfisher)",
+      "T2 (Water flea)",
+      "T3 (Small fish)"
+    ],
+    "options_hi": [
+      "T1 (शैवाल)",
+      "T4 (किंगफिशर)",
+      "T2 (जल पिस्सू)",
+      "T3 (छोटी मछली)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Due to biological magnification, the highest trophic level (T4, Kingfisher) accumulates the maximum toxin concentration.",
+    "explanation_hi": "जैव-आवर्धन के कारण सर्वोच्च पोषी स्तर (T4, किंगफिशर) में विषैले रसायन की सांद्रता सर्वाधिक होती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which organisms break down complex organic matter from ALL trophic levels, yet are often omitted from simple linear food-chain diagrams?",
+    "question_hi": "कौन-से जीव सभी पोषी स्तरों के जटिल कार्बनिक पदार्थों का अपघटन करते हैं, फिर भी सरल रेखीय खाद्य शृंखला आरेखों में प्रायः नहीं दिखाए जाते?",
+    "options_en": [
+      "Herbivores",
+      "Phytoplankton",
+      "Eagles",
+      "Decomposers (bacteria and fungi)"
+    ],
+    "options_hi": [
+      "शाकाहारी",
+      "पादपप्लवक",
+      "चील",
+      "अपघटक (जीवाणु और कवक)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Decomposers act at every trophic level simultaneously rather than sitting at just one linear step.",
+    "explanation_hi": "अपघटक किसी एक रेखीय चरण के बजाय सभी पोषी स्तरों पर कार्य करते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Identify the odd organism out regarding trophic level in a grassland: Deer, Rabbit, Cow, Wolf.",
+    "question_hi": "घास के मैदान में पोषी स्तर के आधार पर विषम जीव चुनिए: हिरण, खरगोश, गाय, भेड़िया।",
+    "options_en": [
+      "Wolf (secondary consumer / T3 carnivore)",
+      "Rabbit",
+      "Cow",
+      "Deer"
+    ],
+    "options_hi": [
+      "भेड़िया (द्वितीयक उपभोक्ता / T3 मांसाहारी)",
+      "खरगोश",
+      "गाय",
+      "हिरण"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Deer, rabbit, and cow are primary consumers (herbivores, T2); wolf is a carnivore (T3).",
+    "explanation_hi": "हिरण, खरगोश और गाय शाकाहारी (T2) हैं, जबकि भेड़िया मांसाहारी (T3) है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which trophic level has the smallest amount of available chemical energy in a 4-level ecosystem?",
+    "question_hi": "4-स्तरीय पारितंत्र में किस पोषी स्तर पर उपलब्ध रासायनिक ऊर्जा की मात्रा सबसे कम होती है?",
+    "options_en": [
+      "Third trophic level (T3)",
+      "First trophic level (T1)",
+      "Second trophic level (T2)",
+      "Fourth trophic level (T4)"
+    ],
+    "options_hi": [
+      "तृतीय पोषी स्तर (T3)",
+      "प्रथम पोषी स्तर (T1)",
+      "द्वितीय पोषी स्तर (T2)",
+      "चतुर्थ पोषी स्तर (T4)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Energy diminishes by ~90% at each step upward, leaving T4 with only ~0.1% of T1 energy.",
+    "explanation_hi": "प्रत्येक चरण पर लगभग 90% ऊर्जा हानि होने से चतुर्थ पोषी स्तर (T4) पर सबसे कम ऊर्जा बचती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What happens to the average body size vs population count as we generally move up from T2 to T4 in a terrestrial predator chain?",
+    "question_hi": "स्थलीय परभक्षी शृंखला में T2 से T4 की ओर ऊपर जाने पर सामान्यतः जीवों के शरीर के आकार और कुल संख्या में क्या प्रवृत्ति देखी जाती है?",
+    "options_en": [
+      "Body size shrinks to microscopic bacteria",
+      "Total energy increases",
+      "Both body size and population increase endlessly",
+      "Individual body size generally increases while total number of individuals decreases"
+    ],
+    "options_hi": [
+      "शरीर घटकर सूक्ष्म जीवाणु बन जाता है",
+      "कुल ऊर्जा बढ़ती है",
+      "शारीरिक आकार और संख्या दोनों अनंत रूप से बढ़ते हैं",
+      "जीव का शारीरिक आकार सामान्यतः बढ़ता है जबकि जीवों की कुल संख्या घटती जाती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Predators at higher trophic levels are typically larger in body size and much fewer in number than their prey.",
+    "explanation_hi": "उच्च पोषी स्तरों पर परभक्षी जीव प्रायः आकार में बड़े होते हैं परंतु उनकी कुल संख्या कम होती जाती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What percentage of incident solar energy falling on leaves is captured by green terrestrial plants and converted into food energy (NCERT)?",
+    "question_hi": "NCERT के अनुसार, स्थलीय हरे पौधे पत्तियों पर पड़ने वाली सौर ऊर्जा का लगभग कितना प्रतिशत भाग खाद्य ऊर्जा में परिवर्तित करते हैं?",
+    "options_en": [
+      "About 50%",
+      "About 1%",
+      "About 90%",
+      "About 10%"
+    ],
+    "options_hi": [
+      "लगभग 50%",
+      "लगभग 1%",
+      "लगभग 90%",
+      "लगभग 10%"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Terrestrial green plants capture only about 1% of the sunlight energy falling on their leaves and convert it into chemical food energy.",
+    "explanation_hi": "स्थलीय हरे पौधे अपनी पत्तियों पर पड़ने वाली सौर ऊर्जा का केवल लगभग 1% भाग ही प्रकाश-संश्लेषण द्वारा खाद्य ऊर्जा में बदलते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Who proposed the '10% Law' of energy transfer between trophic levels in 1942?",
+    "question_hi": "पोषी स्तरों के बीच ऊर्जा स्थानांतरण का '10% नियम' 1942 में किसने प्रतिपादित किया था?",
+    "options_en": [
+      "Charles Darwin",
+      "Raymond Lindeman",
+      "A.G. Tansley",
+      "Rachel Carson"
+    ],
+    "options_hi": [
+      "चार्ल्स डार्विन",
+      "रेमंड लिंडमैन",
+      "ए.जी. टैन्सले",
+      "रैचेल कार्सन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Raymond Lindeman formulated the Ten Percent Law in 1942, stating only ~10% of energy passes from one trophic level to the next.",
+    "explanation_hi": "रेमंड लिंडमैन ने 1942 में 10% ऊर्जा प्रवाह का नियम दिया, जिसके अनुसार एक पोषी स्तर से अगले स्तर में केवल ~10% ऊर्जा जाती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "According to the 10% Law, when green plants are eaten by primary consumers, what happens to the remaining ~90% of energy?",
+    "question_hi": "10% नियम के अनुसार, जब प्राथमिक उपभोक्ता हरे पौधों को खाते हैं, तो शेष लगभग 90% ऊर्जा का क्या होता है?",
+    "options_en": [
+      "It is lost as heat to the environment, used in digestion, work, growth, and reproduction",
+      "It converts into DDT",
+      "It is destroyed permanently from the universe",
+      "It flows back into the Sun"
+    ],
+    "options_hi": [
+      "वह ऊष्मा के रूप में पर्यावरण में ह्रासित होती है तथा पाचन, जैव कार्यों, वृद्धि व जनन में खर्च हो जाती है",
+      "वह DDT में बदल जाती है",
+      "वह ब्रह्मांड से स्थायी रूप से नष्ट हो जाती है",
+      "वह वापस सूर्य में चली जाती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "About 90% of energy at a trophic level is spent in respiration, movement, metabolism, and lost as heat; only ~10% becomes stored biomass for the next level.",
+    "explanation_hi": "लगभग 90% ऊर्जा श्वसन, पाचन, वृद्धि, गति और ऊष्मा के रूप में व्यय हो जाती है; केवल ~10% ही अगले स्तर के लिए जैवभार में संचित होती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why is the flow of energy in an ecosystem said to be 'unidirectional'?",
+    "question_hi": "पारितंत्र में ऊर्जा का प्रवाह 'एकदिशीय' (एक ही दिशा में) क्यों कहा जाता है?",
+    "options_en": [
+      "Predators feed producers",
+      "Decomposers send sunlight back to plants",
+      "Energy flows in circles like water and carbon",
+      "Energy captured by autotrophs does not revert back to solar input, nor does energy passed to herbivores return to autotrophs"
+    ],
+    "options_hi": [
+      "परभक्षी उत्पादकों को भोजन देते हैं",
+      "अपघटक सूर्य प्रकाश पौधों को वापस भेजते हैं",
+      "ऊर्जा जल व कार्बन की तरह चक्रीय होती है",
+      "स्वपोषियों द्वारा ग्रहण की गई ऊर्जा वापस सूर्य को नहीं लौटती और न ही शाकाहारियों से वापस पौधों को मिलती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Energy moves progressively from Sun -> Producers -> Consumers -> Heat dissipation and can never cycle back, unlike mineral nutrients.",
+    "explanation_hi": "खनिज पोषकों का चक्रण होता है, किंतु ऊर्जा सूर्य -> उत्पादक -> उपभोक्ता -> ऊष्मा के रूप में एक ही दिशा में प्रवाहित होती है, वापस नहीं लौटती।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How does the flow of energy differ from the cycling of matter (carbon, nitrogen, water) in an ecosystem?",
+    "question_hi": "पारितंत्र में ऊर्जा का प्रवाह पदार्थों (कार्बन, नाइट्रोजन, जल) के चक्रण से किस प्रकार भिन्न है?",
+    "options_en": [
+      "Neither energy nor matter moves in ecosystems",
+      "Both energy and nutrients are non-cyclic",
+      "Energy is cyclic, nutrients are unidirectional",
+      "Flow of energy is unidirectional (non-cyclic), whereas flow of nutrients/matter is cyclic"
+    ],
+    "options_hi": [
+      "पारितंत्र में न ऊर्जा चलती है न पदार्थ",
+      "ऊर्जा और पोषक दोनों अचक्रीय होते हैं",
+      "ऊर्जा चक्रीय और पोषक एकदिशीय होते हैं",
+      "ऊर्जा का प्रवाह एकदिशीय (अचक्रीय) होता है, जबकि पोषक पदार्थों का प्रवाह चक्रीय होता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Nutrients cycle endlessly between biotic and abiotic pools via decomposers, while energy enters from the Sun and dissipates as heat.",
+    "explanation_hi": "पोषक तत्व अपघटकों द्वारा पुनः चक्रित होते रहते हैं, जबकि ऊर्जा एक दिशा में प्रवाहित होकर ऊष्मा के रूप में विलीन हो जाती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In an ecosystem, what happens to energy as it moves from lower trophic levels to higher trophic levels?",
+    "question_hi": "पारितंत्र में निचले पोषी स्तरों से उच्च पोषी स्तरों की ओर जाने पर ऊर्जा का क्या होता है?",
+    "options_en": [
+      "Available energy stays exactly constant",
+      "Energy changes into uranium",
+      "Available energy increases tenfold at every step",
+      "Available energy progressively decreases at every step"
+    ],
+    "options_hi": [
+      "उपलब्ध ऊर्जा बिल्कुल स्थिर रहती है",
+      "ऊर्जा यूरेनियम में बदल जाती है",
+      "प्रत्येक चरण पर ऊर्जा दस गुना बढ़ती है",
+      "प्रत्येक चरण पर उपलब्ध ऊर्जा क्रमशः घटती जाती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "At each trophic transfer, roughly 90% is lost, leaving only 10% for the next level.",
+    "explanation_hi": "प्रत्येक पोषी स्तर के स्थानांतरण पर लगभग 90% ऊर्जा नष्ट हो जाती है और अगले स्तर को केवल 10% मिलती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which process traps solar energy to initiate energy flow in almost all ecosystems on Earth?",
+    "question_hi": "पृथ्वी के लगभग सभी पारितंत्रों में ऊर्जा प्रवाह शुरू करने के लिए कौन-सी प्रक्रिया सौर ऊर्जा को संचित करती है?",
+    "options_en": [
+      "Cellular respiration",
+      "Fermentation",
+      "Photosynthesis",
+      "Transpiration"
+    ],
+    "options_hi": [
+      "कोशिकीय श्वसन",
+      "किण्वन",
+      "प्रकाश-संश्लेषण",
+      "वाष्पोत्सर्जन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Chlorophyll-bearing autotrophs convert solar light energy into glucose chemical energy via photosynthesis.",
+    "explanation_hi": "हरे पौधे प्रकाश-संश्लेषण द्वारा सौर प्रकाश ऊर्जा को रासायनिक ऊर्जा में बदलकर ऊर्जा प्रवाह का आरंभ करते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why can an ecosystem NOT survive without a continuous external input of solar energy?",
+    "question_hi": "सूर्य से निरंतर बाह्य ऊर्जा निवेश के बिना कोई पारितंत्र जीवित क्यों नहीं रह सकता?",
+    "options_en": [
+      "Because energy cannot be recycled and constantly dissipates as unusable heat from all trophic levels",
+      "Because plants lose chlorophyll without darkness",
+      "Because decomposers consume sunlight",
+      "Because gravity pulls energy underground"
+    ],
+    "options_hi": [
+      "क्योंकि ऊर्जा का पुनर्चक्रण नहीं हो सकता और वह सभी स्तरों से लगातार ऊष्मा बनकर निकलती रहती है",
+      "क्योंकि अंधेरे के बिना पौधे क्लोरोफिल खो देते हैं",
+      "क्योंकि अपघटक धूप खाते हैं",
+      "क्योंकि गुरुत्वाकर्षण ऊर्जा को जमीन में खींच लेता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Since energy flow is unidirectional and dissipative, continuous sunlight is needed to sustain life.",
+    "explanation_hi": "ऊर्जा का पुनर्चक्रण नहीं होता और वह लगातार ऊष्मा के रूप में क्षय होती है, अतः सूर्य से निरंतर ऊर्जा आपूर्ति अनिवार्य है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If 100 units of energy enter a herbivore (T2), roughly how many units are stored as new body tissue available to a carnivore (T3)?",
+    "question_hi": "यदि किसी शाकाहारी (T2) को 100 इकाई ऊर्जा मिलती है, तो मांसाहारी (T3) के लिए लगभग कितनी इकाई ऊर्जा शरीर में संचित होगी?",
+    "options_en": [
+      "10 units",
+      "1 unit",
+      "90 units",
+      "100 units"
+    ],
+    "options_hi": [
+      "10 इकाई",
+      "1 इकाई",
+      "90 इकाई",
+      "100 इकाई"
+    ],
+    "correct_index": 0,
+    "explanation_en": "By the 10% law, 10% of 100 = 10 units are passed on as usable food energy to the next trophic level.",
+    "explanation_hi": "10% नियम के अनुसार 100 का 10% अर्थात 10 इकाई ऊर्जा अगले पोषी स्तर (T3) को प्राप्त होगी।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which statement about energy transfer in food chains is TRUE?",
+    "question_hi": "खाद्य शृंखलाओं में ऊर्जा स्थानांतरण के बारे में कौन-सा कथन सत्य है?",
+    "options_en": [
+      "100% of energy is transferred at every step",
+      "90% moves between trophic levels",
+      "10% of sunlight is captured by plants; 1% moves between consumers",
+      "1% of incident sunlight is captured by plants; 10% of available energy moves between consumer levels"
+    ],
+    "options_hi": [
+      "हर चरण पर 100% ऊर्जा स्थानांतरित होती है",
+      "पोषी स्तरों के बीच 90% ऊर्जा जाती है",
+      "सूर्य प्रकाश का 10% पौधे लेते हैं और उपभोक्ताओं के बीच 1% जाता है",
+      "आपतित सूर्य प्रकाश का 1% पौधों द्वारा ग्रहण होता है; उपभोक्ता स्तरों के बीच उपलब्ध ऊर्जा का 10% स्थानांतरित होता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "NCERT carefully distinguishes the two numbers: ~1% solar energy capture by leaves, and ~10% transfer between trophic levels.",
+    "explanation_hi": "NCERT के अनुसार, पत्तियाँ सौर ऊर्जा का ~1% ग्रहण करती हैं, जबकि पोषी स्तरों के बीच ~10% ऊर्जा स्थानांतरित होती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What form of energy is finally lost to the surroundings from every trophic level?",
+    "question_hi": "प्रत्येक पोषी स्तर से अंततः ऊर्जा किस रूप में वातावरण में विलीन हो जाती है?",
+    "options_en": [
+      "Magnetic energy",
+      "Nuclear energy",
+      "Heat energy",
+      "Sound energy only"
+    ],
+    "options_hi": [
+      "चुंबकीय ऊर्जा",
+      "नाभिकीय ऊर्जा",
+      "ऊष्मा ऊर्जा",
+      "केवल ध्वनि ऊर्जा"
+    ],
+    "correct_index": 2,
+    "explanation_en": "During cellular respiration and metabolic activities, chemical energy degrades into heat radiated to the environment.",
+    "explanation_hi": "कोशिकीय श्वसन और जैविक क्रियाओं के दौरान ऊर्जा अंततः ऊष्मा के रूप में पर्यावरण में चली जाती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Does the 10% Law violate the Law of Conservation of Energy?",
+    "question_hi": "क्या 10% ऊर्जा नियम ऊर्जा संरक्षण के नियम का उल्लंघन करता है?",
+    "options_en": [
+      "Yes, 90% energy vanishes from the universe",
+      "Yes, plants create energy from nothing",
+      "No, because 100% goes to the tiger",
+      "No, the remaining 90% is not destroyed; it is converted into heat and metabolic work"
+    ],
+    "options_hi": [
+      "हाँ, 90% ऊर्जा ब्रह्मांड से गायब हो जाती है",
+      "हाँ, पौधे शून्य से ऊर्जा बनाते हैं",
+      "नहीं, क्योंकि 100% बाघ को मिलती है",
+      "नहीं, शेष 90% ऊर्जा नष्ट नहीं होती बल्कि ऊष्मा और उपापचयी कार्यों में रूपांतरित हो जाती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Total energy is conserved: 10% stays in biomass and 90% transforms into heat and life processes.",
+    "explanation_hi": "कुल ऊर्जा संरक्षित रहती है: 10% जैवभार में संचित रहती है और 90% ऊष्मा व जैविक कार्यों में बदल जाती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If two ecosystems have identical solar energy input, one having a 2-step chain (Plants -> Humans) and the other a 4-step chain (Plants -> Insects -> Fish -> Humans), which gives more energy to humans?",
+    "question_hi": "यदि समान सौर ऊर्जा वाले दो पारितंत्रों में एक 2-चरणीय शृंखला (पौधे -> मानव) और दूसरी 4-चरणीय शृंखला (पौधे -> कीट -> मछली -> मानव) हो, तो किससे मानव को अधिक ऊर्जा मिलेगी?",
+    "options_en": [
+      "The 4-step chain yields 100 times more energy",
+      "Neither gives any energy",
+      "The 2-step chain (Plants -> Humans) yields 100 times more energy",
+      "Both give the exact same energy"
+    ],
+    "options_hi": [
+      "4-चरणीय शृंखला से 100 गुना अधिक ऊर्जा मिलेगी",
+      "किसी से कोई ऊर्जा नहीं मिलेगी",
+      "2-चरणीय शृंखला (पौधे -> मानव) से 100 गुना अधिक ऊर्जा मिलेगी",
+      "दोनों से बिल्कुल समान ऊर्जा मिलेगी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Shorter chains lose less energy through intermediate 90% drops: T2 keeps 10% of T1, while T4 keeps only 0.1% of T1.",
+    "explanation_hi": "छोटी खाद्य शृंखला में बीच की ऊर्जा हानि कम होती है; अतः 2-चरणीय शृंखला में 4-चरणीय की तुलना में 100 गुना अधिक ऊर्जा मिलेगी।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which organisms convert heat back into glucose in a natural food chain?",
+    "question_hi": "प्राकृतिक खाद्य शृंखला में कौन-से जीव व्यय हुई ऊष्मा को पुनः ग्लूकोज में बदलते हैं?",
+    "options_en": [
+      "None; lost metabolic heat cannot be reused by plants for photosynthesis",
+      "Green plants absorb metabolic heat directly",
+      "Decomposers turn heat into sugar",
+      "Carnivores store heat as starch"
+    ],
+    "options_hi": [
+      "कोई नहीं; वातावरण में व्यय हुई ऊष्मा का उपयोग पौधे पुनः प्रकाश-संश्लेषण में नहीं कर सकते",
+      "हरे पौधे सीधे उपापचयी ऊष्मा सोख लेते हैं",
+      "अपघटक ऊष्मा को शर्करा में बदल देते हैं",
+      "मांसाहारी ऊष्मा को स्टार्च के रूप में जमा करते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Unlike light photons from the Sun, low-grade heat lost to the atmosphere cannot drive photosynthesis.",
+    "explanation_hi": "वातावरण में बिखरी ऊष्मा को पौधे प्रकाश-संश्लेषण के लिए पुनः उपयोग नहीं कर सकते, इसलिए ऊर्जा प्रवाह एकदिशीय है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In an ecosystem diagram, arrows pointing from ALL organisms (T1, T2, T3, T4) converge onto which group?",
+    "question_hi": "पारितंत्र के ऊर्जा-प्रवाह आरेख में सभी स्तरों (T1, T2, T3, T4) से निकलने वाले तीर किस समूह पर जाकर मिलते हैं?",
+    "options_en": [
+      "Herbivores",
+      "Decomposers",
+      "Top carnivores",
+      "Sunlight"
+    ],
+    "options_hi": [
+      "शाकाहारी",
+      "अपघटक",
+      "शीर्ष मांसाहारी",
+      "सूर्य प्रकाश"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Dead bodies and wastes from every trophic level are broken down by decomposers.",
+    "explanation_hi": "प्रत्येक पोषी स्तर के मृत अवशेष और अपशिष्ट अपघटकों के पास जाते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What happens to the energy stored in dead leaves and dead animals that decomposers break down?",
+    "question_hi": "मृत पत्तियों और मृत जंतुओं में संचित ऊर्जा का क्या होता है जब अपघटक उन्हें तोड़ते हैं?",
+    "options_en": [
+      "It turns into solar rays",
+      "Decomposers use it for their own life processes and eventually dissipate it as heat",
+      "It stays trapped forever as nuclear fuel",
+      "It goes back into living tree leaves"
+    ],
+    "options_hi": [
+      "यह सौर किरणों में बदल जाती है",
+      "अपघटक इसका उपयोग अपनी जैविक क्रियाओं में करते हैं और अंततः यह ऊष्मा के रूप में मुक्त हो जाती है",
+      "यह नाभिकीय ईंधन बनकर सदैव कैद रहती है",
+      "यह वापस जीवित पेड़ों की पत्तियों में चली जाती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Decomposers release inorganic nutrients (matter) back to soil, while the chemical energy they extract is finally dissipated as heat.",
+    "explanation_hi": "अपघटक खनिज पदार्थों को मिट्टी में लौटाते हैं, जबकि ऊर्जा का उपयोग कर वे उसे अंततः ऊष्मा के रूप में मुक्त कर देते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which factor limits the maximum length of a food chain in nature?",
+    "question_hi": "प्रकृति में किसी खाद्य शृंखला की अधिकतम लंबाई को कौन-सा कारक सीमित करता है?",
+    "options_en": [
+      "Excess nitrogen in soil",
+      "Lack of oxygen at T4",
+      "Loss of ~90% energy at each trophic level transfer",
+      "Gravity on Earth"
+    ],
+    "options_hi": [
+      "मिट्टी में अत्यधिक नाइट्रोजन",
+      "T4 पर ऑक्सीजन की कमी",
+      "प्रत्येक पोषी स्तर स्थानांतरण पर ~90% ऊर्जा की हानि",
+      "पृथ्वी का गुरुत्वाकर्षण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Energy depletion along the chain leaves insufficient energy beyond 4 or 5 levels to sustain viable predator populations.",
+    "explanation_hi": "प्रत्येक स्तर पर ~90% ऊर्जा क्षय हो जाने से 4–5 स्तरों के बाद आगे के स्तरों के लिए पर्याप्त ऊर्जा नहीं बचती।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In an ecosystem, what are the two main processes taking place simultaneously?",
+    "question_hi": "किसी पारितंत्र में एक साथ घटित होने वाली दो मुख्य प्रक्रियाएँ कौन-सी हैं?",
+    "options_en": [
+      "Cyclic flow of energy and unidirectional loss of nutrients",
+      "Creation of energy and destruction of atoms",
+      "Photosynthesis by lions and hunting by grass",
+      "Unidirectional flow of energy and cyclic movement of nutrients"
+    ],
+    "options_hi": [
+      "ऊर्जा का चक्रीय प्रवाह और पोषकों का एकदिशीय क्षय",
+      "ऊर्जा का सृजन और परमाणुओं का विनाश",
+      "शेरों द्वारा प्रकाश-संश्लेषण और घास द्वारा शिकार",
+      "ऊर्जा का एकदिशीय प्रवाह और पोषकों का चक्रीय संचरण"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Energy flows unidirectionally while biogeochemical nutrients cycle continuously.",
+    "explanation_hi": "पारितंत्र में ऊर्जा का प्रवाह एकदिशीय होता है जबकि पोषक तत्वों का संचरण चक्रीय होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If a pond ecosystem receives 500,000 J of solar radiation, approximately how much energy do the aquatic plants/algae capture (assuming 1% capture)?",
+    "question_hi": "यदि किसी तालाब पारितंत्र को 500,000 J सौर विकिरण प्राप्त होता है, तो जलीय पौधे/शैवाल (1% अवशोषण मानते हुए) लगभग कितनी ऊर्जा संचित करेंगे?",
+    "options_en": [
+      "5,000 J",
+      "500 J",
+      "50 J",
+      "50,000 J"
+    ],
+    "options_hi": [
+      "5,000 J",
+      "500 J",
+      "50 J",
+      "50,000 J"
+    ],
+    "correct_index": 0,
+    "explanation_en": "1% of 500,000 J = (1/100) × 500,000 = 5,000 J.",
+    "explanation_hi": "500,000 J का 1% = (1/100) × 500,000 = 5,000 J।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why is the amount of energy at the 1st trophic level always much larger than at the 2nd trophic level?",
+    "question_hi": "प्रथम पोषी स्तर पर ऊर्जा की मात्रा सदैव द्वितीय पोषी स्तर की तुलना में बहुत अधिक क्यों होती है?",
+    "options_en": [
+      "Because sunlight hits herbivores directly",
+      "Because plants do not respire",
+      "Because herbivores give 90% energy back to plants",
+      "Because herbivores receive only ~10% of the energy present in producers"
+    ],
+    "options_hi": [
+      "क्योंकि धूप सीधे शाकाहारियों पर पड़ती है",
+      "क्योंकि पौधे श्वसन नहीं करते",
+      "क्योंकि शाकाहारी 90% ऊर्जा पौधों को वापस दे देते हैं",
+      "क्योंकि शाकाहारियों को उत्पादकों में उपस्थित ऊर्जा का केवल ~10% भाग ही प्राप्त होता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Plants lose ~90% of their assimilated energy in respiration, growth, and heat, passing only ~10% to herbivores.",
+    "explanation_hi": "उत्पादकों की ~90% ऊर्जा उनकी अपनी जैविक क्रियाओं व ऊष्मा में खर्च हो जाती है, और केवल ~10% ही शाकाहारियों को मिलती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In the food chain: Grass -> Deer -> Lion, if Grass has 10,000 J of energy, how much energy will be available to the Lion?",
+    "question_hi": "खाद्य शृंखला 'घास -> हिरण -> शेर' में यदि घास के पास 10,000 J ऊर्जा है, तो शेर को कितनी ऊर्जा उपलब्ध होगी?",
+    "options_en": [
+      "1 J",
+      "100 J",
+      "1,000 J",
+      "10 J"
+    ],
+    "options_hi": [
+      "1 J",
+      "100 J",
+      "1,000 J",
+      "10 J"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Grass = 10,000 J -> Deer (10%) = 1,000 J -> Lion (10%) = 100 J.",
+    "explanation_hi": "घास = 10,000 J -> हिरण (10%) = 1,000 J -> शेर (10%) = 100 J।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In the food chain: Plants -> Grasshopper -> Frog -> Snake -> Peacock, if Peacock gets 5 J of energy, how much energy was present in the Plants?",
+    "question_hi": "खाद्य शृंखला 'पौधे -> टिड्डा -> मेंढक -> साँप -> मोर' में यदि मोर को 5 J ऊर्जा मिलती है, तो पौधों में कितनी ऊर्जा थी?",
+    "options_en": [
+      "500 J",
+      "50,000 J",
+      "500,000 J",
+      "5,000 J"
+    ],
+    "options_hi": [
+      "500 J",
+      "50,000 J",
+      "500,000 J",
+      "5,000 J"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Working backward by multiplying by 10 at each step: Peacock (5 J) <- Snake (50 J) <- Frog (500 J) <- Grasshopper (5,000 J) <- Plants (50,000 J).",
+    "explanation_hi": "पीछे की ओर प्रत्येक चरण में 10 से गुणा करने पर: मोर (5 J) <- साँप (50 J) <- मेंढक (500 J) <- टिड्डा (5,000 J) <- पौधे (50,000 J)।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If 20,000 J of solar energy falls on green plants (which capture 1%) in the chain: Plants -> Goat -> Human, how much energy reaches the Human?",
+    "question_hi": "यदि हरे पौधों (जो 1% ग्रहण करते हैं) पर 20,000 J सौर ऊर्जा पड़ती है, तो 'पौधे -> बकरी -> मानव' शृंखला में मानव तक कितनी ऊर्जा पहुँचेगी?",
+    "options_en": [
+      "20 J",
+      "2 J",
+      "200 J",
+      "0.2 J"
+    ],
+    "options_hi": [
+      "20 J",
+      "2 J",
+      "200 J",
+      "0.2 J"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Plants capture 1% of 20,000 J = 200 J. Goat gets 10% = 20 J. Human gets 10% = 2 J.",
+    "explanation_hi": "पौधे 20,000 J का 1% = 200 J लेते हैं। बकरी को 10% = 20 J और मानव को 10% = 2 J ऊर्जा मिलेगी।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In a food chain: Algae -> Zooplankton -> Small Fish -> Big Fish, if Big Fish has 2 kJ of energy, how much energy was in the Algae?",
+    "question_hi": "खाद्य शृंखला 'शैवाल -> प्राणिप्लवक -> छोटी मछली -> बड़ी मछली' में यदि बड़ी मछली के पास 2 kJ ऊर्जा है, तो शैवाल में कितनी ऊर्जा थी?",
+    "options_en": [
+      "2,000 kJ",
+      "20,000 kJ",
+      "200 kJ",
+      "20 kJ"
+    ],
+    "options_hi": [
+      "2,000 kJ",
+      "20,000 kJ",
+      "200 kJ",
+      "20 kJ"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Big Fish (2 kJ) <- Small Fish (20 kJ) <- Zooplankton (200 kJ) <- Algae (2,000 kJ).",
+    "explanation_hi": "बड़ी मछली (2 kJ) <- छोटी मछली (20 kJ) <- प्राणिप्लवक (200 kJ) <- शैवाल (2,000 kJ)।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In a 4-step food chain, the 4th trophic level (T4) receives 7.5 J of energy. How much energy was available at the 2nd trophic level (T2)?",
+    "question_hi": "4-चरणीय खाद्य शृंखला में चौथे पोषी स्तर (T4) को 7.5 J ऊर्जा प्राप्त होती है। दूसरे पोषी स्तर (T2) पर कितनी ऊर्जा उपलब्ध थी?",
+    "options_en": [
+      "750 J",
+      "7,500 J",
+      "75,000 J",
+      "75 J"
+    ],
+    "options_hi": [
+      "750 J",
+      "7,500 J",
+      "75,000 J",
+      "75 J"
+    ],
+    "correct_index": 0,
+    "explanation_en": "T4 = 7.5 J -> T3 = 75 J -> T2 = 750 J.",
+    "explanation_hi": "T4 = 7.5 J -> T3 = 75 J -> T2 = 750 J।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If producers have 1,000 kcal of energy, how much energy reaches the tertiary consumer (T4)?",
+    "question_hi": "यदि उत्पादकों के पास 1,000 kcal ऊर्जा है, तो तृतीयक उपभोक्ता (T4) तक कितनी ऊर्जा पहुँचेगी?",
+    "options_en": [
+      "0.1 kcal",
+      "10 kcal",
+      "100 kcal",
+      "1 kcal"
+    ],
+    "options_hi": [
+      "0.1 kcal",
+      "10 kcal",
+      "100 kcal",
+      "1 kcal"
+    ],
+    "correct_index": 3,
+    "explanation_en": "T1 (1,000) -> T2 (100) -> T3 (10) -> T4 (1 kcal).",
+    "explanation_hi": "T1 (1,000) -> T2 (100) -> T3 (10) -> T4 (1 kcal)।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "100,000 J of sunlight falls on a grassland. Plants convert 1% of it into chemical energy. How much energy is available to a Snake in: Grass -> Grasshopper -> Frog -> Snake?",
+    "question_hi": "घास के मैदान पर 100,000 J सूर्य का प्रकाश पड़ता है और पौधे उसका 1% रासायनिक ऊर्जा में बदलते हैं। 'घास -> टिड्डा -> मेंढक -> साँप' में साँप को कितनी ऊर्जा मिलेगी?",
+    "options_en": [
+      "100 J",
+      "0.1 J",
+      "10 J",
+      "1 J"
+    ],
+    "options_hi": [
+      "100 J",
+      "0.1 J",
+      "10 J",
+      "1 J"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Grass (1% of 100,000) = 1,000 J -> Grasshopper = 100 J -> Frog = 10 J -> Snake = 1 J.",
+    "explanation_hi": "घास = 1,000 J -> टिड्डा = 100 J -> मेंढक = 10 J -> साँप = 1 J।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In a food chain: Grass -> Rabbit -> Fox -> Lion, if the Fox receives 40 J of energy, calculate the energy at Grass and Lion levels respectively.",
+    "question_hi": "खाद्य शृंखला 'घास -> खरगोश -> लोमड़ी -> शेर' में यदि लोमड़ी को 40 J ऊर्जा मिलती है, तो क्रमशः घास और शेर के स्तर पर ऊर्जा कितनी होगी?",
+    "options_en": [
+      "400 J and 4 J",
+      "40,000 J and 0.4 J",
+      "4,000 J and 4 J",
+      "4,000 J and 400 J"
+    ],
+    "options_hi": [
+      "400 J और 4 J",
+      "40,000 J और 0.4 J",
+      "4,000 J और 4 J",
+      "4,000 J और 400 J"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Fox = 40 J -> Rabbit = 400 J -> Grass = 4,000 J; forward to Lion = 10% of 40 = 4 J.",
+    "explanation_hi": "लोमड़ी = 40 J -> खरगोश = 400 J -> घास = 4,000 J; आगे शेर को 40 का 10% = 4 J मिलेगी।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If 5,000 kJ of energy is available at the producer level, how much energy is LOST (not transferred) when moving from producers (T1) to herbivores (T2)?",
+    "question_hi": "यदि उत्पादक स्तर पर 5,000 kJ ऊर्जा उपलब्ध है, तो उत्पादकों (T1) से शाकाहारियों (T2) तक जाने में कितनी ऊर्जा की हानि (स्थानांतरित न होना) होती है?",
+    "options_en": [
+      "500 kJ",
+      "4,500 kJ",
+      "50 kJ",
+      "4,950 kJ"
+    ],
+    "options_hi": [
+      "500 kJ",
+      "4,500 kJ",
+      "50 kJ",
+      "4,950 kJ"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Only 10% (500 kJ) transfers to herbivores, so 90% = 5,000 - 500 = 4,500 kJ is lost/used in life processes.",
+    "explanation_hi": "केवल 10% (500 kJ) शाकाहारियों को मिलती है, अतः 90% अर्थात 4,500 kJ ऊर्जा व्यय/हानि हो जाती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In an ecosystem, the energy available to the hawk at T4 is 0.5 J. What was the incident solar energy if plants trapped 1% of sunlight?",
+    "question_hi": "एक पारितंत्र में T4 स्तर पर बाज को 0.5 J ऊर्जा मिलती है। यदि पौधों ने सूर्य प्रकाश का 1% ग्रहण किया था, तो आपतित सौर ऊर्जा कितनी थी?",
+    "options_en": [
+      "50,000 J",
+      "500,000 J",
+      "5,000 J",
+      "500 J"
+    ],
+    "options_hi": [
+      "50,000 J",
+      "500,000 J",
+      "5,000 J",
+      "500 J"
+    ],
+    "correct_index": 0,
+    "explanation_en": "T4 = 0.5 J -> T3 = 5 J -> T2 = 50 J -> T1 (Plants) = 500 J. Since 500 J is 1% of sunlight, sunlight = 500 × 100 = 50,000 J.",
+    "explanation_hi": "T4 = 0.5 J -> T3 = 5 J -> T2 = 50 J -> T1 = 500 J। चूँकि 500 J सूर्य प्रकाश का 1% है, अतः आपतित सौर ऊर्जा = 50,000 J।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In the chain: Maize -> Rat -> Owl, if Maize has 2,500 J, how much energy reaches the Owl?",
+    "question_hi": "खाद्य शृंखला 'मक्का -> चूहा -> उल्लू' में यदि मक्का के पास 2,500 J ऊर्जा है, तो उल्लू तक कितनी ऊर्जा पहुँचेगी?",
+    "options_en": [
+      "25,000 J",
+      "2.5 J",
+      "250 J",
+      "25 J"
+    ],
+    "options_hi": [
+      "25,000 J",
+      "2.5 J",
+      "250 J",
+      "25 J"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Maize (2,500 J) -> Rat (250 J) -> Owl (25 J).",
+    "explanation_hi": "मक्का (2,500 J) -> चूहा (250 J) -> उल्लू (25 J)।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "How many times more energy is available at T1 compared to T4 according to the 10% Law?",
+    "question_hi": "10% नियम के अनुसार T4 की तुलना में T1 पर कितनी गुना अधिक ऊर्जा उपलब्ध होती है?",
+    "options_en": [
+      "10 times",
+      "100 times",
+      "1,000 times",
+      "30 times"
+    ],
+    "options_hi": [
+      "10 गुना",
+      "100 गुना",
+      "1,000 गुना",
+      "30 गुना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Each of the 3 steps from T1 to T4 reduces energy by a factor of 10: 10 × 10 × 10 = 1,000 times.",
+    "explanation_hi": "T1 से T4 तक 3 चरणों में प्रत्येक बार ऊर्जा 10 गुना घटती है, अतः T1 पर 10 × 10 × 10 = 1,000 गुना अधिक ऊर्जा होती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "A farmer grows 1,000 J worth of grain. In case A, a human eats the grain directly. In case B, a cow eats the grain and the human drinks/eats cow produce. What is the ratio of energy obtained by the human in Case A to Case B?",
+    "question_hi": "एक किसान 1,000 J ऊर्जा का अनाज उगाता है। स्थिति A में मनुष्य सीधे अनाज खाता है और स्थिति B में गाय अनाज खाती है व मनुष्य गाय के उत्पाद खाता है। स्थिति A और B में मनुष्य को मिली ऊर्जा का अनुपात क्या होगा?",
+    "options_en": [
+      "100 : 1",
+      "1 : 1",
+      "1 : 10",
+      "10 : 1"
+    ],
+    "options_hi": [
+      "100 : 1",
+      "1 : 1",
+      "1 : 10",
+      "10 : 1"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Case A: 10% of 1,000 = 100 J. Case B: Cow gets 100 J, human gets 10% = 10 J. Ratio = 100 : 10 = 10 : 1.",
+    "explanation_hi": "स्थिति A: 1,000 का 10% = 100 J। स्थिति B: गाय को 100 J और मनुष्य को 10 J। अनुपात = 100 : 10 = 10 : 1।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If 30,000 J of energy is present in green plants, calculate the energy at the 3rd trophic level.",
+    "question_hi": "यदि हरे पौधों में 30,000 J ऊर्जा संचित है, तो तीसरे पोषी स्तर (T3) पर कितनी ऊर्जा होगी?",
+    "options_en": [
+      "3,000 J",
+      "3 J",
+      "300 J",
+      "30 J"
+    ],
+    "options_hi": [
+      "3,000 J",
+      "3 J",
+      "300 J",
+      "30 J"
+    ],
+    "correct_index": 2,
+    "explanation_en": "T1 = 30,000 J -> T2 = 3,000 J -> T3 = 300 J.",
+    "explanation_hi": "T1 = 30,000 J -> T2 = 3,000 J -> T3 = 300 J।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In an aquatic chain: Phytoplankton -> Daphnia -> Minnow -> Trout -> Bear, if Bear receives 0.2 kcal, how much energy did Phytoplankton have?",
+    "question_hi": "जलीय शृंखला 'पादपप्लवक -> डैफनिया -> मिनो -> ट्राउट -> भालू' में यदि भालू को 0.2 kcal मिलती है, तो पादपप्लवक के पास कितनी ऊर्जा थी?",
+    "options_en": [
+      "2,000 kcal",
+      "200 kcal",
+      "20 kcal",
+      "20,000 kcal"
+    ],
+    "options_hi": [
+      "2,000 kcal",
+      "200 kcal",
+      "20 kcal",
+      "20,000 kcal"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Bear (0.2) <- Trout (2) <- Minnow (20) <- Daphnia (200) <- Phytoplankton (2,000 kcal).",
+    "explanation_hi": "भालू (0.2) <- ट्राउट (2) <- मिनो (20) <- डैफनिया (200) <- पादपप्लवक (2,000 kcal)।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What percentage of producer (T1) energy reaches a tertiary consumer (T4)?",
+    "question_hi": "उत्पादक (T1) की ऊर्जा का कितना प्रतिशत भाग तृतीयक उपभोक्ता (T4) तक पहुँचता है?",
+    "options_en": [
+      "0.01%",
+      "0.1%",
+      "1%",
+      "10%"
+    ],
+    "options_hi": [
+      "0.01%",
+      "0.1%",
+      "1%",
+      "10%"
+    ],
+    "correct_index": 1,
+    "explanation_en": "T1 = 100% -> T2 = 10% -> T3 = 1% -> T4 = 0.1%.",
+    "explanation_hi": "T1 = 100% -> T2 = 10% -> T3 = 1% -> T4 = 0.1%।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In a food chain, if the primary consumer has 800 J of energy, how much energy will the secondary consumer get?",
+    "question_hi": "किसी खाद्य शृंखला में यदि प्राथमिक उपभोक्ता के पास 800 J ऊर्जा है, तो द्वितीयक उपभोक्ता को कितनी ऊर्जा मिलेगी?",
+    "options_en": [
+      "8,000 J",
+      "8 J",
+      "800 J",
+      "80 J"
+    ],
+    "options_hi": [
+      "8,000 J",
+      "8 J",
+      "800 J",
+      "80 J"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Secondary consumer gets 10% of primary consumer's energy: 10% of 800 J = 80 J.",
+    "explanation_hi": "द्वितीयक उपभोक्ता को प्राथमिक उपभोक्ता की ऊर्जा का 10% अर्थात 80 J प्राप्त होगा।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Suppose 1,000,000 J (1 MJ) of solar radiation falls on a crop field. Assuming 1% solar capture by crops, how much energy is available to a human eating the crop directly?",
+    "question_hi": "मान लीजिए एक फसल के खेत पर 1,000,000 J सौर विकिरण पड़ता है। फसल द्वारा 1% अवशोषण मानने पर, सीधे फसल खाने वाले मनुष्य को कितनी ऊर्जा मिलेगी?",
+    "options_en": [
+      "100 J",
+      "10,000 J",
+      "1,000 J",
+      "10 J"
+    ],
+    "options_hi": [
+      "100 J",
+      "10,000 J",
+      "1,000 J",
+      "10 J"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Crops capture 1% of 1,000,000 J = 10,000 J. Human (T2) gets 10% of 10,000 J = 1,000 J.",
+    "explanation_hi": "फसल 1,000,000 J का 1% = 10,000 J लेगी। मनुष्य को इसका 10% अर्थात 1,000 J ऊर्जा प्राप्त होगी।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If 4,000 J is present at T1, what is the difference in energy between T2 and T3?",
+    "question_hi": "यदि T1 पर 4,000 J ऊर्जा है, तो T2 और T3 की ऊर्जा में कितना अंतर होगा?",
+    "options_en": [
+      "400 J",
+      "40 J",
+      "3,600 J",
+      "360 J"
+    ],
+    "options_hi": [
+      "400 J",
+      "40 J",
+      "3,600 J",
+      "360 J"
+    ],
+    "correct_index": 3,
+    "explanation_en": "T2 = 400 J, T3 = 40 J. Difference = 400 - 40 = 360 J.",
+    "explanation_hi": "T2 = 400 J, T3 = 40 J। अंतर = 400 - 40 = 360 J।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If a predator at T3 has 15 J of energy, how much energy was lost as heat/work between T1 and T3?",
+    "question_hi": "यदि T3 स्तर के एक परभक्षी के पास 15 J ऊर्जा है, तो T1 से T3 के बीच कुल कितनी ऊर्जा ऊष्मा/कार्यों में व्यय हो गई?",
+    "options_en": [
+      "1,485 J",
+      "1,500 J",
+      "135 J",
+      "150 J"
+    ],
+    "options_hi": [
+      "1,485 J",
+      "1,500 J",
+      "135 J",
+      "150 J"
+    ],
+    "correct_index": 0,
+    "explanation_en": "T3 = 15 J -> T2 = 150 J -> T1 = 1,500 J. Energy lost between T1 and T3 = 1,500 - 15 = 1,485 J.",
+    "explanation_hi": "T3 = 15 J -> T2 = 150 J -> T1 = 1,500 J। अतः T1 और T3 के बीच व्यय हुई ऊर्जा = 1,500 - 15 = 1,485 J।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is 'biological magnification' (biomagnification)?",
+    "question_hi": "'जैव-आवर्धन' (बायोमैग्नीफिकेशन) क्या है?",
+    "options_en": [
+      "Progressive increase in concentration of non-biodegradable harmful chemicals at each successive trophic level of a food chain",
+      "Increase in height of plants using organic manure",
+      "Multiplication of bacteria in milk",
+      "Enlargement of cells under a microscope"
+    ],
+    "options_hi": [
+      "खाद्य शृंखला के प्रत्येक अगले पोषी स्तर पर अजैवनिम्नीकरणीय हानिकारक रसायनों की सांद्रता में क्रमिक वृद्धि",
+      "जैविक खाद से पौधों की लंबाई बढ़ना",
+      "दूध में जीवाणुओं की संख्या बढ़ना",
+      "सूक्ष्मदर्शी में कोशिकाओं का बड़ा दिखना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Non-degradable toxins like DDT and mercury cannot be excreted or metabolised, so their concentration multiplies up the food chain.",
+    "explanation_hi": "DDT जैसे अजैवनिम्नीकरणीय रसायन शरीर में विघटित न होकर संचित होते जाते हैं, जिससे उच्च पोषी स्तरों पर इनकी सांद्रता बढ़ती जाती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which famous synthetic pesticide is a classic example of biological magnification in food chains?",
+    "question_hi": "खाद्य शृंखलाओं में जैव-आवर्धन का कौन-सा प्रसिद्ध संश्लेषित कीटनाशक एक प्रमुख उदाहरण है?",
+    "options_en": [
+      "Baking soda",
+      "DDT (Dichlorodiphenyltrichloroethane)",
+      "Urea",
+      "Sodium chloride"
+    ],
+    "options_hi": [
+      "बेकिंग सोडा",
+      "DDT (डाइक्लोरो-डाइफेनिल-ट्राइक्लोरोएथेन)",
+      "यूरिया",
+      "सोडियम क्लोराइड"
+    ],
+    "correct_index": 1,
+    "explanation_en": "DDT sprayed on crops washes into soil and water, enters plants/plankton, and reaches dangerously high concentrations in fish-eating birds and humans.",
+    "explanation_hi": "फसलों पर छिड़का गया DDT मिट्टी व जल के माध्यम से खाद्य शृंखला में प्रवेश कर मछली खाने वाले पक्षियों व मनुष्यों में सर्वाधिक सांद्रित हो जाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In an ecosystem exposed to DDT: Water (0.002 ppm) -> Zooplankton -> Small Fish -> Large Fish -> Fish-eating Bird. Which organism will have the HIGHEST DDT concentration?",
+    "question_hi": "DDT से प्रदूषित जलीय तंत्र 'जल -> प्राणिप्लवक -> छोटी मछली -> बड़ी मछली -> मत्स्य-भक्षी पक्षी' में किस जीव में DDT की सांद्रता सर्वाधिक होगी?",
+    "options_en": [
+      "Small Fish",
+      "Fish-eating Bird",
+      "Large Fish",
+      "Zooplankton"
+    ],
+    "options_hi": [
+      "छोटी मछली",
+      "मत्स्य-भक्षी पक्षी",
+      "बड़ी मछली",
+      "प्राणिप्लवक"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Because humans and top predators occupy the highest trophic level, they accumulate the maximum concentration of non-biodegradable toxins.",
+    "explanation_hi": "सर्वोच्च पोषी स्तर पर होने के कारण मत्स्य-भक्षी पक्षी के शरीर में DDT की सांद्रता सर्वाधिक होगी।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why do humans often accumulate the highest concentration of pesticides among terrestrial food chains?",
+    "question_hi": "स्थलीय खाद्य शृंखलाओं में प्रायः मनुष्यों के शरीर में कीटनाशकों की सर्वाधिक सांद्रता क्यों संचित हो जाती है?",
+    "options_en": [
+      "Because humans wash vegetables in DDT",
+      "Because humans occupy the top level in most food chains",
+      "Because humans have chlorophyll",
+      "Because pesticides evaporate into lungs only"
+    ],
+    "options_hi": [
+      "क्योंकि मनुष्य सब्जियों को DDT से धोते हैं",
+      "क्योंकि अधिकांश खाद्य शृंखलाओं में मनुष्य शीर्ष पोषी स्तर पर होता है",
+      "क्योंकि मनुष्यों में क्लोरोफिल होता है",
+      "क्योंकि कीटनाशक केवल फेफड़ों में वाष्पित होते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Occupying the top trophic level causes biomagnified pesticides from grains, vegetables, milk, and meat to concentrate in human tissues.",
+    "explanation_hi": "किसी भी खाद्य शृंखला में मनुष्य शीर्षस्थ होने के कारण अनाज, सब्जियों, दूध और मांस से आने वाले रसायन मनुष्य के शरीर में सर्वाधिक संचित होते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why can simple washing of fruits and vegetables NOT completely remove all pesticide residues?",
+    "question_hi": "फलों और सब्जियों को केवल पानी से धोने पर भी सभी कीटनाशक अवशेष पूरी तरह क्यों नहीं हट पाते?",
+    "options_en": [
+      "Because water reacts with pesticides to make them sweeter",
+      "Because washing multiplies DDT",
+      "Because peels are made of metal",
+      "Because systemic pesticides absorbed through soil/water enter inside the plant tissues"
+    ],
+    "options_hi": [
+      "क्योंकि पानी रसायनों को मीठा बना देता है",
+      "क्योंकि धोने से DDT दोगुना हो जाता है",
+      "क्योंकि छिलके धातु के बने होते हैं",
+      "क्योंकि मिट्टी व जल के माध्यम से अवशोषित कीटनाशक पौधों के आंतरिक ऊतकों के भीतर समा जाते हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Surface washing removes external spray partly, but pesticides absorbed via roots are locked within plant cells.",
+    "explanation_hi": "पानी से धोने पर केवल ऊपरी सतह साफ होती है, जबकि जड़ों द्वारा अवशोषित कीटनाशक पौधे के ऊतकों के भीतर समाहित रहते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why does biological magnification happen ONLY with certain chemicals and NOT with normal carbohydrates or proteins?",
+    "question_hi": "जैव-आवर्धन केवल कुछ विशिष्ट रसायनों का ही क्यों होता है, सामान्य कार्बोहाइड्रेट या प्रोटीन का क्यों नहीं?",
+    "options_en": [
+      "Carbohydrates and proteins are biodegradable (digested and broken down), whereas toxins like DDT are non-biodegradable and fat-soluble",
+      "Proteins evaporate out of skin",
+      "DDT is a vitamin",
+      "Carbohydrates are heavier than DDT"
+    ],
+    "options_hi": [
+      "कार्बोहाइड्रेट और प्रोटीन जैवनिम्नीकरणीय (पाच्य) होते हैं, जबकि DDT जैसे विष अजैवनिम्नीकरणीय व वसा-घुलनशील होते हैं",
+      "प्रोटीन त्वचा से उड़ जाते हैं",
+      "DDT एक विटामिन है",
+      "कार्बोहाइड्रेट DDT से भारी होते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Chemicals that are neither metabolised nor excreted persist in fatty tissues and magnify at each trophic step.",
+    "explanation_hi": "जो रसायन न तो पचते हैं और न उत्सर्जित होते हैं, वे ऊतकों में जमा रहकर प्रत्येक पोषी स्तर पर बढ़ते जाते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which heavy metal caused the infamous Minamata disease in Japan through biomagnification in fish?",
+    "question_hi": "मछलियों में जैव-आवर्धन के कारण जापान में प्रसिद्ध 'मिनामाता रोग' किस भारी धातु के प्रदूषण से हुआ था?",
+    "options_en": [
+      "Magnesium",
+      "Iron",
+      "Calcium",
+      "Mercury (methylmercury)"
+    ],
+    "options_hi": [
+      "मैग्नीशियम",
+      "लोहा",
+      "कैल्शियम",
+      "पारा (मिथाइल मर्करी)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Industrial mercury dumped into Minamata Bay accumulated in fish via biomagnification, poisoning people who ate the fish.",
+    "explanation_hi": "समुद्र में छोड़े गए पारे (मर्करी) के मछलियों में जैव-आवर्धन से जापान में मिनामाता रोग फैला था।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "How did high DDT levels affect predatory birds like eagles and pelicans?",
+    "question_hi": "DDT के उच्च स्तर ने चील और पेलिकन जैसे शिकारी पक्षियों को किस प्रकार प्रभावित किया?",
+    "options_en": [
+      "It increased their flying speed",
+      "It made them vegetarian",
+      "It made their feathers turn bright blue",
+      "It interfered with calcium metabolism, causing thin eggshells that broke prematurely"
+    ],
+    "options_hi": [
+      "इससे उनकी उड़ान गति बढ़ गई",
+      "इससे वे शाकाहारी बन गए",
+      "इससे उनके पंख नीले हो गए",
+      "इसने कैल्शियम उपापचय को बाधित किया, जिससे अंडों के छिलके पतले होकर समय से पहले टूटने लगे"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Rachel Carson's 'Silent Spring' highlighted how biomagnified DDT thinned eggshells and caused bird population crashes.",
+    "explanation_hi": "DDT के जैव-आवर्धन से पक्षियों में कैल्शियम चयापचय बिगड़ गया और अंडों के पतले छिलके टूटने से उनकी संख्या घट गई।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "How can farmers reduce biological magnification of chemical pesticides in our food?",
+    "question_hi": "किसान हमारे भोजन में रासायनिक कीटनाशकों के जैव-आवर्धन को कैसे कम कर सकते हैं?",
+    "options_en": [
+      "By burning all soil",
+      "By adopting organic farming, bio-pesticides (like neem), and biological pest control instead of persistent synthetic chemicals",
+      "By watering crops with industrial sewage",
+      "By spraying double DDT before harvest"
+    ],
+    "options_hi": [
+      "सारी मिट्टी जलाकर",
+      "स्थायी संश्लेषित रसायनों के बजाय जैविक खेती, जैव-कीटनाशकों (जैसे नीम) और जैविक कीट नियंत्रण को अपनाकर",
+      "फसलों को औद्योगिक नाले के पानी से सींचकर",
+      "कटाई से पहले दोगुना DDT छिड़ककर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Biological pest control and biodegradable botanical pesticides prevent persistent toxin entry into food chains.",
+    "explanation_hi": "जैविक खेती, नीम जैसे प्राकृतिक कीटनाशकों और जैविक नियंत्रण से खाद्य शृंखला में विषैले रसायनों का प्रवेश रोका जा सकता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which graph best represents energy vs chemical toxin concentration as you move from T1 to T4?",
+    "question_hi": "T1 से T4 की ओर जाने पर ऊर्जा और विषैले रसायन की सांद्रता में क्रमशः क्या परिवर्तन होता है?",
+    "options_en": [
+      "Both energy and toxin concentration decrease",
+      "Energy decreases sharply while toxin concentration increases sharply",
+      "Both energy and toxin concentration increase",
+      "Energy stays constant while toxin disappears"
+    ],
+    "options_hi": [
+      "ऊर्जा और विषैला रसायन दोनों घटते हैं",
+      "ऊर्जा तेजी से घटती है जबकि विषैले रसायन की सांद्रता तेजी से बढ़ती है",
+      "ऊर्जा और विषैला रसायन दोनों बढ़ते हैं",
+      "ऊर्जा स्थिर रहती है और रसायन गायब हो जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Energy undergoes a 90% loss at each step (pyramid upright), while non-biodegradable toxins concentrate upward (biomagnification).",
+    "explanation_hi": "ऊर्जा प्रत्येक स्तर पर घटती जाती है, जबकि अजैवनिम्नीकरणीय रसायनों की सांद्रता ऊपर के स्तरों में बढ़ती जाती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In which body tissue do fat-soluble persistent pesticides like DDT mainly get stored?",
+    "question_hi": "DDT जैसे वसा-घुलनशील स्थायी कीटनाशक मुख्य रूप से शरीर के किस ऊतक में संचित होते हैं?",
+    "options_en": [
+      "Adipose (fat) tissue",
+      "Nails only",
+      "Enamel of teeth only",
+      "Hair shafts only"
+    ],
+    "options_hi": [
+      "वसा (एडीपोज़) ऊतक में",
+      "केवल नाखूनों में",
+      "केवल दाँतों के इनैमल में",
+      "केवल बालों में"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Lipophilic (fat-soluble) organochlorine pesticides dissolve and accumulate in body fat reserves.",
+    "explanation_hi": "DDT जैसे रसायन वसा में घुलनशील होने के कारण जंतुओं के वसा ऊतकों में जमा होते रहते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "If 100 units of a non-biodegradable pesticide are absorbed by 100 kg of grass and eaten by 10 kg of deer, assuming complete retention, how does concentration (units/kg) change?",
+    "question_hi": "यदि 100 kg घास में 100 इकाई अजैवनिम्नीकरणीय कीटनाशक है और उसे खाकर 10 kg हिरण का जैवभार बनता है (पूर्ण संचय मानते हुए), तो सांद्रता (इकाई/kg) कैसे बदलेगी?",
+    "options_en": [
+      "Drops to 0",
+      "Remains 1 unit/kg",
+      "Decreases 10-fold to 0.1 unit/kg",
+      "Increases 10-fold from 1 unit/kg in grass to 10 units/kg in deer"
+    ],
+    "options_hi": [
+      "शून्य हो जाएगी",
+      "1 इकाई/kg ही रहेगी",
+      "10 गुना घटकर 0.1 इकाई/kg हो जाएगी",
+      "घास में 1 इकाई/kg से बढ़कर हिरण में 10 इकाई/kg (10 गुना) हो जाएगी"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Because biomass drops ~10x at each trophic level while persistent toxins stay behind, toxin concentration per kg increases dramatically.",
+    "explanation_hi": "प्रत्येक स्तर पर जैवभार घटता है परंतु रसायन शरीर में जमा रहता है, इसलिए प्रति किलोग्राम सांद्रता तेजी से बढ़ जाती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which term is the opposite of 'biomagnification' (though DDT shows biomagnification, energy shows dilution)?",
+    "question_hi": "ऊर्जा प्रवाह के विपरीत, खाद्य शृंखला में विषैले पदार्थों की बढ़ती सांद्रता को क्या कहते हैं?",
+    "options_en": [
+      "Transpiration",
+      "Eutrophication",
+      "Nitrification",
+      "Biological magnification"
+    ],
+    "options_hi": [
+      "वाष्पोत्सर्जन",
+      "सुपोषण (यूट्रोफिकेशन)",
+      "नाइट्रीकरण",
+      "जैव-आवर्धन (बायोलॉजिकल मैग्नीफिकेशन)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Biological magnification refers specifically to increasing concentration of non-degradable toxicants at higher trophic levels.",
+    "explanation_hi": "उच्च पोषी स्तरों पर अजैवनिम्नीकरणीय विषैले पदार्थों की सांद्रता बढ़ने को जैव-आवर्धन कहते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which pair of substances can undergo biological magnification?",
+    "question_hi": "निम्नलिखित में से किस युग्म के पदार्थों का जैव-आवर्धन हो सकता है?",
+    "options_en": [
+      "Oxygen and Water",
+      "Cellulose and Urea",
+      "Starch and Glucose",
+      "DDT and Mercury"
+    ],
+    "options_hi": [
+      "ऑक्सीजन और जल",
+      "सेलुलोज़ और यूरिया",
+      "स्टार्च और ग्लूकोज",
+      "DDT और पारा (मर्करी)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both DDT and heavy metals like mercury/cadmium are non-biodegradable and biomagnify through food chains.",
+    "explanation_hi": "DDT और पारा दोनों अजैवनिम्नीकरणीय हैं और खाद्य शृंखला में जैव-आवर्धन दर्शाते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why is the use of DDT banned or strictly restricted in agriculture in most countries today?",
+    "question_hi": "आज अधिकांश देशों में कृषि में DDT के उपयोग पर प्रतिबंध या कड़ा नियंत्रण क्यों लगाया गया है?",
+    "options_en": [
+      "Because insects like eating DDT",
+      "Because it prevents rain",
+      "Because it persists in soil/water for decades and causes severe biomagnification and toxicity in wildlife and humans",
+      "Because it turns soil into sand overnight"
+    ],
+    "options_hi": [
+      "क्योंकि कीटों को DDT खाना पसंद है",
+      "क्योंकि यह बारिश रोकता है",
+      "क्योंकि यह दशकों तक मिट्टी/जल में बना रहता है और जैव-आवर्धन द्वारा वन्यजीवों व मनुष्यों में गंभीर विषाक्तता फैलाता है",
+      "क्योंकि यह रातोंरात मिट्टी को रेत बना देता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Extreme environmental persistence and food-chain biomagnification led to global restrictions under treaties like the Stockholm Convention.",
+    "explanation_hi": "पर्यावरण में लंबे समय तक बने रहने और खाद्य शृंखला में जैव-आवर्धन के कारण इसके कृषि उपयोग पर प्रतिबंध लगाया गया।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In an aquatic food chain, why is pesticide concentration in water often barely detectable, yet lethal in top fish-eating birds?",
+    "question_hi": "जलीय खाद्य शृंखला में पानी में कीटनाशक की सांद्रता बहुत कम मापी जाने पर भी शीर्ष मत्स्य-भक्षी पक्षियों में यह घातक क्यों हो जाती है?",
+    "options_en": [
+      "Because concentration multiplies at every trophic transfer from algae to zooplankton to fish to birds",
+      "Because birds drink 10 million litres of water per day",
+      "Because birds manufacture DDT in their beaks",
+      "Because water neutralises DDT inside birds"
+    ],
+    "options_hi": [
+      "क्योंकि शैवाल से प्राणिप्लवक, मछली और पक्षी तक प्रत्येक पोषी स्थानांतरण पर सांद्रता कई गुना बढ़ती जाती है",
+      "क्योंकि पक्षी प्रतिदिन 1 करोड़ लीटर पानी पीते हैं",
+      "क्योंकि पक्षी अपनी चोंच में DDT बनाते हैं",
+      "क्योंकि पानी पक्षियों के भीतर DDT को निष्क्रिय करता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Cumulative feeding over a lifetime causes multi-thousand-fold magnification from water to top predators.",
+    "explanation_hi": "जीवन भर प्रदूषित भोजन खाने से प्रत्येक पोषी स्तर पर रसायन संचित होकर शीर्ष पक्षियों में हजारों गुना सांद्रित हो जाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which statement about food-chain accumulation of pesticides is CORRECT?",
+    "question_hi": "खाद्य शृंखला में कीटनाशकों के संचयन के बारे में कौन-सा कथन सही है?",
+    "options_en": [
+      "The longer the food chain, the higher the concentration of non-biodegradable toxin at the top level",
+      "Decomposers eliminate DDT immediately",
+      "Shorter food chains have higher biomagnification at the top",
+      "Producers always have higher toxin concentration than top carnivores"
+    ],
+    "options_hi": [
+      "खाद्य शृंखला जितनी लंबी होगी, शीर्ष स्तर पर अजैवनिम्नीकरणीय विष की सांद्रता उतनी ही अधिक होगी",
+      "अपघटक DDT को तुरंत नष्ट कर देते हैं",
+      "छोटी खाद्य शृंखला में शीर्ष पर अधिक जैव-आवर्धन होता है",
+      "उत्पादकों में सदैव शीर्ष मांसाहारियों से अधिक विष होता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "More trophic steps provide more concentration steps upward.",
+    "explanation_hi": "अधिक पोषी स्तर होने पर प्रत्येक चरण में सांद्रता बढ़ने से शीर्ष स्तर पर विषाक्तता सर्वाधिक हो जाती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why is testing milk, fish, and leafy vegetables for pesticide levels important for public health?",
+    "question_hi": "जन-स्वास्थ्य के लिए दूध, मछली और पत्तेदार सब्जियों में कीटनाशक स्तर की जाँच करना क्यों महत्वपूर्ण है?",
+    "options_en": [
+      "To increase shelf life of DDT",
+      "To measure water boiling point",
+      "To check the sugar content of milk",
+      "Because residues from crops and water enter cattle feed and aquatic chains, biomagnifying in human food"
+    ],
+    "options_hi": [
+      "DDT की शेल्फ लाइफ बढ़ाने के लिए",
+      "पानी का क्वथनांक मापने के लिए",
+      "दूध में चीनी की मात्रा जाँचने के लिए",
+      "क्योंकि फसलों व जल से रसायन पशुचारे व जलीय शृंखला में प्रवेश कर मानव आहार में जैव-आवर्धित हो जाते हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Monitoring food items prevents chronic human exposure to biomagnified agrochemicals.",
+    "explanation_hi": "पशु चारे व जलीय स्रोतों से रसायन दूध व मछली में संचित होकर मानव शरीर में पहुँच सकते हैं, अतः इनकी जाँच आवश्यक है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which biological effect is commonly associated with chronic accumulation of biomagnified heavy metals and organochlorines in humans?",
+    "question_hi": "मनुष्यों में जैव-आवर्धित भारी धातुओं और ऑर्गेनोक्लोरीन के दीर्घकालिक संचयन से सामान्यतः कौन-सा दुष्प्रभाव होता है?",
+    "options_en": [
+      "Improved night vision",
+      "Instant height increase",
+      "Damage to nervous system, kidneys, liver, hormonal disruption, and higher cancer risk",
+      "Zero biological effect"
+    ],
+    "options_hi": [
+      "रात्रि दृष्टि में सुधार",
+      "ऊँचाई में तुरंत वृद्धि",
+      "तंत्रिका तंत्र, गुर्दे और यकृत को क्षति, हार्मोन असंतुलन तथा कैंसर का खतरा बढ़ना",
+      "कोई जैविक प्रभाव नहीं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Persistent toxicants disrupt enzymes, hormones, and organ systems over time.",
+    "explanation_hi": "स्थायी विषैले रसायनों के संचयन से तंत्रिका तंत्र, गुर्दे, यकृत व हार्मोन प्रणाली पर गंभीर दुष्प्रभाव पड़ते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What happens when non-biodegradable agrochemicals wash off agricultural fields into nearby ponds?",
+    "question_hi": "जब खेतों से अजैवनिम्नीकरणीय कृषि रसायन बहकर पास के तालाबों में पहुँचते हैं, तो क्या होता है?",
+    "options_en": [
+      "They sink harmlessly and turn into pure sand",
+      "They turn into oxygen bubbles immediately",
+      "They evaporate into space within 1 hour",
+      "They enter aquatic algae/plankton and biomagnify through fish and water birds"
+    ],
+    "options_hi": [
+      "वे बिना नुकसान के शुद्ध रेत बन जाते हैं",
+      "वे तुरंत ऑक्सीजन के बुलबुले बन जाते हैं",
+      "वे 1 घंटे में अंतरिक्ष में उड़ जाते हैं",
+      "वे जलीय शैवाल/प्लवक में प्रवेश कर मछलियों और जल पक्षियों में जैव-आवर्धित हो जाते हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Agricultural runoff is a major pathway introducing persistent pesticides into freshwater ecosystems.",
+    "explanation_hi": "कृषि अपवाह द्वारा ये रसायन जल में पहुँचकर जलीय खाद्य शृंखला में जैव-आवर्धन शुरू कर देते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the chemical formula of ozone?",
+    "question_hi": "ओज़ोन का रासायनिक सूत्र क्या है?",
+    "options_en": [
+      "O₂",
+      "O₄",
+      "O₃",
+      "CO₂"
+    ],
+    "options_hi": [
+      "O₂",
+      "O₄",
+      "O₃",
+      "CO₂"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Ozone is a triatomic molecule formed by three atoms of oxygen (O₃).",
+    "explanation_hi": "ओज़ोन ऑक्सीजन के तीन परमाणुओं से बना एक त्रिपरमाणुक अणु (O₃) है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In which layer of Earth's atmosphere is the protective ozone layer mainly located?",
+    "question_hi": "पृथ्वी के वायुमंडल की किस परत में सुरक्षात्मक ओज़ोन परत मुख्यतः स्थित है?",
+    "options_en": [
+      "Stratosphere",
+      "Troposphere",
+      "Mesosphere",
+      "Thermosphere"
+    ],
+    "options_hi": [
+      "समतापमंडल (स्ट्रैटोस्फीयर)",
+      "क्षोभमंडल (ट्रोपोस्फीयर)",
+      "मध्यमंडल (मेसोस्फीयर)",
+      "बाह्यमंडल (थर्मोस्फीयर)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The ozone shield lies in the stratosphere (about 15–35 km altitude), whereas at ground level (troposphere) ozone acts as a deadly poison.",
+    "explanation_hi": "रक्षात्मक ओज़ोन परत समतापमंडल में स्थित होती है, जबकि भूतल पर ओज़ोन एक घातक विष है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How is ozone formed in the upper atmosphere (stratosphere)?",
+    "question_hi": "ऊपरी वायुमंडल (समतापमंडल) में ओज़ोन का निर्माण कैसे होता है?",
+    "options_en": [
+      "Ocean waves evaporate liquid ozone",
+      "High-energy UV radiations split O₂ into free oxygen atoms (O), which combine with intact O₂ molecules to form O₃",
+      "Plants release O₃ directly during photosynthesis",
+      "Lightning melts nitrogen into O₃"
+    ],
+    "options_hi": [
+      "समुद्री लहरें द्रव ओज़ोन का वाष्पन करती हैं",
+      "उच्च-ऊर्जा UV विकिरण O₂ को स्वतंत्र ऑक्सीजन परमाणुओं (O) में तोड़ते हैं, जो दूसरे O₂ अणु से जुड़कर O₃ बनाते हैं",
+      "पौधे प्रकाश-संश्लेषण में सीधे O₃ छोड़ते हैं",
+      "बिजली नाइट्रोजन को पिघलाकर O₃ बनाती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "O₂ --(UV)--> O + O; then O + O₂ -> O₃.",
+    "explanation_hi": "पराबैंगनी (UV) किरणें O₂ अणु को स्वतंत्र O परमाणुओं में तोड़ती हैं, और प्रत्येक O परमाणु O₂ से संयोग कर O₃ (ओज़ोन) बनाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What vital function does the stratospheric ozone layer perform for life on Earth?",
+    "question_hi": "समतापमंडलीय ओज़ोन परत पृथ्वी पर जीवन के लिए कौन-सा महत्वपूर्ण कार्य करती है?",
+    "options_en": [
+      "It traps heat to melt polar ice caps",
+      "It shields Earth's surface by absorbing harmful ultraviolet (UV) radiations from the Sun",
+      "It causes rainfall every day",
+      "It supplies oxygen for breathing directly at ground level"
+    ],
+    "options_hi": [
+      "यह ध्रुवीय बर्फ पिघलाने के लिए ऊष्मा रोकती है",
+      "यह सूर्य से आने वाले हानिकारक पराबैंगनी (UV) विकिरण को अवशोषित कर पृथ्वी की रक्षा करती है",
+      "यह प्रतिदिन वर्षा कराती है",
+      "यह भूतल पर साँस लेने के लिए ऑक्सीजन देती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Ozone absorbs damaging solar UV-B radiation that would otherwise harm DNA, skin, eyes, and crops.",
+    "explanation_hi": "ओज़ोन परत सूर्य की हानिकारक पराबैंगनी (UV) किरणों से पृथ्वी के जीवों की रक्षा करती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which human disease is primarily caused by increased exposure to ultraviolet (UV) radiation due to ozone depletion?",
+    "question_hi": "ओज़ोन क्षरण के कारण पराबैंगनी (UV) विकिरण के संपर्क बढ़ने से मनुष्यों में मुख्यतः कौन-सा रोग होता है?",
+    "options_en": [
+      "Tuberculosis",
+      "Malaria",
+      "Skin cancer (and cataracts / immune suppression)",
+      "Goitre"
+    ],
+    "options_hi": [
+      "तपेदिक (टीबी)",
+      "मलेरिया",
+      "त्वचा का कैंसर (तथा मोतियाबिंद और प्रतिरक्षा तंत्र की कमजोरी)",
+      "घेंघा रोग"
+    ],
+    "correct_index": 2,
+    "explanation_en": "NCERT highlights that UV radiation is highly damaging to organisms and is known to cause skin cancer in human beings.",
+    "explanation_hi": "NCERT के अनुसार हानिकारक UV विकिरण मनुष्यों में त्वचा के कैंसर का मुख्य कारण है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which group of synthetic chemicals was identified as the main cause of ozone layer depletion in the 1980s?",
+    "question_hi": "1980 के दशक में ओज़ोन परत के क्षरण के मुख्य कारण के रूप में किस संश्लेषित रसायन समूह की पहचान हुई थी?",
+    "options_en": [
+      "Carbon dioxide (CO₂)",
+      "Nitrogen (N₂)",
+      "Calcium carbonate",
+      "Chlorofluorocarbons (CFCs)"
+    ],
+    "options_hi": [
+      "कार्बन डाइऑक्साइड (CO₂)",
+      "नाइट्रोजन (N₂)",
+      "कैल्शियम कार्बोनेट",
+      "क्लोरोफ्लोरोकार्बन (CFCs)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "CFCs used in refrigerators, air conditioners, and aerosol sprays release chlorine radicals in the stratosphere that catalytically destroy O₃.",
+    "explanation_hi": "रेफ्रिजरेटर और अग्निशामकों में प्रयुक्त क्लोरोफ्लोरोकार्बन (CFCs) समतापमंडल में पहुँचकर ओज़ोन परत को नष्ट करते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Where were Chlorofluorocarbons (CFCs) widely used before their phase-out?",
+    "question_hi": "प्रतिबंधित किए जाने से पहले क्लोरोफ्लोरोकार्बन (CFCs) का व्यापक उपयोग कहाँ किया जाता था?",
+    "options_en": [
+      "Refrigerators, air conditioners, aerosol sprays, and fire extinguishers",
+      "Organic compost pits",
+      "Drinking water purification",
+      "Coal thermal boilers"
+    ],
+    "options_hi": [
+      "रेफ्रिजरेटर, एयर कंडीशनर, एरोसोल स्प्रे और अग्निशामकों में",
+      "जैविक खाद के गड्ढों में",
+      "पेयजल शुद्धिकरण में",
+      "कोयला तापीय बॉयलरों में"
+    ],
+    "correct_index": 0,
+    "explanation_en": "CFCs were popular coolants and propellants because they are non-toxic and stable near the ground, allowing them to drift up to the stratosphere.",
+    "explanation_hi": "CFCs का उपयोग रेफ्रिजरेटर, एसी, स्प्रे और अग्निशामकों में शीतलक व प्रणोदक के रूप में होता था।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which international agreement was forged in 1987 to freeze CFC production at 1986 levels and protect the ozone layer?",
+    "question_hi": "ओज़ोन परत की सुरक्षा के लिए CFC उत्पादन को 1986 के स्तर पर सीमित करने हेतु 1987 में कौन-सा अंतरराष्ट्रीय समझौता हुआ था?",
+    "options_en": [
+      "Ramsar Convention",
+      "Kyoto Protocol",
+      "Paris Climate Accord",
+      "Montreal Protocol (UNEP)"
+    ],
+    "options_hi": [
+      "रामसर कन्वेंशन",
+      "क्योटो प्रोटोकॉल",
+      "पेरिस जलवायु समझौता",
+      "मॉन्ट्रियल प्रोटोकॉल (UNEP)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In 1987, the United Nations Environment Programme (UNEP) succeeded in forging the Montreal Protocol to freeze and phase out CFCs.",
+    "explanation_hi": "1987 में संयुक्त राष्ट्र पर्यावरण कार्यक्रम (UNEP) के तहत मॉन्ट्रियल प्रोटोकॉल हुआ, जिसमें CFC उत्पादन रोकने पर सहमति बनी।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is mandatory today for all manufacturing companies making refrigerators worldwide under UNEP guidelines (NCERT)?",
+    "question_hi": "NCERT के अनुसार, UNEP के दिशानिर्देशों के तहत आज विश्व भर में रेफ्रिजरेटर बनाने वाली सभी कंपनियों के लिए क्या अनिवार्य है?",
+    "options_en": [
+      "Replacing compressors with coal",
+      "Making CFC-free refrigerators",
+      "Making refrigerators with double CFCs",
+      "Using ammonia only in drinking bottles"
+    ],
+    "options_hi": [
+      "कंप्रेसर की जगह कोयला लगाना",
+      "CFC-मुक्त रेफ्रिजरेटर बनाना",
+      "दोगुने CFC वाले रेफ्रिजरेटर बनाना",
+      "पीने की बोतलों में अमोनिया भरना"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Under UNEP's Montreal Protocol mandate, manufacturing CFC-free refrigerators is mandatory worldwide.",
+    "explanation_hi": "UNEP के तहत अब विश्व भर की सभी कंपनियों के लिए CFC-रहित रेफ्रिजरेटर बनाना अनिवार्य कर दिया गया है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "At ground level (troposphere), what is the nature of ozone gas?",
+    "question_hi": "भूतल स्तर (क्षोभमंडल) पर ओज़ोन गैस की प्रकृति कैसी होती है?",
+    "options_en": [
+      "It is completely harmless drinking gas",
+      "It is a deadly poison (toxic air pollutant)",
+      "It fertilises wheat crops",
+      "It is an essential nutrient for lungs"
+    ],
+    "options_hi": [
+      "यह पूर्णतः हानिरहित गैस है",
+      "यह एक घातक विष (विषाक्त वायु प्रदूषक) है",
+      "यह गेहूँ की फसल को खाद देती है",
+      "यह फेफड़ों के लिए आवश्यक पोषक है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "NCERT points out the dual nature of ozone: a deadly poison at ground level, yet an essential UV shield at higher atmospheric levels.",
+    "explanation_hi": "NCERT के अनुसार ओज़ोन भूतल पर एक घातक विष है, परंतु वायुमंडल के ऊपरी स्तर पर यह पराबैंगनी किरणों से सुरक्षा करती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Where was the sharpest drop in ozone concentration ('Ozone Hole') first observed in the 1980s?",
+    "question_hi": "1980 के दशक में ओज़ोन सांद्रता में तीव्र गिरावट ('ओज़ोन छिद्र') सर्वप्रथम कहाँ देखी गई थी?",
+    "options_en": [
+      "Over the Sahara Desert",
+      "Over Antarctica",
+      "Over the Equator",
+      "Over Mumbai"
+    ],
+    "options_hi": [
+      "सहारा मरुस्थल के ऊपर",
+      "अंटार्कटिका के ऊपर",
+      "विषुवत वृत्त के ऊपर",
+      "मुंबई के ऊपर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Extreme polar stratospheric clouds over Antarctica accelerate chlorine-catalysed ozone destruction every spring.",
+    "explanation_hi": "1980 के दशक में अंटार्कटिका के ऊपर समतापमंडल में ओज़ोन की मात्रा में भारी गिरावट ('ओज़ोन छिद्र') देखी गई थी।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which atom released from CFC molecules under UV light in the stratosphere destroys thousands of ozone molecules?",
+    "question_hi": "समतापमंडल में UV प्रकाश में CFC अणुओं से मुक्त होने वाला कौन-सा परमाणु हजारों ओज़ोन अणुओं को नष्ट करता है?",
+    "options_en": [
+      "Chlorine atom (Cl)",
+      "Sodium atom (Na)",
+      "Hydrogen atom (H)",
+      "Helium atom (He)"
+    ],
+    "options_hi": [
+      "क्लोरीन परमाणु (Cl)",
+      "सोडियम परमाणु (Na)",
+      "हाइड्रोजन परमाणु (H)",
+      "हीलियम परमाणु (He)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "One free chlorine radical acts as a catalyst, converting thousands of O₃ molecules back into O₂.",
+    "explanation_hi": "UV किरणों से CFC टूटकर क्लोरीन मुक्त मूलक देता है, जिसका एक परमाणु हजारों O₃ अणुओं को नष्ट कर देता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In which unit is the thickness of the atmospheric ozone layer measured?",
+    "question_hi": "वायुमंडलीय ओज़ोन परत की मोटाई किस मात्रक में मापी जाती है?",
+    "options_en": [
+      "Dobson Unit (DU)",
+      "Tesla (T)",
+      "Pascal (Pa)",
+      "Decibel (dB)"
+    ],
+    "options_hi": [
+      "डॉब्सन इकाई (DU)",
+      "टेस्ला (T)",
+      "पास्कल (Pa)",
+      "डेसिबल (dB)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Total column ozone thickness is measured in Dobson Units (DU); an ozone hole corresponds to values below ~220 DU.",
+    "explanation_hi": "वायुमंडल में ओज़ोन परत की मोटाई डॉब्सन इकाई (DU) में मापी जाती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "When is 'World Ozone Day' celebrated every year to commemorate the signing of the Montreal Protocol?",
+    "question_hi": "मॉन्ट्रियल प्रोटोकॉल की स्मृति में प्रतिवर्ष 'विश्व ओज़ोन दिवस' कब मनाया जाता है?",
+    "options_en": [
+      "1 December",
+      "5 June",
+      "22 April",
+      "16 September"
+    ],
+    "options_hi": [
+      "1 दिसंबर",
+      "5 जून",
+      "22 अप्रैल",
+      "16 सितंबर"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The Montreal Protocol was signed on 16 September 1987, commemorated annually as International Day for the Preservation of the Ozone Layer.",
+    "explanation_hi": "16 सितंबर 1987 को मॉन्ट्रियल प्रोटोकॉल पर हस्ताक्षर हुए थे, इसलिए 16 सितंबर को विश्व ओज़ोन दिवस मनाया जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which gases are used as safer substitutes for CFCs in modern refrigerators and ACs because they lack ozone-destroying chlorine?",
+    "question_hi": "आधुनिक फ्रिज और एसी में CFC के सुरक्षित विकल्प के रूप में किन गैसों का उपयोग होता है जिनमें क्लोरीन नहीं होती?",
+    "options_en": [
+      "Carbon tetrachloride",
+      "Methyl bromide",
+      "DDT vapour",
+      "Hydrofluorocarbons (HFCs) / Hydrocarbons (e.g., isobutane)"
+    ],
+    "options_hi": [
+      "कार्बन टेट्राक्लोराइड",
+      "मिथाइल ब्रोमाइड",
+      "DDT वाष्प",
+      "हाइड्रोफ्लोरोकार्बन (HFCs) / हाइड्रोकार्बन (जैसे आइसोब्यूटेन)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "HFCs and hydrocarbons like isobutane/propane contain no chlorine, so they do not deplete the ozone layer.",
+    "explanation_hi": "HFCs और आइसोब्यूटेन जैसे हाइड्रोकार्बन में क्लोरीन नहीं होती, अतः वे ओज़ोन परत को नुकसान नहीं पहुँचाते।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What happens to plants and marine phytoplankton if excessive UV-B radiation reaches Earth due to ozone depletion?",
+    "question_hi": "यदि ओज़ोन क्षरण से अत्यधिक UV-B विकिरण पृथ्वी पर पहुँचे, तो पौधों और समुद्री पादपप्लवकों पर क्या प्रभाव पड़ेगा?",
+    "options_en": [
+      "Plants grow 10 times faster",
+      "Water turns into milk",
+      "Photosynthesis declines, crops get damaged, and aquatic food chains suffer",
+      "Phytoplankton turn into coral rock"
+    ],
+    "options_hi": [
+      "पौधे 10 गुना तेजी से बढ़ेंगे",
+      "पानी दूध में बदल जाएगा",
+      "प्रकाश-संश्लेषण घट जाएगा, फसलें क्षतिग्रस्त होंगी और जलीय खाद्य शृंखला प्रभावित होगी",
+      "पादपप्लवक प्रवाल चट्टान बन जाएँगे"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Excessive UV radiation damages plant pigments/DNA and kills surface phytoplankton, harming global food production.",
+    "explanation_hi": "अत्यधिक UV विकिरण पौधों और पादपप्लवकों की प्रकाश-संश्लेषण क्षमता व डीएनए को क्षति पहुँचाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Is ozone depletion the SAME phenomenon as the greenhouse effect (global warming)?",
+    "question_hi": "क्या ओज़ोन परत का क्षरण और हरितगृह प्रभाव (ग्लोबल वार्मिंग) एक ही घटना है?",
+    "options_en": [
+      "Yes, both are caused solely by oxygen",
+      "No; ozone depletion allows more UV rays in due to CFCs, whereas greenhouse effect traps outgoing infrared heat due to CO₂/CH₄",
+      "Yes, ozone melts the Arctic directly with coal",
+      "No, ozone depletion cools Earth to -100 °C"
+    ],
+    "options_hi": [
+      "हाँ, दोनों केवल ऑक्सीजन से होते हैं",
+      "नहीं; ओज़ोन क्षरण CFCs द्वारा अधिक UV किरणें आने से जुड़ा है, जबकि हरितगृह प्रभाव CO₂/CH₄ द्वारा अवरक्त ऊष्मा रोकने से होता है",
+      "हाँ, ओज़ोन कोयले से आर्कटिक पिघलाती है",
+      "नहीं, ओज़ोन क्षरण पृथ्वी को -100 °C कर देता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Ozone depletion lets high-energy UV radiation enter (mainly due to CFCs), while global warming traps outgoing thermal radiation (mainly due to CO₂).",
+    "explanation_hi": "ओज़ोन क्षरण का संबंध CFCs और पराबैंगनी किरणों से है, जबकि ग्लोबल वार्मिंग का संबंध CO₂/मीथेन द्वारा अवरक्त ऊष्मा रोकने से है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which organisation forged the 1987 agreement to freeze CFC production?",
+    "question_hi": "1987 में CFC उत्पादन को सीमित करने वाला समझौता किस अंतरराष्ट्रीय संगठन की पहल पर हुआ था?",
+    "options_en": [
+      "UNEP (United Nations Environment Programme)",
+      "IMF",
+      "UNESCO",
+      "WHO"
+    ],
+    "options_hi": [
+      "UNEP (संयुक्त राष्ट्र पर्यावरण कार्यक्रम)",
+      "अंतरराष्ट्रीय मुद्रा कोष (IMF)",
+      "यूनेस्को (UNESCO)",
+      "विश्व स्वास्थ्य संगठन (WHO)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "UNEP brokered the historic 1987 Montreal Protocol.",
+    "explanation_hi": "संयुक्त राष्ट्र पर्यावरण कार्यक्रम (UNEP) ने 1987 में मॉन्ट्रियल प्रोटोकॉल का सफलतापूर्वक निर्माण कराया।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If UV radiation were absent in the upper stratosphere, what would happen to ozone formation?",
+    "question_hi": "यदि ऊपरी समतापमंडल में पराबैंगनी (UV) विकिरण अनुपस्थित होता, तो ओज़ोन निर्माण पर क्या प्रभाव पड़ता?",
+    "options_en": [
+      "Oxygen would disappear",
+      "Ozone would turn into nitrogen",
+      "Ozone would form faster from CO₂",
+      "Natural formation of ozone from O₂ would stop"
+    ],
+    "options_hi": [
+      "ऑक्सीजन गायब हो जाएगी",
+      "ओज़ोन नाइट्रोजन में बदल जाएगी",
+      "CO₂ से ओज़ोन तेजी से बनेगी",
+      "O₂ से ओज़ोन का प्राकृतिक निर्माण रुक जाएगा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "High-energy UV radiation is the exact trigger needed to dissociate O₂ into O atoms to form O₃.",
+    "explanation_hi": "O₂ अणुओं को तोड़कर ओज़ोन (O₃) बनाने के लिए उच्च-ऊर्जा UV विकिरण ही आवश्यक होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What happened to the stratospheric ozone layer over recent decades after the Montreal Protocol banned CFCs?",
+    "question_hi": "मॉन्ट्रियल प्रोटोकॉल द्वारा CFCs पर प्रतिबंध के बाद हाल के दशकों में समतापमंडलीय ओज़ोन परत की स्थिति क्या रही है?",
+    "options_en": [
+      "Oxygen dropped to 5%",
+      "The entire ozone layer vanished in 2010",
+      "Ozone depletion has slowed down and the ozone layer is showing gradual signs of recovery",
+      "CFCs increased 100-fold"
+    ],
+    "options_hi": [
+      "ऑक्सीजन घटकर 5% रह गई",
+      "2010 में पूरी ओज़ोन परत गायब हो गई",
+      "ओज़ोन क्षरण की दर धीमी पड़ी है और ओज़ोन परत में क्रमिक सुधार के संकेत दिखे हैं",
+      "CFCs में 100 गुना वृद्धि हुई"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The Montreal Protocol is widely regarded as the most successful global environmental treaty, allowing gradual ozone recovery.",
+    "explanation_hi": "मॉन्ट्रियल प्रोटोकॉल के सफल कार्यान्वयन से ओज़ोन क्षरण थमा है और ओज़ोन परत धीरे-धीरे सुधर रही है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What are 'biodegradable' substances?",
+    "question_hi": "'जैवनिम्नीकरणीय' (बायोडिग्रेडेबल) पदार्थ क्या होते हैं?",
+    "options_en": [
+      "Substances made only of synthetic plastics and glass",
+      "Substances that melt only in nuclear reactors",
+      "Substances that last unchanged for thousands of years",
+      "Substances that can be broken down into simpler harmless forms by biological processes (enzymes of bacteria and fungi)"
+    ],
+    "options_hi": [
+      "केवल संश्लेषित प्लास्टिक और काँच से बने पदार्थ",
+      "वे पदार्थ जो केवल नाभिकीय रिएक्टर में पिघलते हैं",
+      "वे पदार्थ जो हजारों वर्षों तक अपरिवर्तित रहते हैं",
+      "वे पदार्थ जो जैविक प्रक्रमों (जीवाणुओं व कवकों के एंजाइमों) द्वारा सरल हानिरहित रूपों में अपघटित हो जाते हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Microbial enzymes are specific in action and break down natural organic materials like vegetable peels, paper, cotton, and wood.",
+    "explanation_hi": "जीवाणु और कवक अपने विशिष्ट एंजाइमों द्वारा सब्जी के छिलके, कागज, सूती कपड़ा आदि जैवनिम्नीकरणीय पदार्थों का अपघटन कर देते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why are enzymes NOT able to break down synthetic materials like plastics?",
+    "question_hi": "एंजाइम प्लास्टिक जैसे संश्लेषित पदार्थों का अपघटन करने में असमर्थ क्यों होते हैं?",
+    "options_en": [
+      "Because plastics are colder than ice",
+      "Because bacteria cannot touch solid objects",
+      "Because enzymes are highly specific in their action and lack active sites for man-made polymers",
+      "Because plastics kill all sunlight"
+    ],
+    "options_hi": [
+      "क्योंकि प्लास्टिक बर्फ से ठंडा होता है",
+      "क्योंकि जीवाणु ठोस वस्तुओं को छू नहीं सकते",
+      "क्योंकि एंजाइम अपनी क्रिया में विशिष्ट होते हैं और मानव-निर्मित बहुलकों को तोड़ने के लिए उपयुक्त एंजाइम नहीं होते",
+      "क्योंकि प्लास्टिक सारी धूप रोक देता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Just as specific enzymes digest starch or protein, decomposers lack specific enzymes to digest synthetic polymer chains like polythene.",
+    "explanation_hi": "एंजाइम अपनी क्रिया में विशिष्ट होते हैं; प्रकृति में पॉलीथीन जैसे मानव-निर्मित प्लास्टिक को पचाने वाले विशिष्ट एंजाइम उपलब्ध नहीं हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following groups contains ONLY biodegradable items? (NCERT Exercise)",
+    "question_hi": "निम्नलिखित में से किस समूह में केवल जैवनिम्नीकरणीय पदार्थ हैं? (NCERT)",
+    "options_en": [
+      "Fruit-peels, cake, and lime-juice",
+      "Grass, flowers, and plastic",
+      "Grass, wood, and plastic",
+      "Cake, wood, and DDT"
+    ],
+    "options_hi": [
+      "फलों के छिलके, केक और नींबू का रस",
+      "घास, फूल और प्लास्टिक",
+      "घास, लकड़ी और प्लास्टिक",
+      "प्लास्टिक, काँच और DDT"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Fruit peels, cake, lime-juice, grass, flowers, wood, and leather are natural organic materials broken down by microbes, unlike plastic, glass, or DDT.",
+    "explanation_hi": "फलों के छिलके, केक और नींबू का रस प्राकृतिक जैविक पदार्थ हैं जो सूक्ष्मजीवों द्वारा अपघटित हो जाते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following is a NON-BIODEGRADABLE waste?",
+    "question_hi": "निम्नलिखित में से कौन-सा एक अजैवनिम्नीकरणीय अपशिष्ट है?",
+    "options_en": [
+      "Cow dung",
+      "Polythene bag / Glass bottle / Aluminium foil",
+      "Dry leaves",
+      "Cotton cloth"
+    ],
+    "options_hi": [
+      "गाय का गोबर",
+      "पॉलीथीन थैली / काँच की बोतल / एल्युमीनियम पन्नी",
+      "सूखी पत्तियाँ",
+      "सूती कपड़ा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Plastics, glass, synthetic polymers, and metal cans persist in the environment for centuries without microbial decomposition.",
+    "explanation_hi": "पॉलीथीन, काँच और धातु के डिब्बे सूक्ष्मजीवों द्वारा अपघटित नहीं होते, अतः ये अजैवनिम्नीकरणीय हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why was the use of disposable clay cups ('kulhads') on Indian trains eventually replaced by disposable paper cups (NCERT case study)?",
+    "question_hi": "NCERT के अनुसार, भारतीय रेलों में प्रयुक्त मिट्टी के कुल्हड़ों के स्थान पर अंततः कागज के डिस्पोजेबल कप क्यों अपनाए गए?",
+    "options_en": [
+      "Kulhads dissolved tea into plastic",
+      "Paper cups last 10,000 years without rotting",
+      "Kulhads were made of radioactive clay",
+      "Making millions of kulhads daily caused loss of fertile top soil, whereas paper cups are biodegradable and save top soil"
+    ],
+    "options_hi": [
+      "कुल्हड़ चाय को प्लास्टिक में बदल देते थे",
+      "कागज के कप बिना सड़े 10,000 साल चलते हैं",
+      "कुल्हड़ रेडियोधर्मी मिट्टी से बनते थे",
+      "प्रतिदिन करोड़ों कुल्हड़ बनाने से उपजाऊ ऊपरी मिट्टी नष्ट हो रही थी, जबकि कागज के कप जैवनिम्नीकरणीय हैं और मिट्टी बचाते हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "NCERT uses the kulhad vs plastic vs paper cup story to show environmental trade-offs: plastic doesn't degrade, while kulhads strip fertile topsoil.",
+    "explanation_hi": "प्रतिदिन भारी मात्रा में कुल्हड़ बनाने से खेतों की उपजाऊ ऊपरी मिट्टी खत्म हो रही थी, इसलिए जैवनिम्नीकरणीय कागज के कप बेहतर विकल्प बने।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which colour dustbin is commonly used in India under Swachh Bharat Mission for collecting WET (biodegradable) kitchen waste?",
+    "question_hi": "भारत में स्वच्छ भारत अभियान के अंतर्गत गीले (जैवनिम्नीकरणीय) रसोई कचरे को एकत्र करने के लिए किस रंग के कूड़ेदान का उपयोग किया जाता है?",
+    "options_en": [
+      "Red dustbin",
+      "Blue dustbin",
+      "Green dustbin",
+      "Black dustbin"
+    ],
+    "options_hi": [
+      "लाल कूड़ेदान",
+      "नीला कूड़ेदान",
+      "हरा कूड़ेदान",
+      "काला कूड़ेदान"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Green bins are designated for biodegradable wet waste (food scraps, peels) suitable for composting, and blue bins for dry recyclable waste (plastic, paper, metal).",
+    "explanation_hi": "गीले जैवनिम्नीकरणीय कचरे (सब्जी के छिलके, बचा भोजन) के लिए हरा कूड़ेदान और सूखे पुनर्चक्रण योग्य कचरे के लिए नीला कूड़ेदान उपयोग होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is 'composting' (and vermicomposting)?",
+    "question_hi": "'कम्पोस्टिंग' (और वर्मीकम्पोस्टिंग) क्या है?",
+    "options_en": [
+      "Burning plastic waste in open fields",
+      "Dumping glass bottles into rivers",
+      "Melting scrap iron in a furnace",
+      "Converting biodegradable organic kitchen and garden waste into nutrient-rich manure using microbes (or earthworms)"
+    ],
+    "options_hi": [
+      "खुले मैदानों में प्लास्टिक कचरा जलाना",
+      "नदियों में काँच की बोतलें फेंकना",
+      "भट्टी में लोहे का कबाड़ गलाना",
+      "सूक्ष्मजीवों (या केंचुओं) की सहायता से जैवनिम्नीकरणीय रसोई व बगीचे के कचरे को पोषक खाद में बदलना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Composting recycles organic waste safely into fertile humus, reducing landfill load.",
+    "explanation_hi": "कम्पोस्टिंग द्वारा जैविक कचरे को सूक्ष्मजीवों या केंचुओं की मदद से उत्तम जैविक खाद में बदला जाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why should plastic waste NOT be burnt in open air?",
+    "question_hi": "प्लास्टिक के कचरे को खुली हवा में क्यों नहीं जलाना चाहिए?",
+    "options_en": [
+      "Burning plastics releases toxic carcinogenic gases (like dioxins, furans, CO) causing severe air pollution",
+      "Burning plastic produces ozone shield",
+      "Plastic cannot catch fire",
+      "Plastic turns into gold ash"
+    ],
+    "options_hi": [
+      "प्लास्टिक जलाने से विषैली व कैंसरकारी गैसें (डायॉक्सिन, CO आदि) निकलती हैं जिससे गंभीर वायु प्रदूषण होता है",
+      "प्लास्टिक जलाने से ओज़ोन परत बनती है",
+      "प्लास्टिक में आग नहीं लगती",
+      "प्लास्टिक सोने की राख बन जाता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Incinerating plastics openly releases hazardous fumes; recycling and reducing plastic use are far safer.",
+    "explanation_hi": "प्लास्टिक जलाने से अत्यंत विषैली गैसें और धुआँ निकलता है जो श्वसन रोग व वायु प्रदूषण फैलाते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How does littering non-biodegradable polythene bags harm stray cattle and urban drainage?",
+    "question_hi": "इधर-उधर फेंकी गई अजैवनिम्नीकरणीय पॉलीथीन थैलियाँ आवारा मवेशियों और शहरी नालियों को कैसे नुकसान पहुँचाती हैं?",
+    "options_en": [
+      "They choke drains causing waterlogging and block cattle digestive tracts if swallowed with food scraps",
+      "They dissolve in rain and feed grass",
+      "Cattle digest polythene into milk",
+      "They widen drainage pipes"
+    ],
+    "options_hi": [
+      "वे नालियों को जाम कर जलभराव करती हैं और भोजन के साथ निगलने पर मवेशियों की आंतें अवरुद्ध कर देती हैं",
+      "वे बारिश में घुलकर घास को खाद देती हैं",
+      "मवेशी पॉलीथीन को पचाकर दूध बना देते हैं",
+      "वे नालियों को चौड़ा कर देती हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Swallowed plastic bags cannot be digested by cows/dogs and often cause fatal intestinal blockages.",
+    "explanation_hi": "पॉलीथीन थैलियाँ नालियों को बंद कर देती हैं और खाद्य अपशिष्ट के साथ निगले जाने पर मवेशियों के पाचन तंत्र को अवरुद्ध कर देती हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which waste disposal method is best suited for non-biodegradable items like broken glass, scrap metal, and clean PET bottles?",
+    "question_hi": "टूटे काँच, धातु के कबाड़ और साफ PET बोतलों जैसे अजैवनिम्नीकरणीय पदार्थों के निपटान का सर्वोत्तम तरीका क्या है?",
+    "options_en": [
+      "Burning with dry leaves",
+      "Segregation and recycling",
+      "Throwing into compost pits",
+      "Dumping into drinking water rivers"
+    ],
+    "options_hi": [
+      "सूखी पत्तियों के साथ जलाना",
+      "पृथक्करण (अलग करना) और पुनर्चक्रण (रीसाइक्लिंग)",
+      "खाद के गड्ढे में डालना",
+      "पीने के पानी की नदियों में फेंकना"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Glass, metals, and many plastics can be melted and remoulded into new products through recycling.",
+    "explanation_hi": "काँच, धातु और कई प्लास्टिक को अलग एकत्र कर रीसाइक्लिंग द्वारा नए उत्पादों में ढाला जा सकता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What problem is created if even BIODEGRADABLE wastes are dumped in huge uncollected heaps in streets?",
+    "question_hi": "यदि सड़कों पर जैवनिम्नीकरणीय कचरे के भी बड़े-बड़े ढेर लगा दिए जाएँ, तो क्या समस्या उत्पन्न होगी?",
+    "options_en": [
+      "It cools the atmosphere by 20 °C",
+      "Foul smell, breeding of flies/mosquitoes spreading diseases, and leachate polluting water",
+      "It stops UV rays completely",
+      "It turns into diamonds"
+    ],
+    "options_hi": [
+      "यह वायुमंडल को 20 °C ठंडा कर देता है",
+      "दुर्गंध फैलना, मक्खी-मच्छरों का प्रजनन होकर रोग फैलना और जल स्रोतों का दूषित होना",
+      "यह UV किरणों को पूरी तरह रोक देता है",
+      "यह हीरों में बदल जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Even biodegradable waste requires managed composting or biogas treatment so it doesn't become a breeding ground for pathogens.",
+    "explanation_hi": "जैवनिम्नीकरणीय कचरे का भी उचित प्रबंधन न होने पर सड़न, दुर्गंध और रोगवाहक मक्खी-मच्छरों का प्रकोप बढ़ता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following items takes the LONGEST time to break down in soil?",
+    "question_hi": "निम्नलिखित में से किस वस्तु को मिट्टी में अपघटित होने में सबसे अधिक समय लगेगा?",
+    "options_en": [
+      "Banana peel (~2–4 weeks)",
+      "Plastic bottle (~hundreds of years)",
+      "Cotton rag (~2–5 months)",
+      "Paper bag (~1 month)"
+    ],
+    "options_hi": [
+      "केले का छिलका (2–4 सप्ताह)",
+      "प्लास्टिक की बोतल (सैकड़ों वर्ष)",
+      "सूती कपड़ा (2–5 माह)",
+      "कागज की थैली (1 माह)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Synthetic plastics resist microbial breakdown for hundreds of years.",
+    "explanation_hi": "संश्लेषित प्लास्टिक सूक्ष्मजीवों द्वारा अपघटित नहीं होने के कारण सैकड़ों वर्षों तक मिट्टी में बना रहता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which practice should replace single-use plastic shopping bags?",
+    "question_hi": "एकल-उपयोग (सिंगल-यूज़) प्लास्टिक की थैलियों के स्थान पर किस आदत को अपनाया जाना चाहिए?",
+    "options_en": [
+      "Using two plastic bags instead of one",
+      "Throwing plastic bags in ponds",
+      "Wrapping everything in aluminium foil",
+      "Carrying reusable cloth or jute bags"
+    ],
+    "options_hi": [
+      "एक की जगह दो प्लास्टिक थैलियाँ लेना",
+      "प्लास्टिक थैलियाँ तालाबों में फेंकना",
+      "हर वस्तु को एल्युमीनियम पन्नी में लपेटना",
+      "पुनः प्रयोज्य कपड़े या जूट के थैले साथ ले जाना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Cloth and jute bags are reusable and biodegradable, drastically cutting plastic waste generation.",
+    "explanation_hi": "कपड़े और जूट के थैले बार-बार उपयोग किए जा सकते हैं और जैवनिम्नीकरणीय होने से प्लास्टिक कचरा घटाते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the best disposal method for infectious hospital wastes like used syringes and blood-soaked bandages?",
+    "question_hi": "प्रयुक्त सिरिंज और रक्त से सनी पट्टियों जैसे संक्रामक अस्पताल अपशिष्ट के निपटान की सर्वोत्तम विधि क्या है?",
+    "options_en": [
+      "Controlled high-temperature incineration and safe biomedical autoclaving",
+      "Feeding to stray cattle",
+      "Making compost for kitchen gardens",
+      "Throwing in green household kitchen bins"
+    ],
+    "options_hi": [
+      "नियंत्रित उच्च-ताप भस्मीकरण (इंसिनरेशन) और सुरक्षित बायोमेडिकल ऑटोक्लेविंग",
+      "आवारा मवेशियों को खिलाना",
+      "किचन गार्डन की खाद बनाना",
+      "घरेलू हरे रसोई कूड़ेदान में फेंकना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Biomedical waste carries dangerous pathogens and must be sterilised/incinerated in specialised facilities, never mixed with municipal waste.",
+    "explanation_hi": "अस्पताल के संक्रामक जैव-चिकित्सा अपशिष्ट को सामान्य कचरे में नहीं मिलाया जाता, बल्कि नियंत्रित भस्मीकरण द्वारा नष्ट किया जाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following pairs is INCORRECTLY matched?",
+    "question_hi": "निम्नलिखित में से किस युग्म का मिलान गलत है?",
+    "options_en": [
+      "Dead leaves : Biodegradable",
+      "Woollen sweater : Biodegradable",
+      "Empty glass jar : Non-biodegradable",
+      "Plastic comb : Biodegradable"
+    ],
+    "options_hi": [
+      "सूखी पत्तियाँ : जैवनिम्नीकरणीय",
+      "ऊनी स्वेटर : जैवनिम्नीकरणीय",
+      "खाली काँच का जार : अजैवनिम्नीकरणीय",
+      "प्लास्टिक की कंघी : जैवनिम्नीकरणीय"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A plastic comb is made of synthetic polymer and is non-biodegradable.",
+    "explanation_hi": "प्लास्टिक की कंघी एक संश्लेषित बहुलक है, अतः यह अजैवनिम्नीकरणीय है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is 'e-waste' (electronic waste)?",
+    "question_hi": "'ई-कचरा' (इलेक्ट्रॉनिक अपशिष्ट) क्या होता है?",
+    "options_en": [
+      "Dried grass from electric lawns",
+      "Pure rainwater from roofs",
+      "Vegetable peels thrown electronically",
+      "Discarded electrical/electronic devices like old phones, computers, and batteries containing toxic heavy metals"
+    ],
+    "options_hi": [
+      "सूखी घास",
+      "छत का शुद्ध वर्षा जल",
+      "सब्जी के छिलके",
+      "पुराने फोन, कंप्यूटर और बैटरी जैसे बेकार इलेक्ट्रॉनिक उपकरण जिनमें विषैली भारी धातुएँ होती हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "E-waste contains lead, cadmium, mercury, and plastics, requiring specialised recycling rather than ordinary dumping.",
+    "explanation_hi": "पुराने मोबाइल, कंप्यूटर व बैटरियों जैसे ई-कचरे में सीसा, कैडमियम व पारा जैसी विषैली धातुएँ होती हैं, जिनका विशेष पुनर्चक्रण आवश्यक है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why is sanitary landfilling better than open dumping of municipal solid waste?",
+    "question_hi": "नगरपालिका के ठोस कचरे को खुले में फेंकने की तुलना में सैनिटरी लैंडफिलिंग बेहतर क्यों है?",
+    "options_en": [
+      "It turns plastic into oxygen",
+      "Waste is compacted in lined pits and covered daily with soil to prevent flies, odour, and groundwater contamination",
+      "It allows stray animals to eat plastic",
+      "Waste disappears into magma"
+    ],
+    "options_hi": [
+      "यह प्लास्टिक को ऑक्सीजन बना देता है",
+      "इसमें कचरे को अस्तर वाले गड्ढों में दबाकर प्रतिदिन मिट्टी से ढँका जाता है जिससे मक्खी, दुर्गंध व भूजल प्रदूषण रुकता है",
+      "यह आवारा पशुओं को प्लास्टिक खाने देता है",
+      "कचरा मैग्मा में गायब हो जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Engineered sanitary landfills isolate waste with impermeable liners and soil cover, minimising health and water hazards.",
+    "explanation_hi": "सैनिटरी लैंडफिल में अस्तर और मिट्टी की परत से ढँकने के कारण दुर्गंध, रोगवाहक कीट और भूजल प्रदूषण नियंत्रित रहते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which statement best explains why natural materials like leather shoes and cotton shirts eventually decay in soil?",
+    "question_hi": "चमड़े के जूते और सूती कमीज जैसे प्राकृतिक पदार्थ अंततः मिट्टी में क्यों सड़-गल जाते हैं?",
+    "options_en": [
+      "Rainwater melts them instantly",
+      "Decomposer microbes possess enzymes capable of digesting natural biological polymers (cellulose and proteins)",
+      "Earthworms convert them to plastic",
+      "Sunlight turns them into glass"
+    ],
+    "options_hi": [
+      "वर्षा जल उन्हें तुरंत पिघला देता है",
+      "अपघटक सूक्ष्मजीवों के पास प्राकृतिक जैविक बहुलकों (सेलुलोज़ व प्रोटीन) को पचाने वाले एंजाइम होते हैं",
+      "केंचुए उन्हें प्लास्टिक बना देते हैं",
+      "धूप उन्हें काँच में बदल देती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Natural plant (cellulose) and animal (collagen/keratin) polymers are recognised and broken down by saprophytic enzymes.",
+    "explanation_hi": "सूक्ष्मजीवों के एंजाइम सेलुलोज़ और प्रोटीन जैसे प्राकृतिक जैविक बहुलकों को आसानी से तोड़ देते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is meant by 'source segregation' of household garbage?",
+    "question_hi": "घरेलू कचरे के 'स्रोत पृथक्करण' (सोर्स सेग्रीगेशन) का क्या अर्थ है?",
+    "options_en": [
+      "Separating biodegradable wet waste and non-biodegradable dry waste at home itself before collection",
+      "Burning garbage inside the kitchen",
+      "Mixing all wet, dry, and battery waste in one polythene bag",
+      "Throwing garbage into a neighbour's yard"
+    ],
+    "options_hi": [
+      "संग्रह से पहले घर पर ही जैवनिम्नीकरणीय गीले कचरे और अजैवनिम्नीकरणीय सूखे कचरे को अलग-अलग रखना",
+      "रसोई के अंदर कचरा जलाना",
+      "सभी गीले, सूखे और बैटरी कचरे को एक ही पॉलीथीन में मिलाना",
+      "कचरा पड़ोसी के आँगन में फेंकना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Segregating at source makes composting wet waste and recycling dry waste clean, efficient, and economical.",
+    "explanation_hi": "घर पर ही गीले और सूखे कचरे को अलग रखने से खाद बनाना और सूखे कचरे का पुनर्चक्रण अत्यंत आसान और प्रभावी हो जाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following is an environment-friendly practice? (NCERT Exercise)",
+    "question_hi": "निम्नलिखित में से कौन पर्यावरण-मित्र व्यवहार कहलाते हैं? (NCERT)",
+    "options_en": [
+      "Driving a car alone for 200 metres",
+      "Leaving tap water running while brushing",
+      "Using disposable plastic plates at every meal",
+      "Carrying cloth bags for shopping, switching off unnecessary lights/fans, and walking to school"
+    ],
+    "options_hi": [
+      "200 मीटर जाने के लिए भी अकेले कार चलाना",
+      "ब्रश करते समय नल खुला छोड़ना",
+      "हर भोजन में डिस्पोजेबल प्लास्टिक प्लेट उपयोग करना",
+      "खरीदारी के लिए कपड़े का थैला ले जाना, अनावश्यक लाइट/पंखे बंद करना और पैदल स्कूल जाना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "NCERT Exercise Q4 highlights cloth bags, saving electricity, and walking/cycling instead of using motor vehicles as eco-friendly habits.",
+    "explanation_hi": "बाजार जाते समय कपड़े का थैला ले जाना, अनावश्यक बिजली बंद करना और पैदल चलना पर्यावरण-मित्र व्यवहार हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which one of the following is an artificial ecosystem? (NCERT Exemplar)",
+    "question_hi": "निम्नलिखित में से कौन एक कृत्रिम पारितंत्र है? (NCERT Exemplar)",
+    "options_en": [
+      "Forest",
+      "Pond",
+      "Lake",
+      "Crop field"
+    ],
+    "options_hi": [
+      "वन",
+      "तालाब",
+      "झील",
+      "फसल का खेत"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Crop fields are created and maintained by humans, whereas ponds, lakes, and forests are natural ecosystems.",
+    "explanation_hi": "फसल का खेत मानव-निर्मित कृत्रिम पारितंत्र है, जबकि तालाब, झील और वन प्राकृतिक पारितंत्र हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In a food chain, the third trophic level is always occupied by: (NCERT Exemplar)",
+    "question_hi": "किसी खाद्य शृंखला में तीसरा पोषी स्तर सदैव किसके द्वारा अधिकृत होता है? (NCERT Exemplar)",
+    "options_en": [
+      "Decomposers",
+      "Producers",
+      "Herbivores",
+      "Carnivores"
+    ],
+    "options_hi": [
+      "अपघटक",
+      "उत्पादक",
+      "शाकाहारी",
+      "मांसाहारी"
+    ],
+    "correct_index": 3,
+    "explanation_en": "T1 = Producers, T2 = Herbivores, T3 = Carnivores (secondary consumers).",
+    "explanation_hi": "प्रथम स्तर पर उत्पादक, द्वितीय पर शाकाहारी और तृतीय पोषी स्तर पर मांसाहारी जीव आते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "An ecosystem includes: (NCERT Exemplar)",
+    "question_hi": "एक पारितंत्र में शामिल होते हैं: (NCERT Exemplar)",
+    "options_en": [
+      "All living organisms only",
+      "Sometimes living organisms and sometimes non-living objects",
+      "Both living organisms and non-living objects",
+      "Non-living objects only"
+    ],
+    "options_hi": [
+      "केवल सभी जीवित प्राणी",
+      "कभी जीवित प्राणी और कभी निर्जीव वस्तुएँ",
+      "जीवित प्राणी और निर्जीव वस्तुएँ दोनों",
+      "केवल निर्जीव वस्तुएँ"
+    ],
+    "correct_index": 2,
+    "explanation_en": "An ecosystem is defined as the interaction of all living (biotic) organisms with their non-living (abiotic) environment.",
+    "explanation_hi": "किसी पारितंत्र में सभी जीवित (जैव) प्राणी और निर्जीव (अजैव) घटक दोनों शामिल होते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In the given food chain, suppose the amount of energy at fourth trophic level is 5 kJ; what will be the energy available at the producer level? Grass -> Grasshopper -> Frog -> Snake -> Hawk (NCERT Exemplar)",
+    "question_hi": "दी गई खाद्य शृंखला 'घास -> टिड्डा -> मेंढक -> साँप -> बाज' में यदि चौथे पोषी स्तर (साँप) पर ऊर्जा 5 kJ है, तो उत्पादक स्तर पर कितनी ऊर्जा होगी? (NCERT Exemplar)",
+    "options_en": [
+      "5,000 kJ",
+      "50 kJ",
+      "500 kJ",
+      "5 kJ"
+    ],
+    "options_hi": [
+      "5,000 kJ",
+      "50 kJ",
+      "500 kJ",
+      "5 kJ"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Fourth trophic level is Snake (5 kJ) <- Frog T3 (50 kJ) <- Grasshopper T2 (500 kJ) <- Grass T1 (5,000 kJ).",
+    "explanation_hi": "चौथा पोषी स्तर साँप (5 kJ) <- मेंढक (50 kJ) <- टिड्डा (500 kJ) <- घास/उत्पादक (5,000 kJ)।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Accumulation of non-biodegradable pesticides in the food chain in increasing amount at each higher trophic level is known as: (NCERT Exemplar)",
+    "question_hi": "खाद्य शृंखला के प्रत्येक उच्चतर पोषी स्तर पर अजैवनिम्नीकरणीय कीटनाशकों की बढ़ती मात्रा के संचयन को क्या कहते हैं? (NCERT Exemplar)",
+    "options_en": [
+      "Biomagnification",
+      "Accumulation",
+      "Eutrophication",
+      "Pollution"
+    ],
+    "options_hi": [
+      "जैव-आवर्धन (बायोमैग्नीफिकेशन)",
+      "संचयन",
+      "सुपोषण",
+      "प्रदूषण"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Biomagnification is the progressive increase in concentration of persistent toxins at higher trophic levels.",
+    "explanation_hi": "उच्च पोषी स्तरों पर स्थायी कीटनाशकों की सांद्रता में क्रमिक वृद्धि को जैव-आवर्धन कहते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Depletion of ozone is mainly due to: (NCERT Exemplar)",
+    "question_hi": "ओज़ोन परत का क्षरण मुख्यतः किसके कारण होता है? (NCERT Exemplar)",
+    "options_en": [
+      "Pesticides",
+      "Methane",
+      "Carbon monoxide",
+      "Chlorofluorocarbon compounds"
+    ],
+    "options_hi": [
+      "कीटनाशक",
+      "मीथेन",
+      "कार्बन मोनोऑक्साइड",
+      "क्लोरोफ्लोरोकार्बन यौगिक (CFCs)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "CFCs release chlorine atoms in the stratosphere that catalytically destroy ozone molecules.",
+    "explanation_hi": "क्लोरोफ्लोरोकार्बन (CFCs) समतापमंडल में पहुँचकर ओज़ोन परत के क्षरण का मुख्य कारण बनते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Organisms which synthesise carbohydrates from inorganic compounds using radiant energy are called: (NCERT Exemplar)",
+    "question_hi": "जो जीव विकिरण ऊर्जा का उपयोग कर अकार्बनिक यौगिकों से कार्बोहाइड्रेट संश्लेषित करते हैं, वे कहलाते हैं: (NCERT Exemplar)",
+    "options_en": [
+      "Herbivores",
+      "Decomposers",
+      "Producers",
+      "Carnivores"
+    ],
+    "options_hi": [
+      "शाकाहारी",
+      "अपघटक",
+      "उत्पादक",
+      "मांसाहारी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Photosynthetic organisms (green plants, algae) are producers (autotrophs).",
+    "explanation_hi": "प्रकाश-संश्लेषण द्वारा अकार्बनिक पदार्थों से भोजन बनाने वाले जीव उत्पादक कहलाते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In an ecosystem, the 10% of energy available for transfer from one trophic level to the next is in the form of: (NCERT Exemplar)",
+    "question_hi": "किसी पारितंत्र में एक पोषी स्तर से अगले स्तर में स्थानांतरित होने वाली 10% ऊर्जा किस रूप में होती है? (NCERT Exemplar)",
+    "options_en": [
+      "Heat energy",
+      "Light energy",
+      "Mechanical energy",
+      "Chemical energy"
+    ],
+    "options_hi": [
+      "ऊष्मीय ऊर्जा",
+      "प्रकाश ऊर्जा",
+      "यांत्रिक ऊर्जा",
+      "रासायनिक ऊर्जा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Food energy stored in biomass passed from one organism to the next is in the form of chemical energy.",
+    "explanation_hi": "एक जीव से दूसरे जीव को भोजन के रूप में मिलने वाली ऊर्जा रासायनिक ऊर्जा के रूप में होती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Organisms of a higher trophic level which feed on several types of organisms belonging to a lower trophic level constitute the: (NCERT Exemplar)",
+    "question_hi": "उच्च पोषी स्तर के जीव जो निचले पोषी स्तर के अनेक प्रकार के जीवों का भक्षण करते हैं, किसका निर्माण करते हैं? (NCERT Exemplar)",
+    "options_en": [
+      "Ecological pyramid",
+      "Food chain",
+      "Food web",
+      "Ecosystem"
+    ],
+    "options_hi": [
+      "पारिस्थितिक पिरामिड",
+      "खाद्य शृंखला",
+      "खाद्य जाल (आहार जाल)",
+      "पारितंत्र"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Multiple interconnected feeding relationships across species form a food web.",
+    "explanation_hi": "अनेक परस्पर जुड़ी आहार शृंखलाएँ मिलकर खाद्य जाल का निर्माण करती हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Flow of energy in an ecosystem is always: (NCERT Exemplar)",
+    "question_hi": "किसी पारितंत्र में ऊर्जा का प्रवाह सदैव होता है: (NCERT Exemplar)",
+    "options_en": [
+      "Unidirectional",
+      "Bidirectional",
+      "Multidirectional",
+      "No specific direction"
+    ],
+    "options_hi": [
+      "एकदिशीय",
+      "द्विदिशीय",
+      "बहुदिशीय",
+      "कोई निश्चित दिशा नहीं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Energy moves only forward from Sun -> Producers -> Consumers -> Heat, never backward.",
+    "explanation_hi": "पारितंत्र में ऊर्जा का प्रवाह सदैव एक ही दिशा (एकदिशीय) में होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Excessive exposure of humans to UV-rays results in: (i) damage to immune system (ii) damage to lungs (iii) skin cancer (iv) peptic ulcers. Choose the correct pair: (NCERT Exemplar)",
+    "question_hi": "मनुष्यों के अत्यधिक UV किरणों के संपर्क में आने का परिणाम होता है: (i) प्रतिरक्षा तंत्र को क्षति (ii) फेफड़ों को क्षति (iii) त्वचा कैंसर (iv) पेप्टिक अल्सर। सही विकल्प चुनिए: (NCERT Exemplar)",
+    "options_en": [
+      "(iii) and (iv) — skin cancer and ulcers",
+      "(i) and (iii) — damage to immune system and skin cancer",
+      "(ii) and (iv) — damage to lungs and ulcers",
+      "(i) and (ii) — immune and lung damage"
+    ],
+    "options_hi": [
+      "(iii) और (iv) — त्वचा कैंसर और अल्सर",
+      "(i) और (iii) — प्रतिरक्षा तंत्र को क्षति और त्वचा का कैंसर",
+      "(ii) और (iv) — फेफड़ों को क्षति और अल्सर",
+      "(i) और (ii) — प्रतिरक्षा व फेफड़ों की क्षति"
+    ],
+    "correct_index": 1,
+    "explanation_en": "UV radiations harm skin and eyes (causing skin cancer and cataracts) and suppress the immune system.",
+    "explanation_hi": "UV किरणें त्वचा कैंसर का कारण बनती हैं और शरीर के प्रतिरक्षा तंत्र को क्षति पहुँचाती हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which of the following limits the number of trophic levels in a food chain? (NCERT Exemplar)",
+    "question_hi": "निम्नलिखित में से कौन किसी खाद्य शृंखला में पोषी स्तरों की संख्या को सीमित करता है? (NCERT Exemplar)",
+    "options_en": [
+      "Polluted air",
+      "Decrease in energy at higher trophic levels",
+      "Water",
+      "Deficient food supply"
+    ],
+    "options_hi": [
+      "प्रदूषित वायु",
+      "उच्चतर पोषी स्तरों पर ऊर्जा में कमी",
+      "जल",
+      "भोजन की कमी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Due to 90% energy loss at each step, very little usable energy remains beyond 3–4 trophic levels.",
+    "explanation_hi": "प्रत्येक उच्चतर पोषी स्तर पर ऊर्जा की भारी कमी के कारण खाद्य शृंखला 3–4 स्तरों तक ही सीमित रहती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which of the statement is INCORRECT? (NCERT Exemplar)",
+    "question_hi": "निम्नलिखित में से कौन-सा कथन असत्य है? (NCERT Exemplar)",
+    "options_en": [
+      "Producers prepare their own food from inorganic compounds",
+      "Green plants get their food from organic/inorganic raw materials via photosynthesis",
+      "All green plants and blue-green algae are consumers",
+      "Plants convert solar energy into chemical energy"
+    ],
+    "options_hi": [
+      "उत्पादक अकार्बनिक यौगिकों से अपना भोजन स्वयं बनाते हैं",
+      "हरे पौधे प्रकाश-संश्लेषण द्वारा भोजन बनाते हैं",
+      "सभी हरे पौधे और नील-हरित शैवाल उपभोक्ता होते हैं",
+      "पौधे सौर ऊर्जा को रासायनिक ऊर्जा में बदलते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "All green plants and blue-green algae are PRODUCERS (autotrophs), not consumers.",
+    "explanation_hi": "सभी हरे पौधे और नील-हरित शैवाल उत्पादक (स्वपोषी) होते हैं, उपभोक्ता नहीं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If a grasshopper is eaten by a frog, then the energy transfer will be from: (NCERT Exemplar)",
+    "question_hi": "यदि किसी मेंढक द्वारा टिड्डे को खाया जाता है, तो ऊर्जा का स्थानांतरण होगा: (NCERT Exemplar)",
+    "options_en": [
+      "Producer to decomposer",
+      "Producer to primary consumer",
+      "Secondary consumer to primary consumer",
+      "Primary consumer to secondary consumer"
+    ],
+    "options_hi": [
+      "उत्पादक से अपघटक को",
+      "उत्पादक से प्राथमिक उपभोक्ता को",
+      "द्वितीयक उपभोक्ता से प्राथमिक उपभोक्ता को",
+      "प्राथमिक उपभोक्ता से द्वितीयक उपभोक्ता को"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Grasshopper is a primary consumer (herbivore) and frog is a secondary consumer (primary carnivore).",
+    "explanation_hi": "टिड्डा प्राथमिक उपभोक्ता (शाकाहारी) है और मेंढक द्वितीयक उपभोक्ता (मांसाहारी) है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Disposable plastic plates should not be used because: (NCERT Exemplar)",
+    "question_hi": "डिस्पोजेबल प्लास्टिक की प्लेटों का उपयोग नहीं किया जाना चाहिए क्योंकि: (NCERT Exemplar)",
+    "options_en": [
+      "They are made of non-biodegradable materials",
+      "They are made of toxic green leaves",
+      "They are made of biodegradable wood",
+      "They are made of materials with light weight"
+    ],
+    "options_hi": [
+      "ये अजैवनिम्नीकरणीय पदार्थों से बनी होती हैं",
+      "ये विषैली हरी पत्तियों से बनी होती हैं",
+      "ये जैवनिम्नीकरणीय लकड़ी से बनी होती हैं",
+      "ये हल्के वजन के पदार्थों से बनी होती हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Non-biodegradable plastic plates accumulate in landfills and water bodies for centuries.",
+    "explanation_hi": "प्लास्टिक की प्लेटें अजैवनिम्नीकरणीय होती हैं और लंबे समय तक पर्यावरण में कचरे के रूप में बनी रहती हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In a grassland ecosystem, which one of the following is the correct Pyramid of Energy value progression from T1 to T3?",
+    "question_hi": "घास के मैदान के पारितंत्र में T1 से T3 तक ऊर्जा मानों का कौन-सा क्रम 10% नियम के अनुरूप सही है?",
+    "options_en": [
+      "10,000 kJ -> 10,000 kJ -> 10,000 kJ",
+      "100 kJ -> 1,000 kJ -> 10,000 kJ",
+      "10,000 kJ -> 9,000 kJ -> 8,000 kJ",
+      "10,000 kJ -> 1,000 kJ -> 100 kJ"
+    ],
+    "options_hi": [
+      "10,000 kJ -> 10,000 kJ -> 10,000 kJ",
+      "100 kJ -> 1,000 kJ -> 10,000 kJ",
+      "10,000 kJ -> 9,000 kJ -> 8,000 kJ",
+      "10,000 kJ -> 1,000 kJ -> 100 kJ"
+    ],
+    "correct_index": 3,
+    "explanation_en": "By the 10% law, each step retains 1/10th of the previous level's energy.",
+    "explanation_hi": "10% नियम के अनुसार प्रत्येक अगले स्तर पर पिछले स्तर की केवल 1/10 ऊर्जा पहुँचती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which gas protects Earth's biosphere from harmful UV rays when present in the stratosphere? (BSEB PYQ)",
+    "question_hi": "समतापमंडल में उपस्थित कौन-सी गैस पृथ्वी के जीवमंडल को हानिकारक पराबैंगनी (UV) किरणों से बचाती है? (BSEB)",
+    "options_en": [
+      "Methane (CH₄)",
+      "Ozone (O₃)",
+      "Carbon dioxide (CO₂)",
+      "Nitrogen (N₂)"
+    ],
+    "options_hi": [
+      "मीथेन (CH₄)",
+      "ओज़ोन (O₃)",
+      "कार्बन डाइऑक्साइड (CO₂)",
+      "नाइट्रोजन (N₂)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The stratospheric ozone layer absorbs harmful solar ultraviolet radiations.",
+    "explanation_hi": "समतापमंडल की ओज़ोन (O₃) परत सूर्य की हानिकारक पराबैंगनी किरणों को अवशोषित कर हमारी रक्षा करती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which of the following is a primary consumer in a pond ecosystem? (BSEB PYQ)",
+    "question_hi": "तालाब के पारितंत्र में निम्नलिखित में से कौन प्राथमिक उपभोक्ता है?",
+    "options_en": [
+      "Kingfisher",
+      "Zooplankton / Tadpole feeding on algae",
+      "Large carnivorous fish",
+      "Phytoplankton"
+    ],
+    "options_hi": [
+      "किंगफिशर",
+      "शैवाल खाने वाले प्राणिप्लवक / टैडपोल",
+      "बड़ी मांसाहारी मछली",
+      "पादपप्लवक"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Organisms feeding directly on aquatic producers (phytoplankton/algae) are primary consumers (T2).",
+    "explanation_hi": "शैवाल जैसे उत्पादकों को सीधे खाने वाले प्राणिप्लवक या टैडपोल प्राथमिक उपभोक्ता होते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What happens when all organisms of ONE trophic level are suddenly removed from an ecosystem?",
+    "question_hi": "यदि किसी पारितंत्र से किसी एक पोषी स्तर के सभी जीवों को अचानक हटा दिया जाए, तो क्या होगा?",
+    "options_en": [
+      "Nothing changes at any other level",
+      "The entire ecosystem suffers severe imbalance: lower level overpopulates and higher level starves",
+      "Only decomposers increase slightly with no effect on food web",
+      "Sunlight stops falling on that area"
+    ],
+    "options_hi": [
+      "किसी अन्य स्तर पर कोई प्रभाव नहीं पड़ेगा",
+      "पूरा पारितंत्र गंभीर असंतुलन का शिकार हो जाएगा: निचला स्तर अत्यधिक बढ़ेगा और ऊपरी स्तर भूखा मरेगा",
+      "खाद्य जाल पर कोई असर नहीं होगा",
+      "उस क्षेत्र में धूप पड़ना बंद हो जाएगी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Every trophic level is tightly linked to adjacent levels; wiping out one level destabilises the whole food web.",
+    "explanation_hi": "प्रत्येक पोषी स्तर अपने नीचे और ऊपर के स्तरों से जुड़ा होता है; एक स्तर समाप्त होने से पूरा खाद्य जाल असंतुलित हो जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why is proper waste management directly linked to protecting ecosystems and human health?",
+    "question_hi": "उचित अपशिष्ट प्रबंधन सीधे पारितंत्रों और मानव स्वास्थ्य की रक्षा से कैसे जुड़ा हुआ है?",
+    "options_en": [
+      "It prevents soil/water/air pollution, stops biomagnification of toxins, recovers compost & recyclables, and controls disease vectors",
+      "It doubles greenhouse gas emissions",
+      "It increases plastic production",
+      "It eliminates all bacteria on Earth"
+    ],
+    "options_hi": [
+      "यह मृदा, जल व वायु प्रदूषण रोकता है, विषैले रसायनों का जैव-आवर्धन रोकता है, खाद/पुनर्चक्रण बढ़ाता है और रोगवाहकों को नियंत्रित करता है",
+      "यह हरितगृह गैस उत्सर्जन दोगुना करता है",
+      "यह प्लास्टिक उत्पादन बढ़ाता है",
+      "यह पृथ्वी के सभी जीवाणुओं को नष्ट कर देता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Reducing, segregating, composting, and recycling waste keeps habitats clean and sustains natural biogeochemical cycles.",
+    "explanation_hi": "कचरे में कमी, पृथक्करण, कम्पोस्टिंग और पुनर्चक्रण से प्रदूषण रुकता है और पारितंत्र व मानव स्वास्थ्य सुरक्षित रहते हैं।",
+    "batch_number": 10
+  }
+]

@@ -89,21 +89,53 @@ export function CalendarPlanView({
   const [busy, setBusy] = useState(false);
 
   async function loadAll() {
+    if (typeof window !== "undefined") {
+      try {
+        const cached = window.sessionStorage.getItem("jauhar_cal_push_v1");
+        if (cached) {
+          const parsed = JSON.parse(cached);
+          if (parsed.cal) {
+            setSchedule(parsed.cal.schedule || []);
+            setTodaysPlan(parsed.cal.todaysPlan || []);
+            setUnfinishedTotal(parsed.cal.unfinishedTotal || 0);
+            setDailyTarget(parsed.cal.dailyTargetCount || 1);
+            setDaysLeft(parsed.cal.daysLeft || 0);
+          }
+          if (parsed.p) {
+            setPushSettings(parsed.p.settings);
+            setSubCount(parsed.p.subscriptionCount || 0);
+            setVapidKey(parsed.p.vapidPublicKey || null);
+            setVapidReady(Boolean(parsed.p.vapidConfigured));
+          }
+        }
+      } catch {
+        // ignore cache error
+      }
+    }
     const [calRes, pushRes] = await Promise.all([fetch("/api/calendar"), fetch("/api/push")]);
+    let calJson = null;
+    let pJson = null;
     if (calRes.ok) {
-      const cal = await calRes.json();
-      setSchedule(cal.schedule || []);
-      setTodaysPlan(cal.todaysPlan || []);
-      setUnfinishedTotal(cal.unfinishedTotal || 0);
-      setDailyTarget(cal.dailyTargetCount || 1);
-      setDaysLeft(cal.daysLeft || 0);
+      calJson = await calRes.json();
+      setSchedule(calJson.schedule || []);
+      setTodaysPlan(calJson.todaysPlan || []);
+      setUnfinishedTotal(calJson.unfinishedTotal || 0);
+      setDailyTarget(calJson.dailyTargetCount || 1);
+      setDaysLeft(calJson.daysLeft || 0);
     }
     if (pushRes.ok) {
-      const p = await pushRes.json();
-      setPushSettings(p.settings);
-      setSubCount(p.subscriptionCount || 0);
-      setVapidKey(p.vapidPublicKey || null);
-      setVapidReady(Boolean(p.vapidConfigured));
+      pJson = await pushRes.json();
+      setPushSettings(pJson.settings);
+      setSubCount(pJson.subscriptionCount || 0);
+      setVapidKey(pJson.vapidPublicKey || null);
+      setVapidReady(Boolean(pJson.vapidConfigured));
+    }
+    if (typeof window !== "undefined" && (calJson || pJson)) {
+      try {
+        window.sessionStorage.setItem("jauhar_cal_push_v1", JSON.stringify({ cal: calJson, p: pJson }));
+      } catch {
+        // ignore quota
+      }
     }
     if (typeof window !== "undefined" && "Notification" in window) {
       setNotifPerm(Notification.permission);

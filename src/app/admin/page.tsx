@@ -1,13 +1,14 @@
 import { getCurrentUser, isAdminAuthorized } from "@/lib/auth";
 import { getDb } from "@/lib/db";
-import { ensureSeeded } from "@/lib/seed";
+import { ensureCoreSeeded, getSeededQuestionCounts } from "@/lib/seed";
 import { AdminPortal } from "@/components/AdminPortal";
 import { ChapterItem, SubjectItem } from "@/components/SubjectsView";
 
 export const dynamic = "force-dynamic";
 
 export default async function AdminPage() {
-  ensureSeeded();
+  ensureCoreSeeded();
+  const seededCounts = getSeededQuestionCounts();
   const user = await getCurrentUser();
   const unlocked = await isAdminAuthorized(user);
   const db = getDb();
@@ -31,7 +32,10 @@ export default async function AdminPage() {
 
   // Convert node:sqlite null-prototype rows into plain objects for Client Components
   const subjects: SubjectItem[] = rawSubjects.map((s) => ({ ...s }));
-  const chapters: ChapterItem[] = rawChapters.map((c) => ({ ...c }));
+  const chapters: ChapterItem[] = rawChapters.map((c) => ({
+    ...c,
+    published_count: Math.max(c.published_count, seededCounts.get(c.id) ?? 0),
+  }));
 
   return (
     <AdminPortal

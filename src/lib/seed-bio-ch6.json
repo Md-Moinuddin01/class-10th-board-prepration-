@@ -1,0 +1,4002 @@
+[
+  {
+    "question_en": "Which of the following is the primary criterion used by biologists to decide whether something is alive?",
+    "question_hi": "जीवविज्ञानी यह तय करने के लिए कि कोई वस्तु जीवित है या नहीं, मुख्य रूप से किस मानदंड का उपयोग करते हैं?",
+    "options_en": [
+      "Invisible molecular movements inside cells",
+      "Visible external locomotion only",
+      "Presence of green colour",
+      "Ability to produce sound"
+    ],
+    "options_hi": [
+      "कोशिकाओं के भीतर अदृश्य आणविक गति",
+      "केवल बाहरी दृश्य गति",
+      "हरे रंग की उपस्थिति",
+      "ध्वनि उत्पन्न करने की क्षमता"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Living organisms constantly repair and maintain their organized structures through invisible molecular movements inside cells, even when not visibly moving.",
+    "explanation_hi": "जीवित जीव अपने व्यवस्थित ढांचे की मरम्मत और रखरखाव कोशिकाओं के भीतर लगातार होने वाली अदृश्य आणविक गतियों द्वारा करते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What are the basic maintenance processes that keep living organisms functioning even while resting or asleep called?",
+    "question_hi": "वे आधारभूत अनुरक्षण प्रक्रम क्या कहलाते हैं जो जीवों के विश्राम या सोने की अवस्था में भी चलते रहते हैं?",
+    "options_en": [
+      "Catabolic decay",
+      "Passive diffusion only",
+      "Mechanical reflexes",
+      "Life processes"
+    ],
+    "options_hi": [
+      "अपचयी क्षय",
+      "केवल निष्क्रिय विसरण",
+      "यांत्रिक प्रतिवर्त",
+      "जैव प्रक्रम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Life processes—such as nutrition, respiration, transportation, and excretion—perform continuous maintenance functions in living organisms.",
+    "explanation_hi": "पोषण, श्वसन, वहन और उत्सर्जन जैसे जैव प्रक्रम जीवों में निरंतर अनुरक्षण का कार्य करते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why is simple diffusion insufficient to meet the oxygen requirement of all cells in large multicellular organisms?",
+    "question_hi": "बड़े बहुकोशिकीय जीवों की सभी कोशिकाओं की ऑक्सीजन आवश्यकता को पूरा करने के लिए साधारण विसरण अपर्याप्त क्यों है?",
+    "options_en": [
+      "Oxygen cannot dissolve in water",
+      "Multicellular cells do not perform respiration",
+      "All cells are not in direct contact with the surrounding environment",
+      "Diffusion only occurs in dead tissues"
+    ],
+    "options_hi": [
+      "ऑक्सीजन जल में नहीं घुल सकती",
+      "बहुकोशिकीय कोशिकाएं श्वसन नहीं करतीं",
+      "सभी कोशिकाएं अपने आसपास के पर्यावरण के सीधे संपर्क में नहीं होतीं",
+      "विसरण केवल मृत ऊतकों में होता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In multicellular organisms with complex body designs, most cells lie deep inside the body and are not in direct contact with the environment.",
+    "explanation_hi": "जटिल शरीर वाले बहुकोशिकीय जीवों में अधिकांश कोशिकाएं शरीर के भीतर होती हैं और बाहरी पर्यावरण के सीधे संपर्क में नहीं होतीं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "The process of acquiring oxygen from outside the body and using it to break down food sources for cellular needs is known as:",
+    "question_hi": "शरीर के बाहर से ऑक्सीजन ग्रहण करने और कोशिकीय आवश्यकताओं के लिए खाद्य स्रोतों के विघटन में उसका उपयोग करने की प्रक्रिया क्या कहलाती है?",
+    "options_en": [
+      "Excretion",
+      "Respiration",
+      "Transpiration",
+      "Assimilation"
+    ],
+    "options_hi": [
+      "उत्सर्जन",
+      "श्वसन",
+      "वाष्पोत्सर्जन",
+      "स्वांगीकरण"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Respiration involves taking in oxygen and utilizing it in cellular oxidation-reduction reactions to release energy from food.",
+    "explanation_hi": "श्वसन में बाहर से ऑक्सीजन लेकर कोशिकीय ऑक्सीकरण द्वारा भोजन से ऊर्जा मुक्त की जाती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which bio-catalysts do living organisms use to break down complex food substances into simpler ones?",
+    "question_hi": "जटिल खाद्य पदार्थों को सरल पदार्थों में तोड़ने के लिए जीव किन जैव-उत्प्रेरकों का उपयोग करते हैं?",
+    "options_en": [
+      "Antibodies",
+      "Enzymes",
+      "Hormones",
+      "Alkaloids"
+    ],
+    "options_hi": [
+      "प्रतिरक्षी",
+      "एंजाइम",
+      "हार्मोन",
+      "एल्केलॉइड"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Enzymes are biological catalysts that speed up the breakdown of complex food molecules like starch, proteins, and fats into absorbable forms.",
+    "explanation_hi": "एंजाइम वे जैव-उत्प्रेरक हैं जो स्टार्च, प्रोटीन और वसा जैसे जटिल अणुओं को सरल अवशोषण योग्य अणुओं में तोड़ते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Organisms that prepare their own organic food from simple inorganic substances like carbon dioxide and water are called:",
+    "question_hi": "जो जीव कार्बन डाइऑक्साइड और जल जैसे सरल अकार्बनिक पदार्थों से अपना कार्बनिक भोजन स्वयं बनाते हैं, वे क्या कहलाते हैं?",
+    "options_en": [
+      "Autotrophs",
+      "Heterotrophs",
+      "Parasites",
+      "Saprotrophs"
+    ],
+    "options_hi": [
+      "स्वपोषी",
+      "विषमपोषी",
+      "परजीवी",
+      "मृतजीवी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Autotrophs (green plants and some bacteria) synthesize their own food using inorganic raw materials like CO2 and H2O.",
+    "explanation_hi": "स्वपोषी जीव (हरे पौधे और कुछ जीवाणु) CO2 तथा H2O जैसे अकार्बनिक पदार्थों से अपना भोजन स्वयं संश्लेषित करते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which group of organisms breaks down food material outside their body and then absorbs it?",
+    "question_hi": "निम्नलिखित में से किस समूह के जीव भोज्य पदार्थ का विघटन शरीर के बाहर करते हैं और फिर उसका अवशोषण करते हैं?",
+    "options_en": [
+      "Green algae and cyanobacteria",
+      "Cuscuta, ticks, and leeches",
+      "Amoeba, Paramecium, and Hydra",
+      "Bread moulds, yeast, and mushrooms"
+    ],
+    "options_hi": [
+      "हरे शैवाल और सायनोबैक्टीरिया",
+      "अमरबेल, जूं और जोंक",
+      "अमीबा, पैरामीशियम और हाइड्रा",
+      "फफूंद (ब्रेड मोल्ड), यीस्ट और मशरूम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Fungi such as bread moulds, yeast, and mushrooms exhibit saprotrophic nutrition by secreting enzymes outside to digest dead organic matter before absorbing it.",
+    "explanation_hi": "कवक जैसे फफूंद, यीस्ट और मशरूम मृतजीवी पोषण दर्शाते हैं; वे बाहर एंजाइम स्रावित कर भोजन को पचाते हैं और फिर अवशोषित करते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is a parasitic plant that obtains nutrition from a host without killing it immediately?",
+    "question_hi": "निम्नलिखित में से कौन एक परजीवी पौधा है जो पोषी जीव को तुरंत मारे बिना उससे पोषण प्राप्त करता है?",
+    "options_en": [
+      "Nepenthes",
+      "Hibiscus",
+      "Cuscuta (Amar-bel)",
+      "Bryophyllum"
+    ],
+    "options_hi": [
+      "घटपर्णी (नेपेंथिस)",
+      "गुड़हल",
+      "अमरबेल (कस्कुटा)",
+      "ब्रायोफिलम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Cuscuta (Amar-bel) lacks chlorophyll and derives ready-made nutrients from host plants via haustoria.",
+    "explanation_hi": "अमरबेल (कस्कुटा) में क्लोरोफिल नहीं होता और यह पोषी पौधे से तैयार पोषक तत्व प्राप्त करने वाला परजीवी है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In Amoeba, temporary finger-like extensions of the cell surface used to engulf food are called:",
+    "question_hi": "अमीबा में भोजन को घेरने के लिए कोशिका सतह से बनने वाले अस्थायी अंगुली जैसे प्रवर्ध क्या कहलाते हैं?",
+    "options_en": [
+      "Cilia",
+      "Flagella",
+      "Pseudopodia",
+      "Villi"
+    ],
+    "options_hi": [
+      "पक्ष्माभ (सीलिया)",
+      "कशाभिका (फ्लैजेला)",
+      "पादाम (कूटपाद / स्यूडोपोडिया)",
+      "दीर्घरोम (विलाई)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Amoeba forms temporary finger-like extensions called pseudopodia that fuse over the food particle to form a food vacuole.",
+    "explanation_hi": "अमीबा पादाम (कूटपाद) की सहायता से भोजन को घेरकर खाद्य रिक्तिका बनाता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "How does Paramecium take in food at a specific spot on its cell surface?",
+    "question_hi": "पैरामीशियम अपनी कोशिका सतह के एक निश्चित स्थान से भोजन किसकी सहायता से ग्रहण करता है?",
+    "options_en": [
+      "By changing its shape with pseudopodia",
+      "By the movement of hair-like cilia covering the entire cell surface",
+      "By secreting enzymes onto dead leaves",
+      "By photosynthesis inside chloroplasts"
+    ],
+    "options_hi": [
+      "कूटपादों द्वारा अपना आकार बदलकर",
+      "पूरी कोशिका सतह को ढकने वाले पक्ष्माभों (सीलिया) की गति से",
+      "मृत पत्तियों पर एंजाइम स्रावित करके",
+      "हरितलवक में प्रकाश संश्लेषण द्वारा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Paramecium has a definite shape and takes in food at a specific spot (cytostome) as cilia covering its surface sweep food towards it.",
+    "explanation_hi": "पैरामीशियम का आकार निश्चित होता है और उसकी सतह पर मौजूद पक्ष्माभ (सीलिया) की गति भोजन को एक विशिष्ट स्थान तक ले जाती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which pair correctly represents organisms showing parasitic nutrition?",
+    "question_hi": "निम्नलिखित में से कौन सा युग्म परजीवी पोषण दर्शाने वाले जीवों का सही उदाहरण है?",
+    "options_en": [
+      "Lice and tapeworm",
+      "Cow and deer",
+      "Mushroom and yeast",
+      "Mango tree and algae"
+    ],
+    "options_hi": [
+      "जूं और फीताकृमि",
+      "गाय और हिरण",
+      "मशरूम और यीस्ट",
+      "आम का पेड़ और शैवाल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Lice (ectoparasite) and tapeworm (endoparasite) derive nutrition directly from living hosts without killing them.",
+    "explanation_hi": "जूं (बाह्य परजीवी) और फीताकृमि (अंतः परजीवी) जीवित पोषी से सीधे पोषण प्राप्त करते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In what form are carbohydrates stored in plants and in humans respectively when not used immediately?",
+    "question_hi": "तुरंत उपयोग न होने पर पौधों और मनुष्यों में कार्बोहाइड्रेट क्रमशः किस रूप में संचित होते हैं?",
+    "options_en": [
+      "Glycogen in plants and starch in humans",
+      "Glucose in plants and sucrose in humans",
+      "Cellulose in plants and lactic acid in humans",
+      "Starch in plants and glycogen in humans"
+    ],
+    "options_hi": [
+      "पौधों में ग्लाइकोजन और मनुष्यों में स्टार्च",
+      "पौधों में ग्लूकोज और मनुष्यों में सुक्रोज",
+      "पौधों में सेल्यूलोज और मनुष्यों में लैक्टिक अम्ल",
+      "पौधों में स्टार्च (मंड) और मनुष्यों में ग्लाइकोजन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Plants store excess carbohydrates as starch (an internal energy reserve), whereas animals including humans store it as glycogen.",
+    "explanation_hi": "पौधों में अतिरिक्त कार्बोहाइड्रेट स्टार्च (मंड) के रूप में तथा मनुष्यों में ग्लाइकोजन के रूप में संचित होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which life process removes harmful nitrogenous metabolic wastes generated in the body?",
+    "question_hi": "शरीर में उत्पन्न होने वाले हानिकारक नाइट्रोजनयुक्त उपापचयी अपशिष्टों को बाहर निकालने वाला जैव प्रक्रम कौन सा है?",
+    "options_en": [
+      "Nutrition",
+      "Translocation",
+      "Respiration",
+      "Excretion"
+    ],
+    "options_hi": [
+      "पोषण",
+      "स्थानांतरण",
+      "श्वसन",
+      "उत्सर्जन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Excretion is the biological process involved in the removal of harmful metabolic wastes from the body.",
+    "explanation_hi": "उत्सर्जन वह जैव प्रक्रम है जिसके द्वारा शरीर से हानिकारक उपापचयी अपशिष्ट पदार्थ बाहर निकाले जाते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which mode of nutrition involves taking in whole solid food and digesting it inside the body?",
+    "question_hi": "पोषण की वह विधि कौन सी है जिसमें ठोस भोज्य पदार्थ को शरीर के अंदर ग्रहण कर पचाया जाता है?",
+    "options_en": [
+      "Autotrophic nutrition",
+      "Saprotrophic nutrition",
+      "Holozoic nutrition",
+      "Chemosynthetic nutrition"
+    ],
+    "options_hi": [
+      "स्वपोषी पोषण",
+      "मृतजीवी पोषण",
+      "प्राणिसमभोजी (होलोजोइक) पोषण",
+      "रसायन-संश्लेषी पोषण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Amoeba and humans ingest whole food material and break it down inside the body using enzymes, which is holozoic nutrition.",
+    "explanation_hi": "अमीबा और मनुष्य संपूर्ण भोजन को अंदर ग्रहण कर एंजाइमों की सहायता से शरीर के भीतर पचाते हैं, इसे प्राणिसमभोजी पोषण कहते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What happens inside the food vacuole of Amoeba after food is trapped?",
+    "question_hi": "अमीबा में भोजन के खाद्य रिक्तिका में बंद होने के बाद उसके अंदर क्या होता है?",
+    "options_en": [
+      "Food is converted into chlorophyll",
+      "Complex substances are broken down into simpler ones and diffuse into the cytoplasm",
+      "Food is expelled immediately without digestion",
+      "Water is pumped out by cilia"
+    ],
+    "options_hi": [
+      "भोजन क्लोरोफिल में बदल जाता है",
+      "जटिल पदार्थ सरल पदार्थों में टूटते हैं और कोशिकाद्रव्य में विसरित हो जाते हैं",
+      "भोजन बिना पचे तुरंत बाहर निकल जाता है",
+      "पक्ष्माभों द्वारा पानी बाहर निकाला जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Digestive enzymes inside the food vacuole break down complex food into simpler molecules that diffuse into the cytoplasm; undigested waste is thrown out.",
+    "explanation_hi": "खाद्य रिक्तिका में जटिल पदार्थ एंजाइमों द्वारा सरल अणुओं में टूटकर कोशिकाद्रव्य में विसरित हो जाते हैं और अपच पदार्थ बाहर निकाल दिए जाते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why do single-celled organisms not require specialized organs for taking in food, gas exchange, or waste removal?",
+    "question_hi": "एककोशिकीय जीवों को भोजन ग्रहण करने, गैसों के आदान-प्रदान या अपशिष्ट निष्कासन के लिए विशेष अंगों की आवश्यकता क्यों नहीं होती?",
+    "options_en": [
+      "Their entire body surface is in direct contact with the environment",
+      "They do not produce any metabolic waste",
+      "They survive without oxygen and water",
+      "They possess a closed circulatory system"
+    ],
+    "options_hi": [
+      "उनकी संपूर्ण सतह पर्यावरण के सीधे संपर्क में रहती है",
+      "वे कोई उपापचयी अपशिष्ट उत्पन्न नहीं करते",
+      "वे ऑक्सीजन और जल के बिना जीवित रहते हैं",
+      "उनमें बंद परिसंचरण तंत्र होता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Because the entire surface of a unicellular organism is in contact with its environment, simple diffusion suffices for exchange.",
+    "explanation_hi": "एककोशिकीय जीव की पूरी सतह पर्यावरण के सीधे संपर्क में रहती है, इसलिए साधारण विसरण से ही सभी आदान-प्रदान हो जाते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which raw materials are taken from outside by organisms as sources of energy and building materials?",
+    "question_hi": "जीवों द्वारा ऊर्जा और शरीर निर्माण के लिए बाहर से लिए जाने वाले कच्चे माल मुख्य रूप से किस पर आधारित होते हैं?",
+    "options_en": [
+      "Carbon-based molecules",
+      "Nitrogen-based molecules",
+      "Silicon-based molecules",
+      "Inert noble gases"
+    ],
+    "options_hi": [
+      "कार्बन-आधारित अणु",
+      "नाइट्रोजन-आधारित अणु",
+      "सिलिकॉन-आधारित अणु",
+      "अक्रिय उत्कृष्ट गैसें"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Life on Earth depends on carbon-based molecules, so most food sources used by living organisms are carbon-based.",
+    "explanation_hi": "पृथ्वी पर जीवन कार्बन-आधारित अणुओं पर निर्भर है, इसलिए अधिकांश खाद्य स्रोत कार्बन-आधारित होते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is NOT an example of a heterotrophic organism?",
+    "question_hi": "निम्नलिखित में से कौन सा जीव विषमपोषी (परपोषी) का उदाहरण नहीं है?",
+    "options_en": [
+      "Ticks",
+      "Leeches",
+      "Fungi",
+      "Green algae"
+    ],
+    "options_hi": [
+      "किलनी (टिक्स)",
+      "जोंक",
+      "कवक",
+      "हरे शैवाल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Green algae contain chlorophyll and perform photosynthesis, making them autotrophs, whereas ticks, leeches, and fungi are heterotrophs.",
+    "explanation_hi": "हरे शैवाल में क्लोरोफिल होता है और वे प्रकाश संश्लेषण करने वाले स्वपोषी हैं, जबकि किलनी, जोंक और कवक विषमपोषी हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which two processes always work together to distribute digested food and oxygen to distant tissues in complex organisms?",
+    "question_hi": "जटिल जीवों में पचे हुए भोजन और ऑक्सीजन को दूरस्थ ऊतकों तक पहुंचाने तथा अपशिष्ट हटाने में कौन सा तंत्र मुख्य भूमिका निभाता है?",
+    "options_en": [
+      "Photosynthetic pathway",
+      "Nastic movement",
+      "Transportation system",
+      "Fermentation system"
+    ],
+    "options_hi": [
+      "प्रकाश संश्लेषी पथ",
+      "अनुकुंचन गति",
+      "वहन (परिसंचरण) तंत्र",
+      "किण्वन तंत्र"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Multicellular organisms need a transportation system to carry food and oxygen from uptake sites to all cells and transport wastes to excretory organs.",
+    "explanation_hi": "बहुकोशिकीय जीवों में भोजन और ऑक्सीजन को सभी कोशिकाओं तक तथा अपशिष्टों को उत्सर्जी अंगों तक ले जाने के लिए वहन तंत्र आवश्यक होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What kind of chemical reactions are most commonly used in the body to break down food molecules for releasing energy?",
+    "question_hi": "शरीर में ऊर्जा मुक्त करने के लिए खाद्य अणुओं के विघटन में सामान्यतः किस प्रकार की रासायनिक अभिक्रियाओं का उपयोग होता है?",
+    "options_en": [
+      "Neutralization reactions",
+      "Oxidising-reducing (redox) reactions",
+      "Precipitation reactions",
+      "Polymerisation reactions"
+    ],
+    "options_hi": [
+      "उदासीनीकरण अभिक्रियाएं",
+      "उपचयन-अपचयन (रेडॉक्स) अभिक्रियाएं",
+      "अवक्षेपण अभिक्रियाएं",
+      "बहुलीकरण अभिक्रियाएं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Oxidising-reducing reactions are among the most common chemical means to break down molecules inside living cells.",
+    "explanation_hi": "कोशिकाओं के भीतर अणुओं के विघटन के लिए उपचयन-अपचयन (ऑक्सीकरण-अपचयन) अभिक्रियाएं सबसे सामान्य रासायनिक उपाय हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which balanced chemical equation correctly represents photosynthesis?",
+    "question_hi": "निम्नलिखित में से कौन सा संतुलित रासायनिक समीकरण प्रकाश संश्लेषण को सही ढंग से दर्शाता है?",
+    "options_en": [
+      "6CO2 + 6H2O -> C6H12O6 + 6O2 (in presence of sunlight and chlorophyll)",
+      "6CO2 + 12H2O -> C6H12O6 + 6O2 + 6H2O (in presence of sunlight and chlorophyll)",
+      "C6H12O6 + 6O2 -> 6CO2 + 6H2O + Energy",
+      "6CO2 + 12H2O -> C6H12O6 + 12O2 (in darkness)"
+    ],
+    "options_hi": [
+      "6CO2 + 6H2O -> C6H12O6 + 6O2 (सूर्य का प्रकाश व क्लोरोफिल)",
+      "6CO2 + 12H2O -> C6H12O6 + 6O2 + 6H2O (सूर्य का प्रकाश व क्लोरोफिल)",
+      "C6H12O6 + 6O2 -> 6CO2 + 6H2O + ऊर्जा",
+      "6CO2 + 12H2O -> C6H12O6 + 12O2 (अंधकार में)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "NCERT gives the exact equation: 6CO2 + 12H2O --(Chlorophyll, Sunlight)--> C6H12O6 + 6O2 + 6H2O.",
+    "explanation_hi": "एनसीईआरटी के अनुसार प्रकाश संश्लेषण का समीकरण है: 6CO2 + 12H2O --(क्लोरोफिल, सूर्य का प्रकाश)--> C6H12O6 + 6O2 + 6H2O।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which of the following is NOT one of the three main events occurring during photosynthesis?",
+    "question_hi": "निम्नलिखित में से कौन सी घटना प्रकाश संश्लेषण के तीन मुख्य चरणों में शामिल नहीं है?",
+    "options_en": [
+      "Oxidation of glucose into lactic acid",
+      "Conversion of light energy to chemical energy and splitting of water molecules",
+      "Reduction of carbon dioxide to carbohydrates",
+      "Absorption of light energy by chlorophyll"
+    ],
+    "options_hi": [
+      "ग्लूकोज का लैक्टिक अम्ल में ऑक्सीकरण",
+      "प्रकाश ऊर्जा को रासायनिक ऊर्जा में बदलना तथा जल अणुओं का अपघटन",
+      "कार्बन डाइऑक्साइड का कार्बोहाइड्रेट में अपचयन",
+      "क्लोरोफिल द्वारा प्रकाश ऊर्जा को अवशोषित करना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The three events of photosynthesis are light absorption by chlorophyll, conversion to chemical energy with water photolysis, and reduction of CO2 to carbohydrates.",
+    "explanation_hi": "प्रकाश संश्लेषण में क्लोरोफिल द्वारा प्रकाश अवशोषण, जल का अपघटन व रासायनिक ऊर्जा में रूपांतरण, तथा CO2 का कार्बोहाइड्रेट में अपचयन होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In desert plants, when is carbon dioxide taken up for photosynthesis?",
+    "question_hi": "मरुस्थलीय पौधे प्रकाश संश्लेषण के लिए कार्बन डाइऑक्साइड किस समय ग्रहण करते हैं?",
+    "options_en": [
+      "Only at noon when sunlight is brightest",
+      "Continuously through roots",
+      "Only during heavy rainfall",
+      "At night, forming an intermediate compound acted upon during the day"
+    ],
+    "options_hi": [
+      "केवल दोपहर में जब धूप सबसे तेज होती है",
+      "लगातार जड़ों के माध्यम से",
+      "केवल भारी वर्षा के समय",
+      "रात्रि में, और एक मध्यवर्ती उत्पाद बनाते हैं जिस पर दिन में क्लोरोफिल कार्य करता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Desert plants keep stomata closed during the day to prevent water loss; they absorb CO2 at night and convert it to an intermediate used in daytime photosynthesis.",
+    "explanation_hi": "मरुस्थलीय पौधे जल हानि रोकने के लिए दिन में रंध्र बंद रखते हैं; वे रात में CO2 लेकर एक मध्यवर्ती उत्पाद बनाते हैं जिसका उपयोग दिन में होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which cell organelle contains the green pigment chlorophyll in leaf cells?",
+    "question_hi": "पत्ती की कोशिकाओं में हरा वर्णक क्लोरोफिल किस कोशिकांग में पाया जाता है?",
+    "options_en": [
+      "Mitochondria",
+      "Golgi apparatus",
+      "Chloroplast",
+      "Ribosome"
+    ],
+    "options_hi": [
+      "माइटोकॉन्ड्रिया",
+      "गॉल्जीकाय",
+      "हरितलवक (क्लोरोप्लास्ट)",
+      "राइबोसोम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In the cross-section of a leaf, green dots seen inside mesophyll cells are cell organelles called chloroplasts, which contain chlorophyll.",
+    "explanation_hi": "पत्ती की अनुप्रस्थ काट में कोशिकाओं के भीतर दिखने वाले हरे बिंदु हरितलवक (क्लोरोप्लास्ट) होते हैं जिनमें क्लोरोफिल पाया जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which metallic element is at the centre of a chlorophyll molecule? (BSEB frequent concept)",
+    "question_hi": "क्लोरोफिल अणु के केंद्र में कौन सा धात्विक तत्व पाया जाता है?",
+    "options_en": [
+      "Iron (Fe)",
+      "Calcium (Ca)",
+      "Magnesium (Mg)",
+      "Copper (Cu)"
+    ],
+    "options_hi": [
+      "लोहा (Fe)",
+      "कैल्शियम (Ca)",
+      "मैग्नीशियम (Mg)",
+      "तांबा (Cu)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Magnesium (Mg) is the central metal atom in chlorophyll, essential for trapping light energy.",
+    "explanation_hi": "क्लोरोफिल अणु के केंद्र में मैग्नीशियम (Mg) परमाणु उपस्थित होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What regulates the opening and closing of stomatal pores on the surface of leaves?",
+    "question_hi": "पत्तियों की सतह पर रंध्रों (स्टोमेटा) के खुलने और बंद होने का कार्य कौन नियंत्रित करता है?",
+    "options_en": [
+      "Xylem tracheids",
+      "Guard cells",
+      "Companion cells",
+      "Root hairs"
+    ],
+    "options_hi": [
+      "जाइलम वाहिनिकाएं",
+      "द्वार कोशिकाएं (रक्षी कोशिकाएं)",
+      "सहचर कोशिकाएं",
+      "मूल रोम"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Guard cells swell when water flows into them, causing the stomatal pore to open, and shrink when water leaves, causing the pore to close.",
+    "explanation_hi": "जब द्वार कोशिकाओं में जल जाता है तो वे फूल जाती हैं और रंध्र खुल जाता है; जल बाहर निकलने पर वे सिकुड़ जाती हैं और रंध्र बंद हो जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In the experiment demonstrating that CO2 is essential for photosynthesis, why is potassium hydroxide (KOH) placed in a watch-glass inside one bell jar?",
+    "question_hi": "यह सिद्ध करने वाले प्रयोग में कि प्रकाश संश्लेषण के लिए CO2 आवश्यक है, एक बेल जार के अंदर वाच-ग्लास में पोटैशियम हाइड्रॉक्साइड (KOH) क्यों रखा जाता है?",
+    "options_en": [
+      "To absorb carbon dioxide present inside the jar",
+      "To release extra oxygen",
+      "To supply nitrogen to the potted plant",
+      "To stain starch blue-black"
+    ],
+    "options_hi": [
+      "जार के भीतर मौजूद कार्बन डाइऑक्साइड को अवशोषित करने के लिए",
+      "अतिरिक्त ऑक्सीजन मुक्त करने के लिए",
+      "गमले वाले पौधे को नाइट्रोजन देने के लिए",
+      "स्टार्च को नीला-काला रंगने के लिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "KOH absorbs carbon dioxide from the air inside the bell jar, creating a CO2-free environment to test whether starch forms without CO2.",
+    "explanation_hi": "KOH बेल जार के अंदर की हवा से कार्बन डाइऑक्साइड को सोख लेता है जिससे CO2 की अनुपस्थिति में स्टार्च निर्माण की जांच की जा सके।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "During the starch test on a variegated leaf (like money plant or croton), which reagent turns starch blue-black?",
+    "question_hi": "चित्तीदार पत्ती (जैसे मनी प्लांट या क्रोटन) पर स्टार्च परीक्षण के दौरान कौन सा अभिकर्मक स्टार्च को नीला-काला कर देता है?",
+    "options_en": [
+      "Benedict's solution",
+      "Lime water",
+      "Phenolphthalein",
+      "Iodine solution"
+    ],
+    "options_hi": [
+      "बेनेडिक्ट विलयन",
+      "चूने का पानी",
+      "फिनॉल्फथेलिन",
+      "आयोडीन विलयन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Iodine solution reacts with starch to give a blue-black colour, confirming that photosynthesis occurred only in the green (chlorophyll-containing) areas.",
+    "explanation_hi": "आयोडीन विलयन स्टार्च के साथ क्रिया कर नीला-काला रंग देता है, जिससे केवल हरे भागों में प्रकाश संश्लेषण की पुष्टि होती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why is a leaf boiled in alcohol in a water bath before performing the iodine test for starch?",
+    "question_hi": "स्टार्च के लिए आयोडीन परीक्षण करने से पहले पत्ती को जल ऊष्मक में अल्कोहल के साथ क्यों उबाला जाता है?",
+    "options_en": [
+      "To add extra starch to the leaf",
+      "To convert glucose into cellulose",
+      "To increase stomatal opening",
+      "To dissolve chlorophyll and decolourise the leaf"
+    ],
+    "options_hi": [
+      "पत्ती में अतिरिक्त स्टार्च जोड़ने के लिए",
+      "ग्लूकोज को सेल्यूलोज में बदलने के लिए",
+      "रंध्रों को अधिक खोलने के लिए",
+      "क्लोरोफिल को घोलकर पत्ती को रंगहीन करने के लिए"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Boiling in alcohol removes chlorophyll so that the green colour does not mask the blue-black colour change produced by iodine.",
+    "explanation_hi": "अल्कोहल में उबालने से पत्ती का क्लोरोफिल निकल जाता है और पत्ती रंगहीन हो जाती है, जिससे आयोडीन का नीला-काला रंग स्पष्ट दिखता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why is a potted plant kept in a dark room for 3 days before starting a photosynthesis experiment?",
+    "question_hi": "प्रकाश संश्लेषण प्रयोग शुरू करने से पहले गमले वाले पौधे को 3 दिनों तक अंधेरे कमरे में क्यों रखा जाता है?",
+    "options_en": [
+      "To kill the guard cells",
+      "To convert chlorophyll into carotenoid",
+      "To destarch the leaves so previously stored starch is used up",
+      "To stop respiration completely"
+    ],
+    "options_hi": [
+      "द्वार कोशिकाओं को नष्ट करने के लिए",
+      "क्लोरोफिल को कैरोटीनॉयड में बदलने के लिए",
+      "पत्तियों को मंड-रहित (डिस्टार्च) करने के लिए ताकि संचित स्टार्च उपयोग हो जाए",
+      "श्वसन को पूरी तरह रोकने के लिए"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Keeping the plant in the dark ensures all previously stored starch in the leaves is used up, so any new starch detected is formed during the experiment.",
+    "explanation_hi": "पौधे को अंधेरे में रखने से पत्तियों में पहले से संचित सारा मंड (स्टार्च) उपयोग हो जाता है और प्रयोग के दौरान नया बना मंड ही दिखता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "From which raw material is the oxygen gas released during photosynthesis actually derived?",
+    "question_hi": "प्रकाश संश्लेषण के दौरान मुक्त होने वाली ऑक्सीजन गैस वास्तव में किस कच्चे माल से प्राप्त होती है?",
+    "options_en": [
+      "Carbon dioxide (CO2)",
+      "Water (H2O)",
+      "Glucose (C6H12O6)",
+      "Soil nitrates"
+    ],
+    "options_hi": [
+      "कार्बन डाइऑक्साइड (CO2)",
+      "जल (H2O)",
+      "ग्लूकोज (C6H12O6)",
+      "मिट्टी के नाइट्रेट"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Light energy splits water molecules (photolysis) into hydrogen and oxygen; the oxygen is released as a by-product.",
+    "explanation_hi": "प्रकाश ऊर्जा द्वारा जल के अणुओं के अपघटन से हाइड्रोजन और ऑक्सीजन बनते हैं, और यह ऑक्सीजन उपोत्पाद के रूप में मुक्त होती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Besides carbon dioxide and water, which essential mineral elements do plants take up from the soil for protein synthesis?",
+    "question_hi": "कार्बन डाइऑक्साइड और जल के अतिरिक्त, पौधे प्रोटीन संश्लेषण के लिए मिट्टी से कौन से आवश्यक खनिज तत्व लेते हैं?",
+    "options_en": [
+      "Nitrogen, phosphorus, iron, and magnesium",
+      "Sodium and mercury",
+      "Lead and arsenic",
+      "Helium and neon"
+    ],
+    "options_hi": [
+      "नाइट्रोजन, फॉस्फोरस, लोहा और मैग्नीशियम",
+      "सोडियम और पारा",
+      "सीसा और आर्सेनिक",
+      "हीलियम और नियॉन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Plants absorb nitrogen (as nitrates/nitrites or organic compounds fixed by bacteria), phosphorus, iron, magnesium, etc. from soil to build proteins and other compounds.",
+    "explanation_hi": "पौधे प्रोटीन और अन्य यौगिकों के निर्माण के लिए मिट्टी से नाइट्रोजन (नाइट्रेट/नाइट्राइट के रूप में), फॉस्फोरस, लोहा और मैग्नीशियम आदि लेते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "How does a plant prevent excessive loss of water through stomata when it does not need carbon dioxide for photosynthesis?",
+    "question_hi": "जब पौधे को प्रकाश संश्लेषण के लिए कार्बन डाइऑक्साइड की आवश्यकता नहीं होती, तो वह रंध्रों से अत्यधिक जल हानि कैसे रोकता है?",
+    "options_en": [
+      "By closing the stomatal pores as guard cells lose water and shrink",
+      "By shedding all its roots",
+      "By converting xylem into phloem",
+      "By absorbing CO2 through flowers"
+    ],
+    "options_hi": [
+      "द्वार कोशिकाओं के सिकुड़ने पर रंध्र छिद्रों को बंद करके",
+      "अपनी सभी जड़ें गिराकर",
+      "जाइलम को फ्लोएम में बदलकर",
+      "फूलों के माध्यम से CO2 अवशोषित करके"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Since large amounts of water can also be lost through stomata, plants close these pores when CO2 is not needed for photosynthesis.",
+    "explanation_hi": "रंध्रों से काफी मात्रा में जल की हानि भी होती है, इसलिए जब CO2 की आवश्यकता नहीं होती तब द्वार कोशिकाएं सिकुड़कर रंध्रों को बंद कर देती हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In what form is nitrogen predominantly absorbed by terrestrial plants from soil for making proteins?",
+    "question_hi": "स्थलीय पौधे प्रोटीन बनाने के लिए मिट्टी से नाइट्रोजन को मुख्य रूप से किस रूप में अवशोषित करते हैं?",
+    "options_en": [
+      "Free atmospheric N2 gas directly through stomata",
+      "Pure ammonia gas",
+      "Solid urea crystals",
+      "Inorganic nitrates or nitrites"
+    ],
+    "options_hi": [
+      "रंध्रों द्वारा सीधे मुक्त वायुमंडलीय N2 गैस के रूप में",
+      "शुद्ध अमोनिया गैस के रूप में",
+      "ठोस यूरिया क्रिस्टल के रूप में",
+      "अकार्बनिक नाइट्रेट या नाइट्राइट के रूप में"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Nitrogen is taken up in the form of inorganic nitrates or nitrites, or as organic compounds prepared by nitrogen-fixing bacteria from atmospheric nitrogen.",
+    "explanation_hi": "नाइट्रोजन को अकार्बनिक नाइट्रेट या नाइट्राइट के रूप में, अथवा जीवाणुओं द्वारा वायुमंडलीय नाइट्रोजन से बने कार्बनिक पदार्थों के रूप में लिया जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Where are stomata most abundant in typical dicotyledonous terrestrial plant leaves?",
+    "question_hi": "सामान्य द्विबीजपत्री स्थलीय पौधों की पत्तियों में रंध्र सबसे अधिक किस सतह पर पाए जाते हैं?",
+    "options_en": [
+      "Only on the upper cuticle",
+      "Inside the pith of the stem",
+      "On the lower surface (epidermis) of the leaf",
+      "Deep inside the root cortex"
+    ],
+    "options_hi": [
+      "केवल ऊपरी उपत्वचा पर",
+      "तने के मज्जा के भीतर",
+      "पत्ती की निचली सतह (बाह्यत्वचा) पर",
+      "जड़ के वल्कुट के भीतर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In most terrestrial dicot leaves, stomata are more numerous on the lower epidermis to reduce direct exposure to sunlight and minimize excessive transpiration.",
+    "explanation_hi": "अधिकांश द्विबीजपत्री स्थलीय पत्तियों में तेज धूप से अत्यधिक जल हानि बचाने के लिए रंध्र निचली सतह पर अधिक संख्या में होते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In an experiment where part of a leaf is covered with black paper before keeping it in sunlight, why does the covered portion NOT turn blue-black with iodine?",
+    "question_hi": "एक प्रयोग में पत्ती के एक भाग को काले कागज से ढककर धूप में रखने के बाद आयोडीन डालने पर ढका हुआ भाग नीला-काला क्यों नहीं होता?",
+    "options_en": [
+      "Black paper absorbs all starch",
+      "Sunlight could not reach the covered part, so no photosynthesis occurred there",
+      "Iodine cannot react in the presence of paper",
+      "Chlorophyll was destroyed by oxygen"
+    ],
+    "options_hi": [
+      "काला कागज सारा स्टार्च सोख लेता है",
+      "ढके हुए भाग तक सूर्य का प्रकाश नहीं पहुंचा, इसलिए वहां प्रकाश संश्लेषण नहीं हुआ",
+      "कागज की उपस्थिति में आयोडीन क्रिया नहीं करता",
+      "ऑक्सीजन ने क्लोरोफिल को नष्ट कर दिया"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Without sunlight, the covered region cannot synthesize glucose/starch, proving sunlight is essential for photosynthesis.",
+    "explanation_hi": "सूर्य के प्रकाश के बिना ढके भाग में स्टार्च का निर्माण नहीं हुआ, जिससे सिद्ध होता है कि प्रकाश संश्लेषण के लिए सूर्य का प्रकाश आवश्यक है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which statement is true about the steps of photosynthesis?",
+    "question_hi": "प्रकाश संश्लेषण के चरणों के बारे में निम्नलिखित में से कौन सा कथन सत्य है?",
+    "options_en": [
+      "All three steps must take place instantaneously one after another without delay",
+      "The steps need not take place one after the other immediately, as seen in desert plants",
+      "Carbon dioxide is absorbed only by roots",
+      "Chlorophyll splits carbon dioxide directly without water"
+    ],
+    "options_hi": [
+      "तीनों चरणों का बिना किसी अंतराल के तुरंत एक के बाद एक होना अनिवार्य है",
+      "ये चरण तुरंत एक के बाद एक हों यह आवश्यक नहीं है, जैसा कि मरुस्थलीय पौधों में दिखता है",
+      "कार्बन डाइऑक्साइड केवल जड़ों द्वारा अवशोषित होती है",
+      "क्लोरोफिल जल के बिना सीधे CO2 को तोड़ता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "As NCERT notes, desert plants take up CO2 at night and process it during the day, showing the steps need not occur immediately one after another.",
+    "explanation_hi": "मरुस्थलीय पौधे रात में CO2 लेते हैं और दिन में प्रकाश ऊर्जा से कार्य करते हैं, जिससे स्पष्ट है कि सभी चरणों का तुरंत लगातार होना जरूरी नहीं है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which wavelength/colour of visible sunlight is predominantly reflected by chlorophyll, making leaves appear green?",
+    "question_hi": "दृश्य सूर्य के प्रकाश का कौन सा रंग क्लोरोफिल द्वारा मुख्य रूप से परावर्तित होता है, जिससे पत्तियां हरी दिखाई देती हैं?",
+    "options_en": [
+      "Green",
+      "Blue",
+      "Red",
+      "Violet"
+    ],
+    "options_hi": [
+      "हरा",
+      "नीला",
+      "लाल",
+      "बैंगनी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Chlorophyll absorbs blue and red light strongly for photosynthesis and reflects green light, giving leaves their green colour.",
+    "explanation_hi": "क्लोरोफिल लाल और नीले प्रकाश को अधिक अवशोषित करता है और हरे प्रकाश को परावर्तित करता है, इसलिए पत्तियां हरी दिखती हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which tissue transports water from the soil to the photosynthetic leaves?",
+    "question_hi": "मिट्टी से जल को प्रकाश संश्लेषण करने वाली पत्तियों तक कौन सा ऊतक पहुंचाता है?",
+    "options_en": [
+      "Phloem",
+      "Cambium",
+      "Collenchyma",
+      "Xylem"
+    ],
+    "options_hi": [
+      "फ्लोएम",
+      "एधा (कैम्बियम)",
+      "स्थूलकोण ऊतक (कोलेन्काइमा)",
+      "जाइलम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Water used in photosynthesis is taken up from the soil by roots and transported upward to leaves via xylem vessels.",
+    "explanation_hi": "प्रकाश संश्लेषण के लिए जड़ों द्वारा मिट्टी से अवशोषित जल जाइलम द्वारा पत्तियों तक पहुंचाया जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the role of the waxy cuticle on the upper epidermis of a leaf?",
+    "question_hi": "पत्ती की ऊपरी बाह्यत्वचा पर मौजूद मोमी उपत्वचा (क्यूटिकल) का क्या कार्य है?",
+    "options_en": [
+      "To absorb carbon dioxide",
+      "To digest insects",
+      "To reduce unnecessary water loss by evaporation",
+      "To store starch"
+    ],
+    "options_hi": [
+      "कार्बन डाइऑक्साइड अवशोषित करना",
+      "कीटों को पचाना",
+      "वाष्पीकरण द्वारा अनावश्यक जल हानि को कम करना",
+      "स्टार्च का संचय करना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The waxy cuticle forms a waterproof protective layer over the upper epidermis, minimizing water loss while allowing light to pass through.",
+    "explanation_hi": "मोमी क्यूटिकल ऊपरी बाह्यत्वचा पर जलरोधी परत बनाती है जो प्रकाश को अंदर आने देती है पर अनावश्यक जल हानि को रोकती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which enzyme present in human saliva begins the digestion of starch in the mouth?",
+    "question_hi": "मनुष्य की लार में पाया जाने वाला कौन सा एंजाइम मुंह में ही स्टार्च (मंड) का पाचन शुरू कर देता है?",
+    "options_en": [
+      "Pepsin",
+      "Trypsin",
+      "Salivary amylase",
+      "Lipase"
+    ],
+    "options_hi": [
+      "पेप्सिन",
+      "ट्रिप्सिन",
+      "लार एमाइलेज (टायलिन)",
+      "लाइपेज"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Salivary amylase breaks down complex starch molecules into simpler sugars (maltose) in the buccal cavity.",
+    "explanation_hi": "लार एमाइलेज मुखगुहा में जटिल स्टार्च अणुओं को सरल शर्करा में खंडित कर देता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why does the lining of the alimentary canal contract rhythmically along its length?",
+    "question_hi": "आहार नाल की भित्ति अपनी पूरी लंबाई में लयबद्ध रूप से संकुचन क्यों करती है?",
+    "options_en": [
+      "To cool down the blood",
+      "To push food forward in a regulated manner (peristalsis)",
+      "To absorb oxygen directly into the stomach",
+      "To produce red blood cells"
+    ],
+    "options_hi": [
+      "रक्त को ठंडा करने के लिए",
+      "भोजन को नियमित रूप से आगे बढ़ाने के लिए (क्रमाकुंचन गति)",
+      "सीधे आमाशय में ऑक्सीजन अवशोषित करने के लिए",
+      "लाल रक्त कोशिकाएं बनाने के लिए"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Rhythmic muscular contractions called peristalsis occur all along the gut to push food steadily forward for proper processing.",
+    "explanation_hi": "आहार नाल में होने वाले लयबद्ध पेशीय संकुचन को क्रमाकुंचन गति कहते हैं, जो भोजन को व्यवस्थित ढंग से आगे बढ़ाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the approximate total length of the human alimentary canal from mouth to anus?",
+    "question_hi": "मुंह से गुदा तक मानव आहार नाल की कुल लंबाई लगभग कितनी होती है?",
+    "options_en": [
+      "8 to 10 metres",
+      "3 metres",
+      "1.5 metres",
+      "25 metres"
+    ],
+    "options_hi": [
+      "8 से 10 मीटर",
+      "3 मीटर",
+      "1.5 मीटर",
+      "25 मीटर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The human alimentary canal is a long coiled tube roughly 8 to 10 metres in length extending from the mouth to the anus.",
+    "explanation_hi": "मानव आहार नाल मुंह से गुदा तक फैली लगभग 8 से 10 मीटर लंबी कुंडलित नली होती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which three secretions are produced by the gastric glands present in the wall of the stomach?",
+    "question_hi": "आमाशय की भित्ति में स्थित जठर ग्रंथियों द्वारा कौन से तीन स्राव उत्पन्न किए जाते हैं?",
+    "options_en": [
+      "Bile, amylase, and trypsin",
+      "Saliva, mucin, and lactase",
+      "Sulphuric acid, lipase, and insulin",
+      "Hydrochloric acid, pepsin, and mucus"
+    ],
+    "options_hi": [
+      "पित्त, एमाइलेज और ट्रिप्सिन",
+      "लार, म्यूसिन और लैक्टेज",
+      "सल्फ्यूरिक अम्ल, लाइपेज और इंसुलिन",
+      "हाइड्रोक्लोरिक अम्ल, पेप्सिन और श्लेष्मा (म्यूकस)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Gastric glands in the stomach wall release hydrochloric acid (HCl), the protein-digesting enzyme pepsin, and protective mucus.",
+    "explanation_hi": "आमाशय की जठर ग्रंथियां हाइड्रोक्लोरिक अम्ल (HCl), प्रोटीन पाचक एंजाइम पेप्सिन तथा सुरक्षात्मक श्लेष्मा (म्यूकस) स्रावित करती हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What are the two major functions of hydrochloric acid (HCl) in the stomach?",
+    "question_hi": "आमाशय में हाइड्रोक्लोरिक अम्ल (HCl) के दो प्रमुख कार्य क्या हैं?",
+    "options_en": [
+      "Emulsifying fats and digesting cellulose",
+      "Breaking down starch and producing insulin",
+      "Neutralizing bile and absorbing vitamin C",
+      "Creating an acidic medium for pepsin action and killing harmful bacteria in food"
+    ],
+    "options_hi": [
+      "वसा का इमल्सीकरण और सेल्यूलोज का पाचन",
+      "स्टार्च को तोड़ना और इंसुलिन बनाना",
+      "पित्त को उदासीन करना और विटामिन C का अवशोषण",
+      "पेप्सिन की क्रिया के लिए अम्लीय माध्यम बनाना और भोजन के हानिकारक जीवाणुओं को नष्ट करना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "HCl creates an acidic pH required to activate and facilitate pepsin for protein digestion and kills microbes entering with food.",
+    "explanation_hi": "HCl एक अम्लीय माध्यम बनाता है जो पेप्सिन एंजाइम की क्रिया में सहायक होता है और भोजन के साथ आए सूक्ष्मजीवों को नष्ट करता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What protects the inner lining of the stomach from the corrosive action of hydrochloric acid under normal conditions?",
+    "question_hi": "सामान्य परिस्थितियों में आमाशय के आंतरिक स्तर को हाइड्रोक्लोरिक अम्ल के संक्षारक प्रभाव से कौन बचाता है?",
+    "options_en": [
+      "Bile salts",
+      "Trypsin",
+      "Mucus",
+      "Villi"
+    ],
+    "options_hi": [
+      "पित्त लवण",
+      "ट्रिप्सिन",
+      "श्लेष्मा (म्यूकस)",
+      "दीर्घरोम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Mucus secreted by gastric glands coats and protects the inner lining of the stomach from HCl and pepsin.",
+    "explanation_hi": "जठर ग्रंथियों द्वारा स्रावित श्लेष्मा (म्यूकस) आमाशय के आंतरिक स्तर की अम्ल से रक्षा करता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which nutrient is digested by the enzyme pepsin in the stomach?",
+    "question_hi": "आमाशय में पेप्सिन एंजाइम द्वारा किस पोषक तत्व का पाचन होता है?",
+    "options_en": [
+      "Starch",
+      "Proteins",
+      "Fats",
+      "Vitamins"
+    ],
+    "options_hi": [
+      "स्टार्च",
+      "प्रोटीन",
+      "वसा",
+      "विटामिन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Pepsin is a protein-digesting enzyme active in the acidic environment of the stomach.",
+    "explanation_hi": "पेप्सिन एक प्रोटीन-पाचक एंजाइम है जो आमाशय के अम्लीय माध्यम में सक्रिय होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which muscular structure regulates the exit of partially digested food from the stomach into the small intestine in small amounts?",
+    "question_hi": "आमाशय से आंशिक रूप से पचे हुए भोजन को थोड़ी-थोड़ी मात्रा में क्षुद्रांत्र (छोटी आंत) में जाने को कौन सी पेशीय संरचना नियंत्रित करती है?",
+    "options_en": [
+      "Sphincter muscle",
+      "Epiglottis",
+      "Diaphragm",
+      "Septum"
+    ],
+    "options_hi": [
+      "अवरोधिनी पेशी (स्फिंक्टर पेशी)",
+      "एपिग्लॉटिस (घाटीढक्कन)",
+      "डायाफ्राम",
+      "पट (सेप्टम)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The pyloric sphincter muscle regulates the controlled release of food from the stomach into the small intestine.",
+    "explanation_hi": "अवरोधिनी पेशी (स्फिंक्टर) आमाशय से भोजन को नियंत्रित मात्रा में छोटी आंत में भेजती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Through which tube does food travel from the mouth to the stomach?",
+    "question_hi": "भोजन मुंह से आमाशय तक किस नलिका के माध्यम से पहुंचता है?",
+    "options_en": [
+      "Oesophagus (food-pipe)",
+      "Trachea",
+      "Ureter",
+      "Duodenum"
+    ],
+    "options_hi": [
+      "ग्रसिका (भोजन नली / इसोफेगस)",
+      "श्वास नली (ट्रैकिया)",
+      "मूत्रवाहिनी",
+      "ग्रहणी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "From the mouth, chewed food mixed with saliva passes down the oesophagus (food-pipe) to the stomach by peristaltic movements.",
+    "explanation_hi": "मुंह से लार युक्त चबाया हुआ भोजन क्रमाकुंचन गति द्वारा ग्रसिका (भोजन नली) से होकर आमाशय में जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What role do teeth and the muscular tongue play in the buccal cavity?",
+    "question_hi": "मुखगुहा में दांत और पेशीय जीभ क्या भूमिका निभाते हैं?",
+    "options_en": [
+      "Absorbing glucose into blood capillaries",
+      "Emulsifying fats",
+      "Secreting hydrochloric acid",
+      "Crushing food into small uniform pieces and mixing it thoroughly with saliva"
+    ],
+    "options_hi": [
+      "रक्त केशिकाओं में ग्लूकोज अवशोषित करना",
+      "वसा का इमल्सीकरण करना",
+      "हाइड्रोक्लोरिक अम्ल स्रावित करना",
+      "भोजन को छोटे समान कणों में पीसना और लार के साथ अच्छी तरह मिलाना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Teeth crush food into fine particles to increase surface area for enzymes, while the tongue mixes food thoroughly with saliva.",
+    "explanation_hi": "दांत भोजन को पीसकर छोटा करते हैं जिससे एंजाइमों की क्रिया आसान हो, और जीभ इसे लार के साथ भली-भांति मिलाती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What happens when a piece of bread or boiled rice is chewed slowly in the mouth for a couple of minutes?",
+    "question_hi": "जब रोटी या उबले चावल का एक टुकड़ा मुंह में कुछ मिनट तक धीरे-धीरे चबाया जाता है, तो क्या होता है?",
+    "options_en": [
+      "It turns sour due to HCl",
+      "It turns bitter due to bile",
+      "It tastes sweet because salivary amylase converts starch into sugar",
+      "Protein digestion finishes completely"
+    ],
+    "options_hi": [
+      "यह HCl के कारण खट्टा हो जाता है",
+      "यह पित्त के कारण कड़वा हो जाता है",
+      "यह मीठा लगने लगता है क्योंकि लार एमाइलेज स्टार्च को शर्करा में बदल देता है",
+      "प्रोटीन का पाचन पूरी तरह समाप्त हो जाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Salivary amylase acts on starch in bread/rice and hydrolyzes it into sweet-tasting simple sugars like maltose.",
+    "explanation_hi": "लार एमाइलेज रोटी या चावल के स्टार्च को मीठी शर्करा (माल्टोज) में बदल देता है, इसलिए वह मीठा लगता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What causes dental caries (tooth decay)?",
+    "question_hi": "दंत क्षरण (दांतों की सड़न / कैरीज) का मुख्य कारण क्या है?",
+    "options_en": [
+      "Excessive calcium in drinking water",
+      "Bacteria acting on sugars to produce acids that soften or demineralize enamel and dentine",
+      "Overproduction of saliva",
+      "Lack of pepsin in the mouth"
+    ],
+    "options_hi": [
+      "पीने के पानी में अधिक कैल्शियम",
+      "जीवाणुओं द्वारा शर्करा पर क्रिया कर अम्ल बनाना जो इनेमल और डेंटिन को मृदु/क्षयित करता है",
+      "लार का अत्यधिक स्राव",
+      "मुंह में पेप्सिन की कमी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Bacteria present in the mouth produce acids by acting on food sugars; this acid gradually softens enamel and dentine, forming cavities.",
+    "explanation_hi": "मुंह में उपस्थित जीवाणु भोजन की शर्करा से अम्ल बनाते हैं, जो दांत के इनेमल और डेंटिन को धीरे-धीरे नष्ट कर दंत क्षरण करते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is dental plaque?",
+    "question_hi": "दंत प्लाक (डेंटल प्लाक) क्या है?",
+    "options_en": [
+      "A protective fluoride layer applied by dentists",
+      "Masses of bacterial cells together with food particles sticking to the teeth",
+      "Hardest part of the tooth root",
+      "Salivary gland duct"
+    ],
+    "options_hi": [
+      "दंत चिकित्सकों द्वारा लगाई जाने वाली फ्लोराइड परत",
+      "भोजन के कणों के साथ दांतों पर चिपकने वाले जीवाणु कोशिकाओं का समूह",
+      "दांत की जड़ का सबसे कठोर भाग",
+      "लार ग्रंथि की नलिका"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Bacterial cells and food particles stick to teeth to form dental plaque, which prevents saliva from reaching the tooth surface to neutralize acid.",
+    "explanation_hi": "जीवाणु कोशिकाएं भोजन के कणों के साथ मिलकर दांतों पर चिपक जाती हैं और दंत प्लाक बनाती हैं, जिससे लार अम्ल को उदासीन नहीं कर पाती।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which is the hardest substance in the human body, covering the crown of a tooth?",
+    "question_hi": "मानव शरीर का सबसे कठोर पदार्थ कौन सा है जो दांत के शिखर को ढकता है?",
+    "options_en": [
+      "Enamel",
+      "Dentine",
+      "Femur bone",
+      "Cartilage"
+    ],
+    "options_hi": [
+      "दंतवल्क (इनेमल)",
+      "डेंटिन",
+      "जांघ की हड्डी (फीमर)",
+      "उपास्थि"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Tooth enamel is the hardest mineralised tissue in the human body, though it can be eroded by bacterial acids.",
+    "explanation_hi": "दांत का इनेमल (दंतवल्क) मानव शरीर का सबसे कठोर पदार्थ होता है, हालांकि जीवाणुओं के अम्ल से इसका क्षरण हो सकता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which part of the human digestive system is an enlarged J-shaped muscular organ that expands when food enters?",
+    "question_hi": "मानव पाचन तंत्र का कौन सा भाग एक बड़ा 'J' आकार का पेशीय अंग है जो भोजन आने पर फैल जाता है?",
+    "options_en": [
+      "Rectum",
+      "Pancreas",
+      "Gall bladder",
+      "Stomach"
+    ],
+    "options_hi": [
+      "मलाशय",
+      "अग्न्याशय",
+      "पित्ताशय",
+      "आमाशय"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The stomach is a large organ whose muscular walls expand when food enters and help mix the food thoroughly with digestive juices.",
+    "explanation_hi": "आमाशय एक बड़ा पेशीय अंग है जो भोजन आने पर फैल जाता है और पाचक रसों को भोजन में अच्छी तरह मिलाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why does saliva help prevent dental caries after meals?",
+    "question_hi": "भोजन के बाद लार दंत क्षरण को रोकने में कैसे मदद करती है?",
+    "options_en": [
+      "It freezes bacteria",
+      "It converts enamel into bone",
+      "It neutralizes the acid produced by bacteria",
+      "It digests plaque completely"
+    ],
+    "options_hi": [
+      "यह जीवाणुओं को जमा देती है",
+      "यह इनेमल को हड्डी में बदलती है",
+      "यह जीवाणुओं द्वारा उत्पन्न अम्ल को उदासीन करती है",
+      "यह प्लाक को पूरी तरह पचा लेती है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Saliva is slightly alkaline/buffering and helps wash away sugars and neutralize bacterial acids unless blocked by thick plaque.",
+    "explanation_hi": "लार जीवाणुओं द्वारा बनाए गए अम्ल को उदासीन करने में मदद करती है, परंतु प्लाक जम जाने पर यह दांत की सतह तक नहीं पहुंच पाती।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which flap-like structure prevents food from entering the windpipe (trachea) while swallowing?",
+    "question_hi": "भोजन निगलते समय भोजन को श्वास नली में जाने से कौन सी ढक्कन जैसी संरचना रोकती है?",
+    "options_en": [
+      "Uvula",
+      "Glottis",
+      "Epiglottis",
+      "Pyloric valve"
+    ],
+    "options_hi": [
+      "अलिजिह्वा (युवला)",
+      "ग्लॉटिस",
+      "एपिग्लॉटिस (घाटीढक्कन)",
+      "पाइलोरिक कपाट"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The epiglottis closes over the glottis (opening of trachea) during swallowing so food passes safely into the oesophagus.",
+    "explanation_hi": "निगलते समय एपिग्लॉटिस श्वास नली के द्वार को ढक लेता है ताकि भोजन सुरक्षित रूप से ग्रसिका में जाए।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In an iodine test with two test tubes A (starch + saliva) and B (starch + water), which test tube shows NO blue-black colour after 20-30 minutes?",
+    "question_hi": "दो परखनलियों A (स्टार्च + लार) और B (स्टार्च + जल) के आयोडीन परीक्षण में 20-30 मिनट बाद किस परखनली में नीला-काला रंग नहीं आएगा?",
+    "options_en": [
+      "Test tube A, because salivary amylase digested the starch",
+      "Test tube B, because water destroyed starch",
+      "Both A and B",
+      "Neither A nor B"
+    ],
+    "options_hi": [
+      "परखनली A, क्योंकि लार एमाइलेज ने स्टार्च का पाचन कर दिया",
+      "परखनली B, क्योंकि पानी ने स्टार्च को नष्ट कर दिया",
+      "A और B दोनों",
+      "न तो A और न ही B"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In test tube A, salivary amylase breaks down starch into simple sugars, so iodine finds no starch to turn blue-black.",
+    "explanation_hi": "परखनली A में लार एमाइलेज स्टार्च को सरल शर्करा में तोड़ देता है, इसलिए आयोडीन डालने पर नीला-काला रंग नहीं आता।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which condition is most likely if mucus secretion in the stomach is severely reduced?",
+    "question_hi": "यदि आमाशय में श्लेष्मा (म्यूकस) का स्राव बहुत कम हो जाए, तो किस समस्या की संभावना सबसे अधिक होती है?",
+    "options_en": [
+      "Stomach ulcer (erosion of inner stomach wall by acid)",
+      "Goitre",
+      "Anaemia immediately",
+      "Night blindness"
+    ],
+    "options_hi": [
+      "आमाशय में छाला / अल्सर (अम्ल द्वारा आंतरिक दीवार का क्षरण)",
+      "घेंघा रोग",
+      "तुरंत एनीमिया",
+      "रतौंधी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Reduced mucus leaves the stomach wall exposed to HCl and pepsin, leading to gastric ulcers.",
+    "explanation_hi": "श्लेष्मा की कमी से आमाशय की भित्ति HCl और पेप्सिन के सीधे संपर्क में आ जाती है, जिससे अल्सर (छाले) हो सकते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Does any significant chemical digestion of food occur inside the oesophagus?",
+    "question_hi": "क्या ग्रसिका (भोजन नली) के भीतर भोजन का कोई महत्वपूर्ण रासायनिक पाचन होता है?",
+    "options_en": [
+      "Yes, fats are completely digested there",
+      "Yes, all proteins are absorbed there",
+      "Yes, HCl is secreted in the oesophagus",
+      "No, it only conducts food from the mouth to the stomach via peristalsis"
+    ],
+    "options_hi": [
+      "हां, वहां वसा का पूर्ण पाचन होता है",
+      "हां, वहां सभी प्रोटीन अवशोषित होते हैं",
+      "हां, ग्रसिका में HCl स्रावित होता है",
+      "नहीं, यह केवल क्रमाकुंचन द्वारा भोजन को मुंह से आमाशय तक पहुंचाती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The oesophagus secretes no digestive enzymes; its muscular wall simply moves food to the stomach by peristalsis.",
+    "explanation_hi": "ग्रसिका कोई पाचक एंजाइम स्रावित नहीं करती; यह केवल क्रमाकुंचन गति से भोजन को आमाशय तक पहुंचाती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which is the longest part of the human alimentary canal, fitted in a compact space by extensive coiling?",
+    "question_hi": "मानव आहार नाल का सबसे लंबा भाग कौन सा है जो अत्यधिक कुंडलित होकर कम स्थान में समाया रहता है?",
+    "options_en": [
+      "Oesophagus",
+      "Stomach",
+      "Large intestine",
+      "Small intestine"
+    ],
+    "options_hi": [
+      "ग्रसिका",
+      "आमाशय",
+      "बृहदांत्र (बड़ी आंत)",
+      "क्षुद्रांत्र (छोटी आंत)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The small intestine is the longest part of the alimentary canal (around 6–6.5 m) and is extensively coiled.",
+    "explanation_hi": "क्षुद्रांत्र (छोटी आंत) आहार नाल का सबसे लंबा भाग है जो अत्यधिक कुंडलित रूप में स्थित होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why do herbivores like cows have a longer small intestine than carnivores like tigers?",
+    "question_hi": "गाय जैसे शाकाहारी जंतुओं की छोटी आंत बाघ जैसे मांसाहारी जंतुओं की तुलना में लंबी क्यों होती है?",
+    "options_en": [
+      "To store more water",
+      "Because meat cannot be digested in the small intestine",
+      "Because cellulose present in grass takes longer time to digest",
+      "To absorb more oxygen"
+    ],
+    "options_hi": [
+      "अधिक पानी संचित करने के लिए",
+      "क्योंकि मांस छोटी आंत में नहीं पचता",
+      "क्योंकि घास में मौजूद सेल्यूलोज के पाचन में अधिक समय लगता है",
+      "अधिक ऑक्सीजन अवशोषित करने के लिए"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Herbivores eat plant matter rich in cellulose, which is harder and slower to digest, requiring a longer small intestine; meat is easier to digest.",
+    "explanation_hi": "शाकाहारी जंतुओं के भोजन में सेल्यूलोज होता है जिसे पचने में अधिक समय लगता है, जबकि मांस का पाचन अपेक्षाकृत सरल और शीघ्र होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Where does the complete digestion of carbohydrates, proteins, and fats take place in humans?",
+    "question_hi": "मनुष्य में कार्बोहाइड्रेट, प्रोटीन और वसा का पूर्ण पाचन किस अंग में होता है?",
+    "options_en": [
+      "Stomach",
+      "Small intestine",
+      "Buccal cavity",
+      "Large intestine"
+    ],
+    "options_hi": [
+      "आमाशय",
+      "क्षुद्रांत्र (छोटी आंत)",
+      "मुखगुहा",
+      "बृहदांत्र (बड़ी आंत)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The small intestine is the site of complete digestion of carbohydrates, proteins, and fats using secretions from liver, pancreas, and intestinal glands.",
+    "explanation_hi": "छोटी आंत (क्षुद्रांत्र) में यकृत, अग्न्याशय और आंत्र ग्रंथियों के स्रावों की मदद से कार्बोहाइड्रेट, प्रोटीन व वसा का पूर्ण पाचन होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which organ secretes bile juice, and where is it temporarily stored?",
+    "question_hi": "पित्त रस का स्राव किस अंग से होता है और यह अस्थायी रूप से कहां संचित रहता है?",
+    "options_en": [
+      "Secreted by liver, stored in gall bladder",
+      "Secreted by pancreas, stored in spleen",
+      "Secreted by stomach, stored in duodenum",
+      "Secreted by kidney, stored in bladder"
+    ],
+    "options_hi": [
+      "यकृत (लीवर) से स्रावित, पित्ताशय में संचित",
+      "अग्न्याशय से स्रावित, प्लीहा में संचित",
+      "आमाशय से स्रावित, ग्रहणी में संचित",
+      "वृक्क से स्रावित, मूत्राशय में संचित"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The liver secretes bile juice, which is stored in the gall bladder before being released into the small intestine.",
+    "explanation_hi": "पित्त रस का निर्माण यकृत (लीवर) में होता है और यह पित्ताशय में संचित रहता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What are the two main functions of bile juice in the small intestine?",
+    "question_hi": "छोटी आंत में पित्त रस के दो मुख्य कार्य क्या हैं?",
+    "options_en": [
+      "Making acidic food alkaline for pancreatic enzymes and emulsifying large fat globules",
+      "Digesting proteins directly and absorbing water",
+      "Killing bacteria with HCl and digesting starch",
+      "Producing insulin and storing glycogen"
+    ],
+    "options_hi": [
+      "अम्लीय भोजन को क्षारीय बनाना (अग्न्याशयी एंजाइमों के लिए) तथा वसा की बड़ी गोलिकाओं का इमल्सीकरण करना",
+      "प्रोटीन को सीधे पचाना और जल अवशोषित करना",
+      "HCl से जीवाणु मारना और स्टार्च पचाना",
+      "इंसुलिन बनाना और ग्लाइकोजन संचित करना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Bile makes the acidic chyme coming from the stomach alkaline so pancreatic enzymes can act, and bile salts emulsify large fat globules into smaller droplets.",
+    "explanation_hi": "पित्त रस आमाशय से आए अम्लीय भोजन को क्षारीय बनाता है तथा पित्त लवण वसा की बड़ी गोलिकाओं को छोटी गोलिकाओं में तोड़ते (इमल्सीकरण) हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is meant by 'emulsification of fats'?",
+    "question_hi": "'वसा के इमल्सीकरण (पायसीकरण)' से क्या तात्पर्य है?",
+    "options_en": [
+      "Conversion of fats into glucose",
+      "Solidification of liquid oils in the stomach",
+      "Removal of fats through urine",
+      "Breaking down large fat globules into smaller globules by bile salts to increase enzyme efficiency"
+    ],
+    "options_hi": [
+      "वसा का ग्लूकोज में परिवर्तन",
+      "आमाशय में तरल तेलों का ठोस बनना",
+      "मूत्र द्वारा वसा का निष्कासन",
+      "पित्त लवणों द्वारा वसा की बड़ी गोलिकाओं को छोटी गोलिकाओं में तोड़ना ताकि एंजाइम की क्रियाशीलता बढ़े"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Emulsification increases the surface area of fats so that the enzyme lipase can break them down much more efficiently.",
+    "explanation_hi": "इमल्सीकरण में पित्त लवण बड़ी वसा गोलिकाओं को सूक्ष्म बूंदों में तोड़ते हैं जिससे लाइपेज एंजाइम के लिए सतही क्षेत्रफल बढ़ जाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which enzymes are present in pancreatic juice for digesting proteins and emulsified fats respectively?",
+    "question_hi": "अग्न्याशयी रस में प्रोटीन और इमल्सीकृत वसा के पाचन के लिए क्रमशः कौन से एंजाइम पाए जाते हैं?",
+    "options_en": [
+      "Pepsin and salivary amylase",
+      "Maltase and pepsin",
+      "Trypsin and lipase",
+      "Rennin and bile salts"
+    ],
+    "options_hi": [
+      "पेप्सिन और लार एमाइलेज",
+      "माल्टेज और पेप्सिन",
+      "ट्रिप्सिन और लाइपेज",
+      "रेनिन और पित्त लवण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Pancreatic juice contains trypsin for digesting proteins and lipase for breaking down emulsified fats (along with pancreatic amylase for carbohydrates).",
+    "explanation_hi": "अग्न्याशयी रस में प्रोटीन के पाचन के लिए ट्रिप्सिन और इमल्सीकृत वसा के विघटन के लिए लाइपेज एंजाइम होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What are the final absorbable end products of digestion of proteins, carbohydrates, and fats in the small intestine?",
+    "question_hi": "छोटी आंत में प्रोटीन, कार्बोहाइड्रेट और वसा के पाचन के अंतिम अवशोषण योग्य उत्पाद क्रमशः क्या हैं?",
+    "options_en": [
+      "Fatty acids, amino acids, and starch",
+      "Amino acids, glucose, and fatty acids + glycerol",
+      "Peptones, maltose, and emulsified fat",
+      "Urea, glycogen, and cholesterol"
+    ],
+    "options_hi": [
+      "वसा अम्ल, अमीनो अम्ल और स्टार्च",
+      "अमीनो अम्ल, ग्लूकोज, तथा वसा अम्ल व ग्लिसरॉल",
+      "पेप्टोन, माल्टोज और इमल्सीकृत वसा",
+      "यूरिया, ग्लाइकोजन और कोलेस्ट्रॉल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Intestinal enzymes finally convert proteins to amino acids, complex carbohydrates to glucose, and fats to fatty acids and glycerol.",
+    "explanation_hi": "आंत्र रस के एंजाइम अंततः प्रोटीन को अमीनो अम्ल में, जटिल कार्बोहाइड्रेट को ग्लूकोज में और वसा को वसा अम्ल एवं ग्लिसरॉल में बदल देते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What are the numerous finger-like projections on the inner lining of the small intestine called?",
+    "question_hi": "छोटी आंत की आंतरिक भित्ति पर पाए जाने वाले असंख्य अंगुली जैसे प्रवर्ध क्या कहलाते हैं?",
+    "options_en": [
+      "Cilia",
+      "Villi",
+      "Alveoli",
+      "Nephrons"
+    ],
+    "options_hi": [
+      "पक्ष्माभ (सीलिया)",
+      "दीर्घरोम / रसांकुर (विलाई)",
+      "कूपिका (एल्वियोली)",
+      "वृक्काणु (नेफ्रॉन)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The inner lining of the small intestine has numerous finger-like projections called villi, which vastly increase the surface area for absorption.",
+    "explanation_hi": "छोटी आंत के आंतरिक स्तर पर अनेक अंगुली जैसे प्रवर्ध होते हैं जिन्हें दीर्घरोम (विलाई) कहते हैं; ये अवशोषण का सतही क्षेत्रफल बढ़ाते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "How are villi richly adapted to absorb digested food efficiently?",
+    "question_hi": "दीर्घरोम (विलाई) पचे हुए भोजन को कुशलतापूर्वक अवशोषित करने के लिए किस प्रकार अनुकूलित होते हैं?",
+    "options_en": [
+      "They increase surface area and are richly supplied with blood vessels",
+      "They are covered with thick dead bark",
+      "They contain chlorophyll",
+      "They secrete hydrochloric acid"
+    ],
+    "options_hi": [
+      "वे अवशोषण का सतही क्षेत्रफल बढ़ाते हैं और उनमें रक्त वाहिकाओं का घना जाल होता है",
+      "वे मोटी मृत छाल से ढके होते हैं",
+      "उनमें क्लोरोफिल होता है",
+      "वे हाइड्रोक्लोरिक अम्ल स्रावित करते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Villi increase the absorptive surface area and have a rich network of blood capillaries to carry absorbed nutrients to every cell.",
+    "explanation_hi": "दीर्घरोम सतही क्षेत्रफल बढ़ाते हैं और इनमें रक्त वाहिकाओं की बहुतायत होती है जो अवशोषित भोजन को शरीर की प्रत्येक कोशिका तक पहुंचाती हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the primary function of the large intestine (colon) in humans?",
+    "question_hi": "मनुष्य में बृहदांत्र (बड़ी आंत) का मुख्य कार्य क्या है?",
+    "options_en": [
+      "Complete digestion of proteins",
+      "Emulsifying lipids",
+      "Secreting bile juice",
+      "Absorbing excess water from unabsorbed food material before waste removal"
+    ],
+    "options_hi": [
+      "प्रोटीन का पूर्ण पाचन",
+      "लिपिड का इमल्सीकरण करना",
+      "पित्त रस का स्राव करना",
+      "अपचे भोजन से अतिरिक्त जल का अवशोषण करना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Unabsorbed food is sent into the large intestine where its walls absorb most of the water; the rest is removed via the anus.",
+    "explanation_hi": "अपचा भोजन बड़ी आंत में भेजा जाता है जहां इसकी भित्ति अतिरिक्त जल को अवशोषित कर लेती है और शेष पदार्थ गुदा द्वारा बाहर निकाल दिया जाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which structure controls the exit of faecal waste material from the body through the anus?",
+    "question_hi": "गुदा द्वारा शरीर से मल (अपशिष्ट पदार्थ) के बाहर निकलने को कौन नियंत्रित करता है?",
+    "options_en": [
+      "Bicuspid valve",
+      "Pyloric sphincter",
+      "Anal sphincter",
+      "Epiglottis"
+    ],
+    "options_hi": [
+      "द्विवलन कपाट",
+      "पाइलोरिक अवरोधिनी",
+      "गुदा अवरोधिनी (एनल स्फिंक्टर)",
+      "एपिग्लॉटिस"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The exit of undigested waste material via the anus is regulated by the anal sphincter muscle.",
+    "explanation_hi": "गुदा से अपशिष्ट पदार्थ के निष्कासन का नियंत्रण गुदा अवरोधिनी (एनल स्फिंक्टर) पेशी द्वारा किया जाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Does bile juice contain any digestive enzymes?",
+    "question_hi": "क्या पित्त रस में कोई पाचक एंजाइम पाया जाता है?",
+    "options_en": [
+      "Yes, pepsin and trypsin",
+      "Yes, salivary amylase",
+      "No, it contains bile salts and bile pigments, not enzymes",
+      "Yes, carbonic anhydrase"
+    ],
+    "options_hi": [
+      "हां, पेप्सिन और ट्रिप्सिन",
+      "हां, लार एमाइलेज",
+      "नहीं, इसमें पाचक एंजाइम नहीं होते, बल्कि पित्त लवण और पित्त वर्णक होते हैं",
+      "हां, कार्बोनिक एनहाइड्रेज"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Bile contains no digestive enzymes; however, it is crucial for fat digestion because it alkalizes food and emulsifies fats via bile salts.",
+    "explanation_hi": "पित्त रस में कोई पाचक एंजाइम नहीं होता, फिर भी यह भोजन को क्षारीय बनाने और वसा के इमल्सीकरण द्वारा पाचन में अत्यंत आवश्यक है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which gland is the largest gland in the human body?",
+    "question_hi": "मानव शरीर की सबसे बड़ी ग्रंथि कौन सी है?",
+    "options_en": [
+      "Pancreas",
+      "Liver",
+      "Pituitary gland",
+      "Salivary gland"
+    ],
+    "options_hi": [
+      "अग्न्याशय",
+      "यकृत (लीवर)",
+      "पीयूष ग्रंथि",
+      "लार ग्रंथि"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The liver is the largest gland in the human body and produces bile juice.",
+    "explanation_hi": "यकृत (लीवर) मानव शरीर की सबसे बड़ी ग्रंथि है जो पित्त रस का निर्माण करती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "At what pH medium do pancreatic enzymes like trypsin act in the small intestine?",
+    "question_hi": "छोटी आंत में ट्रिप्सिन जैसे अग्न्याशयी एंजाइम किस माध्यम में कार्य करते हैं?",
+    "options_en": [
+      "Alkaline medium",
+      "Strongly acidic medium",
+      "Dry solid medium",
+      "Freezing temperature"
+    ],
+    "options_hi": [
+      "क्षारीय माध्यम",
+      "अत्यधिक अम्लीय माध्यम",
+      "शुष्क ठोस माध्यम",
+      "हिमांक तापमान पर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Unlike pepsin (which requires acidic pH in the stomach), pancreatic enzymes like trypsin require an alkaline medium provided by bile and pancreatic bicarbonate.",
+    "explanation_hi": "पेप्सिन के विपरीत (जो अम्लीय माध्यम में काम करता है), ट्रिप्सिन जैसे अग्न्याशयी एंजाइम पित्त द्वारा बनाए गए क्षारीय माध्यम में कार्य करते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which organ produces secretions that digest all three major nutrient groups: carbohydrates, proteins, and fats?",
+    "question_hi": "निम्नलिखित में से किस अंग के स्राव में कार्बोहाइड्रेट, प्रोटीन और वसा तीनों को पचाने वाले एंजाइम होते हैं?",
+    "options_en": [
+      "Salivary glands",
+      "Large intestine",
+      "Oesophagus",
+      "Pancreas"
+    ],
+    "options_hi": [
+      "लार ग्रंथियां",
+      "बड़ी आंत",
+      "ग्रसिका",
+      "अग्न्याशय"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Pancreatic juice contains pancreatic amylase (carbohydrates), trypsin (proteins), and lipase (fats).",
+    "explanation_hi": "अग्न्याशयी रस में एमाइलेज (कार्बोहाइड्रेट), ट्रिप्सिन (प्रोटीन) और लाइपेज (वसा) तीनों प्रकार के पाचक एंजाइम होते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the process by which absorbed food molecules are utilized by body cells for obtaining energy, growth, and tissue repair?",
+    "question_hi": "अवशोषित खाद्य अणुओं का शरीर की कोशिकाओं द्वारा ऊर्जा प्राप्ति, वृद्धि और ऊतक मरम्मत के लिए उपयोग क्या कहलाता है?",
+    "options_en": [
+      "Ingestion",
+      "Egestion",
+      "Peristalsis",
+      "Assimilation"
+    ],
+    "options_hi": [
+      "अंतर्ग्रहण",
+      "बहिःक्षेपण",
+      "क्रमाकुंचन",
+      "स्वांगीकरण"
+    ],
+    "correct_index": 3,
+    "explanation_en": "After absorption by villi, nutrients are transported to cells where they are utilized for energy, building new tissues, and repair—known as assimilation.",
+    "explanation_hi": "दीर्घरोम द्वारा अवशोषित पोषक तत्वों का कोशिकाओं में ऊर्जा, वृद्धि और मरम्मत के लिए उपयोग होना स्वांगीकरण कहलाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the first part of the small intestine, which receives secretions from the liver and pancreas?",
+    "question_hi": "छोटी आंत का पहला भाग कौन सा है जो यकृत और अग्न्याशय से स्राव प्राप्त करता है?",
+    "options_en": [
+      "Rectum",
+      "Caecum",
+      "Duodenum",
+      "Pharynx"
+    ],
+    "options_hi": [
+      "मलाशय",
+      "अंधनाल (सीकम)",
+      "ग्रहणी (ड्यूओडेनम)",
+      "ग्रसनी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The duodenum is the C-shaped proximal part of the small intestine that receives bile and pancreatic juice.",
+    "explanation_hi": "ग्रहणी (ड्यूओडेनम) छोटी आंत का प्रारंभिक भाग है जिसमें यकृत से पित्त और अग्न्याशय से अग्न्याशयी रस आकर मिलते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If a person's gall bladder is surgically removed, digestion of which nutrient is most likely to be affected if they eat heavy meals?",
+    "question_hi": "यदि किसी व्यक्ति का पित्ताशय शल्यचिकित्सा द्वारा निकाल दिया जाए, तो भारी भोजन करने पर किस पोषक तत्व का पाचन सबसे अधिक प्रभावित हो सकता है?",
+    "options_en": [
+      "Vitamins",
+      "Fats",
+      "Water",
+      "Mineral salts"
+    ],
+    "options_hi": [
+      "विटामिन",
+      "वसा",
+      "जल",
+      "खनिज लवण"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The gall bladder stores and concentrates bile; without it, concentrated bile is not readily available on demand to emulsify large quantities of fats.",
+    "explanation_hi": "पित्ताशय पित्त को संचित व सांद्रित करता है; इसके न होने पर अधिक वसा वाले भोजन के इमल्सीकरण में कठिनाई होती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which term denotes the final expulsion of undigested solid waste through the anus?",
+    "question_hi": "गुदा के माध्यम से अपचे ठोस अपशिष्ट को शरीर से बाहर निकालने की प्रक्रिया क्या कहलाती है?",
+    "options_en": [
+      "Egestion",
+      "Absorption",
+      "Ingestion",
+      "Emulsification"
+    ],
+    "options_hi": [
+      "बहिःक्षेपण (मल त्याग)",
+      "अवशोषण",
+      "अंतर्ग्रहण",
+      "इमल्सीकरण"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Egestion is the removal of undigested waste material from the body via the anus.",
+    "explanation_hi": "अपचे अपशिष्ट पदार्थ को गुदा द्वारा शरीर से बाहर निकालने की प्रक्रिया को बहिःक्षेपण कहते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the first step in all pathways of glucose breakdown, converting 6-carbon glucose into a 3-carbon molecule called pyruvate?",
+    "question_hi": "ग्लूकोज के विखंडन के सभी पथों में पहला चरण कौन सा है, जिसमें 6-कार्बन वाला ग्लूकोज 3-कार्बन वाले पायरुवेट में टूटता है?",
+    "options_en": [
+      "Glycolysis in the cytoplasm",
+      "Krebs cycle in mitochondria",
+      "Fermentation in chloroplasts",
+      "Photolysis in stomata"
+    ],
+    "options_hi": [
+      "कोशिकाद्रव्य में ग्लाइकोलाइसिस",
+      "माइटोकॉन्ड्रिया में क्रेब्स चक्र",
+      "हरितलवक में किण्वन",
+      "रंध्रों में प्रकाश-अपघटन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The first step is the breakdown of 6-carbon glucose into two 3-carbon pyruvate molecules, which takes place in the cytoplasm.",
+    "explanation_hi": "प्रथम चरण में 6-कार्बन वाला ग्लूकोज अणु कोशिकाद्रव्य (साइटोप्लाज्म) में 3-कार्बन वाले पायरुवेट अणु में टूटता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In yeast, what are the end products of anaerobic breakdown of pyruvate?",
+    "question_hi": "यीस्ट में पायरुवेट के अवायवीय (ऑक्सीजन की अनुपस्थिति में) विखंडन के अंतिम उत्पाद क्या होते हैं?",
+    "options_en": [
+      "Lactic acid and water",
+      "Acetic acid and nitrogen",
+      "Methanol and oxygen",
+      "Ethanol, carbon dioxide, and energy"
+    ],
+    "options_hi": [
+      "लैक्टिक अम्ल और जल",
+      "एसिटिक अम्ल और नाइट्रोजन",
+      "मेथेनॉल और ऑक्सीजन",
+      "इथेनॉल, कार्बन डाइऑक्साइड और ऊर्जा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "During fermentation in yeast (absence of oxygen), pyruvate is converted into ethanol (2-carbon), carbon dioxide, and energy.",
+    "explanation_hi": "यीस्ट में किण्वन (ऑक्सीजन की अनुपस्थिति) के दौरान पायरुवेट से इथेनॉल (2-कार्बन), कार्बन डाइऑक्साइड और ऊर्जा बनती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why do athletes sometimes experience sudden muscle cramps during vigorous exercise?",
+    "question_hi": "तीव्र व्यायाम या दौड़ के दौरान खिलाड़ियों की मांसपेशियों में अचानक ऐंठन (क्रैम्प) क्यों हो जाती है?",
+    "options_en": [
+      "Due to accumulation of ethanol in muscles",
+      "Due to excessive ATP synthesis",
+      "Due to formation of lactic acid from pyruvate during lack of oxygen",
+      "Due to overproduction of bile"
+    ],
+    "options_hi": [
+      "मांसपेशियों में इथेनॉल जमा होने के कारण",
+      "अत्यधिक ATP संश्लेषण के कारण",
+      "ऑक्सीजन के अभाव में पायरुवेट से लैक्टिक अम्ल बनने के कारण",
+      "पित्त के अधिक निर्माण के कारण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "When muscle cells lack sufficient oxygen during intense activity, pyruvate is converted into 3-carbon lactic acid, whose buildup causes muscle cramps.",
+    "explanation_hi": "तीव्र व्यायाम में मांसपेशियों को पर्याप्त ऑक्सीजन न मिलने पर पायरुवेट 3-कार्बन वाले लैक्टिक अम्ल में बदल जाता है, जिससे ऐंठन होती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Where does the aerobic breakdown of pyruvate into carbon dioxide, water, and large amounts of energy occur?",
+    "question_hi": "ऑक्सीजन की उपस्थिति में पायरुवेट का कार्बन डाइऑक्साइड, जल और अधिक ऊर्जा में विखंडन कोशिका के किस भाग में होता है?",
+    "options_en": [
+      "Cytoplasm",
+      "Mitochondria",
+      "Nucleus",
+      "Lysosome"
+    ],
+    "options_hi": [
+      "कोशिकाद्रव्य",
+      "माइटोकॉन्ड्रिया",
+      "केंद्रक",
+      "लाइसोसोम"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Aerobic breakdown of pyruvate takes place inside mitochondria, yielding CO2, H2O, and much greater energy than anaerobic pathways.",
+    "explanation_hi": "पायरुवेट का वायवीय विखंडन माइटोकॉन्ड्रिया में होता है जिससे CO2, जल और बहुत अधिक ऊर्जा उत्पन्न होती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How many carbon atoms are present in pyruvate and lactic acid molecules respectively?",
+    "question_hi": "पायरुवेट और लैक्टिक अम्ल के अणुओं में क्रमशः कितने कार्बन परमाणु होते हैं?",
+    "options_en": [
+      "6 and 2",
+      "3 and 3",
+      "2 and 3",
+      "4 and 6"
+    ],
+    "options_hi": [
+      "6 और 2",
+      "3 और 3",
+      "2 और 3",
+      "4 और 6"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Glucose has 6 carbon atoms; it breaks into 3-carbon pyruvate, and in muscle cells during oxygen shortage, pyruvate forms 3-carbon lactic acid.",
+    "explanation_hi": "ग्लूकोज (6 कार्बन) से 3-कार्बन वाला पायरुवेट बनता है और ऑक्सीजन की कमी में मांसपेशियों में इससे 3-कार्बन वाला लैक्टिक अम्ल बनता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which molecule is known as the 'energy currency' for most cellular processes?",
+    "question_hi": "अधिकांश कोशिकीय प्रक्रमों के लिए 'ऊर्जा मुद्रा' (Energy currency) के रूप में किसे जाना जाता है?",
+    "options_en": [
+      "ATP (Adenosine Triphosphate)",
+      "DNA",
+      "NADPH",
+      "Haemoglobin"
+    ],
+    "options_hi": [
+      "एटीपी (ATP - एडीनोसिन ट्राइफॉस्फेट)",
+      "डीएनए (DNA)",
+      "एनएडीपीएच (NADPH)",
+      "हीमोग्लोबिन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Energy released during cellular respiration is immediately used to synthesize ATP from ADP and inorganic phosphate; ATP fuels cellular activities.",
+    "explanation_hi": "कोशिकीय श्वसन से मुक्त ऊर्जा का उपयोग ADP और अकार्बनिक फॉस्फेट से ATP बनाने में होता है; इसे कोशिका की ऊर्जा मुद्रा कहते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Approximately how much energy is released when the terminal phosphate linkage in ATP is broken using water?",
+    "question_hi": "जल के उपयोग से ATP के अंतस्थ फॉस्फेट बंध के टूटने पर लगभग कितनी ऊर्जा मुक्त होती है?",
+    "options_en": [
+      "3.05 kJ/mol",
+      "0.305 kJ/mol",
+      "305 kJ/mol",
+      "30.5 kJ/mol"
+    ],
+    "options_hi": [
+      "3.05 kJ/mol",
+      "0.305 kJ/mol",
+      "305 kJ/mol",
+      "30.5 kJ/mol"
+    ],
+    "correct_index": 3,
+    "explanation_en": "According to NCERT, breaking the terminal phosphate linkage in ATP using water releases energy equivalent to 30.5 kJ/mol.",
+    "explanation_hi": "एनसीईआरटी के अनुसार जल की सहायता से ATP के अंतस्थ फॉस्फेट सहलग्नता के टूटने पर 30.5 kJ/mol के तुल्य ऊर्जा मुक्त होती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In an activity where fruit juice or sugar solution is mixed with yeast in a test tube and the gas evolved is passed through freshly prepared lime water, what happens to the lime water?",
+    "question_hi": "एक क्रियाकलाप में फलों के रस या चीनी के घोल में यीस्ट मिलाने पर निकलने वाली गैस को ताजे चूने के पानी से प्रवाहित करने पर चूने का पानी कैसा हो जाता है?",
+    "options_en": [
+      "It turns bright pink",
+      "It freezes immediately",
+      "It turns milky due to CO2",
+      "It turns blue-black"
+    ],
+    "options_hi": [
+      "चमकीला गुलाबी हो जाता है",
+      "तुरंत जम जाता है",
+      "CO2 के कारण दूधिया हो जाता है",
+      "नीला-काला हो जाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Yeast performs fermentation, releasing carbon dioxide gas, which turns freshly prepared lime water milky by forming insoluble calcium carbonate.",
+    "explanation_hi": "यीस्ट किण्वन द्वारा CO2 गैस मुक्त करता है, जो ताजे चूने के पानी (Ca(OH)2) से अभिक्रिया कर उसे दूधिया कर देती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why does exhaled air turn lime water milky much faster than atmospheric air pumped using a pichkari (syringe)?",
+    "question_hi": "पिचकारी (सिरिंज) से सामान्य वायु की तुलना में मुंह से छोड़ी गई श्वास की वायु चूने के पानी को बहुत जल्दी दूधिया क्यों कर देती है?",
+    "options_en": [
+      "Exhaled air contains more nitrogen",
+      "Atmospheric air has no gases",
+      "Exhaled air contains a much higher percentage of carbon dioxide",
+      "Exhaled air contains ethanol"
+    ],
+    "options_hi": [
+      "छोड़ी गई वायु में नाइट्रोजन अधिक होती है",
+      "वायुमंडलीय हवा में कोई गैस नहीं होती",
+      "छोड़ी गई वायु में कार्बन डाइऑक्साइड का प्रतिशत बहुत अधिक होता है",
+      "छोड़ी गई वायु में इथेनॉल होता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Atmospheric air contains only about 0.03–0.04% CO2, whereas exhaled air from respiration contains roughly 4% CO2.",
+    "explanation_hi": "वायुमंडलीय हवा में CO2 लगभग 0.03-0.04% होती है, जबकि श्वसन के बाद छोड़ी गई हवा में CO2 लगभग 4% होने से चूने का पानी शीघ्र दूधिया होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which comparison between aerobic and anaerobic respiration is correct?",
+    "question_hi": "वायवीय और अवायवीय श्वसन के बीच कौन सी तुलना सही है?",
+    "options_en": [
+      "Anaerobic respiration releases more energy than aerobic respiration",
+      "Aerobic respiration occurs in presence of oxygen and releases much more energy",
+      "Aerobic respiration produces ethanol in humans",
+      "Anaerobic respiration occurs inside mitochondria"
+    ],
+    "options_hi": [
+      "अवायवीय श्वसन वायवीय से अधिक ऊर्जा देता है",
+      "वायवीय श्वसन ऑक्सीजन की उपस्थिति में होता है और बहुत अधिक ऊर्जा मुक्त करता है",
+      "वायवीय श्वसन से मनुष्यों में इथेनॉल बनता है",
+      "अवायवीय श्वसन माइटोकॉन्ड्रिया के भीतर होता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Complete oxidation of glucose in aerobic respiration (requiring O2 and mitochondria) releases vastly more energy than incomplete anaerobic breakdown.",
+    "explanation_hi": "वायवीय श्वसन ऑक्सीजन की उपस्थिति में माइटोकॉन्ड्रिया में होता है और ग्लूकोज के पूर्ण ऑक्सीकरण से बहुत अधिक ऊर्जा देता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which cellular activities are driven by ATP produced during respiration?",
+    "question_hi": "श्वसन के दौरान बने ATP का उपयोग किन कोशिकीय कार्यों के लिए किया जाता है?",
+    "options_en": [
+      "Contraction of muscles, protein synthesis, and conduction of nervous impulses",
+      "Only digestion in the stomach lumen",
+      "Evaporation of sweat outside skin",
+      "Passive diffusion across dead xylem vessels"
+    ],
+    "options_hi": [
+      "पेशियों के सिकुड़ने, प्रोटीन संश्लेषण तथा तंत्रिका आवेग के संचरण में",
+      "केवल आमाशय की गुहा में पाचन में",
+      "त्वचा के बाहर पसीने के वाष्पीकरण में",
+      "मृत जाइलम में निष्क्रिय विसरण में"
+    ],
+    "correct_index": 0,
+    "explanation_en": "ATP fuels endothermic cellular processes such as muscle contraction, protein synthesis, nerve impulse conduction, and many others.",
+    "explanation_hi": "ATP का उपयोग पेशियों के संकुचन, प्रोटीन संश्लेषण, तंत्रिका आवेग संचरण जैसे अनेक ऊर्जा-शोषी कोशिकीय प्रक्रमों में होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why is glycolysis called a common pathway in both aerobic and anaerobic organisms?",
+    "question_hi": "वायवीय और अवायवीय दोनों प्रकार के जीवों में ग्लाइकोलाइसिस को एक उभयनिष्ठ (सामान्य) पथ क्यों कहा जाता है?",
+    "options_en": [
+      "Because both require haemoglobin",
+      "Because both take place inside chloroplasts",
+      "Because both produce lactic acid",
+      "Because both convert glucose to pyruvate in cytoplasm without needing oxygen"
+    ],
+    "options_hi": [
+      "क्योंकि दोनों को हीमोग्लोबिन की आवश्यकता होती है",
+      "क्योंकि दोनों हरितलवक में होते हैं",
+      "क्योंकि दोनों लैक्टिक अम्ल बनाते हैं",
+      "क्योंकि दोनों में बिना ऑक्सीजन के कोशिकाद्रव्य में ग्लूकोज से पायरुवेट बनता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The breakdown of glucose to pyruvate in the cytoplasm does not depend on oxygen and is common to both aerobic and anaerobic respiration.",
+    "explanation_hi": "कोशिकाद्रव्य में ग्लूकोज का पायरुवेट में टूटना ऑक्सीजन पर निर्भर नहीं करता और वायवीय तथा अवायवीय दोनों श्वसन में समान होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which gas is released during fermentation in dough making (bread rising)?",
+    "question_hi": "ब्रेड या डबलरोटी बनाने में आटे के किण्वन के दौरान कौन सी गैस निकलती है जिससे वह फूलता है?",
+    "options_en": [
+      "Oxygen",
+      "Hydrogen",
+      "Nitrogen",
+      "Carbon dioxide"
+    ],
+    "options_hi": [
+      "ऑक्सीजन",
+      "हाइड्रोजन",
+      "नाइट्रोजन",
+      "कार्बन डाइऑक्साइड"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Yeast respires anaerobically to produce ethanol and carbon dioxide; trapped CO2 bubbles make dough spongy and fluffy.",
+    "explanation_hi": "यीस्ट के अवायवीय श्वसन (किण्वन) से इथेनॉल और कार्बन डाइऑक्साइड बनती है; यही CO2 आटे को स्पंजी और फूला हुआ बनाती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How is ATP synthesized inside the cell from ADP?",
+    "question_hi": "कोशिका के भीतर ADP से ATP का संश्लेषण कैसे होता है?",
+    "options_en": [
+      "ADP + O2 -> ATP",
+      "ADP - Phosphate -> ATP",
+      "ADP + Inorganic phosphate (P) + Energy -> ATP",
+      "ADP + Glucose -> ATP"
+    ],
+    "options_hi": [
+      "ADP + O2 -> ATP",
+      "ADP - फॉस्फेट -> ATP",
+      "ADP + अकार्बनिक फॉस्फेट (P) + ऊर्जा -> ATP",
+      "ADP + ग्लूकोज -> ATP"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Energy released in respiration drives the endothermic reaction combining ADP with an inorganic phosphate group to form ATP.",
+    "explanation_hi": "श्वसन से मुक्त ऊर्जा द्वारा ADP में एक अकार्बनिक फॉस्फेट जुड़कर ATP बनता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which organelle is known as the 'powerhouse of the cell' because maximum ATP is generated there?",
+    "question_hi": "किस कोशिकांग को 'कोशिका का ऊर्जा गृह' कहा जाता है क्योंकि वहां सर्वाधिक ATP बनता है?",
+    "options_en": [
+      "Golgi body",
+      "Mitochondrion",
+      "Vacuole",
+      "Endoplasmic reticulum"
+    ],
+    "options_hi": [
+      "गॉल्जीकाय",
+      "माइटोकॉन्ड्रिया",
+      "रिक्तिका",
+      "अंतर्द्रव्यी जालिका"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Aerobic oxidation of pyruvate occurs inside mitochondria, generating the bulk of cellular ATP.",
+    "explanation_hi": "माइटोकॉन्ड्रिया में पायरुवेट का वायवीय ऑक्सीकरण होकर सर्वाधिक ATP बनता है, इसलिए इसे कोशिका का ऊर्जा गृह कहते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How many ATP molecules are net-produced during complete aerobic respiration of one molecule of glucose compared to anaerobic respiration (2 ATP)?",
+    "question_hi": "अवायवीय श्वसन (2 ATP) की तुलना में एक ग्लूकोज अणु के पूर्ण वायवीय श्वसन से लगभग कितने ATP अणु बनते हैं?",
+    "options_en": [
+      "38 ATP (36–38 ATP)",
+      "4 ATP",
+      "1 ATP",
+      "100 ATP"
+    ],
+    "options_hi": [
+      "38 ATP (36-38 ATP)",
+      "4 ATP",
+      "1 ATP",
+      "100 ATP"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Complete aerobic respiration yields 36–38 ATP per glucose molecule, far exceeding the 2 ATP yielded by anaerobic respiration.",
+    "explanation_hi": "एक ग्लूकोज अणु के पूर्ण वायवीय श्वसन में लगभग 38 ATP (36-38 ATP) बनते हैं, जबकि अवायवीय श्वसन में केवल 2 ATP बनते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which type of chemical reaction in a cell uses ATP directly to proceed?",
+    "question_hi": "कोशिका में किस प्रकार की अभिक्रियाएं सीधे ATP की ऊर्जा का उपयोग करके संपन्न होती हैं?",
+    "options_en": [
+      "Endothermic processes",
+      "Spontaneous cooling",
+      "Rusting of iron",
+      "Nuclear fission"
+    ],
+    "options_hi": [
+      "ऊष्माशोषी (एंडोथर्मिक) प्रक्रम",
+      "स्वतः शीतलन",
+      "लोहे में जंग लगना",
+      "नाभिकीय विखंडन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "As stated in NCERT, ATP is used as fuel to drive endothermic processes inside cells.",
+    "explanation_hi": "कोशिका के अंदर होने वाले विभिन्न ऊष्माशोषी प्रक्रमों को चलाने के लिए ATP का ईंधन के रूप में उपयोग होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "During oxygen shortage in human muscle cells, pyruvate acts as an electron acceptor and reduces to:",
+    "question_hi": "मानव मांसपेशियों की कोशिकाओं में ऑक्सीजन की कमी होने पर पायरुवेट किसमें परिवर्तित हो जाता है?",
+    "options_en": [
+      "Ethanol",
+      "Uric acid",
+      "Citric acid",
+      "Lactic acid"
+    ],
+    "options_hi": [
+      "इथेनॉल",
+      "यूरिक अम्ल",
+      "सिट्रिक अम्ल",
+      "लैक्टिक अम्ल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In lack of oxygen in muscle cells, 3-carbon pyruvate is converted into 3-carbon lactic acid and small energy.",
+    "explanation_hi": "मांसपेशियों में ऑक्सीजन के अभाव में पायरुवेट से लैक्टिक अम्ल और थोड़ी ऊर्जा बनती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why does massaging or taking a hot water bath relieve muscle cramps after heavy exercise?",
+    "question_hi": "भारी व्यायाम के बाद मांसपेशियों की ऐंठन में मालिश करने या गर्म पानी से नहाने पर आराम क्यों मिलता है?",
+    "options_en": [
+      "It turns lactic acid into ethanol",
+      "It stops cellular respiration",
+      "It improves blood circulation, supplying oxygen to break down accumulated lactic acid",
+      "It cools down blood platelets"
+    ],
+    "options_hi": [
+      "यह लैक्टिक अम्ल को इथेनॉल में बदलता है",
+      "यह कोशिकीय श्वसन रोक देता है",
+      "यह रक्त परिसंचरण बढ़ाता है जिससे ऑक्सीजन पहुंचकर संचित लैक्टिक अम्ल को तोड़ती है",
+      "यह प्लेटलेट्स को ठंडा करता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Improved blood circulation supplies oxygen to muscle cells, allowing complete breakdown of accumulated lactic acid into CO2 and water.",
+    "explanation_hi": "गर्म पानी या मालिश से रक्त संचार बढ़ता है, जिससे ऑक्सीजन की आपूर्ति सुधरती है और जमा हुआ लैक्टिक अम्ल CO2 तथा जल में टूट जाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In which organisms does respiration take place exclusively in the absence of oxygen in certain conditions, yielding ethanol?",
+    "question_hi": "किस जीव में ऑक्सीजन की अनुपस्थिति में श्वसन से इथेनॉल बनता है?",
+    "options_en": [
+      "Human muscle cells",
+      "Yeast",
+      "Earthworm",
+      "Mango tree leaves"
+    ],
+    "options_hi": [
+      "मानव पेशी कोशिकाएं",
+      "यीस्ट",
+      "केंचुआ",
+      "आम के पेड़ की पत्तियां"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Yeast converts pyruvate into ethanol and CO2 in the absence of oxygen during fermentation.",
+    "explanation_hi": "यीस्ट में ऑक्सीजन की अनुपस्थिति में किण्वन द्वारा पायरुवेट से इथेनॉल और CO2 बनते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "During the night, when photosynthesis is not occurring in plants, what is the major gas exchange event taking place?",
+    "question_hi": "रात्रि के समय, जब पौधों में प्रकाश संश्लेषण नहीं हो रहा होता है, तब गैसों के आदान-प्रदान की मुख्य क्रिया क्या होती है?",
+    "options_en": [
+      "CO2 is taken in and O2 is released",
+      "CO2 elimination is the major exchange activity",
+      "Only nitrogen is absorbed",
+      "No respiration occurs at night"
+    ],
+    "options_hi": [
+      "CO2 अंदर ली जाती है और O2 बाहर निकलती है",
+      "CO2 का निष्कासन मुख्य विनिमय क्रिया होती है",
+      "केवल नाइट्रोजन अवशोषित होती है",
+      "रात में कोई श्वसन नहीं होता"
+    ],
+    "correct_index": 1,
+    "explanation_en": "At night, photosynthesis stops, so CO2 produced by respiration is not used up; therefore CO2 elimination becomes the major exchange activity.",
+    "explanation_hi": "रात्रि में प्रकाश संश्लेषण न होने के कारण श्वसन में बनी CO2 का उपयोग नहीं होता, अतः कार्बन डाइऑक्साइड का निष्कासन मुख्य क्रिया होती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "During the daytime in plants, why is there generally no net release of CO2 into the atmosphere?",
+    "question_hi": "दिन के समय पौधों से सामान्यतः वायुमंडल में CO2 का शुद्ध निष्कासन क्यों नहीं होता?",
+    "options_en": [
+      "CO2 generated during respiration is used up for photosynthesis",
+      "Plants stop respiring during the day",
+      "Stomata remain permanently sealed in daytime",
+      "Roots absorb all respiratory CO2"
+    ],
+    "options_hi": [
+      "श्वसन में उत्पन्न CO2 प्रकाश संश्लेषण में प्रयुक्त हो जाती है",
+      "पौधे दिन में श्वसन बंद कर देते हैं",
+      "दिन में रंध्र हमेशा बंद रहते हैं",
+      "जड़ें श्वसन की सारी CO2 सोख लेती हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "CO2 produced during daytime respiration is directly consumed by chloroplasts for photosynthesis, and oxygen release becomes the major net event.",
+    "explanation_hi": "दिन में श्वसन द्वारा उत्पन्न CO2 प्रकाश संश्लेषण में उपयोग हो जाती है, इसलिए दिन में ऑक्सीजन निकलना मुख्य घटना होती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why is the rate of breathing in aquatic organisms much faster than in terrestrial organisms?",
+    "question_hi": "जलीय जीवों में श्वास लेने की दर स्थलीय जीवों की तुलना में बहुत तेज क्यों होती है?",
+    "options_en": [
+      "Aquatic animals need more ATP per gram than birds",
+      "Fish have lungs instead of gills",
+      "Water blocks diffusion completely",
+      "The amount of dissolved oxygen in water is fairly low compared to oxygen in air"
+    ],
+    "options_hi": [
+      "जलीय जंतुओं को पक्षियों से अधिक ATP चाहिए",
+      "मछलियों में गलफड़ों के बजाय फेफड़े होते हैं",
+      "जल विसरण को पूरी तरह रोक देता है",
+      "जल में घुली हुई ऑक्सीजन की मात्रा वायु में ऑक्सीजन की तुलना में काफी कम होती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Since dissolved oxygen concentration in water is much lower than atmospheric oxygen (~21%), aquatic organisms like fishes must breathe faster to obtain sufficient O2.",
+    "explanation_hi": "जल में विलेय ऑक्सीजन की मात्रा वायु की तुलना में बहुत कम होती है, इसलिए पर्याप्त ऑक्सीजन प्राप्त करने हेतु जलीय जीव तेजी से श्वास लेते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "How do fishes take in dissolved oxygen from water?",
+    "question_hi": "मछलियां जल में घुली ऑक्सीजन किस प्रकार ग्रहण करती हैं?",
+    "options_en": [
+      "Through stomata on fins",
+      "Through dry scales on the tail",
+      "By taking water through mouth and forcing it past gills where blood absorbs dissolved O2",
+      "By swallowing air bubbles at the ocean floor"
+    ],
+    "options_hi": [
+      "पंखों पर मौजूद रंध्रों से",
+      "पूंछ के सूखे शल्कों द्वारा",
+      "मुंह से जल लेकर उसे क्लोम (गलफड़ों) तक पहुंचाकर, जहां रक्त घुली हुई ऑक्सीजन अवशोषित करता है",
+      "समुद्र तल पर हवा के बुलबुले निगलकर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Fishes take water in through their mouths and force it over the gill filaments, which are richly supplied with blood capillaries to absorb dissolved oxygen.",
+    "explanation_hi": "मछलियां मुंह द्वारा जल अंदर लेती हैं और उसे क्लोम (गिल्स) के पास भेजती हैं, जहां रक्त द्वारा घुली हुई ऑक्सीजन अवशोषित कर ली जाती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What filters dust and other impurities from air entering the human nostrils?",
+    "question_hi": "मानव नासिका द्वार से प्रवेश करने वाली वायु से धूल और अशुद्धियों को कौन छानता है?",
+    "options_en": [
+      "Alveoli and haemoglobin",
+      "Rings of cartilage in trachea",
+      "Fine hairs and mucus lining the nasal passage",
+      "Villi in the pharynx"
+    ],
+    "options_hi": [
+      "कूपिका और हीमोग्लोबिन",
+      "श्वास नली में उपास्थि के वलय",
+      "नासामार्ग में उपस्थित महीन बाल और श्लेष्मा",
+      "ग्रसनी में दीर्घरोम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Fine hairs and sticky mucus lining the nasal passage trap dust particles and microbes, cleaning and warming the inhaled air.",
+    "explanation_hi": "नासामार्ग में मौजूद महीन बाल और श्लेष्मा (म्यूकस) वायु में उपस्थित धूल व अशुद्धियों को छानकर साफ करते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why are rings of cartilage present in the human throat / trachea (windpipe)?",
+    "question_hi": "मानव के कंठ / श्वास नली (ट्रैकिया) में उपास्थि के वलय (छल्ले) क्यों उपस्थित होते हैं?",
+    "options_en": [
+      "To produce digestive enzymes",
+      "To ensure that the air-passage does not collapse when there is less air in it",
+      "To pump blood to the brain",
+      "To store excess oxygen"
+    ],
+    "options_hi": [
+      "पाचक एंजाइम बनाने के लिए",
+      "यह सुनिश्चित करने के लिए कि कम वायु होने पर भी वायु-मार्ग निपटे (सिकुड़े) नहीं",
+      "मस्तिष्क तक रक्त पंप करने के लिए",
+      "अतिरिक्त ऑक्सीजन संचित करने के लिए"
+    ],
+    "correct_index": 1,
+    "explanation_en": "C-shaped rings of cartilage keep the trachea open and prevent the air passage from collapsing during inhalation or low air pressure.",
+    "explanation_hi": "उपास्थि के वलय श्वास नली को सहारा देते हैं ताकि वायु कम होने पर भी श्वास मार्ग बंद या संकुचित न हो।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are the balloon-like structures at the terminal ends of bronchioles inside the human lungs where gas exchange occurs?",
+    "question_hi": "मानव फेफड़ों के भीतर श्वसनिकाओं (ब्रॉन्किओल्स) के अंतिम सिरे पर गुब्बारे जैसी संरचनाएं क्या कहलाती हैं जहां गैसों का विनिमय होता है?",
+    "options_en": [
+      "Alveoli",
+      "Nephrons",
+      "Villi",
+      "Glomeruli"
+    ],
+    "options_hi": [
+      "कूपिका (एल्वियोली)",
+      "वृक्काणु (नेफ्रॉन)",
+      "दीर्घरोम",
+      "केशिकागुच्छ"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Inside the lungs, the respiratory passage divides into smaller tubes terminating in balloon-like alveoli, which provide an extensive surface for gas exchange.",
+    "explanation_hi": "फेफड़ों के भीतर श्वसनी नलियां अंत में गुब्बारे जैसी कूपिकाओं (एल्वियोली) में खुलती हैं, जो गैसों के आदान-प्रदान हेतु विशाल सतह प्रदान करती हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What happens to the ribs and diaphragm when we breathe in (inhalation)?",
+    "question_hi": "जब हम श्वास अंदर लेते हैं (अंतःश्वसन), तो पसलियों और डायाफ्राम में क्या परिवर्तन होता है?",
+    "options_en": [
+      "Ribs move inward and diaphragm arches upward",
+      "Chest cavity shrinks to push air in",
+      "Ribs stay rigid and diaphragm relaxes downward",
+      "Ribs lift upward/outward and diaphragm flattens, enlarging the chest cavity"
+    ],
+    "options_hi": [
+      "पसलियां अंदर जाती हैं और डायाफ्राम ऊपर उठता है",
+      "वक्ष गुहा सिकुड़कर हवा अंदर खींचती है",
+      "पसलियां स्थिर रहती हैं और डायाफ्राम शिथिल हो जाता है",
+      "पसलियां ऊपर/बाहर उठती हैं और डायाफ्राम चपटा हो जाता है, जिससे वक्ष गुहा बड़ी हो जाती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "During inhalation, we lift our ribs and flatten our diaphragm; the chest cavity becomes larger and air is sucked into the lungs to fill the expanded alveoli.",
+    "explanation_hi": "अंतःश्वसन में पसलियां ऊपर उठती हैं और डायाफ्राम चपटा हो जाता है, जिससे वक्ष गुहा का आयतन बढ़ता है और वायु फेफड़ों में खिंच आती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the significance of the 'residual volume' of air always remaining in the lungs during the breathing cycle?",
+    "question_hi": "श्वास चक्र के दौरान फेफड़ों में सदैव बचे रहने वाले 'अवशिष्ट आयतन' (Residual volume) का क्या महत्व है?",
+    "options_en": [
+      "It prevents oxygen from dissolving in blood",
+      "It blocks dust from entering bronchi",
+      "It increases body weight",
+      "It gives sufficient time for oxygen to be absorbed and carbon dioxide to be released"
+    ],
+    "options_hi": [
+      "यह ऑक्सीजन को रक्त में घुलने से रोकता है",
+      "यह धूल को श्वसनी में जाने से रोकता है",
+      "यह शरीर का भार बढ़ाता है",
+      "यह ऑक्सीजन के अवशोषण और कार्बन डाइऑक्साइड के निष्कासन के लिए पर्याप्त समय प्रदान करता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Even after forceful exhalation, lungs retain a residual volume of air so there is continuous gas exchange and sufficient time for O2 absorption and CO2 release.",
+    "explanation_hi": "श्वास छोड़ने के बाद भी फेफड़ों में वायु का अवशिष्ट आयतन बना रहता है ताकि O2 के अवशोषण और CO2 के विमोचन के लिए पर्याप्त समय मिल सके।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why is diffusion alone insufficient to deliver oxygen from human lungs to body parts like the toes?",
+    "question_hi": "मनुष्य के फेफड़ों से पैर के अंगूठे जैसे दूरस्थ अंगों तक ऑक्सीजन पहुंचाने के लिए केवल विसरण ही पर्याप्त क्यों नहीं है?",
+    "options_en": [
+      "Lungs do not allow diffusion",
+      "Oxygen cannot diffuse through cell membranes",
+      "Diffusion would take roughly 3 years for an oxygen molecule to travel from lungs to toes",
+      "Toes do not need oxygen"
+    ],
+    "options_hi": [
+      "फेफड़ों में विसरण नहीं होता",
+      "ऑक्सीजन कोशिका झिल्ली से विसरित नहीं हो सकती",
+      "विसरण द्वारा फेफड़ों से पैर के अंगूठे तक ऑक्सीजन के एक अणु को पहुंचने में लगभग 3 वर्ष लगेंगे",
+      "पैर की अंगुलियों को ऑक्सीजन की जरूरत नहीं होती"
+    ],
+    "correct_index": 2,
+    "explanation_en": "NCERT notes that in a large human body, diffusion pressure alone cannot deliver O2 quickly—an O2 molecule would take ~3 years to diffuse from lungs to toes!",
+    "explanation_hi": "एनसीईआरटी के अनुसार केवल विसरण से फेफड़ों से पैर के अंगूठे तक ऑक्सीजन के अणु को पहुंचने में लगभग 3 वर्ष का समय लग जाएगा, इसलिए श्वसन वर्णक आवश्यक है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which respiratory pigment in human red blood corpuscles has a very high affinity for oxygen?",
+    "question_hi": "मानव लाल रक्त कणिकाओं (RBC) में पाया जाने वाला कौन सा श्वसन वर्णक ऑक्सीजन के लिए उच्च बंधुता रखता है?",
+    "options_en": [
+      "Melanin",
+      "Haemoglobin",
+      "Chlorophyll",
+      "Bilirubin"
+    ],
+    "options_hi": [
+      "मेलेनिन",
+      "हीमोग्लोबिन",
+      "क्लोरोफिल",
+      "बिलिरुबिन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Haemoglobin present in RBCs binds oxygen tightly in the lungs and releases it in tissues that are deficient in oxygen.",
+    "explanation_hi": "लाल रक्त कणिकाओं में उपस्थित हीमोग्लोबिन ऑक्सीजन से उच्च बंधुता रखता है और फेफड़ों से ऊतकों तक ऑक्सीजन का परिवहन करता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "How is carbon dioxide mostly transported in human blood from tissues back to the lungs?",
+    "question_hi": "मानव रक्त में ऊतकों से फेफड़ों तक कार्बन डाइऑक्साइड का परिवहन मुख्यतः किस रूप में होता है?",
+    "options_en": [
+      "Mostly in dissolved form in blood plasma (and bicarbonate)",
+      "As solid graphite particles",
+      "Only bound to white blood cells",
+      "Through lymphatic vessels as gas bubbles"
+    ],
+    "options_hi": [
+      "मुख्यतः रक्त प्लाज्मा में विलेय अवस्था में (बाइकार्बोनेट के रूप में भी)",
+      "ठोस ग्रेफाइट कणों के रूप में",
+      "केवल श्वेत रक्त कणिकाओं से जुड़कर",
+      "लसीका वाहिकाओं में गैस के बुलबुलों के रूप में"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Carbon dioxide is more soluble in water than oxygen is, so it is mostly transported in the dissolved form in our blood plasma.",
+    "explanation_hi": "कार्बन डाइऑक्साइड जल में ऑक्सीजन की अपेक्षा अधिक विलेय है, इसलिए इसका परिवहन मुख्यतः रक्त में विलेय अवस्था में होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What would be the total surface area if the human alveolar surface of both lungs were spread out flat?",
+    "question_hi": "यदि मानव के दोनों फेफड़ों की कूपिकाओं की सतह को फैला दिया जाए, तो यह लगभग कितना क्षेत्रफल घेर लेगी?",
+    "options_en": [
+      "About 80 square metres",
+      "About 8 square metres",
+      "About 1 square metre",
+      "About 800 square metres"
+    ],
+    "options_hi": [
+      "लगभग 80 वर्ग मीटर",
+      "लगभग 8 वर्ग मीटर",
+      "लगभग 1 वर्ग मीटर",
+      "लगभग 800 वर्ग मीटर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "NCERT states that if the alveolar surface were spread out, it would cover about 80 m², maximizing gas exchange efficiency.",
+    "explanation_hi": "एनसीईआरटी के अनुसार यदि कूपिकाओं की सतह को फैला दिया जाए तो यह लगभग 80 वर्ग मीटर क्षेत्र को ढक लेगी।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why does carbon monoxide (CO) inhalation cause severe suffocation and even death?",
+    "question_hi": "कार्बन मोनोऑक्साइड (CO) गैस सूंघने से गंभीर दम घुटना और मृत्यु तक क्यों हो सकती है?",
+    "options_en": [
+      "It freezes the diaphragm",
+      "It turns blood glucose into ethanol",
+      "It dissolves lung alveoli",
+      "Haemoglobin has much higher affinity for CO than O2, blocking oxygen transport"
+    ],
+    "options_hi": [
+      "यह डायाफ्राम को जमा देती है",
+      "यह रक्त ग्लूकोज को इथेनॉल में बदल देती है",
+      "यह फेफड़ों की कूपिकाओं को घोल देती है",
+      "हीमोग्लोबिन की बंधुता O2 की तुलना में CO के प्रति बहुत अधिक होती है, जिससे ऑक्सीजन परिवहन रुक जाता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Carbon monoxide binds irreversibly/strongly to haemoglobin forming carboxyhaemoglobin, depriving body tissues of oxygen.",
+    "explanation_hi": "कार्बन मोनोऑक्साइड हीमोग्लोबिन से ऑक्सीजन की तुलना में कहीं अधिक तेजी से जुड़कर कार्बोक्सीहीमोग्लोबिन बनाती है और ऑक्सीजन परिवहन बाधित करती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In what sequence does inhaled air travel through the human respiratory tract to reach the site of gas exchange?",
+    "question_hi": "मानव श्वसन तंत्र में अंतःश्वसित वायु गैसों के विनिमय स्थल तक किस सही क्रम में पहुंचती है?",
+    "options_en": [
+      "Nostrils -> Trachea -> Pharynx -> Larynx -> Alveoli",
+      "Mouth -> Oesophagus -> Bronchi -> Alveoli",
+      "Nostrils -> Pharynx -> Larynx -> Trachea -> Bronchi -> Bronchioles -> Alveoli",
+      "Nostrils -> Bronchioles -> Trachea -> Alveoli"
+    ],
+    "options_hi": [
+      "नासाद्वार -> श्वास नली -> ग्रसनी -> कंठ -> कूपिका",
+      "मुख -> ग्रसिका -> श्वसनी -> कूपिका",
+      "नासाद्वार -> ग्रसनी -> कंठ -> श्वास नली -> श्वसनी -> श्वसनिकाएं -> कूपिका",
+      "नासाद्वार -> श्वसनिकाएं -> श्वास नली -> कूपिका"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Air enters nostrils, passes through pharynx and larynx into trachea, then divides into bronchi, bronchioles, and ends in alveoli.",
+    "explanation_hi": "वायु नासाद्वार से ग्रसनी, कंठ, श्वास नली, श्वसनी और श्वसनिकाओं से होते हुए कूपिकाओं (एल्वियोली) तक पहुंचती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which structure acts as a common passage for both food and air in the upper throat?",
+    "question_hi": "ऊपरी गले में कौन सी संरचना भोजन और वायु दोनों के लिए एक उभयनिष्ठ मार्ग (कॉमन पैसेज) के रूप में कार्य करती है?",
+    "options_en": [
+      "Larynx",
+      "Pharynx",
+      "Trachea",
+      "Bronchus"
+    ],
+    "options_hi": [
+      "कंठ (लैरिंक्स)",
+      "ग्रसनी (फैरिंक्स)",
+      "श्वास नली (ट्रैकिया)",
+      "श्वसनी (ब्रॉन्कस)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The pharynx is the common chamber behind the nasal and oral cavities through which both air and food pass.",
+    "explanation_hi": "ग्रसनी (फैरिंक्स) नासागुहा और मुखगुहा के पीछे स्थित वायु व भोजन दोनों का उभयनिष्ठ मार्ग है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "How do gaseous exchanges occur in the woody stems of large plants?",
+    "question_hi": "बड़े वृक्षों के काष्ठीय तनों में गैसों का आदान-प्रदान किन संरचनाओं द्वारा होता है?",
+    "options_en": [
+      "Guard cells",
+      "Lenticels",
+      "Root caps",
+      "Xylem vessels"
+    ],
+    "options_hi": [
+      "द्वार कोशिकाएं",
+      "वातरंध्र (लेंटिसेल्स)",
+      "मूलगोप",
+      "जाइलम वाहिकाएं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In older woody stems, tiny pores in the bark called lenticels allow gaseous exchange with living cells beneath.",
+    "explanation_hi": "पुराने काष्ठीय तनों की छाल में पाए जाने वाले सूक्ष्म छिद्रों को वातरंध्र (लेंटिसेल्स) कहते हैं, जिनसे गैसों का विनिमय होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why are plant respiration rates much slower than those of animals?",
+    "question_hi": "पौधों में श्वसन की दर जंतुओं की तुलना में बहुत धीमी क्यों होती है?",
+    "options_en": [
+      "Plants lack locomotion, have large intercellular air spaces, and each part takes care of its own gas exchange",
+      "Plants have no mitochondria",
+      "Plants do not need ATP",
+      "Plant cells are completely impermeable to oxygen"
+    ],
+    "options_hi": [
+      "पौधों में प्रचलन नहीं होता, बड़े अंतराकोशिकीय अवकाश होते हैं और प्रत्येक भाग अपनी गैस आवश्यकता की पूर्ति स्वयं करता है",
+      "पौधों में माइटोकॉन्ड्रिया नहीं होते",
+      "पौधों को ATP की आवश्यकता नहीं होती",
+      "पादप कोशिकाएं ऑक्सीजन के लिए अपारगम्य होती हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Plants are stationary and require less energy; large intercellular spaces ensure cells are close to air, keeping transport distances short and respiration slow.",
+    "explanation_hi": "पौधे स्थिर रहते हैं, अतः उन्हें कम ऊर्जा चाहिए; बड़े अंतराकोशिकीय अवकाशों के कारण प्रत्येक भाग अपने स्तर पर गैस विनिमय कर लेता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the normal resting breathing rate of a healthy adult human?",
+    "question_hi": "एक स्वस्थ वयस्क मनुष्य की विश्राम अवस्था में सामान्य श्वसन दर (प्रति मिनट) लगभग कितनी होती है?",
+    "options_en": [
+      "2–4 times per minute",
+      "120 times per minute",
+      "72 times per minute",
+      "12–16 (or 15–18) times per minute"
+    ],
+    "options_hi": [
+      "2-4 बार प्रति मिनट",
+      "120 बार प्रति मिनट",
+      "72 बार प्रति मिनट",
+      "12-16 (या 15-18) बार प्रति मिनट"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A healthy adult human at rest breathes about 12–18 times per minute (whereas heartbeat is around 72 beats per minute).",
+    "explanation_hi": "एक स्वस्थ वयस्क मनुष्य विश्राम में प्रति मिनट लगभग 12-16 (या 15-18) बार सांस लेता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which organ is known as the 'voice box' in the human respiratory system?",
+    "question_hi": "मानव श्वसन तंत्र में किस अंग को 'स्वर यंत्र' (Voice box) कहा जाता है?",
+    "options_en": [
+      "Pharynx",
+      "Alveolus",
+      "Larynx",
+      "Diaphragm"
+    ],
+    "options_hi": [
+      "ग्रसनी",
+      "कूपिका",
+      "कंठ (लैरिंक्स)",
+      "डायाफ्राम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The larynx contains vocal cords that vibrate as air passes through them, producing sound.",
+    "explanation_hi": "कंठ (लैरिंक्स) में स्वर रज्जु होते हैं जो वायु के गुजरने पर कंपन कर ध्वनि उत्पन्न करते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which fluid connective tissue transports food, carbon dioxide, and nitrogenous wastes in dissolved form in humans?",
+    "question_hi": "मनुष्य में कौन सा तरल भाग भोजन, कार्बन डाइऑक्साइड और नाइट्रोजनी वर्ज्य पदार्थों का विलीन रूप में वहन करता है?",
+    "options_en": [
+      "Blood platelets",
+      "White blood cells",
+      "Blood plasma",
+      "Bile juice"
+    ],
+    "options_hi": [
+      "रक्त प्लेटलेट्स",
+      "श्वेत रक्त कणिकाएं",
+      "रक्त प्लाज्मा",
+      "पित्त रस"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Blood consists of a fluid medium called plasma in which cells are suspended; plasma transports food, CO2, salts, and nitrogenous wastes in dissolved form.",
+    "explanation_hi": "रक्त के तरल माध्यम को प्लाज्मा कहते हैं, जिसमें कोशिकाएं निलंबित रहती हैं; प्लाज्मा भोजन, CO2 तथा नाइट्रोजनी अपशिष्ट का विलीन रूप में वहन करता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "How many chambers are present in the human heart?",
+    "question_hi": "मानव हृदय में कितने कोष्ठ (कक्ष) होते हैं?",
+    "options_en": [
+      "2 chambers",
+      "4 chambers",
+      "3 chambers",
+      "6 chambers"
+    ],
+    "options_hi": [
+      "2 कोष्ठ",
+      "4 कोष्ठ",
+      "3 कोष्ठ",
+      "6 कोष्ठ"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The human heart has four chambers: two upper receiving chambers (left and right atria) and two lower pumping chambers (left and right ventricles).",
+    "explanation_hi": "मानव हृदय में चार कोष्ठ होते हैं: दो ऊपरी अलिंद (बायां और दायां) तथा दो निचले निलय (बायां और दायां)।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which blood vessels carry oxygenated blood from the lungs directly into the left atrium of the heart?",
+    "question_hi": "कौन सी रक्त वाहिकाएं फेफड़ों से ऑक्सीजन-युक्त रक्त को सीधे हृदय के बाएं अलिंद में लाती हैं?",
+    "options_en": [
+      "Pulmonary veins",
+      "Pulmonary arteries",
+      "Vena cava",
+      "Aorta"
+    ],
+    "options_hi": [
+      "फुफ्फुस शिराएं",
+      "फुफ्फुस धमनियां",
+      "महाशिरा",
+      "महाधमनी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Oxygen-rich blood from the lungs enters the thin-walled upper chamber on the left (left atrium) via the pulmonary veins.",
+    "explanation_hi": "फेफड़ों से ऑक्सीजन-प्रचुर रुधिर फुफ्फुस शिराओं द्वारा हृदय के बाएं अलिंद में आता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which chamber of the human heart pumps oxygenated blood into the aorta to supply the entire body?",
+    "question_hi": "मानव हृदय का कौन सा कोष्ठ ऑक्सीजन-युक्त रक्त को महाधमनी (एओर्टा) के माध्यम से पूरे शरीर में पंप करता है?",
+    "options_en": [
+      "Right atrium",
+      "Right ventricle",
+      "Left atrium",
+      "Left ventricle"
+    ],
+    "options_hi": [
+      "दायां अलिंद",
+      "दायां निलय",
+      "बायां अलिंद",
+      "बायां निलय"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The left ventricle contracts forcefully to pump oxygenated blood through the aorta to all organs of the body.",
+    "explanation_hi": "बायां निलय संकुचित होकर ऑक्सीजन-युक्त रक्त को महाधमनी द्वारा पूरे शरीर में पंप करता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why do ventricles have much thicker muscular walls than atria?",
+    "question_hi": "निलयों की पेशीय भित्ति अलिंदों की तुलना में बहुत मोटी क्यों होती है?",
+    "options_en": [
+      "Because ventricles store more blood",
+      "Because ventricles filter urine",
+      "Because atria do not have muscles",
+      "Because ventricles have to pump blood into various organs at high pressure"
+    ],
+    "options_hi": [
+      "क्योंकि निलय अधिक रक्त संचित करते हैं",
+      "क्योंकि निलय मूत्र छानते हैं",
+      "क्योंकि अलिंदों में पेशियां नहीं होतीं",
+      "क्योंकि निलयों को पूरे शरीर या फेफड़ों तक उच्च दाब से रक्त पंप करना होता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Atria only push blood into adjacent ventricles, whereas ventricles pump blood far away to lungs and the whole body, requiring thicker muscular walls.",
+    "explanation_hi": "अलिंदों को केवल पास के निलय में रक्त भेजना होता है, जबकि निलयों को उच्च दाब से विभिन्न अंगों तक रक्त पंप करना होता है, इसलिए उनकी भित्ति मोटी होती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the role of valves inside the heart and veins?",
+    "question_hi": "हृदय और शिराओं के भीतर पाए जाने वाले कपाटों (वाल्व) का क्या कार्य है?",
+    "options_en": [
+      "To purify deoxygenated blood",
+      "To increase heart rate",
+      "To ensure that blood does not flow backwards when atria or ventricles contract",
+      "To clot blood inside vessels"
+    ],
+    "options_hi": [
+      "अशुद्ध रक्त को शुद्ध करना",
+      "हृदय गति बढ़ाना",
+      "यह सुनिश्चित करना कि संकुचन के समय रुधिर उल्टी दिशा में वापस न बहे",
+      "वाहिकाओं के अंदर रक्त का थक्का जमाना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Valves open in one direction only, preventing backflow of blood during cardiac contractions and venous return.",
+    "explanation_hi": "कपाट रक्त के विपरीत प्रवाह (बैकफ्लो) को रोकते हैं और रक्त को एक ही दिशा में प्रवाहित रखते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which blood vessel carries deoxygenated blood from the right ventricle to the lungs for oxygenation?",
+    "question_hi": "कौन सी रक्त वाहिका दाएं निलय से ऑक्सीजन-रहित (विऑक्सीजनित) रक्त को ऑक्सीकरण के लिए फेफड़ों तक ले जाती है?",
+    "options_en": [
+      "Pulmonary vein",
+      "Pulmonary artery",
+      "Aorta",
+      "Inferior vena cava"
+    ],
+    "options_hi": [
+      "फुफ्फुस शिरा",
+      "फुफ्फुस धमनी",
+      "महाधमनी",
+      "निम्न महाशिरा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The pulmonary artery is the only artery that carries deoxygenated blood—taking it from the right ventricle to the lungs.",
+    "explanation_hi": "फुफ्फुस धमनी अपवादस्वरूप ऑक्सीजन-रहित रक्त को दाएं निलय से फेफड़ों तक ले जाती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why is separation of the right and left sides of the heart by a septum especially useful in birds and mammals?",
+    "question_hi": "पक्षियों और स्तनधारियों में पट (सेप्टम) द्वारा हृदय के दाएं और बाएं भाग का बंटवारा विशेष रूप से क्यों उपयोगी है?",
+    "options_en": [
+      "It prevents mixing of oxygenated and deoxygenated blood, ensuring high oxygen supply for constant body temperature",
+      "It allows oxygenated and deoxygenated blood to mix freely",
+      "It reduces the number of red blood cells needed",
+      "It slows down heartbeat during flight"
+    ],
+    "options_hi": [
+      "यह ऑक्सीजनित और विऑक्सीजनित रक्त को मिलने से रोकता है, जिससे स्थिर शारीरिक ताप हेतु उच्च ऊर्जा व ऑक्सीजन मिल सके",
+      "यह शुद्ध और अशुद्ध रक्त को आपस में मिलने देता है",
+      "यह लाल रक्त कोशिकाओं की संख्या कम करता है",
+      "यह उड़ान के समय धड़कन धीमी करता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Warm-blooded birds and mammals have high energy needs to maintain constant body temperature; separating oxygenated and deoxygenated blood guarantees efficient O2 delivery.",
+    "explanation_hi": "पक्षी और स्तनधारी समतापी जीव हैं जिन्हें शरीर का ताप स्थिर रखने के लिए अधिक ऊर्जा और ऑक्सीजन चाहिए; अतः दोनों प्रकार के रक्त का पृथक्करण अत्यंत लाभदायक है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "How many heart chambers do fishes have, and how does blood pass through their heart in one cycle?",
+    "question_hi": "मछलियों के हृदय में कितने कोष्ठ होते हैं और एक चक्र में रक्त हृदय से कितनी बार गुजरता है?",
+    "options_en": [
+      "2 chambers; blood passes only once (single circulation)",
+      "4 chambers; blood passes twice",
+      "3 chambers; blood passes twice",
+      "1 chamber; no circulation"
+    ],
+    "options_hi": [
+      "2 कोष्ठ; रक्त एक चक्र में केवल एक बार गुजरता है (एकल परिसंचरण)",
+      "4 कोष्ठ; रक्त दो बार गुजरता है",
+      "3 कोष्ठ; रक्त दो बार गुजरता है",
+      "1 कोष्ठ; कोई परिसंचरण नहीं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Fishes have a 2-chambered heart; blood is pumped to gills, oxygenated there, and goes directly to the rest of the body—passing through the heart only once per cycle.",
+    "explanation_hi": "मछलियों में 2 कोष्ठ वाला हृदय होता है; रक्त गलफड़ों में शुद्ध होकर सीधे शरीर में चला जाता है, अर्थात् एक चक्र में हृदय से केवल एक बार गुजरता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which vertebrates possess a 3-chambered heart and can tolerate some mixing of oxygenated and deoxygenated blood?",
+    "question_hi": "किन कशेरुकी जंतुओं में 3-कोष्ठीय हृदय होता है और वे ऑक्सीजनित व विऑक्सीजनित रक्त के कुछ मिश्रण को सहन कर लेते हैं?",
+    "options_en": [
+      "Birds and mammals",
+      "Insects and earthworms",
+      "Cartilaginous fishes",
+      "Amphibians and many reptiles"
+    ],
+    "options_hi": [
+      "पक्षी और स्तनधारी",
+      "कीट और केंचुए",
+      "उपास्थि मछलियां",
+      "उभयचर और अधिकांश सरीसृप"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Amphibians and most reptiles (except crocodiles, which have 4 chambers) have 3-chambered hearts because their body temperature depends on the environment.",
+    "explanation_hi": "उभयचर (जैसे मेंढक) और अनेक सरीसृपों में 3-कोष्ठीय हृदय होता है क्योंकि इनका शरीर तापमान पर्यावरण के अनुसार बदलता रहता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is meant by 'double circulation' in humans?",
+    "question_hi": "मनुष्यों में 'दोहरा परिसंचरण' (Double circulation) से क्या अभिप्राय है?",
+    "options_en": [
+      "Blood circulates twice as fast at night",
+      "Humans have two separate hearts",
+      "Blood passes through the heart twice during each complete cycle through the body",
+      "Blood flows simultaneously forward and backward in arteries"
+    ],
+    "options_hi": [
+      "रात में रक्त दोगुनी गति से बहता है",
+      "मनुष्यों में दो अलग-अलग हृदय होते हैं",
+      "प्रत्येक पूर्ण चक्र में रक्त हृदय से होकर दो बार गुजरता है",
+      "धमनियों में रक्त आगे और पीछे दोनों ओर एक साथ बहता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In double circulation, deoxygenated blood passes through the right side to lungs (pulmonary circulation) and oxygenated blood returns to the left side to be pumped to the body (systemic circulation).",
+    "explanation_hi": "दोहरे परिसंचरण में एक चक्र के दौरान रक्त दो बार हृदय में आता है: एक बार दाएं भाग से फेफड़ों में जाने के लिए और दूसरी बार बाएं भाग से पूरे शरीर में जाने के लिए।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the normal systolic and diastolic blood pressure in a healthy human adult?",
+    "question_hi": "एक स्वस्थ वयस्क मनुष्य का सामान्य प्रकुंचन (सिस्टोलिक) और अनुशिथिलन (डायस्टोलिक) रक्तदाब कितना होता है?",
+    "options_en": [
+      "80 / 120 mm of Hg",
+      "120 / 80 mm of Hg",
+      "160 / 100 mm of Hg",
+      "72 / 40 mm of Hg"
+    ],
+    "options_hi": [
+      "80 / 120 mm Hg",
+      "120 / 80 mm Hg",
+      "160 / 100 mm Hg",
+      "72 / 40 mm Hg"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Normal systolic pressure (during ventricular contraction) is about 120 mm of Hg, and normal diastolic pressure (ventricular relaxation) is about 80 mm of Hg.",
+    "explanation_hi": "सामान्य प्रकुंचन दाब लगभग 120 mm Hg तथा अनुशिथिलन दाब लगभग 80 mm Hg होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which instrument is used to measure human blood pressure?",
+    "question_hi": "मनुष्य के रक्तदाब (ब्लड प्रेशर) को मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+    "options_en": [
+      "Stethoscope",
+      "Sphygmomanometer",
+      "Barometer",
+      "Galvanometer"
+    ],
+    "options_hi": [
+      "स्टेथोस्कोप",
+      "स्फिग्मोमैनोमीटर (रक्तदाबमापी)",
+      "बैरोमीटर",
+      "गैल्वेनोमीटर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Blood pressure is measured using an instrument called a sphygmomanometer.",
+    "explanation_hi": "रक्तदाब को स्फिग्मोमैनोमीटर नामक यंत्र से मापा जाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why do arteries have thick, elastic walls whereas veins have thinner walls?",
+    "question_hi": "धमनियों की भित्ति मोटी और लचीली क्यों होती है जबकि शिराओं की भित्ति अपेक्षाकृत पतली होती है?",
+    "options_en": [
+      "Arteries carry blood under high pressure away from the heart; veins carry blood back under lower pressure",
+      "Veins carry only air",
+      "Arteries have valves along their entire length",
+      "Veins pump blood forcefully"
+    ],
+    "options_hi": [
+      "धमनियां हृदय से उच्च दाब पर रक्त ले जाती हैं, जबकि शिराएं कम दाब पर रक्त वापस लाती हैं",
+      "शिराएं केवल वायु ले जाती हैं",
+      "धमनियों में पूरी लंबाई में कपाट होते हैं",
+      "शिराएं बलपूर्वक रक्त पंप करती हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Since blood emerges from the heart into arteries under high pressure, arteries need thick elastic walls; veins collect blood at low pressure and have valves to prevent backflow.",
+    "explanation_hi": "रक्त हृदय से धमनियों में उच्च दाब के साथ निकलता है, इसलिए इनकी भित्ति मोटी और लचीली होती है; शिराओं में दाब कम होता है और कपाट होते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What are the smallest blood vessels whose walls are only one-cell thick to facilitate exchange of materials with surrounding cells?",
+    "question_hi": "वे सबसे पतली रक्त वाहिकाएं कौन सी हैं जिनकी भित्ति केवल एक कोशिका जितनी मोटी होती है ताकि पदार्थों का विनिमय आसानी से हो सके?",
+    "options_en": [
+      "Arterioles",
+      "Lymph nodes",
+      "Venules",
+      "Capillaries"
+    ],
+    "options_hi": [
+      "धमनिकाएं",
+      "लसीका पर्व",
+      "शिरिकाएं",
+      "केशिकाएं (कैपिलरीज)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Arteries divide into tiny vessels called capillaries with one-cell-thick walls across which nutrients, gases, and wastes exchange between blood and tissues.",
+    "explanation_hi": "केशिकाएं (कैपिलरीज) एक-कोशिकीय मोटी भित्ति वाली सूक्ष्म वाहिकाएं हैं, जिनकी सतह से रक्त और कोशिकाओं के बीच पदार्थों का विनिमय होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which blood components help plug leaks and clot the blood at the site of an injury?",
+    "question_hi": "चोट लगने पर रक्तस्राव के स्थान पर थक्का जमाकर रिसाव को रोकने में रक्त का कौन सा घटक मदद करता है?",
+    "options_en": [
+      "Red blood cells",
+      "Lymphocytes only",
+      "Platelets",
+      "Urea"
+    ],
+    "options_hi": [
+      "लाल रक्त कणिकाएं",
+      "केवल लिम्फोसाइट्स",
+      "प्लेटलेट्स (बिंबाणु)",
+      "यूरिया"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Platelet cells circulate around the body and initiate clotting at injury sites to minimize blood loss and prevent drop in blood pressure.",
+    "explanation_hi": "प्लेटलेट्स (पट्टिकाणु/बिंबाणु) पूरे शरीर में भ्रमण करते हैं और चोट के स्थान पर रक्त का थक्का बनाकर रक्तस्राव रोकते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is lymph (tissue fluid), and how does it differ from blood?",
+    "question_hi": "लसीका (ऊतक द्रव) क्या है और यह रक्त से किस प्रकार भिन्न होता है?",
+    "options_en": [
+      "It is red due to extra RBCs",
+      "It flows inside xylem",
+      "It is colourless (pale yellow) and contains less protein than blood plasma, lacking RBCs",
+      "It carries only oxygen from lungs"
+    ],
+    "options_hi": [
+      "यह अतिरिक्त RBC के कारण लाल होता है",
+      "यह जाइलम के भीतर बहता है",
+      "यह रंगहीन (हल्का पीला) होता है, इसमें RBC नहीं होते और रक्त प्लाज्मा से कम प्रोटीन होता है",
+      "यह केवल फेफड़ों से ऑक्सीजन ले जाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Some plasma, proteins, and blood cells escape through capillary pores into intercellular spaces to form lymph, which is colourless and contains less protein.",
+    "explanation_hi": "केशिकाओं के छिद्रों से कुछ प्लाज्मा, प्रोटीन व कोशिकाएं निकलकर ऊतक द्रव या लसीका बनाती हैं; यह रंगहीन होता है और इसमें कम प्रोटीन होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What important transport function does lymph perform in the small intestine?",
+    "question_hi": "छोटी आंत में लसीका (लिम्फ) वहन का कौन सा महत्वपूर्ण कार्य करती है?",
+    "options_en": [
+      "It digests starch in the stomach",
+      "It carries digested and absorbed fat from the intestine",
+      "It transports urea from the kidneys to the liver",
+      "It filters dust in the nostrils"
+    ],
+    "options_hi": [
+      "यह आमाशय में स्टार्च पचाती है",
+      "यह आंत से पची हुई और अवशोषित वसा का वहन करती है",
+      "यह वृक्क से यकृत तक यूरिया ले जाती है",
+      "यह नाक में धूल छानती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Lymph carries digested and absorbed fat from the small intestine and drains excess fluid from extracellular spaces back into the blood.",
+    "explanation_hi": "लसीका क्षुद्रांत्र (छोटी आंत) से पचित एवं अवशोषित वसा का वहन करती है और अतिरिक्त तरल को वापस रक्त में ले जाती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "High blood pressure (hypertension) is caused by constriction of arterioles, which increases resistance to blood flow. What dangerous consequence can it cause?",
+    "question_hi": "उच्च रक्तचाप (हाइपरटेंशन) धमनिकाओं के सिकुड़ने से होता है जिससे रक्त प्रवाह का प्रतिरोध बढ़ जाता है। इसका क्या गंभीर परिणाम हो सकता है?",
+    "options_en": [
+      "Rupture of an artery and internal bleeding",
+      "Instant conversion of veins into capillaries",
+      "Complete stoppage of digestion",
+      "Decrease in haemoglobin affinity"
+    ],
+    "options_hi": [
+      "धमनी का फटना और आंतरिक रक्तस्राव होना",
+      "शिराओं का तुरंत केशिकाओं में बदलना",
+      "पाचन का पूरी तरह रुक जाना",
+      "हीमोग्लोबिन की बंधुता कम होना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Persistent hypertension creates excessive pressure inside arteries, risking arterial rupture and internal bleeding (such as stroke).",
+    "explanation_hi": "उच्च रक्तचाप से धमनियों के भीतर अत्यधिक दबाव बनता है, जिससे धमनी फटने और आंतरिक रक्तस्राव होने का खतरा रहता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which large vein brings deoxygenated blood from the upper and lower parts of the body into the right atrium?",
+    "question_hi": "शरीर के ऊपरी और निचले भागों से ऑक्सीजन-रहित रक्त को दाएं अलिंद में कौन सी बड़ी शिरा लाती है?",
+    "options_en": [
+      "Aorta",
+      "Renal artery",
+      "Pulmonary vein",
+      "Vena cava"
+    ],
+    "options_hi": [
+      "महाधमनी",
+      "वृक्क धमनी",
+      "फुफ्फुस शिरा",
+      "महाशिरा (वेना कावा)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The superior and inferior vena cava collect deoxygenated blood from the body and empty it into the right atrium.",
+    "explanation_hi": "ऊर्ध्व और निम्न महाशिरा शरीर के विभिन्न भागों से ऑक्सीजन-रहित रक्त लाकर दाएं अलिंद में डालती हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which vascular tissue is responsible for transporting water and dissolved minerals from roots to aerial parts of a plant?",
+    "question_hi": "पौधे में जड़ों से ऊपरी भागों तक जल और घुले खनिज लवणों के वहन के लिए कौन सा संवहन ऊतक उत्तरदायी है?",
+    "options_en": [
+      "Phloem",
+      "Epidermis",
+      "Parenchyma",
+      "Xylem"
+    ],
+    "options_hi": [
+      "फ्लोएम",
+      "बाह्यत्वचा",
+      "मृदूतक (पैरेन्काइमा)",
+      "जाइलम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Xylem tissue (vessels and tracheids) forms a continuous network of water-conducting channels from roots through stem to leaves.",
+    "explanation_hi": "जाइलम ऊतक (वाहिकाएं और वाहिनिकाएं) जड़ों से तने व पत्तियों तक जल और खनिजों का परिवहन करने वाला सतत तंत्र बनाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What are the two main water-conducting elements of xylem tissue?",
+    "question_hi": "जाइलम ऊतक के दो मुख्य जल-संवाहक तत्व कौन से हैं?",
+    "options_en": [
+      "Sieve tubes and companion cells",
+      "Guard cells and stomata",
+      "Vessels and tracheids",
+      "Root hairs and cortex"
+    ],
+    "options_hi": [
+      "चालनी नलिकाएं और सहचर कोशिकाएं",
+      "द्वार कोशिकाएं और रंध्र",
+      "वाहिकाएं (वेसल्स) और वाहिनिकाएं (ट्रैकीड्स)",
+      "मूल रोम और वल्कुट"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In xylem tissue, vessels and tracheids of the roots, stems, and leaves are interconnected to form a continuous water-conducting system.",
+    "explanation_hi": "जाइलम में जड़, तने और पत्तियों की वाहिकाएं और वाहिनिकाएं आपस में जुड़कर जल संवहन का सतत जाल बनाती हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How does water initially enter the root cells from the soil?",
+    "question_hi": "मिट्टी से जल प्रारंभ में जड़ की कोशिकाओं में किस प्रकार प्रवेश करता है?",
+    "options_en": [
+      "Roots pump air out to suck water mechanically",
+      "Root cells actively take up ions, creating an ion concentration difference so water moves into the root by osmosis",
+      "Water enters only through stomata on roots",
+      "Phloem pushes water down from leaves"
+    ],
+    "options_hi": [
+      "जड़ें हवा बाहर निकालकर यांत्रिक रूप से पानी खींचती हैं",
+      "जड़ की कोशिकाएं सक्रिय रूप से आयन लेती हैं जिससे सांद्रता अंतर बनता है और जल परासरण द्वारा जड़ में प्रवेश करता है",
+      "जल केवल जड़ों के रंध्रों से प्रवेश करता है",
+      "फ्लोएम पत्तियों से पानी नीचे धकेलता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Root cells in contact with soil actively take up ions; this creates a difference in ion concentration between root and soil, causing water to move steadily into the root.",
+    "explanation_hi": "मिट्टी के संपर्क वाली जड़ की कोशिकाएं सक्रिय रूप से आयन लेती हैं, जिससे जड़ व मिट्टी में आयन सांद्रता का अंतर उत्पन्न होता है और इसे दूर करने के लिए जल जड़ में प्रवेश करता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the loss of water in the form of vapour from the aerial parts of a plant called?",
+    "question_hi": "पौधे के वायवीय भागों से वाष्प के रूप में जल की हानि को क्या कहते हैं?",
+    "options_en": [
+      "Transpiration",
+      "Translocation",
+      "Guttation",
+      "Fermentation"
+    ],
+    "options_hi": [
+      "वाष्पोत्सर्जन",
+      "स्थानांतरण",
+      "बिंदुस्राव",
+      "किण्वन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The loss of water in the form of vapour from the aerial parts (chiefly stomata of leaves) is known as transpiration.",
+    "explanation_hi": "पौधे के वायवीय भागों से वाष्प के रूप में जल के निष्कासन की प्रक्रिया वाष्पोत्सर्जन कहलाती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which force acts as the major driving force in the movement of water in xylem during the daytime in tall trees?",
+    "question_hi": "ऊंचे वृक्षों में दिन के समय जाइलम में जल के ऊपर चढ़ने के लिए मुख्य प्रेरक बल कौन सा होता है?",
+    "options_en": [
+      "Transpiration pull (suction created by evaporation of water from leaf cells)",
+      "Root pressure alone",
+      "ATP hydrolysis in dead xylem vessels",
+      "Gravity pull"
+    ],
+    "options_hi": [
+      "वाष्पोत्सर्जन कर्षण (पत्ती की कोशिकाओं से जल के वाष्पन से उत्पन्न खिंचाव)",
+      "केवल मूल दाब",
+      "मृत जाइलम में ATP का विखंडन",
+      "गुरुत्वाकर्षण बल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Evaporation of water molecules from leaf cells creates a suction (transpiration pull) that pulls water upward from xylem cells of roots.",
+    "explanation_hi": "दिन में जब रंध्र खुले होते हैं, तब पत्तियों से जल के वाष्पन से एक खिंचाव (वाष्पोत्सर्जन कर्षण) उत्पन्न होता है जो जड़ों के जाइलम से जल को ऊपर खींचता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "During which time is 'root pressure' more important in pushing water upwards in plants?",
+    "question_hi": "पौधों में जल को ऊपर धकेलने में 'मूल दाब' (Root pressure) किस समय अधिक महत्वपूर्ण होता है?",
+    "options_en": [
+      "During hot windy afternoons",
+      "Only in dead trees",
+      "Only during flowering",
+      "At night when stomata are closed and transpiration is negligible"
+    ],
+    "options_hi": [
+      "गर्म व तेज हवा वाली दोपहर में",
+      "केवल मृत वृक्षों में",
+      "केवल पुष्पन के दौरान",
+      "रात्रि के समय जब रंध्र बंद होते हैं और वाष्पोत्सर्जन नगण्य होता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "At night, transpiration is minimal; therefore, the effect of root pressure in transport of water is more important at night.",
+    "explanation_hi": "रात्रि में वाष्पोत्सर्जन बहुत कम होता है, इसलिए रात्रि के समय जल के परिवहन में मूल दाब का प्रभाव अधिक महत्वपूर्ण होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Besides helping in water and mineral absorption and upward movement, what other vital benefit does transpiration provide to a plant?",
+    "question_hi": "जल और खनिजों के अवशोषण एवं ऊपरी गति के अतिरिक्त वाष्पोत्सर्जन पौधे को कौन सा अन्य महत्वपूर्ण लाभ पहुंचाता है?",
+    "options_en": [
+      "It synthesizes glucose",
+      "It fixes atmospheric nitrogen",
+      "It helps in temperature regulation (cooling the plant)",
+      "It produces seeds"
+    ],
+    "options_hi": [
+      "यह ग्लूकोज का संश्लेषण करता है",
+      "यह वायुमंडलीय नाइट्रोजन स्थिर करता है",
+      "यह तापमान नियमन (पौधे को ठंडा रखने) में मदद करता है",
+      "यह बीज उत्पन्न करता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Transpiration aids upward transport of water and minerals and helps regulate leaf/plant temperature through evaporative cooling.",
+    "explanation_hi": "वाष्पोत्सर्जन जल और खनिजों के ऊपरी वहन में सहायता के साथ-साथ वाष्पन द्वारा पौधे के तापमान को नियंत्रित रखने में भी मदद करता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the transport of soluble products of photosynthesis (like sucrose) and other substances from leaves to other parts of the plant called?",
+    "question_hi": "पत्तियों से प्रकाश संश्लेषण के विलेय उत्पादों (जैसे सुक्रोज) तथा अन्य पदार्थों का पौधे के अन्य भागों तक वहन क्या कहलाता है?",
+    "options_en": [
+      "Transpiration",
+      "Translocation",
+      "Photolysis",
+      "Osmosis"
+    ],
+    "options_hi": [
+      "वाष्पोत्सर्जन",
+      "स्थानांतरण (ट्रांसलोकेशन)",
+      "प्रकाश-अपघटन",
+      "परासरण"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The transport of soluble products of photosynthesis from leaves to roots, fruits, seeds, and growing organs is called translocation, occurring via phloem.",
+    "explanation_hi": "प्रकाश संश्लेषण के विलेय उत्पादों का पत्तियों से जड़ों, फलों, बीजों व वृद्धि वाले अंगों तक फ्लोएम द्वारा वहन 'स्थानांतरण' कहलाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which cells of the phloem tissue actually participate in translocation of food in both upward and downward directions?",
+    "question_hi": "फ्लोएम ऊतक की कौन सी कोशिकाएं ऊपर और नीचे दोनों दिशाओं में भोजन के स्थानांतरण में भाग लेती हैं?",
+    "options_en": [
+      "Tracheids with dead walls",
+      "Sieve tubes with the help of adjacent companion cells",
+      "Guard cells",
+      "Root cap cells"
+    ],
+    "options_hi": [
+      "मृत भित्ति वाली वाहिनिकाएं",
+      "सहचर कोशिकाओं की सहायता से चालनी नलिकाएं (सीव ट्यूब्स)",
+      "द्वार कोशिकाएं",
+      "मूलगोप कोशिकाएं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Translocation of food and amino acids takes place in the sieve tubes with the help of adjacent companion cells both in upward and downward directions.",
+    "explanation_hi": "भोजन और अन्य पदार्थों का स्थानांतरण संलग्न सहचर कोशिकाओं की सहायता से चालनी नलिकाओं में ऊपरिमुखी तथा अधोमुखी दोनों दिशाओं में होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How does translocation in phloem differ energetically from water transport in xylem?",
+    "question_hi": "फ्लोएम में होने वाला स्थानांतरण जाइलम में जल परिवहन से ऊर्जा के उपयोग की दृष्टि से किस प्रकार भिन्न है?",
+    "options_en": [
+      "Phloem translocation utilizes energy from ATP, whereas xylem transport relies mainly on physical forces",
+      "Xylem uses ATP while phloem is purely passive",
+      "Neither xylem nor phloem ever needs living cells or energy",
+      "Both require sunlight directly inside roots"
+    ],
+    "options_hi": [
+      "फ्लोएम में स्थानांतरण ATP की ऊर्जा से होता है, जबकि जाइलम में मुख्यतः भौतिक बलों का उपयोग होता है",
+      "जाइलम ATP का उपयोग करता है जबकि फ्लोएम पूरी तरह निष्क्रिय है",
+      "न तो जाइलम और न ही फ्लोएम को कभी ऊर्जा या जीवित कोशिकाओं की जरूरत होती है",
+      "दोनों को जड़ों के अंदर सीधे सूर्य के प्रकाश की आवश्यकता होती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sucrose is transferred into phloem tissue using energy from ATP, increasing osmotic pressure so water moves in and pushes material to regions of lower pressure.",
+    "explanation_hi": "सुक्रोज जैसे पदार्थ फ्लोएम ऊतक में ATP से प्राप्त ऊर्जा से स्थानांतरित होते हैं, जिससे परासरण दाब बढ़ता है और जल के प्रवेश से पदार्थ कम दाब वाले अंगों तक पहुंचते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What happens immediately after sucrose is actively loaded into phloem tissue using ATP?",
+    "question_hi": "ATP की ऊर्जा का उपयोग करके सुक्रोज के फ्लोएम ऊतक में स्थानांतरित होने के तुरंत बाद क्या होता है?",
+    "options_en": [
+      "Osmotic pressure of phloem decreases and water leaves it",
+      "Stomata open wider",
+      "Sieve tubes collapse and die",
+      "Osmotic pressure of the tissue increases, causing water to move into it"
+    ],
+    "options_hi": [
+      "फ्लोएम का परासरण दाब कम हो जाता है और जल बाहर निकल जाता है",
+      "रंध्र अधिक खुल जाते हैं",
+      "चालनी नलिकाएं नष्ट हो जाती हैं",
+      "ऊतक का परासरण दाब बढ़ जाता है, जिससे जल इसमें प्रवेश करता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Loading sucrose increases osmotic pressure in phloem, drawing water in; this pressure moves phloem sap towards tissues having lower pressure.",
+    "explanation_hi": "सुक्रोज आने से फ्लोएम का परासरण दाब बढ़ता है जिससे जल उसमें प्रवेश करता है और यह दाब पदार्थों को कम दाब वाले ऊतकों की ओर ले जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "During spring season, why does sugar stored in root or stem tissues move upwards through the phloem?",
+    "question_hi": "वसंत ऋतु में जड़ अथवा तने के ऊतकों में संचित शर्करा फ्लोएम द्वारा ऊपर की ओर क्यों भेजी जाती है?",
+    "options_en": [
+      "Because roots have excess sunlight",
+      "Because xylem stops working in spring",
+      "To supply energy to growing buds that need it",
+      "To attract insects to the roots"
+    ],
+    "options_hi": [
+      "क्योंकि जड़ों को अधिक धूप मिलती है",
+      "क्योंकि वसंत में जाइलम काम करना बंद कर देता है",
+      "नई कलिकाओं को वृद्धि के लिए ऊर्जा प्रदान करने हेतु",
+      "जड़ों की ओर कीटों को आकर्षित करने के लिए"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Phloem transports food according to the plant's needs: in spring, stored sugar moves from roots/stem to developing buds requiring energy to grow.",
+    "explanation_hi": "फ्लोएम पौधे की आवश्यकतानुसार भोजन पहुंचाता है; वसंत में जड़ व तने में संचित शर्करा का स्थानांतरण वृद्धि करती कलिकाओं तक होता है जिन्हें ऊर्जा की आवश्यकता होती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Besides carbohydrates (sucrose), what other organic molecules are transported by phloem?",
+    "question_hi": "कार्बोहाइड्रेट (सुक्रोज) के अतिरिक्त फ्लोएम द्वारा किन अन्य कार्बनिक पदार्थों का परिवहन किया जाता है?",
+    "options_en": [
+      "Chlorophyll granules",
+      "Oxygen gas bubbles",
+      "Amino acids and other substances",
+      "Insoluble silica sand"
+    ],
+    "options_hi": [
+      "क्लोरोफिल कण",
+      "ऑक्सीजन गैस के बुलबुले",
+      "अमीनो अम्ल और अन्य पदार्थ",
+      "अघुलनशील सिलिका बालू"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Phloem transports soluble products of photosynthesis along with amino acids and other substances especially to storage organs, fruits, seeds, and growing organs.",
+    "explanation_hi": "फ्लोएम प्रकाश संश्लेषण के उत्पादों के अलावा अमीनो अम्ल तथा अन्य पदार्थों को भंडारण अंगों, फलों, बीजों और वृद्धि वाले अंगों तक ले जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In which direction does transport occur in xylem vs phloem respectively?",
+    "question_hi": "जाइलम और फ्लोएम में पदार्थों का परिवहन क्रमशः किस दिशा में होता है?",
+    "options_en": [
+      "Bidirectional in xylem; unidirectional in phloem",
+      "Unidirectional (upward only) in xylem; bidirectional (upward and downward) in phloem",
+      "Downward only in both",
+      "Circular in xylem; stationary in phloem"
+    ],
+    "options_hi": [
+      "जाइलम में द्विदिशिक; फ्लोएम में एकदिशिक",
+      "जाइलम में एकदिशिक (केवल ऊपर की ओर); फ्लोएम में द्विदिशिक (ऊपर व नीचे दोनों ओर)",
+      "दोनों में केवल नीचे की ओर",
+      "जाइलम में वृत्ताकार; फ्लोएम में स्थिर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Water moves only upwards from roots to leaves in xylem, whereas phloem transports food both upwards and downwards depending on plant demand.",
+    "explanation_hi": "जाइलम में जल जड़ों से पत्तियों की ओर केवल ऊपर जाता है (एकदिशिक), जबकि फ्लोएम में भोजन ऊपर और नीचे दोनों दिशाओं में जाता है (द्विदिशिक)।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What happens if a plant's rate of transpiration exceeds its rate of water absorption by roots on a hot sunny day?",
+    "question_hi": "किसी गर्म धूप वाले दिन यदि पौधे में वाष्पोत्सर्जन की दर जड़ों द्वारा जल अवशोषण की दर से अधिक हो जाए, तो क्या होगा?",
+    "options_en": [
+      "Leaves wilt due to loss of turgidity",
+      "The plant grows faster immediately",
+      "Flowers open wider",
+      "Stomata remain permanently open"
+    ],
+    "options_hi": [
+      "कोशिकाओं में स्फीति कम होने से पत्तियां मुरझा जाएंगी",
+      "पौधा तुरंत तेजी से बढ़ने लगेगा",
+      "फूल अधिक खिल जाएंगे",
+      "रंध्र हमेशा के लिए खुल जाएंगे"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Excessive water loss reduces cell turgor pressure, causing leaves and soft stems to droop or wilt.",
+    "explanation_hi": "अत्यधिक जल हानि से कोशिकाओं का स्फीति दाब घट जाता है, जिससे पत्तियां मुरझा (विल्ट) जाती हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why are plants able to use low-energy transport systems compared to active animals?",
+    "question_hi": "सक्रिय जंतुओं की तुलना में पौधे कम ऊर्जा वाले वहन तंत्र से काम क्यों चला लेते हैं?",
+    "options_en": [
+      "Plants absorb ready-made ATP from soil",
+      "Plants have a 4-chambered heart",
+      "Plants do not contain water",
+      "Plants do not move from place to place and have a large proportion of dead cells in many tissues"
+    ],
+    "options_hi": [
+      "पौधे मिट्टी से तैयार ATP सोख लेते हैं",
+      "पौधों में 4-कोष्ठीय हृदय होता है",
+      "पौधों में जल नहीं होता",
+      "पौधे प्रचलन नहीं करते और उनके अनेक ऊतकों में मृत कोशिकाओं का बड़ा अनुपात होता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Plants do not move and contain many dead cells in supportive tissues, resulting in low energy needs and slow transport systems.",
+    "explanation_hi": "पौधे एक स्थान से दूसरे स्थान पर नहीं जाते और उनके शरीर में अनेक मृत कोशिकाएं होती हैं, अतः उनकी ऊर्जा आवश्यकता कम होती है और धीमा वहन तंत्र पर्याप्त होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In a potometer or bell-jar experiment showing transpiration, what is observed on the inner wall of a plastic bag tied around a leafy branch in sunlight?",
+    "question_hi": "धूप में रखे पौधे की पत्तियों वाली शाखा पर पॉलिथीन थैली बांधने पर कुछ समय बाद थैली की भीतरी दीवार पर क्या दिखाई देता है?",
+    "options_en": [
+      "Starch powder",
+      "Solid mineral crystals",
+      "Black soot",
+      "Tiny droplets of condensed water"
+    ],
+    "options_hi": [
+      "स्टार्च का पाउडर",
+      "ठोस खनिज क्रिस्टल",
+      "काली कालिख",
+      "संघनित जल की छोटी-छोटी बूंदें"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Water vapour released through stomata during transpiration condenses on the cooler inner surface of the plastic bag as water droplets.",
+    "explanation_hi": "वाष्पोत्सर्जन द्वारा रंध्रों से निकली जलवाष्प पॉलिथीन की भीतरी सतह पर संघनित होकर जल की बूंदों के रूप में दिखाई देती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which component of phloem is living while having no nucleus at maturity?",
+    "question_hi": "फ्लोएम का कौन सा घटक परिपक्व अवस्था में केंद्रक-रहित होने के बावजूद जीवित रहता है?",
+    "options_en": [
+      "Xylem vessel",
+      "Sclerenchyma fibre",
+      "Sieve tube element",
+      "Tracheid"
+    ],
+    "options_hi": [
+      "जाइलम वाहिका",
+      "दृढ़ोतक रेशा",
+      "चालनी नलिका तत्व (सीव ट्यूब)",
+      "वाहिनिका"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Mature sieve tube elements are living cells without nuclei, whose metabolic functions are regulated by the adjacent nucleated companion cells.",
+    "explanation_hi": "परिपक्व चालनी नलिका तत्व केंद्रक-रहित होते हुए भी जीवित कोशिकाएं हैं, जिनकी क्रियाओं का नियंत्रण संलग्न सहचर कोशिकाएं करती हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How does water travel from soil across the root cortex into the root xylem?",
+    "question_hi": "मिट्टी से जल जड़ के वल्कुट (कॉर्टेक्स) से होकर जड़ के जाइलम तक कैसे पहुंचता है?",
+    "options_en": [
+      "By flying through air spaces",
+      "Through root hairs, epidermis, and cortex cell-to-cell by osmosis",
+      "Through phloem companion cells only",
+      "Via transpiration from root tips"
+    ],
+    "options_hi": [
+      "वायु अवकाशों में उड़कर",
+      "मूल रोम, बाह्यत्वचा और वल्कुट से होते हुए परासरण द्वारा कोशिका-दर-कोशिका",
+      "केवल फ्लोएम की सहचर कोशिकाओं द्वारा",
+      "जड़ के सिरों से वाष्पोत्सर्जन द्वारा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Root hairs absorb water from soil by osmosis, creating a water potential gradient across the epidermis and cortex into the root xylem.",
+    "explanation_hi": "मूल रोम मिट्टी से परासरण द्वारा जल सोखते हैं, जो बाह्यत्वचा व वल्कुट से होता हुआ जड़ के जाइलम में पहुंचता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What causes the upward column of water inside tall xylem vessels NOT to break easily?",
+    "question_hi": "ऊंचे पेड़ों की जाइलम वाहिकाओं में जल का ऊपरी स्तंभ आसानी से क्यों नहीं टूटता?",
+    "options_en": [
+      "Cohesion between water molecules and adhesion to xylem walls along with transpiration pull",
+      "Presence of muscular valves inside xylem",
+      "High fat content in xylem sap",
+      "Magnetic attraction from leaves"
+    ],
+    "options_hi": [
+      "जल अणुओं के बीच ससंजन और जाइलम भित्ति से आसंजन तथा वाष्पोत्सर्जन कर्षण",
+      "जाइलम के अंदर पेशीय कपाटों की उपस्थिति",
+      "जाइलम रस में अधिक वसा होना",
+      "पत्तियों से चुंबकीय आकर्षण"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Strong cohesive forces between water molecules and adhesive forces to xylem walls maintain a continuous water column under transpiration pull.",
+    "explanation_hi": "जल के अणुओं के बीच मजबूत ससंजन बल और जाइलम की दीवारों से आसंजन बल के कारण वाष्पोत्सर्जन खिंचाव में भी जल स्तंभ अटूट बना रहता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which organs make up the human excretory system?",
+    "question_hi": "मानव उत्सर्जन तंत्र किन अंगों से मिलकर बना होता है?",
+    "options_en": [
+      "A pair of kidneys, a pair of ureters, a urinary bladder, and a urethra",
+      "A pair of lungs, liver, and stomach",
+      "Heart, spleen, and pancreas",
+      "Two kidneys and two gall bladders"
+    ],
+    "options_hi": [
+      "एक जोड़ा वृक्क (किडनी), एक जोड़ा मूत्रवाहिनी, एक मूत्राशय तथा एक मूत्रमार्ग",
+      "एक जोड़ा फेफड़े, यकृत और आमाशय",
+      "हृदय, प्लीहा और अग्न्याशय",
+      "दो वृक्क और दो पित्ताशय"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The human excretory system consists of a pair of kidneys located in the abdomen, two ureters, a urinary bladder, and a urethra.",
+    "explanation_hi": "मानव उत्सर्जन तंत्र में उदर में स्थित एक जोड़ी वृक्क, एक जोड़ी मूत्रवाहिनी, एक मूत्राशय और एक मूत्रमार्ग शामिल होते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the basic structural and functional filtration unit inside each human kidney?",
+    "question_hi": "प्रत्येक मानव वृक्क (किडनी) के भीतर पाई जाने वाली आधारभूत निस्यंदन (छनन) इकाई क्या कहलाती है?",
+    "options_en": [
+      "Neuron",
+      "Villus",
+      "Alveolus",
+      "Nephron"
+    ],
+    "options_hi": [
+      "न्यूरॉन (तंत्रिका कोशिका)",
+      "दीर्घरोम",
+      "कूपिका",
+      "नेफ्रॉन (वृक्काणु)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Each kidney contains large numbers (about a million) of filtration units called nephrons packed close together.",
+    "explanation_hi": "प्रत्येक वृक्क में अनेक निस्यंदन एकक होते हैं जिन्हें वृक्काणु (नेफ्रॉन) कहते हैं और ये आपस में निकटता से पैक रहते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What are the main nitrogenous waste products removed from human blood by the kidneys?",
+    "question_hi": "वृक्कों द्वारा मानव रक्त से मुख्य रूप से कौन से नाइट्रोजनी वर्ज्य पदार्थ छानकर बाहर निकाले जाते हैं?",
+    "options_en": [
+      "Glucose and amino acids",
+      "Bile salts and cellulose",
+      "Urea and uric acid",
+      "Oxygen and starch"
+    ],
+    "options_hi": [
+      "ग्लूकोज और अमीनो अम्ल",
+      "पित्त लवण और सेल्यूलोज",
+      "यूरिया और यूरिक अम्ल",
+      "ऑक्सीजन और स्टार्च"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Nitrogenous wastes such as urea or uric acid are removed from the blood in the kidneys to form urine.",
+    "explanation_hi": "रक्त से यूरिया या यूरिक अम्ल जैसे नाइट्रोजनी अपशिष्ट पदार्थ वृक्क द्वारा छानकर मूत्र के रूप में बाहर निकाले जाते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the cup-shaped upper end of a nephron that collects the filtrate from the glomerulus?",
+    "question_hi": "वृक्काणु (नेफ्रॉन) का वह प्यालेनुमा ऊपरी सिरा क्या कहलाता है जो केशिकागुच्छ (ग्लोमेरुलस) से छने द्रव को एकत्रित करता है?",
+    "options_en": [
+      "Collecting duct",
+      "Bowman's capsule",
+      "Ureter",
+      "Loop of Henle"
+    ],
+    "options_hi": [
+      "संग्राहक वाहिनी",
+      "बोमैन संपुट",
+      "मूत्रवाहिनी",
+      "हेनले का लूप"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Bowman's capsule is the cup-shaped structure surrounding the cluster of thin-walled blood capillaries (glomerulus) to collect the initial filtrate.",
+    "explanation_hi": "बोमैन संपुट पतली भित्ति वाली रक्त केशिकाओं के गुच्छे (ग्लोमेरुलस) को घेरे रहने वाली प्याले जैसी संरचना है जो निस्यंद एकत्र करती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which substances in the initial glomerular filtrate are selectively reabsorbed as the urine flows along the nephron tubule?",
+    "question_hi": "प्रारंभिक निस्यंद में उपस्थित किन उपयोगी पदार्थों का नलिका के अनुदिश प्रवाहित होते समय चयनात्मक पुनरवशोषण हो जाता है?",
+    "options_en": [
+      "Urea and uric acid",
+      "Glucose, amino acids, salts, and a major amount of water",
+      "Only red blood cells",
+      "Carbon dioxide gas"
+    ],
+    "options_hi": [
+      "यूरिया और यूरिक अम्ल",
+      "ग्लूकोज, अमीनो अम्ल, लवण और प्रचुर मात्रा में जल",
+      "केवल लाल रक्त कणिकाएं",
+      "कार्बन डाइऑक्साइड गैस"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Useful substances like glucose, amino acids, salts, and needed water are selectively reabsorbed from the tubular filtrate back into surrounding blood capillaries.",
+    "explanation_hi": "प्रारंभिक निस्यंद से ग्लूकोज, अमीनो अम्ल, लवण और आवश्यकतानुसार जल जैसे उपयोगी पदार्थ नलिका से पुनः अवशोषित हो जाते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "On what two factors does the amount of water reabsorbed in the nephron depend?",
+    "question_hi": "वृक्काणु में जल के पुनरवशोषण की मात्रा किन दो बातों पर निर्भर करती है?",
+    "options_en": [
+      "How much excess water is in the body and how much dissolved waste needs to be excreted",
+      "Body height and hair colour",
+      "Heart chamber count and lung volume",
+      "Time of day and blood group"
+    ],
+    "options_hi": [
+      "शरीर में कितना अतिरिक्त जल है और कितना विलेय वर्ज्य पदार्थ उत्सर्जित करना है",
+      "शरीर की लंबाई और बालों का रंग",
+      "हृदय के कोष्ठों की संख्या और फेफड़ों का आयतन",
+      "दिन का समय और रक्त समूह"
+    ],
+    "correct_index": 0,
+    "explanation_en": "NCERT states that the amount of water reabsorbed depends on how much excess water there is in the body, and on how much of dissolved waste there is to be excreted.",
+    "explanation_hi": "जल के पुनरवशोषण की मात्रा इस बात पर निर्भर करती है कि शरीर में कितना अतिरिक्त जल है और कितना विलेय वर्ज्य पदार्थ बाहर निकालना है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why is the urge to urinate under voluntary nervous control in normal adults?",
+    "question_hi": "सामान्य वयस्कों में मूत्र त्याग की इच्छा हमारे ऐच्छिक तंत्रिकीय नियंत्रण में क्यों होती है?",
+    "options_en": [
+      "Because the kidney is made of skeletal muscle",
+      "Because urine is stored in the stomach",
+      "Because ureters have bony rings",
+      "Because the urinary bladder is muscular and under nervous control"
+    ],
+    "options_hi": [
+      "क्योंकि वृक्क कंकाल पेशियों से बना होता है",
+      "क्योंकि मूत्र आमाशय में संचित होता है",
+      "क्योंकि मूत्रवाहिनियों में हड्डी के छल्ले होते हैं",
+      "क्योंकि मूत्राशय पेशीय होता है और तंत्रिका नियंत्रण में होता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Urine is stored in the muscular urinary bladder until pressure causes the urge to pass it out via the urethra; the bladder is under nervous control.",
+    "explanation_hi": "मूत्र पेशीय मूत्राशय में एकत्रित रहता है और तंत्रिका नियंत्रण में होने के कारण हम सामान्यतः मूत्र त्याग को नियंत्रित कर सकते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the average volume of initial filtrate produced daily in healthy human kidneys vs the actual volume of urine excreted per day?",
+    "question_hi": "स्वस्थ मनुष्य के वृक्कों में प्रतिदिन बनने वाले प्रारंभिक निस्यंद और वास्तव में उत्सर्जित मूत्र का आयतन लगभग कितना होता है?",
+    "options_en": [
+      "2 L filtrate vs 180 L urine",
+      "10 L initial filtrate vs 10 L urine",
+      "180 L initial filtrate vs 1–2 L urine excreted",
+      "500 mL initial filtrate vs 5 L urine"
+    ],
+    "options_hi": [
+      "2 लीटर निस्यंद बनाम 180 लीटर मूत्र",
+      "10 लीटर प्रारंभिक निस्यंद बनाम 10 लीटर मूत्र",
+      "180 लीटर प्रारंभिक निस्यंद बनाम 1 से 2 लीटर उत्सर्जित मूत्र",
+      "500 mL निस्यंद बनाम 5 लीटर मूत्र"
+    ],
+    "correct_index": 2,
+    "explanation_en": "According to NCERT, about 180 L of initial filtrate is formed daily, while the volume actually excreted is only 1–2 litres because most filtrate is reabsorbed.",
+    "explanation_hi": "एनसीईआरटी के अनुसार स्वस्थ वयस्क में प्रतिदिन लगभग 180 लीटर प्रारंभिक निस्यंद बनता है, परंतु अधिकांश भाग पुनरवशोषित हो जाने से केवल 1-2 लीटर मूत्र उत्सर्जित होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the medical procedure called in which an artificial kidney is used to remove nitrogenous wastes from the blood of a patient with kidney failure?",
+    "question_hi": "गुर्दे (वृक्क) के निष्क्रिय होने पर रोगी के रक्त से नाइट्रोजनी अपशिष्ट निकालने के लिए कृत्रिम वृक्क का उपयोग करने की प्रक्रिया क्या कहलाती है?",
+    "options_en": [
+      "Transfusion",
+      "Angioplasty",
+      "Hemodialysis",
+      "Chemotherapy"
+    ],
+    "options_hi": [
+      "रक्ताधान (ट्रांसफ्यूजन)",
+      "एंजियोप्लास्टी",
+      "अपोहन (हीमोडायलिसिस)",
+      "कीमोथेरेपी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Hemodialysis uses an artificial kidney containing tubes with a semi-permeable lining suspended in dialysing fluid to clear nitrogenous wastes from blood.",
+    "explanation_hi": "रक्त अपोहन (हीमोडायलिसिस) में अर्धपारगम्य झिल्ली वाली नलिकाओं युक्त कृत्रिम वृक्क की सहायता से रोगी के रक्त से अपशिष्ट हटाए जाते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How does the dialysing fluid inside an artificial kidney machine differ from the patient's blood plasma?",
+    "question_hi": "कृत्रिम वृक्क मशीन में उपयोग किया जाने वाला अपोहक द्रव (डायलाइसिंग फ्लूइड) रोगी के रक्त प्लाज्मा से किस प्रकार भिन्न होता है?",
+    "options_en": [
+      "It contains high concentrations of urea",
+      "It has the same osmotic pressure as blood, EXCEPT it is devoid of nitrogenous wastes",
+      "It contains red blood cells and platelets",
+      "It is pure distilled water without any salts or glucose"
+    ],
+    "options_hi": [
+      "इसमें यूरिया की उच्च सांद्रता होती है",
+      "इसका परासरण दाब रक्त जैसा ही होता है, परंतु इसमें नाइट्रोजनी वर्ज्य पदार्थ नहीं होते",
+      "इसमें लाल रक्त कणिकाएं और प्लेटलेट्स होते हैं",
+      "यह बिना किसी लवण या ग्लूकोज के शुद्ध आसुत जल होता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Dialysing fluid has the same osmotic pressure as blood so essential solutes aren't lost, while lacking nitrogenous wastes so urea diffuses out of the patient's blood.",
+    "explanation_hi": "अपोहन विलयन का परासरण दाब रुधिर के समान होता है लेकिन उसमें नाइट्रोजनी अपशिष्ट नहीं होते, जिससे केवल अपशिष्ट ही विसरण द्वारा रक्त से बाहर निकलते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the key difference between natural kidney function and an artificial kidney (dialysis unit)?",
+    "question_hi": "प्राकृतिक वृक्क की कार्यप्रणाली और कृत्रिम वृक्क (डायलिसिस यूनिट) के बीच मुख्य अंतर क्या है?",
+    "options_en": [
+      "Artificial kidney does NOT perform reabsorption",
+      "Artificial kidney produces urine faster without blood",
+      "Natural kidney does not filter urea",
+      "Artificial kidney digests proteins"
+    ],
+    "options_hi": [
+      "कृत्रिम वृक्क में पुनरवशोषण (रीएब्जॉर्प्शन) नहीं होता है",
+      "कृत्रिम वृक्क बिना रक्त के तेजी से मूत्र बनाता है",
+      "प्राकृतिक वृक्क यूरिया नहीं छानता",
+      "कृत्रिम वृक्क प्रोटीन का पाचन करता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The artificial kidney performs filtration by diffusion across semi-permeable tubes, unlike natural nephrons which also carry out selective tubular reabsorption.",
+    "explanation_hi": "कृत्रिम वृक्क प्राकृतिक वृक्क के समान है, अंतर केवल इतना है कि कृत्रिम वृक्क में कोई पुनरवशोषण नहीं होता।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which tube connects each kidney to the urinary bladder?",
+    "question_hi": "प्रत्येक वृक्क को मूत्राशय से जोड़ने वाली नली क्या कहलाती है?",
+    "options_en": [
+      "Urethra",
+      "Aorta",
+      "Renal vein",
+      "Ureter"
+    ],
+    "options_hi": [
+      "मूत्रमार्ग",
+      "महाधमनी",
+      "वृक्क शिरा",
+      "मूत्रवाहिनी (यूरेटर)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Urine formed in each kidney passes through a long tube called the ureter, which connects the kidney to the urinary bladder.",
+    "explanation_hi": "प्रत्येक वृक्क में बनने वाला मूत्र मूत्रवाहिनी नामक लंबी नलिका से होकर मूत्राशय में पहुंचता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following is NOT a strategy used by plants to get rid of their waste products?",
+    "question_hi": "पौधों द्वारा अपने अपशिष्ट पदार्थों से छुटकारा पाने के लिए निम्नलिखित में से कौन सी विधि उपयोग नहीं की जाती है?",
+    "options_en": [
+      "Getting rid of excess water by transpiration",
+      "Storing waste products in cellular vacuoles or old xylem as resins and gums",
+      "Shedding leaves that contain accumulated wastes",
+      "Filtering blood through kidneys and nephrons"
+    ],
+    "options_hi": [
+      "वाष्पोत्सर्जन द्वारा अतिरिक्त जल से छुटकारा पाना",
+      "अपशिष्ट उत्पादों को कोशिकीय रिक्तिकाओं या पुराने जाइलम में रेजिन व गोंद के रूप में संचित करना",
+      "अपशिष्ट युक्त पुरानी पत्तियों को गिरा देना",
+      "वृक्क और नेफ्रॉन द्वारा रक्त को छानना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Plants lack kidneys/nephrons; they excrete gaseous wastes via stomata, excess water via transpiration, store wastes in vacuoles/resins/gums, shed leaves, or excrete into soil.",
+    "explanation_hi": "पौधों में वृक्क या नेफ्रॉन नहीं होते; वे वाष्पोत्सर्जन, कोशिकीय रिक्तिकाओं, रेजिन व गोंद, पत्तियों के गिरने और जड़ों द्वारा मिट्टी में उत्सर्जन करते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Where do plants store waste products like resins and gums?",
+    "question_hi": "पौधे रेजिन और गोंद जैसे अपशिष्ट उत्पादों को कहां संचित करते हैं?",
+    "options_en": [
+      "In actively dividing root tips",
+      "Inside stomatal guard cells",
+      "Especially in old xylem",
+      "In flowers only"
+    ],
+    "options_hi": [
+      "सक्रिय रूप से विभाजित होने वाले मूल शीर्षों में",
+      "रंध्रों की द्वार कोशिकाओं में",
+      "विशेष रूप से पुराने जाइलम में",
+      "केवल फूलों में"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Many plant waste products are stored in cellular vacuoles or in old xylem as resins and gums, or in leaves that later fall off.",
+    "explanation_hi": "पौधों के अनेक अपशिष्ट उत्पाद कोशिकीय रिक्तिकाओं में तथा रेजिन व गोंद के रूप में विशेष रूप से पुराने जाइलम में संचित रहते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which gaseous substance can be considered a waste product generated during photosynthesis in plants?",
+    "question_hi": "पौधों में प्रकाश संश्लेषण के दौरान उत्पन्न किस गैस को एक अपशिष्ट उत्पाद माना जा सकता है?",
+    "options_en": [
+      "Nitrogen",
+      "Oxygen",
+      "Methane",
+      "Hydrogen sulphide"
+    ],
+    "options_hi": [
+      "नाइट्रोजन",
+      "ऑक्सीजन",
+      "मीथेन",
+      "हाइड्रोजन सल्फाइड"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Oxygen itself is generated as a by-product (waste) during photosynthesis and released into the air through stomata.",
+    "explanation_hi": "प्रकाश संश्लेषण के दौरान उत्पन्न ऑक्सीजन पौधे के लिए एक उपोत्पाद (अपशिष्ट) मानी जा सकती है जिसे वह बाहर छोड़ता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which blood vessel brings oxygenated blood containing nitrogenous wastes TO the kidney for filtration?",
+    "question_hi": "नाइट्रोजनी अपशिष्ट युक्त ऑक्सीजनित रक्त को छनने के लिए वृक्क तक कौन सी रक्त वाहिका लाती है?",
+    "options_en": [
+      "Renal artery",
+      "Renal vein",
+      "Ureter",
+      "Pulmonary artery"
+    ],
+    "options_hi": [
+      "वृक्क धमनी (रीनल आर्टरी)",
+      "वृक्क शिरा",
+      "मूत्रवाहिनी",
+      "फुफ्फुस धमनी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The renal artery branches from the aorta and carries unfiltered oxygenated blood (rich in urea) into each kidney.",
+    "explanation_hi": "वृक्क धमनी (रीनल आर्टरी) यूरिया आदि अपशिष्टों से युक्त रक्त को छनने के लिए वृक्क में लाती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which blood vessel carries purified (waste-free) deoxygenated blood OUT of the kidney?",
+    "question_hi": "वृक्क से शुद्ध (अपशिष्ट-रहित) लेकिन विऑक्सीजनित रक्त को बाहर कौन सी रक्त वाहिका ले जाती है?",
+    "options_en": [
+      "Renal vein",
+      "Renal artery",
+      "Urethra",
+      "Pulmonary vein"
+    ],
+    "options_hi": [
+      "वृक्क शिरा (रीनल वेन)",
+      "वृक्क धमनी",
+      "मूत्रमार्ग",
+      "फुफ्फुस शिरा"
+    ],
+    "correct_index": 0,
+    "explanation_en": "After filtration and reabsorption in nephrons, clean blood exits the kidney via the renal vein into the inferior vena cava.",
+    "explanation_hi": "नेफ्रॉन द्वारा छनन के बाद अपशिष्ट-रहित स्वच्छ रक्त वृक्क शिरा (रीनल वेन) द्वारा वृक्क से बाहर जाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Through which process does Amoeba excrete its waste products like ammonia and excess water?",
+    "question_hi": "अमीबा अपने अपशिष्ट पदार्थों (जैसे अमोनिया) और अतिरिक्त जल का निष्कासन मुख्यतः किस प्रक्रिया द्वारा करता है?",
+    "options_en": [
+      "Through nephrons",
+      "Through stomata",
+      "Through Malpighian tubules",
+      "By simple diffusion through body surface and contractile vacuole"
+    ],
+    "options_hi": [
+      "नेफ्रॉन द्वारा",
+      "रंध्रों द्वारा",
+      "मैलपीघी नलिकाओं द्वारा",
+      "शरीर की सतह से साधारण विसरण तथा संकुचनशील रिक्तिका द्वारा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Unicellular organisms like Amoeba remove metabolic wastes by simple diffusion across the cell membrane into surrounding water (and osmoregulate via contractile vacuole).",
+    "explanation_hi": "अमीबा जैसे एककोशिकीय जीव कोशिका झिल्ली से साधारण विसरण द्वारा तथा संकुचनशील रिक्तिका से अतिरिक्त जल व अपशिष्ट बाहर निकालते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why is organ donation (such as kidney donation) important, and how can a living person donate one kidney?",
+    "question_hi": "अंगदान (जैसे वृक्क दान) क्यों महत्वपूर्ण है और एक जीवित व्यक्ति अपना एक वृक्क कैसे दान कर सकता है?",
+    "options_en": [
+      "Because the liver takes over urine formation",
+      "Because kidneys regrow completely in 2 days",
+      "Because one healthy kidney is sufficient to carry out excretion normally for a donor",
+      "Because humans have four kidneys"
+    ],
+    "options_hi": [
+      "क्योंकि यकृत मूत्र निर्माण का कार्य संभाल लेता है",
+      "क्योंकि वृक्क 2 दिनों में पूरी तरह वापस उग आते हैं",
+      "क्योंकि एक स्वस्थ वृक्क दाता के शरीर में उत्सर्जन कार्य को सामान्य रूप से चलाने के लिए पर्याप्त होता है",
+      "क्योंकि मनुष्यों में चार वृक्क होते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A healthy person has two kidneys, and a single functioning kidney can adequately filter blood and maintain homeostasis, enabling living kidney donation.",
+    "explanation_hi": "एक स्वस्थ व्यक्ति में दो वृक्क होते हैं और एक अकेला स्वस्थ वृक्क रक्त को छानने का पूरा कार्य सामान्य रूप से कर सकता है, जिससे जीवित दान संभव होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which yellow pigment gives normal human urine its characteristic pale yellow colour?",
+    "question_hi": "किस पीले वर्णक के कारण सामान्य मानव मूत्र का रंग हल्का पीला होता है?",
+    "options_en": [
+      "Chlorophyll",
+      "Urochrome",
+      "Haemoglobin",
+      "Melanin"
+    ],
+    "options_hi": [
+      "क्लोरोफिल",
+      "यूरोक्रोम",
+      "हीमोग्लोबिन",
+      "मेलेनिन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Urochrome (a breakdown pigment of haemoglobin/bile) imparts the characteristic pale yellow colour to normal human urine.",
+    "explanation_hi": "यूरोक्रोम वर्णक के कारण सामान्य मानव मूत्र का रंग हल्का पीला होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following statements about autotrophs is INCORRECT?",
+    "question_hi": "स्वपोषी जीवों के बारे में निम्नलिखित में से कौन सा कथन गलत है?",
+    "options_en": [
+      "They synthesize carbohydrates from CO2 and H2O in the presence of sunlight and chlorophyll",
+      "They convert CO2 and H2O into carbohydrates in the absence of sunlight",
+      "They store carbohydrates in the form of starch",
+      "They constitute the first trophic level in food chains"
+    ],
+    "options_hi": [
+      "वे सूर्य के प्रकाश और क्लोरोफिल की उपस्थिति में CO2 और H2O से कार्बोहाइड्रेट संश्लेषित करते हैं",
+      "वे सूर्य के प्रकाश की अनुपस्थिति में भी CO2 और H2O को सीधे कार्बोहाइड्रेट में बदलते हैं",
+      "वे कार्बोहाइड्रेट को स्टार्च के रूप में संचित करते हैं",
+      "वे आहार श्रृंखला में प्रथम पोषी स्तर बनाते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Autotrophic photosynthesis requires light energy absorbed by chlorophyll to split water and reduce CO2 into carbohydrates; it cannot proceed overall without sunlight.",
+    "explanation_hi": "प्रकाश संश्लेषण के लिए सूर्य के प्रकाश की ऊर्जा आवश्यक होती है; प्रकाश के बिना स्वपोषी CO2 और जल से कार्बोहाइड्रेट नहीं बना सकते।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In which group of organisms is food material broken down outside the body and then absorbed?",
+    "question_hi": "निम्नलिखित में से किस समूह में भोज्य पदार्थों का पाचन शरीर के बाहर करके उन्हें अवशोषित किया जाता है?",
+    "options_en": [
+      "Yeast, mushroom, bread mould",
+      "Mushroom, green plants, Amoeba",
+      "Paramecium, Amoeba, Cuscuta",
+      "Cuscuta, lice, tapeworm"
+    ],
+    "options_hi": [
+      "यीस्ट, मशरूम, ब्रेड मोल्ड (फफूंद)",
+      "मशरूम, हरे पौधे, अमीबा",
+      "पैरामीशियम, अमीबा, अमरबेल",
+      "अमरबेल, जूं, फीताकृमि"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Yeast, mushroom, and bread mould are saprotrophic fungi that secrete extracellular enzymes to digest food outside before absorbing it.",
+    "explanation_hi": "यीस्ट, मशरूम और ब्रेड मोल्ड मृतजीवी कवक हैं जो शरीर के बाहर एंजाइम स्रावित कर भोजन का विघटन करते हैं और फिर अवशोषित करते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the correct sequence of parts in the human alimentary canal?",
+    "question_hi": "मानव आहार नाल के भागों का सही क्रम क्या है?",
+    "options_en": [
+      "Mouth -> Stomach -> Small intestine -> Oesophagus -> Large intestine",
+      "Mouth -> Oesophagus -> Stomach -> Large intestine -> Small intestine",
+      "Mouth -> Stomach -> Oesophagus -> Large intestine -> Small intestine",
+      "Mouth -> Oesophagus -> Stomach -> Small intestine -> Large intestine"
+    ],
+    "options_hi": [
+      "मुख -> आमाशय -> छोटी आंत -> ग्रसिका -> बड़ी आंत",
+      "मुख -> ग्रसिका -> आमाशय -> बड़ी आंत -> छोटी आंत",
+      "मुख -> आमाशय -> ग्रसिका -> बड़ी आंत -> छोटी आंत",
+      "मुख -> ग्रसिका -> आमाशय -> छोटी आंत -> बड़ी आंत"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Food passes sequentially from Mouth -> Oesophagus -> Stomach -> Small intestine -> Large intestine -> Anus.",
+    "explanation_hi": "भोजन का सही मार्ग है: मुख -> ग्रसिका -> आमाशय -> छोटी आंत -> बड़ी आंत -> गुदा।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If salivary amylase is lacking in saliva, which event in the mouth cavity will be affected?",
+    "question_hi": "यदि लार में लार एमाइलेज का अभाव हो, तो मुखगुहा में कौन सी क्रिया प्रभावित होगी?",
+    "options_en": [
+      "Proteins breaking down into amino acids",
+      "Fats breaking down into fatty acids and glycerol",
+      "Starch breaking down into sugars",
+      "Absorption of vitamins"
+    ],
+    "options_hi": [
+      "प्रोटीन का अमीनो अम्ल में टूटना",
+      "वसा का वसा अम्ल और ग्लिसरॉल में टूटना",
+      "स्टार्च का शर्करा में टूटना",
+      "विटामिन का अवशोषण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Salivary amylase specifically hydrolyzes starch into simpler sugars in the mouth.",
+    "explanation_hi": "लार एमाइलेज मुख में स्टार्च को शर्करा में तोड़ता है, अतः इसकी कमी से स्टार्च का पाचन प्रभावित होगा।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which part of the alimentary canal receives bile from the liver?",
+    "question_hi": "आहार नाल का कौन सा भाग यकृत से पित्त रस प्राप्त करता है?",
+    "options_en": [
+      "Stomach",
+      "Large intestine",
+      "Small intestine",
+      "Oesophagus"
+    ],
+    "options_hi": [
+      "आमाशय",
+      "बृहदांत्र (बड़ी आंत)",
+      "क्षुद्रांत्र (छोटी आंत)",
+      "ग्रसिका"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Bile secreted by the liver (stored in the gall bladder) is released into the small intestine (duodenum).",
+    "explanation_hi": "यकृत से स्रावित पित्त रस छोटी आंत (ग्रहणी) में आता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "A few drops of iodine solution were added to rice water. The solution turned blue-black in colour. This indicates that rice water contains:",
+    "question_hi": "चावल के पानी (मांड़) में आयोडीन विलयन की कुछ बूंदें डालने पर विलयन नीला-काला हो गया। इससे यह संकेत मिलता है कि चावल के पानी में उपस्थित है:",
+    "options_en": [
+      "Complex proteins",
+      "Starch",
+      "Simple fats",
+      "Hydrochloric acid"
+    ],
+    "options_hi": [
+      "जटिल प्रोटीन",
+      "स्टार्च (मंड)",
+      "सरल वसा",
+      "हाइड्रोक्लोरिक अम्ल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Iodine gives a characteristic blue-black colour with starch, confirming the presence of starch in rice water.",
+    "explanation_hi": "आयोडीन स्टार्च के साथ नीला-काला रंग देता है, जो चावल के पानी में मंड (स्टार्च) की उपस्थिति सिद्ध करता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "During respiration, exchange of gases takes place in:",
+    "question_hi": "श्वसन के दौरान गैसों का आदान-प्रदान कहां होता है?",
+    "options_en": [
+      "Alveoli of lungs",
+      "Trachea and larynx",
+      "Alveoli and throat",
+      "Throat and larynx"
+    ],
+    "options_hi": [
+      "फेफड़ों की कूपिकाओं (एल्वियोली) में",
+      "श्वास नली और कंठ में",
+      "कूपिकाओं और गले में",
+      "गले और कंठ में"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Alveoli have very thin walls richly surrounded by blood capillaries, serving as the exact site of O2/CO2 exchange in lungs.",
+    "explanation_hi": "फेफड़ों की कूपिकाएं (एल्वियोली) अत्यंत पतली भित्ति व रक्त केशिकाओं से घिरी होती हैं और वहीं गैसों का वास्तविक विनिमय होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which statement is TRUE about the human heart?",
+    "question_hi": "मानव हृदय के बारे में निम्नलिखित में से कौन सा कथन सत्य है?",
+    "options_en": [
+      "Left atrium receives oxygenated blood from different parts of body while right atrium receives deoxygenated blood from lungs",
+      "Right atrium receives oxygenated blood from vena cava",
+      "Left atrium transfers oxygenated blood to right ventricle",
+      "Left ventricle pumps oxygenated blood to different body parts while right ventricle pumps deoxygenated blood to lungs"
+    ],
+    "options_hi": [
+      "बायां अलिंद शरीर से शुद्ध रक्त लेता है और दायां अलिंद फेफड़ों से अशुद्ध रक्त लेता है",
+      "दायां अलिंद महाशिरा से ऑक्सीजनित रक्त लेता है",
+      "बायां अलिंद ऑक्सीजनित रक्त दाएं निलय को देता है",
+      "बायां निलय शरीर के विभिन्न भागों में ऑक्सीजनित रक्त पंप करता है जबकि दायां निलय फेफड़ों में विऑक्सीजनित रक्त पंप करता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The left ventricle pumps oxygenated blood via the aorta to the whole body, and the right ventricle pumps deoxygenated blood via the pulmonary artery to the lungs.",
+    "explanation_hi": "बायां निलय महाधमनी द्वारा ऑक्सीजन-युक्त रक्त पूरे शरीर में पंप करता है, जबकि दायां निलय फुफ्फुस धमनी द्वारा ऑक्सीजन-रहित रक्त फेफड़ों में भेजता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What prevents backflow of blood inside the heart during contraction?",
+    "question_hi": "संकुचन के समय हृदय के अंदर रक्त को वापस बहने से कौन रोकता है?",
+    "options_en": [
+      "Pericardial fluid",
+      "Thick muscular walls of ventricles",
+      "Thin walls of atria",
+      "Valves in the heart"
+    ],
+    "options_hi": [
+      "हृदयावरणी द्रव",
+      "निलयों की मोटी पेशीय भित्ति",
+      "अलिंदों की पतली भित्ति",
+      "हृदय के कपाट (वाल्व)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Heart valves (atrioventricular and semilunar valves) ensure unidirectional blood flow and prevent backflow.",
+    "explanation_hi": "हृदय के भीतर स्थित कपाट (वाल्व) संकुचन के दौरान रक्त को उल्टी दिशा में बहने से रोकते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In which organism does blood NOT flow through a single-chambered or two-chambered heart, and instead has a 3-chambered heart?",
+    "question_hi": "निम्नलिखित में से किस जीव में न तो 1-कोष्ठीय और न 2-कोष्ठीय हृदय होता है, बल्कि 3-कोष्ठीय हृदय पाया जाता है?",
+    "options_en": [
+      "Rohu fish",
+      "Pigeon",
+      "Frog (amphibian)",
+      "Human"
+    ],
+    "options_hi": [
+      "रोहू मछली",
+      "कबूतर",
+      "मेंढक (उभयचर)",
+      "मनुष्य"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Frog is an amphibian with a 3-chambered heart (2 atria, 1 ventricle), Rohu has 2 chambers, and pigeon/human have 4 chambers.",
+    "explanation_hi": "मेंढक एक उभयचर है जिसमें 3-कोष्ठीय हृदय होता है; मछली में 2 और पक्षी/मनुष्य में 4 कोष्ठ होते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In which of the following vertebrate groups does the heart NOT pump oxygenated blood to different parts of the body directly?",
+    "question_hi": "निम्नलिखित में से किस कशेरुकी समूह में हृदय शरीर के विभिन्न भागों में सीधे ऑक्सीजनित रक्त पंप नहीं करता?",
+    "options_en": [
+      "Amphibians only",
+      "Pisces (fishes) only",
+      "Amphibians and reptiles",
+      "Birds and mammals"
+    ],
+    "options_hi": [
+      "केवल उभयचर",
+      "केवल मत्स्य वर्ग (मछलियां)",
+      "उभयचर और सरीसृप",
+      "पक्षी और स्तनधारी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In fishes, the 2-chambered heart receives only deoxygenated blood and pumps it to the gills; after oxygenation in the gills, blood travels directly to body tissues without returning to the heart.",
+    "explanation_hi": "मछलियों में हृदय केवल ऑक्सीजन-रहित रक्त को गलफड़ों में पंप करता है; वहां शुद्ध होने के बाद रक्त हृदय में लौटे बिना सीधे शरीर के अंगों में चला जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Choose the correct path of urine in our body:",
+    "question_hi": "हमारे शरीर में मूत्र के सही मार्ग का चयन करें:",
+    "options_en": [
+      "Kidney -> Ureters -> Urinary bladder -> Urethra",
+      "Kidney -> Urinary bladder -> Urethra -> Ureter",
+      "Kidney -> Ureter -> Urethra -> Urinary bladder",
+      "Urinary bladder -> Kidney -> Ureter -> Urethra"
+    ],
+    "options_hi": [
+      "वृक्क -> मूत्रवाहिनियां -> मूत्राशय -> मूत्रमार्ग",
+      "वृक्क -> मूत्राशय -> मूत्रमार्ग -> मूत्रवाहिनी",
+      "वृक्क -> मूत्रवाहिनी -> मूत्रमार्ग -> मूत्राशय",
+      "मूत्राशय -> वृक्क -> मूत्रवाहिनी -> मूत्रमार्ग"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Urine formed in kidneys travels down the ureters into the urinary bladder for storage and exits via the urethra.",
+    "explanation_hi": "वृक्क में बना मूत्र मूत्रवाहिनियों से होकर मूत्राशय में संचित होता है और फिर मूत्रमार्ग द्वारा बाहर निकलता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "During deficiency of oxygen in tissues of human beings, pyruvic acid is converted into lactic acid in the:",
+    "question_hi": "मनुष्यों के ऊतकों में ऑक्सीजन की कमी होने पर पायरुविक अम्ल किस भाग में लैक्टिक अम्ल में बदल जाता है?",
+    "options_en": [
+      "Cytoplasm",
+      "Chloroplast",
+      "Mitochondria",
+      "Golgi body"
+    ],
+    "options_hi": [
+      "कोशिकाद्रव्य (साइटोप्लाज्म)",
+      "हरितलवक",
+      "माइटोकॉन्ड्रिया",
+      "गॉल्जीकाय"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Anaerobic conversion of pyruvate into lactic acid during oxygen shortage takes place in the cytoplasm of muscle cells.",
+    "explanation_hi": "ऑक्सीजन के अभाव में पायरुवेट का लैक्टिक अम्ल में रूपांतरण पेशी कोशिकाओं के कोशिकाद्रव्य में होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which equation summarizes aerobic respiration inside cells?",
+    "question_hi": "कोशिकाओं के भीतर होने वाले वायवीय श्वसन को कौन सा समीकरण संक्षेप में सही दर्शाता है?",
+    "options_en": [
+      "C6H12O6 + 6CO2 -> 6O2 + 6H2O",
+      "C6H12O6 -> 2C2H5OH + 2CO2 + Energy",
+      "6CO2 + 6H2O -> C6H12O6 + 6O2",
+      "C6H12O6 + 6O2 -> 6CO2 + 6H2O + Energy (ATP)"
+    ],
+    "options_hi": [
+      "C6H12O6 + 6CO2 -> 6O2 + 6H2O",
+      "C6H12O6 -> 2C2H5OH + 2CO2 + ऊर्जा",
+      "6CO2 + 6H2O -> C6H12O6 + 6O2",
+      "C6H12O6 + 6O2 -> 6CO2 + 6H2O + ऊर्जा (ATP)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In aerobic respiration, glucose is completely oxidized with oxygen to carbon dioxide, water, and large amounts of ATP.",
+    "explanation_hi": "वायवीय श्वसन में ग्लूकोज ऑक्सीजन की उपस्थिति में पूर्णतः ऑक्सीकृत होकर CO2, जल और अधिक ऊर्जा (ATP) बनाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why does the rate of photosynthesis decrease on a cloudy or very dusty day?",
+    "question_hi": "बादल छाए रहने या अत्यधिक धूल भरे दिन में पौधों में प्रकाश संश्लेषण की दर कम क्यों हो जाती है?",
+    "options_en": [
+      "Roots stop absorbing minerals in clouds",
+      "Excessive oxygen in air",
+      "Reduced sunlight intensity and dust blocking stomatal pores",
+      "Chlorophyll turns into starch"
+    ],
+    "options_hi": [
+      "बादलों में जड़ें खनिज सोखना बंद कर देती हैं",
+      "हवा में अत्यधिक ऑक्सीजन होना",
+      "सूर्य के प्रकाश की तीव्रता कम होना तथा धूल द्वारा रंध्रों का अवरुद्ध होना",
+      "क्लोरोफिल का स्टार्च में बदलना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Cloudy skies reduce available light energy, while dust settling on leaves covers stomata and obstructs CO2 entry and light absorption.",
+    "explanation_hi": "बादल होने से सूर्य का प्रकाश कम मिलता है और पत्तियों पर धूल जमने से रंध्र बंद हो जाते हैं तथा प्रकाश अवशोषण घटता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the role of the diaphragm in human breathing?",
+    "question_hi": "मानव श्वसन क्रिया में डायाफ्राम (मध्यपट) की क्या भूमिका है?",
+    "options_en": [
+      "It secretes mucus into alveoli",
+      "Its rhythmic contraction and relaxation changes thoracic cavity volume to draw air in and push air out",
+      "It binds oxygen like haemoglobin",
+      "It filters blood entering the heart"
+    ],
+    "options_hi": [
+      "यह कूपिकाओं में श्लेष्मा स्रावित करता है",
+      "इसका लयबद्ध संकुचन और शिथिलन वक्ष गुहा का आयतन बदलकर वायु को अंदर खींचता व बाहर निकालता है",
+      "यह हीमोग्लोबिन की तरह ऑक्सीजन बांधता है",
+      "यह हृदय में आने वाले रक्त को छानता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The dome-shaped muscular diaphragm flattens during inhalation (increasing chest volume) and arches up during exhalation (decreasing volume).",
+    "explanation_hi": "पेशीय डायाफ्राम अंतःश्वसन में चपटा होकर वक्ष गुहा का आयतन बढ़ाता है और उच्छ्वसन में ऊपर उठकर आयतन कम करता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which blood group is known as the 'universal donor' because its RBCs lack A and B antigens? (BSEB general biology link)",
+    "question_hi": "किस रक्त समूह को 'सर्वदाता' (Universal donor) कहा जाता है क्योंकि इसकी RBC पर A और B प्रतिजन नहीं होते?",
+    "options_en": [
+      "AB",
+      "O",
+      "A",
+      "B"
+    ],
+    "options_hi": [
+      "AB",
+      "O",
+      "A",
+      "B"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Blood group O lacks A and B surface antigens on red blood cells (O negative is universal RBC donor), while AB is the universal recipient.",
+    "explanation_hi": "रक्त समूह O की लाल रक्त कणिकाओं पर कोई A या B प्रतिजन नहीं होता, इसलिए इसे सर्वदाता कहा जाता है (जबकि AB सर्वग्राही है)।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which enzyme converts emulsified fats into fatty acids and glycerol in the small intestine?",
+    "question_hi": "छोटी आंत में इमल्सीकृत वसा को वसा अम्ल और ग्लिसरॉल में कौन सा एंजाइम बदलता है?",
+    "options_en": [
+      "Lipase",
+      "Pepsin",
+      "Trypsin",
+      "Amylase"
+    ],
+    "options_hi": [
+      "लाइपेज",
+      "पेप्सिन",
+      "ट्रिप्सिन",
+      "एमाइलेज"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Lipase (secreted by pancreas and intestinal glands) hydrolyzes emulsified fats into fatty acids and glycerol.",
+    "explanation_hi": "लाइपेज एंजाइम इमल्सीकृत वसा को वसा अम्ल और ग्लिसरॉल में परिवर्तित करता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why are veins located relatively superficially under the skin while major arteries are generally deep-seated?",
+    "question_hi": "शिराएं त्वचा के अपेक्षाकृत निकट सतह पर क्यों होती हैं जबकि प्रमुख धमनियां गहराई में स्थित होती हैं?",
+    "options_en": [
+      "Because veins have no blood",
+      "Because veins carry hot blood needing cooling",
+      "Because arteries need sunlight",
+      "Because blood in arteries is at very high pressure and an accidental cut causes fatal rapid bleeding"
+    ],
+    "options_hi": [
+      "क्योंकि शिराओं में रक्त नहीं होता",
+      "क्योंकि शिराएं गर्म रक्त ले जाती हैं जिसे ठंडा करना होता है",
+      "क्योंकि धमनियों को धूप की जरूरत होती है",
+      "क्योंकि धमनियों में रक्त बहुत उच्च दाब पर बहता है और कट जाने पर घातक रक्तस्राव हो सकता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Arteries carry high-pressure blood; deep placement protects them from injury, whereas veins carry blood at lower pressure.",
+    "explanation_hi": "धमनियों में उच्च दाब पर रक्त प्रवाहित होता है, अतः चोट से सुरक्षा के लिए वे शरीर में गहराई में स्थित होती हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which process in plants does NOT require living cells to drive the main upward transport stream?",
+    "question_hi": "पौधों में किस प्रक्रम में मुख्य ऊपरी परिवहन धारा को चलाने के लिए जीवित कोशिकाओं की आवश्यकता नहीं होती?",
+    "options_en": [
+      "Translocation of sucrose in phloem",
+      "Active ion uptake by root hairs",
+      "Ascent of water through dead xylem vessels and tracheids via transpiration pull",
+      "Photosynthesis in palisade cells"
+    ],
+    "options_hi": [
+      "फ्लोएम में सुक्रोज का स्थानांतरण",
+      "मूल रोम द्वारा आयनों का सक्रिय अवशोषण",
+      "वाष्पोत्सर्जन कर्षण द्वारा मृत जाइलम वाहिकाओं व वाहिनिकाओं में जल का ऊपर चढ़ना",
+      "खंभ मृदूतक कोशिकाओं में प्रकाश संश्लेषण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Xylem vessels and tracheids are dead hollow lignified tubes; physical transpiration pull and cohesion-adhesion move water upward without direct ATP expenditure in xylem.",
+    "explanation_hi": "जाइलम वाहिकाएं और वाहिनिकाएं मृत कोशिकाएं होती हैं, जिनमें वाष्पोत्सर्जन कर्षण जैसे भौतिक बलों से जल ऊपर चढ़ता है।",
+    "batch_number": 10
+  }
+]

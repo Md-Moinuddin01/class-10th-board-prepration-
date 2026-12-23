@@ -38,6 +38,17 @@ const SEEDED_CHAPTER_MANIFEST: Array<[string, string, string, number]> = [
   ["science-chemistry-ch-3", "chem-ch3", "seed-chem-ch3.json", 200],
   ["science-chemistry-ch-4", "chem-ch4", "seed-chem-ch4.json", 200],
   ["science-chemistry-ch-5", "chem-ch5", "seed-chem-ch5.json", 200],
+  ["science-biology-ch-6", "bio-ch6", "seed-bio-ch6.json", 200],
+  ["science-biology-ch-7", "bio-ch7", "seed-bio-ch7.json", 200],
+  ["science-biology-ch-8", "bio-ch8", "seed-bio-ch8.json", 200],
+  ["science-biology-ch-9", "bio-ch9", "seed-bio-ch9.json", 200],
+  ["science-physics-environment-ch-10", "phy-ch10", "seed-phy-ch10.json", 200],
+  ["science-physics-environment-ch-11", "phy-ch11", "seed-phy-ch11.json", 200],
+  ["science-physics-environment-ch-12", "phy-ch12", "seed-phy-ch12.json", 200],
+  ["science-physics-environment-ch-13", "phy-ch13", "seed-phy-ch13.json", 200],
+  ["science-physics-environment-ch-14", "phy-ch14", "seed-phy-ch14.json", 200],
+  ["science-physics-environment-ch-15", "phy-ch15", "seed-phy-ch15.json", 200],
+  ["science-physics-environment-ch-16", "phy-ch16", "seed-phy-ch16.json", 200],
 ];
 
 declare global {
@@ -166,6 +177,15 @@ export function ensureCoreSeeded(): void {
   }
 
   globalThis.__jauharCoreSeeded = true;
+}
+
+/** Fast (<1ms) lookup of manifest-seeded MCQ counts without loading all JSON files. */
+export function getSeededQuestionCounts(): Map<string, number> {
+  const map = new Map<string, number>();
+  for (const [chapterId, , , count] of SEEDED_CHAPTER_MANIFEST) {
+    map.set(chapterId, count);
+  }
+  return map;
 }
 
 /** Lazy per-chapter or full MCQ seeding so auth/papers/ping routes stay fast (<2ms). */

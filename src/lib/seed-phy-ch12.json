@@ -1,0 +1,4002 @@
+[
+  {
+    "question_en": "What is the SI unit of electric charge?",
+    "question_hi": "विद्युत आवेश का SI मात्रक क्या होता है?",
+    "options_en": [
+      "Coulomb (C)",
+      "Volt",
+      "Ampere",
+      "Ohm"
+    ],
+    "options_hi": [
+      "कूलॉम (C)",
+      "वोल्ट",
+      "एम्पियर",
+      "ओम"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The SI unit of electric charge is the coulomb, denoted by the symbol C.",
+    "explanation_hi": "विद्युत आवेश का SI मात्रक कूलॉम (C) होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the magnitude of charge on a single electron?",
+    "question_hi": "एक इलेक्ट्रॉन पर कितना आवेश होता है?",
+    "options_en": [
+      "1.6 × 10¹⁹ C",
+      "1.6 × 10⁻¹⁹ C",
+      "9.1 × 10⁻³¹ C",
+      "6.25 × 10¹⁸ C"
+    ],
+    "options_hi": [
+      "1.6 × 10¹⁹ C",
+      "1.6 × 10⁻¹⁹ C",
+      "9.1 × 10⁻³¹ C",
+      "6.25 × 10¹⁸ C"
+    ],
+    "correct_index": 1,
+    "explanation_en": "An electron carries a negative elementary charge of magnitude e = 1.6 × 10⁻¹⁹ C (more precisely 1.602 × 10⁻¹⁹ C).",
+    "explanation_hi": "एक इलेक्ट्रॉन पर ऋणात्मक आवेश होता है जिसका परिमाण 1.6 × 10⁻¹⁹ C होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "How many electrons constitute 1 coulomb (1 C) of electric charge?",
+    "question_hi": "1 कूलॉम (1 C) विद्युत आवेश की रचना करने वाले इलेक्ट्रॉनों की संख्या कितनी होती है?",
+    "options_en": [
+      "1.6 × 10⁻¹⁹",
+      "6.022 × 10²³",
+      "6.25 × 10¹⁸",
+      "3 × 10⁸"
+    ],
+    "options_hi": [
+      "1.6 × 10⁻¹⁹",
+      "6.022 × 10²³",
+      "6.25 × 10¹⁸",
+      "3 × 10⁸"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Using Q = ne ⇒ n = Q/e = 1 / (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸ electrons (approx. 6 × 10¹⁸).",
+    "explanation_hi": "सूत्र Q = ne से, n = 1 / (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸ (लगभग 6 × 10¹⁸) इलेक्ट्रॉन।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which formula represents the quantization of electric charge?",
+    "question_hi": "विद्युत आवेश के क्वांटमीकरण को कौन सा सूत्र व्यक्त करता है?",
+    "options_en": [
+      "Q = n / e",
+      "Q = n²e",
+      "Q = e / n",
+      "Q = n × e"
+    ],
+    "options_hi": [
+      "Q = n / e",
+      "Q = n²e",
+      "Q = e / n",
+      "Q = n × e"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Total electric charge on any body is always an integral multiple of elementary charge e: Q = ±ne.",
+    "explanation_hi": "किसी वस्तु पर कुल आवेश सदैव मूल आवेश e का पूर्ण गुणज होता है: Q = ±ne।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Like charges ______ each other, while unlike charges ______ each other.",
+    "question_hi": "सजातीय आवेश एक-दूसरे को ______ करते हैं, जबकि विजातीय आवेश एक-दूसरे को ______ करते हैं।",
+    "options_en": [
+      "Repel, attract",
+      "Attract, repel",
+      "Attract, attract",
+      "Repel, repel"
+    ],
+    "options_hi": [
+      "प्रतिकर्षित, आकर्षित",
+      "आकर्षित, प्रतिकर्षित",
+      "आकर्षित, आकर्षित",
+      "प्रतिकर्षित, प्रतिकर्षित"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Positive-positive or negative-negative charges repel each other; positive and negative charges attract each other.",
+    "explanation_hi": "समान प्रकार के आवेश (सजातीय) एक-दूसरे को प्रतिकर्षित तथा विपरीत आवेश (विजातीय) आकर्षित करते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "When a glass rod is rubbed with silk cloth, what charge does the glass rod acquire?",
+    "question_hi": "जब काँच की छड़ को रेशम के कपड़े से रगड़ा जाता है, तो काँच की छड़ पर कौन सा आवेश आता है?",
+    "options_en": [
+      "Negative charge",
+      "Positive charge",
+      "Neutral",
+      "Both positive and negative"
+    ],
+    "options_hi": [
+      "ऋण आवेश",
+      "धन आवेश",
+      "उदासीन",
+      "धन और ऋण दोनों"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Electrons transfer from the glass rod to the silk cloth, leaving the glass rod positively charged and silk negatively charged.",
+    "explanation_hi": "काँच की छड़ से इलेक्ट्रॉन रेशम पर चले जाते हैं, जिससे काँच की छड़ धनावेशित और रेशम ऋणावेशित हो जाता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "When an ebonite rod is rubbed with woollen flannel, the ebonite rod becomes negatively charged because:",
+    "question_hi": "एबोनाइट की छड़ को ऊनी कपड़े से रगड़ने पर एबोनाइट की छड़ ऋणावेशित हो जाती है क्योंकि:",
+    "options_en": [
+      "Protons move into ebonite",
+      "Neutrons leave ebonite",
+      "Electrons transfer from wool to ebonite",
+      "Ebonite loses electrons"
+    ],
+    "options_hi": [
+      "प्रोटॉन एबोनाइट में आ जाते हैं",
+      "न्यूट्रॉन एबोनाइट से निकल जाते हैं",
+      "ऊनी कपड़े से इलेक्ट्रॉन एबोनाइट में स्थानांतरित हो जाते हैं",
+      "एबोनाइट इलेक्ट्रॉन खो देता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Charging by friction always occurs due to transfer of electrons; wool loses electrons to ebonite, making ebonite negative.",
+    "explanation_hi": "घर्षण द्वारा आवेशन में इलेक्ट्रॉनों का स्थानांतरण होता है; ऊन से इलेक्ट्रॉन एबोनाइट पर आने से वह ऋणावेशित हो जाती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "If a body has a net charge of -3.2 × 10⁻¹⁸ C, how many excess electrons does it possess?",
+    "question_hi": "यदि किसी पिंड पर कुल आवेश -3.2 × 10⁻¹⁸ C है, तो उसमें कितने अतिरिक्त इलेक्ट्रॉन हैं?",
+    "options_en": [
+      "2",
+      "5",
+      "200",
+      "20"
+    ],
+    "options_hi": [
+      "2",
+      "5",
+      "200",
+      "20"
+    ],
+    "correct_index": 3,
+    "explanation_en": "n = |Q| / e = (3.2 × 10⁻¹⁸) / (1.6 × 10⁻¹⁹) = 20 excess electrons.",
+    "explanation_hi": "n = |Q| / e = (3.2 × 10⁻¹⁸) / (1.6 × 10⁻¹⁹) = 20 अतिरिक्त इलेक्ट्रॉन।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Can a body possess a net charge of 2.4 × 10⁻¹⁹ C in isolation?",
+    "question_hi": "क्या किसी स्वतंत्र वस्तु पर 2.4 × 10⁻¹⁹ C का कुल आवेश हो सकता है?",
+    "options_en": [
+      "No, because n = Q/e = 1.5 is not an integer",
+      "Yes, because it is small",
+      "Yes, if heated",
+      "Yes, in copper"
+    ],
+    "options_hi": [
+      "नहीं, क्योंकि n = Q/e = 1.5 एक पूर्णांक नहीं है",
+      "हाँ, क्योंकि यह छोटा मान है",
+      "हाँ, गर्म करने पर",
+      "हाँ, ताँबे में"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Charge is quantized (Q = ne where n must be an integer). Since 2.4 × 10⁻¹⁹ / 1.6 × 10⁻¹⁹ = 1.5, this charge is impossible.",
+    "explanation_hi": "आवेश क्वांटमीकृत है (n पूर्णांक होना चाहिए)। यहाँ n = 2.4/1.6 = 1.5 पूर्णांक नहीं है, अतः यह आवेश संभव नहीं है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which particles are free to move inside metallic conductors and carry electric current?",
+    "question_hi": "धात्विक चालकों के अंदर कौन से कण स्वतंत्र रूप से गति करके विद्युत धारा का प्रवाह करते हैं?",
+    "options_en": [
+      "Protons",
+      "Free electrons",
+      "Neutrons",
+      "Positive nuclei"
+    ],
+    "options_hi": [
+      "प्रोटॉन",
+      "मुक्त इलेक्ट्रॉन",
+      "न्यूट्रॉन",
+      "धनावेशित नाभिक"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Metals have loosely bound valence electrons (free electrons) that drift under an electric field to produce current.",
+    "explanation_hi": "धातुओं में बाह्यतम कक्षा के मुक्त इलेक्ट्रॉन स्वतंत्र रूप से गति कर सकते हैं और विद्युत धारा प्रवाहित करते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following materials is an electrical insulator?",
+    "question_hi": "निम्नलिखित में से कौन सा पदार्थ विद्युत का कुचालक (विद्युतरोधी) है?",
+    "options_en": [
+      "Copper",
+      "Aluminium",
+      "Dry wood / Plastic",
+      "Graphite"
+    ],
+    "options_hi": [
+      "ताँबा",
+      "एल्युमिनियम",
+      "सूखी लकड़ी / प्लास्टिक",
+      "ग्रेफाइट"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Dry wood, rubber, glass, and plastic lack free charge carriers and act as electrical insulators.",
+    "explanation_hi": "सूखी लकड़ी, रबर, काँच और प्लास्टिक में मुक्त आवेश वाहक नहीं होते, अतः ये विद्युत के कुचालक हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which non-metal is a good conductor of electricity?",
+    "question_hi": "कौन सी अधातु विद्युत की सुचालक होती है?",
+    "options_en": [
+      "Sulphur",
+      "Diamond",
+      "Phosphorus",
+      "Graphite"
+    ],
+    "options_hi": [
+      "गंधक (सल्फर)",
+      "हीरा",
+      "फॉस्फोरस",
+      "ग्रेफाइट"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Graphite (an allotrope of carbon) has delocalised free electrons between its hexagonal layers, making it a good conductor.",
+    "explanation_hi": "ग्रेफाइट (कार्बन का अपरूप) की परतों के बीच मुक्त इलेक्ट्रॉन होते हैं, जिससे यह विद्युत का सुचालक है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which metal is the BEST conductor of electricity at room temperature?",
+    "question_hi": "कमरे के ताप पर कौन सी धातु विद्युत की सर्वश्रेष्ठ सुचालक है?",
+    "options_en": [
+      "Silver",
+      "Copper",
+      "Gold",
+      "Aluminium"
+    ],
+    "options_hi": [
+      "चाँदी",
+      "ताँबा",
+      "सोना",
+      "एल्युमिनियम"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Silver has the lowest electrical resistivity (1.60 × 10⁻⁸ Ω·m) and is the best conductor of electricity.",
+    "explanation_hi": "चाँदी की विद्युत प्रतिरोधकता सबसे कम (1.60 × 10⁻⁸ Ω·m) होती है, अतः यह विद्युत की सर्वोत्तम सुचालक है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What happens to the mass of a neutral body when it is negatively charged by gaining electrons?",
+    "question_hi": "इलेक्ट्रॉन ग्रहण करके ऋणावेशित होने पर किसी उदासीन वस्तु के द्रव्यमान पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "Mass decreases slightly",
+      "Mass increases slightly",
+      "Mass becomes zero",
+      "Mass remains strictly identical"
+    ],
+    "options_hi": [
+      "द्रव्यमान थोड़ा घट जाता है",
+      "द्रव्यमान थोड़ा बढ़ जाता है",
+      "द्रव्यमान शून्य हो जाता है",
+      "द्रव्यमान बिल्कुल समान रहता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Each added electron carries a tiny mass (9.1 × 10⁻³¹ kg), so a negatively charged body gains slight mass.",
+    "explanation_hi": "प्रत्येक इलेक्ट्रॉन का कुछ द्रव्यमान (9.1 × 10⁻³¹ kg) होता है, अतः इलेक्ट्रॉन लेने से द्रव्यमान थोड़ा बढ़ जाता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In an electrolyte (like copper sulphate solution), electric current is conducted by the movement of:",
+    "question_hi": "विद्युत अपघट्य (जैसे कॉपर सल्फेट विलयन) में विद्युत धारा का चालन किसकी गति से होता है?",
+    "options_en": [
+      "Free electrons only",
+      "Protons only",
+      "Positive and negative ions",
+      "Neutral atoms"
+    ],
+    "options_hi": [
+      "केवल मुक्त इलेक्ट्रॉनों",
+      "केवल प्रोटॉनों",
+      "धन और ऋण आयनों",
+      "उदासीन परमाणुओं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In aqueous electrolytes, both cations (+) and anions (-) migrate toward opposite electrodes to conduct current.",
+    "explanation_hi": "विद्युत अपघट्य विलयनों में धनायन और ऋणायन विपरीत इलेक्ट्रोड की ओर गति करके विद्युत धारा का प्रवाह करते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "According to the law of conservation of electric charge, in an isolated system:",
+    "question_hi": "विद्युत आवेश संरक्षण के नियम के अनुसार, किसी विलगित निकाय (isolated system) में:",
+    "options_en": [
+      "Charge can be created anytime",
+      "Charge destroys mass",
+      "Positive charge exceeds negative charge",
+      "Total net charge always remains constant"
+    ],
+    "options_hi": [
+      "आवेश कभी भी उत्पन्न किया जा सकता है",
+      "आवेश द्रव्यमान को नष्ट करता है",
+      "धन आवेश ऋण आवेश से अधिक होता है",
+      "कुल नेट आवेश सदैव नियत रहता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Electric charge can neither be created nor destroyed; it can only be transferred from one body to another.",
+    "explanation_hi": "विद्युत आवेश को न तो उत्पन्न किया जा सकता है और न ही नष्ट; कुल नेट आवेश सदैव संरक्षित (नियत) रहता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Two identical metal spheres carrying charges +6 μC and -2 μC are touched together and then separated. What is the final charge on each sphere?",
+    "question_hi": "+6 μC और -2 μC आवेश वाले दो समान धातु के गोलों को स्पर्श कराकर अलग कर दिया जाए, तो प्रत्येक पर अंतिम आवेश कितना होगा?",
+    "options_en": [
+      "+2 μC",
+      "+4 μC",
+      "-2 μC",
+      "+8 μC"
+    ],
+    "options_hi": [
+      "+2 μC",
+      "+4 μC",
+      "-2 μC",
+      "+8 μC"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Total charge = +6 + (-2) = +4 μC. Because the spheres are identical, charge divides equally: +4/2 = +2 μC each.",
+    "explanation_hi": "कुल आवेश = +6 - 2 = +4 μC। दोनों गोले समान हैं, अतः आवेश बराबर बँटकर प्रत्येक पर +2 μC होगा।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the charge on 1 mole of electrons (1 Faraday)?",
+    "question_hi": "1 मोल इलेक्ट्रॉनों पर कुल कितना आवेश (1 फैराडे) होता है?",
+    "options_en": [
+      "1 C",
+      "96500 C (approx.)",
+      "1.6 × 10⁻¹⁹ C",
+      "6.02 × 10²³ C"
+    ],
+    "options_hi": [
+      "1 C",
+      "लगभग 96500 C",
+      "1.6 × 10⁻¹⁹ C",
+      "6.02 × 10²³ C"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Q = N_A × e = 6.022 × 10²³ × 1.602 × 10⁻¹⁹ ≈ 96485 C ≈ 96500 C.",
+    "explanation_hi": "Q = 6.022 × 10²³ × 1.602 × 10⁻¹⁹ ≈ 96500 C (1 फैराडे)।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Electric charge is a ______ quantity.",
+    "question_hi": "विद्युत आवेश किस प्रकार की राशि है?",
+    "options_en": [
+      "Vector",
+      "Tensor",
+      "Scalar",
+      "Dimensionless"
+    ],
+    "options_hi": [
+      "सदिश",
+      "टेंसर",
+      "अदिश (Scalar)",
+      "विमाहीन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Electric charge has magnitude and algebraic sign (+ or -), no direction, and adds algebraically; hence it is a scalar.",
+    "explanation_hi": "विद्युत आवेश में दिशा नहीं होती और यह बीजगणितीय योग का पालन करता है, अतः यह एक अदिश राशि है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which device is used to detect the presence and nature of small static electric charges on a body?",
+    "question_hi": "किसी वस्तु पर उपस्थित छोटे स्थैतिक विद्युत आवेश की उपस्थिति और प्रकृति का पता लगाने के लिए किस यंत्र का उपयोग किया जाता है?",
+    "options_en": [
+      "Ammeter",
+      "Voltmeter",
+      "Galvanometer",
+      "Gold-leaf electroscope"
+    ],
+    "options_hi": [
+      "ऐमीटर",
+      "वोल्टमीटर",
+      "गैल्वेनोमीटर",
+      "स्वर्ण-पत्र विद्युतदर्शी (Electroscope)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A gold-leaf electroscope detects static electric charge through divergence of its thin gold leaves.",
+    "explanation_hi": "स्वर्ण-पत्र विद्युतदर्शी (इलेक्ट्रोस्कोप) पत्तियों के फैलाव द्वारा स्थैतिक आवेश की उपस्थिति की जाँच करता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Electric current is defined as the:",
+    "question_hi": "विद्युत धारा को किस प्रकार परिभाषित किया जाता है?",
+    "options_en": [
+      "Rate of flow of electric charge through a cross-section",
+      "Work done per unit charge",
+      "Opposition to flow of charge",
+      "Energy stored in a cell"
+    ],
+    "options_hi": [
+      "किसी अनुप्रस्थ काट से आवेश के प्रवाह की दर",
+      "प्रति एकांक आवेश पर किया गया कार्य",
+      "आवेश प्रवाह का विरोध",
+      "सेल में संचित ऊर्जा"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Electric current I is the amount of charge flowing through a particular area in unit time: I = Q / t.",
+    "explanation_hi": "किसी चालक के अनुप्रस्थ काट से प्रति सेकंड प्रवाहित होने वाले आवेश की मात्रा को विद्युत धारा (I = Q/t) कहते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the SI unit of electric current?",
+    "question_hi": "विद्युत धारा का SI मात्रक क्या होता है?",
+    "options_en": [
+      "Coulomb",
+      "Ampere (A)",
+      "Volt",
+      "Watt"
+    ],
+    "options_hi": [
+      "कूलॉम",
+      "एम्पियर (A)",
+      "वोल्ट",
+      "वाट"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The SI unit of electric current is the ampere (A), named after Andre-Marie Ampere. 1 A = 1 C/s.",
+    "explanation_hi": "विद्युत धारा का SI मात्रक एम्पियर (A) है, जहाँ 1 A = 1 कूलॉम/सेकंड होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "One milliampere (1 mA) is equal to:",
+    "question_hi": "एक मिलीएम्पियर (1 mA) किसके बराबर होता है?",
+    "options_en": [
+      "10⁻² A",
+      "10⁻⁶ A",
+      "10⁻³ A",
+      "10³ A"
+    ],
+    "options_hi": [
+      "10⁻² A",
+      "10⁻⁶ A",
+      "10⁻³ A",
+      "10³ A"
+    ],
+    "correct_index": 2,
+    "explanation_en": "1 milliampere (mA) = 10⁻³ A, while 1 microampere (μA) = 10⁻⁶ A.",
+    "explanation_hi": "1 मिलीएम्पियर (mA) = 10⁻³ A तथा 1 माइक्रोएम्पियर (μA) = 10⁻⁶ A होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "1 microampere (1 μA) is equal to:",
+    "question_hi": "1 माइक्रोएम्पियर (1 μA) किसके बराबर होता है?",
+    "options_en": [
+      "10⁻³ A",
+      "10⁻⁴ A",
+      "10⁻⁹ A",
+      "10⁻⁶ A"
+    ],
+    "options_hi": [
+      "10⁻³ A",
+      "10⁻⁴ A",
+      "10⁻⁹ A",
+      "10⁻⁶ A"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The prefix micro (μ) stands for 10⁻⁶, so 1 μA = 10⁻⁶ A.",
+    "explanation_hi": "माइक्रो (μ) का अर्थ 10⁻⁶ होता है, अतः 1 μA = 10⁻⁶ A।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "By convention, in an electric circuit, the direction of electric current is taken as:",
+    "question_hi": "परिपाटी के अनुसार, किसी विद्युत परिपथ में विद्युत धारा की दिशा मानी जाती है:",
+    "options_en": [
+      "Opposite to the direction of flow of electrons",
+      "Same as the direction of flow of electrons",
+      "From negative terminal to positive terminal of a cell",
+      "Perpendicular to the wire"
+    ],
+    "options_hi": [
+      "इलेक्ट्रॉनों के प्रवाह की दिशा के विपरीत",
+      "इलेक्ट्रॉनों के प्रवाह की दिशा में",
+      "सेल के ऋण टर्मिनल से धन टर्मिनल की ओर",
+      "तार के लंबवत"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Historically current was defined as flow of positive charge (from + to - terminal), which is opposite to electron flow (- to +).",
+    "explanation_hi": "विद्युत धारा की पारंपरिक दिशा धनावेश के प्रवाह (धन से ऋण टर्मिनल) की ओर, अर्थात् इलेक्ट्रॉनों के प्रवाह की विपरीत दिशा में मानी जाती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which instrument is used to measure electric current in a circuit?",
+    "question_hi": "किसी परिपथ में विद्युत धारा मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+    "options_en": [
+      "Voltmeter",
+      "Ammeter",
+      "Thermometer",
+      "Barometer"
+    ],
+    "options_hi": [
+      "वोल्टमीटर",
+      "ऐमीटर (Ammeter)",
+      "थर्मामीटर",
+      "बैरोमीटर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "An ammeter measures electric current directly in amperes.",
+    "explanation_hi": "विद्युत परिपथ में धारा की माप ऐमीटर (Ammeter) द्वारा की जाती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "How is an ammeter always connected in an electric circuit?",
+    "question_hi": "परिपथ में ऐमीटर को सदैव किस क्रम में जोड़ा जाता है?",
+    "options_en": [
+      "In parallel with the component",
+      "Across the battery terminals directly",
+      "In series with the circuit",
+      "Outside the circuit"
+    ],
+    "options_hi": [
+      "अवयव के समानांतर क्रम में",
+      "सीधे बैटरी के सिरों के पार",
+      "परिपथ के श्रेणी क्रम (Series) में",
+      "परिपथ से बाहर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "An ammeter is connected in series so that the entire current to be measured passes through it; an ideal ammeter has zero resistance.",
+    "explanation_hi": "ऐमीटर को सदैव श्रेणी क्रम में जोड़ा जाता है ताकि पूरी धारा उसी से गुजरे; आदर्श ऐमीटर का प्रतिरोध शून्य होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why should an ammeter have very low electrical resistance?",
+    "question_hi": "एक अच्छे ऐमीटर का विद्युत प्रतिरोध बहुत कम क्यों होना चाहिए?",
+    "options_en": [
+      "To increase circuit current",
+      "To heat up quickly",
+      "To drop all battery voltage",
+      "So that it does not noticeably alter the current being measured"
+    ],
+    "options_hi": [
+      "परिपथ की धारा बढ़ाने के लिए",
+      "जल्दी गर्म होने के लिए",
+      "बैटरी का सारा वोल्टेज गिराने के लिए",
+      "ताकि वह मापी जाने वाली धारा के मान में कोई उल्लेखनीय परिवर्तन न करे"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Since it is placed in series, very low resistance prevents adding extra opposition that would reduce the circuit's current.",
+    "explanation_hi": "श्रेणी क्रम में जुड़े होने के कारण कम प्रतिरोध होने से यह परिपथ की मुख्य धारा को कम नहीं करता और सटीक माप देता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "A current of 0.5 A is drawn by a filament of an electric bulb for 10 minutes. Find the amount of electric charge that flows through the circuit.",
+    "question_hi": "किसी विद्युत बल्ब के तंतु से 0.5 A की विद्युत धारा 10 मिनट तक प्रवाहित होती है। परिपथ से प्रवाहित आवेश का परिमाण ज्ञात करें।",
+    "options_en": [
+      "300 C",
+      "30 C",
+      "5 C",
+      "600 C"
+    ],
+    "options_hi": [
+      "300 C",
+      "30 C",
+      "5 C",
+      "600 C"
+    ],
+    "correct_index": 0,
+    "explanation_en": "I = 0.5 A, t = 10 min = 600 s. Q = I × t = 0.5 × 600 = 300 C.",
+    "explanation_hi": "I = 0.5 A, t = 10 मिनट = 600 s। Q = I × t = 0.5 × 600 = 300 C।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "If 60 C of charge passes through a wire in 1 minute, what is the electric current in the wire?",
+    "question_hi": "यदि किसी तार से 1 मिनट में 60 C आवेश प्रवाहित होता है, तो तार में विद्युत धारा कितनी है?",
+    "options_en": [
+      "60 A",
+      "1 A",
+      "0.5 A",
+      "3600 A"
+    ],
+    "options_hi": [
+      "60 A",
+      "1 A",
+      "0.5 A",
+      "3600 A"
+    ],
+    "correct_index": 1,
+    "explanation_en": "I = Q / t = 60 C / 60 s = 1 A.",
+    "explanation_hi": "I = Q / t = 60 C / 60 s = 1 A।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "A current of 1.6 A flows through a metallic conductor. How many electrons pass through any cross-section of the conductor per second?",
+    "question_hi": "एक धात्विक चालक से 1.6 A की धारा बह रही है। प्रति सेकंड चालक के अनुप्रस्थ काट से कितने इलेक्ट्रॉन गुजरते हैं?",
+    "options_en": [
+      "10¹⁸",
+      "10²⁰",
+      "10¹⁹",
+      "1.6 × 10¹⁹"
+    ],
+    "options_hi": [
+      "10¹⁸",
+      "10²⁰",
+      "10¹⁹",
+      "1.6 × 10¹⁹"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Q = I × t = 1.6 × 1 = 1.6 C. Number of electrons n = Q/e = 1.6 / (1.6 × 10⁻¹⁹) = 10¹⁹.",
+    "explanation_hi": "1 सेकंड में आवेश Q = 1.6 C। इलेक्ट्रॉनों की संख्या n = 1.6 / (1.6 × 10⁻¹⁹) = 10¹⁹।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "If 2 × 10²⁰ electrons flow through a wire in 16 seconds, find the current flowing in the wire.",
+    "question_hi": "यदि किसी तार से 16 सेकंड में 2 × 10²⁰ इलेक्ट्रॉन प्रवाहित होते हैं, तो तार में बहने वाली धारा ज्ञात करें।",
+    "options_en": [
+      "1 A",
+      "0.5 A",
+      "3.2 A",
+      "2 A"
+    ],
+    "options_hi": [
+      "1 A",
+      "0.5 A",
+      "3.2 A",
+      "2 A"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Q = ne = 2 × 10²⁰ × 1.6 × 10⁻¹⁹ = 32 C. Current I = Q / t = 32 / 16 = 2 A.",
+    "explanation_hi": "Q = ne = 2 × 10²⁰ × 1.6 × 10⁻¹⁹ = 32 C। धारा I = 32 / 16 = 2 A।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which device is used to detect the presence and direction of weak electric current in a circuit?",
+    "question_hi": "किसी परिपथ में क्षीण विद्युत धारा की उपस्थिति और दिशा का पता लगाने के लिए किस यंत्र का उपयोग होता है?",
+    "options_en": [
+      "Galvanometer",
+      "Voltmeter",
+      "Rheostat",
+      "Wattmeter"
+    ],
+    "options_hi": [
+      "गैल्वेनोमीटर (धारामापी)",
+      "वोल्टमीटर",
+      "धारा नियंत्रक",
+      "वाटमीटर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A galvanometer is a sensitive instrument whose needle deflects left or right depending on the direction of weak current.",
+    "explanation_hi": "गैल्वेनोमीटर एक संवेदनशील यंत्र है जो परिपथ में सूक्ष्म धारा की उपस्थिति और उसकी दिशा बताता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the approximate drift speed of free electrons inside a copper wire carrying typical household current?",
+    "question_hi": "घरेलू धारा ले जाने वाले ताँबे के तार के भीतर मुक्त इलेक्ट्रॉनों का अपवाह वेग (drift speed) लगभग कितना होता है?",
+    "options_en": [
+      "3 × 10⁸ m/s",
+      "Very slow (~1 mm/s or 10⁻⁴ m/s)",
+      "About 10⁴ m/s",
+      "1000 m/s"
+    ],
+    "options_hi": [
+      "3 × 10⁸ m/s",
+      "अत्यंत धीमा (लगभग 1 mm/s या 10⁻⁴ m/s)",
+      "लगभग 10⁴ m/s",
+      "1000 m/s"
+    ],
+    "correct_index": 1,
+    "explanation_en": "While electrical signals propagate near the speed of light, individual electrons drift very slowly (~0.1 to 1 mm/s) due to frequent collisions.",
+    "explanation_hi": "विद्युत संकेत लगभग प्रकाश की चाल से फैलता है, परंतु टकरावों के कारण इलेक्ट्रॉनों का औसत अपवाह वेग बहुत कम (~1 mm/s) होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "How long will it take for 900 C of charge to pass through a circuit carrying a steady current of 3 A?",
+    "question_hi": "3 A की स्थिर धारा वाले परिपथ से 900 C आवेश प्रवाहित होने में कितना समय लगेगा?",
+    "options_en": [
+      "3 minutes",
+      "10 minutes",
+      "5 minutes",
+      "30 seconds"
+    ],
+    "options_hi": [
+      "3 मिनट",
+      "10 मिनट",
+      "5 मिनट",
+      "30 सेकंड"
+    ],
+    "correct_index": 2,
+    "explanation_en": "t = Q / I = 900 / 3 = 300 s = 300 / 60 = 5 minutes.",
+    "explanation_hi": "t = Q / I = 900 / 3 = 300 सेकंड = 5 मिनट।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Even though electric current has both magnitude and direction, it is treated as a scalar quantity because:",
+    "question_hi": "विद्युत धारा में परिमाण और दिशा दोनों होने के बावजूद इसे अदिश राशि क्यों माना जाता है?",
+    "options_en": [
+      "It has no unit",
+      "It never changes",
+      "It flows only in straight wires",
+      "It obeys ordinary algebraic addition, not vector addition"
+    ],
+    "options_hi": [
+      "इसका कोई मात्रक नहीं है",
+      "यह कभी नहीं बदलती",
+      "यह केवल सीधे तार में बहती है",
+      "यह सदिश योग नियमों का पालन नहीं करती, बल्कि साधारण बीजगणितीय योग का पालन करती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "At a junction, currents add algebraically (I = I₁ + I₂) regardless of the angle between wires, so current is a scalar.",
+    "explanation_hi": "संधि पर तारों के बीच के कोण पर ध्यान दिए बिना धाराएँ सीधे जुड़ती हैं (सदिश योग नहीं), इसलिए धारा अदिश राशि है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "If a charge of 0.4 C flows in 2 milliseconds, what is the current in amperes?",
+    "question_hi": "यदि 2 मिलीसेकंड में 0.4 C आवेश प्रवाहित हो, तो धारा का मान एम्पियर में क्या होगा?",
+    "options_en": [
+      "200 A",
+      "20 A",
+      "0.2 A",
+      "800 A"
+    ],
+    "options_hi": [
+      "200 A",
+      "20 A",
+      "0.2 A",
+      "800 A"
+    ],
+    "correct_index": 0,
+    "explanation_en": "t = 2 ms = 2 × 10⁻³ s. I = Q / t = 0.4 / (2 × 10⁻³) = 200 A.",
+    "explanation_hi": "t = 2 ms = 2 × 10⁻³ s। I = 0.4 / (2 × 10⁻³) = 200 A।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the continuous and closed path of an electric current called?",
+    "question_hi": "किसी विद्युत धारा के सतत तथा बंद पथ को क्या कहते हैं?",
+    "options_en": [
+      "Electric field",
+      "Electric circuit",
+      "Electric potential",
+      "Magnetic loop"
+    ],
+    "options_hi": [
+      "विद्युत क्षेत्र",
+      "विद्युत परिपथ",
+      "विद्युत विभव",
+      "चुंबकीय पाश"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A continuous and closed conducting path along which electric current flows is called an electric circuit.",
+    "explanation_hi": "विद्युत धारा के निरंतर एवं बंद मार्ग को विद्युत परिपथ (Electric circuit) कहते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What happens to current flow when a switch in a series circuit is opened?",
+    "question_hi": "श्रेणी परिपथ में स्विच खोलने (ऑफ करने) पर धारा प्रवाह का क्या होता है?",
+    "options_en": [
+      "Current doubles",
+      "Only electrons reverse",
+      "The circuit breaks and current stops immediately",
+      "Voltage becomes infinite"
+    ],
+    "options_hi": [
+      "धारा दोगुनी हो जाती है",
+      "केवल इलेक्ट्रॉन उल्टे हो जाते हैं",
+      "परिपथ टूट जाता है और धारा तुरंत रुक जाती है",
+      "वोल्टेज अनंत हो जाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Opening the switch breaks the conducting path (infinite resistance air gap), stopping current throughout the series circuit.",
+    "explanation_hi": "स्विच खोलने से चालक मार्ग टूट जाता है और पूरे परिपथ में धारा का प्रवाह रुक जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which graph represents a steady direct current (DC) of 2 A over time?",
+    "question_hi": "समय के साथ 2 A की स्थिर दिष्ट धारा (DC) को कौन सा ग्राफ दर्शाता है?",
+    "options_en": [
+      "A straight line passing through origin with positive slope",
+      "A parabola",
+      "A sine wave",
+      "A horizontal straight line parallel to the time axis at I = 2 A"
+    ],
+    "options_hi": [
+      "मूल बिंदु से गुजरती धनात्मक ढाल वाली सीधी रेखा",
+      "परवलय",
+      "ज्या तरंग (साइन वेव)",
+      "I = 2 A पर समय अक्ष के समानांतर क्षैतिज सीधी रेखा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A constant direct current does not change magnitude or direction with time, forming a horizontal line parallel to the time axis.",
+    "explanation_hi": "स्थिर दिष्ट धारा समय के साथ अपरिवर्तित रहती है, अतः ग्राफ समय अक्ष के समानांतर एक क्षैतिज रेखा होगा।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the SI unit of electric potential and potential difference?",
+    "question_hi": "विद्युत विभव तथा विभवांतर का SI मात्रक क्या होता है?",
+    "options_en": [
+      "Volt (V)",
+      "Ampere",
+      "Joule",
+      "Watt"
+    ],
+    "options_hi": [
+      "वोल्ट (V)",
+      "एम्पियर",
+      "जूल",
+      "वाट"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The SI unit of electric potential and potential difference is the volt (V), named after Alessandro Volta.",
+    "explanation_hi": "विद्युत विभव और विभवांतर का SI मात्रक वोल्ट (V) है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Electric potential difference between two points in a current-carrying circuit is defined as:",
+    "question_hi": "विद्युत धारावाही परिपथ के दो बिंदुओं के बीच विद्युत विभवांतर को परिभाषित किया जाता है:",
+    "options_en": [
+      "Charge per unit time",
+      "Work done to move a unit positive charge from one point to the other",
+      "Force per unit length",
+      "Power per unit current"
+    ],
+    "options_hi": [
+      "प्रति एकांक समय में आवेश",
+      "एकांक धन आवेश को एक बिंदु से दूसरे बिंदु तक ले जाने में किया गया कार्य",
+      "प्रति एकांक लंबाई बल",
+      "प्रति एकांक धारा शक्ति"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Potential difference V = W / Q, i.e., work done per unit charge moved between two points.",
+    "explanation_hi": "विभवांतर V = W / Q, अर्थात् एकांक आवेश को एक बिंदु से दूसरे बिंदु तक ले जाने में किया गया कार्य।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "1 volt (1 V) is equivalent to:",
+    "question_hi": "1 वोल्ट (1 V) किसके बराबर होता है?",
+    "options_en": [
+      "1 J / 1 s",
+      "1 C / 1 s",
+      "1 J / 1 C",
+      "1 N / 1 C"
+    ],
+    "options_hi": [
+      "1 J / 1 s",
+      "1 C / 1 s",
+      "1 J / 1 C",
+      "1 N / 1 C"
+    ],
+    "correct_index": 2,
+    "explanation_en": "1 volt is the potential difference when 1 joule of work is done in moving 1 coulomb of charge: 1 V = 1 J/C.",
+    "explanation_hi": "जब 1 कूलॉम आवेश को ले जाने में 1 जूल कार्य हो, तो विभवांतर 1 वोल्ट होता है: 1 V = 1 J/C।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which instrument is used to measure the potential difference across two points in a circuit?",
+    "question_hi": "किसी परिपथ में दो बिंदुओं के बीच विभवांतर मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+    "options_en": [
+      "Ammeter",
+      "Rheostat",
+      "Galvanometer",
+      "Voltmeter"
+    ],
+    "options_hi": [
+      "ऐमीटर",
+      "धारा नियंत्रक",
+      "गैल्वेनोमीटर",
+      "वोल्टमीटर (Voltmeter)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A voltmeter is used to measure potential difference in volts across two points of a circuit.",
+    "explanation_hi": "दो बिंदुओं के बीच विभवांतर मापने के लिए वोल्टमीटर का उपयोग किया जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How is a voltmeter ALWAYS connected across the points between which potential difference is to be measured?",
+    "question_hi": "विभवांतर मापने के लिए वोल्टमीटर को परिपथ में सदैव किस क्रम में जोड़ा जाता है?",
+    "options_en": [
+      "In parallel",
+      "In series",
+      "Either series or parallel",
+      "Connected to earth only"
+    ],
+    "options_hi": [
+      "पार्श्व क्रम (समानांतर / Parallel) में",
+      "श्रेणी क्रम में",
+      "श्रेणी या समानांतर किसी में भी",
+      "केवल भूसंपर्क से"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A voltmeter is always connected in parallel across the component so it reads the same voltage across those two terminals.",
+    "explanation_hi": "वोल्टमीटर को सदैव उस अवयव के समानांतर (पार्श्व क्रम) में जोड़ा जाता है जिसके सिरों पर विभवांतर मापना हो।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why should an ideal voltmeter have extremely high (ideally infinite) resistance?",
+    "question_hi": "एक आदर्श वोल्टमीटर का प्रतिरोध अत्यधिक उच्च (आदर्शतः अनंत) क्यों होना चाहिए?",
+    "options_en": [
+      "So it conducts maximum current",
+      "So it draws negligible current from the main circuit",
+      "To act as a fuse",
+      "To convert AC to DC"
+    ],
+    "options_hi": [
+      "ताकि वह अधिकतम धारा ले",
+      "ताकि वह मुख्य परिपथ से नगण्य धारा खींचे",
+      "फ्यूज का काम करने के लिए",
+      "AC को DC में बदलने के लिए"
+    ],
+    "correct_index": 1,
+    "explanation_en": "High resistance ensures negligible current bypasses through the voltmeter, leaving the circuit's voltage undisturbed.",
+    "explanation_hi": "उच्च प्रतिरोध होने से वोल्टमीटर परिपथ से लगभग शून्य धारा लेता है, जिससे विभवांतर का सटीक मान प्राप्त होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How much work is done in moving a charge of 2 C across two points having a potential difference of 12 V?",
+    "question_hi": "12 V विभवांतर के दो बिंदुओं के बीच 2 C आवेश को ले जाने में कितना कार्य किया जाता है?",
+    "options_en": [
+      "6 J",
+      "12 J",
+      "24 J",
+      "48 J"
+    ],
+    "options_hi": [
+      "6 J",
+      "12 J",
+      "24 J",
+      "48 J"
+    ],
+    "correct_index": 2,
+    "explanation_en": "W = V × Q = 12 V × 2 C = 24 J.",
+    "explanation_hi": "कार्य W = V × Q = 12 V × 2 C = 24 J।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How much energy is given to each coulomb of charge passing through a 6 V battery?",
+    "question_hi": "6 V की बैटरी से गुजरने वाले प्रत्येक 1 कूलॉम आवेश को कितनी ऊर्जा दी जाती है?",
+    "options_en": [
+      "1 J",
+      "3 J",
+      "12 J",
+      "6 J"
+    ],
+    "options_hi": [
+      "1 J",
+      "3 J",
+      "12 J",
+      "6 J"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Energy = W = V × Q = 6 V × 1 C = 6 J.",
+    "explanation_hi": "दी गई ऊर्जा W = V × Q = 6 V × 1 C = 6 J।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "If 100 J of work is done in transferring 20 C of charge between two terminals, what is the potential difference between them?",
+    "question_hi": "यदि दो सिरों के बीच 20 C आवेश ले जाने में 100 J कार्य होता है, तो उनके बीच विभवांतर कितना है?",
+    "options_en": [
+      "5 V",
+      "0.2 V",
+      "20 V",
+      "2000 V"
+    ],
+    "options_hi": [
+      "5 V",
+      "0.2 V",
+      "20 V",
+      "2000 V"
+    ],
+    "correct_index": 0,
+    "explanation_en": "V = W / Q = 100 J / 20 C = 5 V.",
+    "explanation_hi": "विभवांतर V = W / Q = 100 J / 20 C = 5 V।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In an electric circuit, what maintains a steady potential difference across the ends of a conductor?",
+    "question_hi": "किसी विद्युत परिपथ में चालक के सिरों के बीच स्थायी विभवांतर कौन बनाए रखता है?",
+    "options_en": [
+      "An ammeter",
+      "An electric cell or battery",
+      "A resistor",
+      "A connecting wire"
+    ],
+    "options_hi": [
+      "ऐमीटर",
+      "विद्युत सेल या बैटरी",
+      "प्रतिरोधक",
+      "संयोजक तार"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Chemical action inside an electric cell or battery creates and maintains a constant potential difference between its terminals.",
+    "explanation_hi": "विद्युत सेल या बैटरी के भीतर होने वाली रासायनिक क्रिया उसके सिरों पर विभवांतर बनाए रखती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In the symbol of an electric cell, what do the longer thick line and shorter thicker/darker line represent?",
+    "question_hi": "विद्युत सेल के प्रतीक चिन्ह में लंबी रेखा और छोटी मोटी रेखा क्रमशः क्या दर्शाती हैं?",
+    "options_en": [
+      "Long = negative terminal, Short = positive terminal",
+      "Long = positive terminal, Short = negative terminal",
+      "Both are neutral",
+      "Long = switch, Short = bulb"
+    ],
+    "options_hi": [
+      "लंबी = ऋण सिरा, छोटी = धन सिरा",
+      "लंबी = धन सिरा (+), छोटी = ऋण सिरा (-)",
+      "दोनों उदासीन",
+      "लंबी = स्विच, छोटी = बल्ब"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In a cell symbol, the longer thin line denotes the positive (+) terminal and the shorter thicker line denotes the negative (-) terminal.",
+    "explanation_hi": "सेल के प्रतीक में लंबी पतली रेखा धनात्मक (+) टर्मिनल और छोटी मोटी रेखा ऋणात्मक (-) टर्मिनल को दर्शाती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is a battery?",
+    "question_hi": "बैटरी (Battery) क्या होती है?",
+    "options_en": [
+      "A single resistor",
+      "A fuse wire",
+      "A type of voltmeter",
+      "A combination of two or more cells connected together"
+    ],
+    "options_hi": [
+      "एक एकल प्रतिरोधक",
+      "फ्यूज तार",
+      "एक प्रकार का वोल्टमीटर",
+      "दो या दो से अधिक सेलों का संयोजन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A battery consists of two or more electric cells connected in series (or parallel) to obtain higher voltage or capacity.",
+    "explanation_hi": "दो या अधिक विद्युत सेलों के संयोजन को बैटरी कहते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which circuit component is used to regulate current in a circuit without changing the voltage source?",
+    "question_hi": "वोल्टेज स्रोत को बदले बिना परिपथ में विद्युत धारा को नियंत्रित करने के लिए किस अवयव का उपयोग किया जाता है?",
+    "options_en": [
+      "Rheostat (variable resistor)",
+      "Voltmeter",
+      "Fuse",
+      "Bulb"
+    ],
+    "options_hi": [
+      "धारा नियंत्रक (परिवर्ती प्रतिरोध / Rheostat)",
+      "वोल्टमीटर",
+      "फ्यूज",
+      "बल्ब"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A rheostat (variable resistance) varies resistance smoothly to adjust the current without altering the battery voltage.",
+    "explanation_hi": "धारा नियंत्रक (रियोस्टेट) प्रतिरोध का मान बदलकर स्रोत की वोल्टता बदले बिना धारा को नियंत्रित करता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the electric potential of the Earth conventionally taken as?",
+    "question_hi": "पृथ्वी का विद्युत विभव पारंपरिक रूप से कितना माना जाता है?",
+    "options_en": [
+      "+100 V",
+      "Zero (0 V)",
+      "-100 V",
+      "Infinity"
+    ],
+    "options_hi": [
+      "+100 V",
+      "शून्य (0 V)",
+      "-100 V",
+      "अनंत"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Because Earth is an enormous reservoir of charge, its potential remains unchanged and is taken as zero reference (0 V).",
+    "explanation_hi": "पृथ्वी एक विशाल आवेश भंडार है जिसका विभव नहीं बदलता, अतः इसे शून्य विभव (0 V) संदर्भ माना जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which direction does a free positive charge naturally tend to move in an electric field?",
+    "question_hi": "विद्युत क्षेत्र में कोई मुक्त धन आवेश स्वाभाविक रूप से किस दिशा में गति करता है?",
+    "options_en": [
+      "From lower potential to higher potential",
+      "Along equipotential lines only",
+      "From higher potential to lower potential",
+      "Never moves"
+    ],
+    "options_hi": [
+      "निम्न विभव से उच्च विभव की ओर",
+      "केवल समविभव रेखाओं पर",
+      "उच्च विभव से निम्न विभव की ओर",
+      "कभी गति नहीं करता"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Positive charges naturally move from higher potential to lower potential, while negative electrons move from lower to higher potential.",
+    "explanation_hi": "धन आवेश सदैव उच्च विभव से निम्न विभव की ओर, जबकि इलेक्ट्रॉन निम्न विभव से उच्च विभव की ओर गति करते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How much work is done in moving 5 C of charge across a potential difference of 1.5 V?",
+    "question_hi": "1.5 V विभवांतर पर 5 C आवेश को प्रवाहित करने में कितना कार्य होगा?",
+    "options_en": [
+      "3.33 J",
+      "6.5 J",
+      "15 J",
+      "7.5 J"
+    ],
+    "options_hi": [
+      "3.33 J",
+      "6.5 J",
+      "15 J",
+      "7.5 J"
+    ],
+    "correct_index": 3,
+    "explanation_en": "W = V × Q = 1.5 × 5 = 7.5 J.",
+    "explanation_hi": "कार्य W = V × Q = 1.5 × 5 = 7.5 J।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In a circuit diagram, a circle with a cross/dot inside `( • )` between brackets represents:",
+    "question_hi": "परिपथ आरेख में कोष्ठकों के बीच बिंदु `( • )` का प्रतीक किसे दर्शाता है?",
+    "options_en": [
+      "Closed plug key / switch",
+      "Open plug key / switch",
+      "Electric bulb",
+      "Ammeter"
+    ],
+    "options_hi": [
+      "बंद प्लग कुंजी / स्विच",
+      "खुला प्लग कुंजी / स्विच",
+      "विद्युत बल्ब",
+      "ऐमीटर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "An empty `( )` represents an open switch, whereas `( • )` represents a closed switch allowing current to flow.",
+    "explanation_hi": "रिक्त `( )` खुली कुंजी को तथा `( • )` बंद प्लग कुंजी (चालू स्विच) को दर्शाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "A zig-zag line symbol in a circuit diagram represents a:",
+    "question_hi": "परिपथ आरेख में टेढ़ी-मेढ़ी (ज़िग-ज़ैग) रेखा का चिन्ह किसे दर्शाता है?",
+    "options_en": [
+      "Connecting wire",
+      "Fixed resistor",
+      "Cell",
+      "Voltmeter"
+    ],
+    "options_hi": [
+      "संयोजक तार",
+      "नियत प्रतिरोधक (Resistor)",
+      "सेल",
+      "वोल्टमीटर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A zig-zag line symbol represents a resistor of fixed resistance R.",
+    "explanation_hi": "टेढ़ी-मेढ़ी रेखा एक नियत प्रतिरोधक (R) का मानक परिपथ प्रतीक है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "A 12 V battery drives 2 A current through a resistor for 5 seconds. How much work is done by the battery?",
+    "question_hi": "एक 12 V की बैटरी किसी प्रतिरोधक से 5 सेकंड तक 2 A धारा प्रवाहित करती है। बैटरी द्वारा किया गया कुल कार्य कितना है?",
+    "options_en": [
+      "24 J",
+      "60 J",
+      "120 J",
+      "12 J"
+    ],
+    "options_hi": [
+      "24 J",
+      "60 J",
+      "120 J",
+      "12 J"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Charge Q = I × t = 2 × 5 = 10 C. Work W = V × Q = 12 × 10 = 120 J.",
+    "explanation_hi": "आवेश Q = I × t = 2 × 5 = 10 C। कार्य W = V × Q = 12 × 10 = 120 J।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "If 3 cells each of 1.5 V are connected in series with the positive of one to the negative of the next, what is the total voltage of the battery?",
+    "question_hi": "यदि 1.5 V के तीन सेलों को एक के धन को दूसरे के ऋण से जोड़ते हुए श्रेणी क्रम में जोड़ा जाए, तो बैटरी की कुल वोल्टता कितनी होगी?",
+    "options_en": [
+      "1.5 V",
+      "3.0 V",
+      "0.5 V",
+      "4.5 V"
+    ],
+    "options_hi": [
+      "1.5 V",
+      "3.0 V",
+      "0.5 V",
+      "4.5 V"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Voltages of cells connected in aiding series add up: V_total = 1.5 + 1.5 + 1.5 = 4.5 V.",
+    "explanation_hi": "श्रेणी क्रम में सही ध्रुवता से जुड़ने पर सेलों के विभव जुड़ जाते हैं: 1.5 + 1.5 + 1.5 = 4.5 V।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What does Ohm's law state?",
+    "question_hi": "ओम का नियम (Ohm's law) क्या कहता है?",
+    "options_en": [
+      "Potential difference across a metallic conductor is directly proportional to current through it at constant temperature",
+      "Current is inversely proportional to voltage at constant temperature",
+      "Resistance increases with voltage",
+      "Power equals V + I"
+    ],
+    "options_hi": [
+      "नियत ताप पर चालक के सिरों का विभवांतर उसमें बहने वाली धारा के समानुपाती होता है",
+      "नियत ताप पर धारा वोल्टेज के व्युत्क्रमानुपाती होती है",
+      "वोल्टेज बढ़ने पर प्रतिरोध बढ़ता है",
+      "शक्ति = V + I"
+    ],
+    "correct_index": 0,
+    "explanation_en": "According to Ohm's law, provided temperature and physical conditions remain constant, V ∝ I, or V = IR.",
+    "explanation_hi": "ओम के नियम के अनुसार, नियत ताप पर किसी चालक के सिरों के बीच विभवांतर (V) प्रवाहित धारा (I) के समानुपाती होता है (V = IR)।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which physical condition MUST remain constant for Ohm's law to be valid for a metallic conductor?",
+    "question_hi": "किसी धात्विक चालक के लिए ओम के नियम के सत्यापन हेतु कौन सी भौतिक अवस्था नियत रहनी चाहिए?",
+    "options_en": [
+      "Mass only",
+      "Temperature",
+      "Colour",
+      "External illumination"
+    ],
+    "options_hi": [
+      "केवल द्रव्यमान",
+      "तापमान (Temperature)",
+      "रंग",
+      "बाहरी प्रकाश"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Resistance of metals changes with temperature; hence Ohm's law holds strictly at constant temperature.",
+    "explanation_hi": "धातुओं का प्रतिरोध ताप के साथ बदलता है, इसलिए ओम का नियम केवल नियत ताप पर ही मान्य होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the SI unit of electrical resistance?",
+    "question_hi": "विद्युत प्रतिरोध का SI मात्रक क्या होता है?",
+    "options_en": [
+      "Volt",
+      "Ampere",
+      "Ohm (Ω)",
+      "Ohm-metre (Ω·m)"
+    ],
+    "options_hi": [
+      "वोल्ट",
+      "एम्पियर",
+      "ओम (Ω)",
+      "ओम-मीटर (Ω·m)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Resistance R = V / I has the SI unit ohm, represented by the Greek letter omega (Ω).",
+    "explanation_hi": "प्रतिरोध R = V / I का SI मात्रक ओम (Ω) होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Define 1 ohm (1 Ω) of resistance.",
+    "question_hi": "1 ओम (1 Ω) प्रतिरोध की परिभाषा क्या है?",
+    "options_en": [
+      "1 V / 1 s",
+      "1 A / 1 V",
+      "1 J / 1 C",
+      "When 1 V potential difference across a conductor produces 1 A current"
+    ],
+    "options_hi": [
+      "1 V / 1 s",
+      "1 A / 1 V",
+      "1 J / 1 C",
+      "जब चालक के सिरों पर 1 V विभवांतर लगाने से उसमें 1 A की धारा प्रवाहित हो"
+    ],
+    "correct_index": 3,
+    "explanation_en": "If potential difference across a conductor is 1 V and current through it is 1 A, its resistance R = 1 V / 1 A = 1 Ω.",
+    "explanation_hi": "यदि किसी चालक के सिरों पर 1 V विभवांतर लगाने से 1 A धारा बहे, तो उसका प्रतिरोध 1 ओम (1 Ω) होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the shape of the V–I graph for an ohmic conductor (like a nichrome wire at constant temperature)?",
+    "question_hi": "नियत ताप पर किसी ओमीय चालक (जैसे नाइक्रोम तार) के लिए V–I ग्राफ का आकार कैसा होता है?",
+    "options_en": [
+      "A straight line passing through the origin",
+      "A curved parabola",
+      "A horizontal line",
+      "A circle"
+    ],
+    "options_hi": [
+      "मूल बिंदु से गुजरती हुई एक सरल रेखा",
+      "वक्र परवलय",
+      "क्षैतिज रेखा",
+      "वृत्त"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Since V ∝ I, the V–I graph is a straight line passing through the origin (0, 0).",
+    "explanation_hi": "चूँकि V ∝ I होता है, अतः V–I ग्राफ मूल बिंदु से गुजरने वाली एक सरल रेखा होती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What does the slope (ΔV / ΔI) of a V–I graph (with V on Y-axis and I on X-axis) represent?",
+    "question_hi": "V–I ग्राफ (जहाँ V, Y-अक्ष पर और I, X-अक्ष पर हो) की ढाल (Slope) क्या दर्शाती है?",
+    "options_en": [
+      "Current",
+      "Electrical resistance (R)",
+      "Charge",
+      "Conductance (1/R)"
+    ],
+    "options_hi": [
+      "विद्युत धारा",
+      "विद्युत प्रतिरोध (R)",
+      "आवेश",
+      "चालकता (1/R)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Slope = ΔV / ΔI = R (resistance of the conductor). Note: if I is on Y-axis and V on X-axis, slope equals 1/R.",
+    "explanation_hi": "V–I ग्राफ (V, Y-अक्ष पर) की ढाल ΔV / ΔI = R (चालक का प्रतिरोध) दर्शाती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "How much current will an electric bulb draw from a 220 V source if the resistance of the bulb filament is 1100 Ω?",
+    "question_hi": "यदि किसी विद्युत बल्ब के तंतु का प्रतिरोध 1100 Ω है, तो वह 220 V स्रोत से कितनी विद्युत धारा लेगा?",
+    "options_en": [
+      "2 A",
+      "0.5 A",
+      "0.2 A",
+      "5 A"
+    ],
+    "options_hi": [
+      "2 A",
+      "0.5 A",
+      "0.2 A",
+      "5 A"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Using Ohm's law, I = V / R = 220 / 1100 = 1/5 = 0.2 A.",
+    "explanation_hi": "ओम के नियम से I = V / R = 220 / 1100 = 0.2 A।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "An electric heater draws a current of 4 A when the potential difference across its terminals is 60 V. What current will it draw if potential difference is increased to 120 V?",
+    "question_hi": "एक विद्युत हीटर 60 V विभवांतर पर 4 A की धारा लेता है। यदि विभवांतर बढ़ाकर 120 V कर दिया जाए, तो हीटर कितनी धारा लेगा?",
+    "options_en": [
+      "2 A",
+      "4 A",
+      "16 A",
+      "8 A"
+    ],
+    "options_hi": [
+      "2 A",
+      "4 A",
+      "16 A",
+      "8 A"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Resistance R = V₁/I₁ = 60/4 = 15 Ω. At V₂ = 120 V, I₂ = 120/15 = 8 A (doubling voltage doubles current).",
+    "explanation_hi": "प्रतिरोध R = 60 / 4 = 15 Ω। अतः 120 V पर धारा I₂ = 120 / 15 = 8 A होगी (वोल्टता दोगुनी होने पर धारा भी दोगुनी)।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "When a 12 V battery is connected across an unknown resistor, there is a current of 2.5 mA in the circuit. Find the resistance of the resistor.",
+    "question_hi": "जब किसी अज्ञात प्रतिरोधक के सिरों से 12 V की बैटरी को जोड़ते हैं, तो परिपथ में 2.5 mA की धारा प्रवाहित होती है। प्रतिरोध का मान ज्ञात करें।",
+    "options_en": [
+      "4800 Ω (4.8 kΩ)",
+      "480 Ω",
+      "4.8 Ω",
+      "30 Ω"
+    ],
+    "options_hi": [
+      "4800 Ω (4.8 kΩ)",
+      "480 Ω",
+      "4.8 Ω",
+      "30 Ω"
+    ],
+    "correct_index": 0,
+    "explanation_en": "I = 2.5 mA = 2.5 × 10⁻³ A. R = V / I = 12 / (2.5 × 10⁻³) = 4800 Ω = 4.8 kΩ.",
+    "explanation_hi": "I = 2.5 × 10⁻³ A। R = V / I = 12 / 0.0025 = 4800 Ω (4.8 kΩ)।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If the potential difference across a fixed resistor is halved, what happens to the current flowing through it?",
+    "question_hi": "यदि किसी नियत प्रतिरोधक के सिरों पर विभवांतर आधा कर दिया जाए, तो उसमें प्रवाहित धारा पर क्या प्रभाव पड़ेगा?",
+    "options_en": [
+      "It doubles",
+      "It is halved",
+      "It becomes four times",
+      "It remains unchanged"
+    ],
+    "options_hi": [
+      "दोगुनी हो जाएगी",
+      "आधी हो जाएगी",
+      "चार गुनी हो जाएगी",
+      "अपरिवर्तित रहेगी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Since I = V / R and R is constant, I ∝ V; halving V halves the current I.",
+    "explanation_hi": "चूँकि R नियत होने पर I ∝ V है, अतः विभवांतर आधा करने पर धारा भी आधी हो जाएगी।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If the resistance in a circuit is doubled while keeping voltage constant, what happens to the current?",
+    "question_hi": "वोल्टता को नियत रखते हुए यदि परिपथ का प्रतिरोध दोगुना कर दिया जाए, तो धारा क्या हो जाएगी?",
+    "options_en": [
+      "Doubles",
+      "Becomes four times",
+      "Halves",
+      "Becomes zero"
+    ],
+    "options_hi": [
+      "दोगुनी",
+      "चार गुनी",
+      "आधी",
+      "शून्य"
+    ],
+    "correct_index": 2,
+    "explanation_en": "At constant V, I = V/R is inversely proportional to R; doubling R reduces current to half.",
+    "explanation_hi": "नियत V पर I = V/R प्रतिरोध के व्युत्क्रमानुपाती है; अतः प्रतिरोध दोगुना करने पर धारा आधी हो जाएगी।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which of the following is a NON-ohmic device (does NOT obey Ohm's law)?",
+    "question_hi": "निम्नलिखित में से कौन सी युक्ति अनओमीय (Non-ohmic) है जो ओम के नियम का पालन नहीं करती?",
+    "options_en": [
+      "Copper wire at constant temp",
+      "Nichrome wire at constant temp",
+      "Manganin wire",
+      "Semiconductor diode / LED"
+    ],
+    "options_hi": [
+      "नियत ताप पर ताँबे का तार",
+      "नियत ताप पर नाइक्रोम तार",
+      "मैंगनिन तार",
+      "अर्धचालक डायोड / LED"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Semiconductor diodes, LEDs, and transistors have nonlinear V–I curves and do not obey Ohm's law.",
+    "explanation_hi": "अर्धचालक डायोड, LED आदि के V–I ग्राफ सरल रेखा नहीं होते, अतः ये ओम के नियम का पालन नहीं करते।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "A resistor of 20 Ω carries a current of 0.5 A. What is the potential difference across its ends?",
+    "question_hi": "20 Ω के प्रतिरोधक में 0.5 A की धारा प्रवाहित हो रही है। इसके सिरों के बीच विभवांतर क्या होगा?",
+    "options_en": [
+      "10 V",
+      "40 V",
+      "20.5 V",
+      "0.025 V"
+    ],
+    "options_hi": [
+      "10 V",
+      "40 V",
+      "20.5 V",
+      "0.025 V"
+    ],
+    "correct_index": 0,
+    "explanation_en": "By Ohm's law, V = I × R = 0.5 × 20 = 10 V.",
+    "explanation_hi": "ओम के नियम से V = I × R = 0.5 × 20 = 10 V।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "From an I–V graph (with I on Y-axis and V on X-axis), two wires A and B show straight lines where line A is steeper than line B. Which wire has GREATER resistance?",
+    "question_hi": "एक I–V ग्राफ (I, Y-अक्ष पर और V, X-अक्ष पर) में दो तारों A और B की रेखाएँ हैं, जिनमें A की ढाल B से अधिक है। किस तार का प्रतिरोध अधिक है?",
+    "options_en": [
+      "Wire A",
+      "Wire B",
+      "Both have equal resistance",
+      "Cannot be compared"
+    ],
+    "options_hi": [
+      "तार A का",
+      "तार B का",
+      "दोनों का प्रतिरोध समान है",
+      "तुलना नहीं की जा सकती"
+    ],
+    "correct_index": 1,
+    "explanation_en": "With I on Y-axis and V on X-axis, slope = I/V = 1/R. A flatter line (B) has smaller slope 1/R, hence larger resistance R.",
+    "explanation_hi": "I–V ग्राफ में ढाल I/V = 1/R होती है। कम ढाल वाले तार B का 1/R कम होगा, अर्थात् तार B का प्रतिरोध अधिक है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why does the resistance of a filament bulb increase as the voltage across it increases significantly?",
+    "question_hi": "बल्ब के सिरों पर वोल्टेज काफी बढ़ाने पर उसके तंतु का प्रतिरोध क्यों बढ़ जाता है?",
+    "options_en": [
+      "Length increases rapidly",
+      "Glass cools the wire",
+      "Higher current heats up the tungsten filament, increasing its resistivity and resistance",
+      "Electrons vanish"
+    ],
+    "options_hi": [
+      "लंबाई तेजी से बढ़ती है",
+      "काँच तार को ठंडा करता है",
+      "अधिक धारा से टंगस्टन तंतु का तापमान बढ़ जाता है, जिससे प्रतिरोधकता और प्रतिरोध बढ़ते हैं",
+      "इलेक्ट्रॉन समाप्त हो जाते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "For metallic filaments like tungsten, resistance increases with rising temperature caused by Joule heating.",
+    "explanation_hi": "धात्विक तंतु (टंगस्टन) में धारा बढ़ने से ताप बढ़ता है, और ताप बढ़ने पर धातुओं का प्रतिरोध बढ़ जाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the reciprocal of electrical resistance (1/R) called?",
+    "question_hi": "विद्युत प्रतिरोध के व्युत्क्रम (1/R) को क्या कहा जाता है?",
+    "options_en": [
+      "Resistivity",
+      "Inductance",
+      "Potential",
+      "Conductance"
+    ],
+    "options_hi": [
+      "प्रतिरोधकता",
+      "प्रेरकत्व",
+      "विभव",
+      "चालकत्व (Conductance)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Conductance G = 1/R measures how easily current flows; its SI unit is siemens (S) or Ω⁻¹ (mho).",
+    "explanation_hi": "प्रतिरोध के व्युत्क्रम (1/R) को चालकत्व (Conductance) कहते हैं, जिसका मात्रक सीमेंस (S) या Ω⁻¹ होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In an Ohm's law lab experiment, why should the plug key be removed when readings are not being taken?",
+    "question_hi": "ओम के नियम के प्रयोग में, जब पाठ्यांक न लिए जा रहे हों तब प्लग कुंजी निकालकर परिपथ बंद क्यों रखना चाहिए?",
+    "options_en": [
+      "To prevent continuous heating of the resistor wire, which would change its resistance",
+      "To save the voltmeter from breaking",
+      "To reverse battery polarity",
+      "To increase ambient temperature"
+    ],
+    "options_hi": [
+      "प्रतिरोधक तार को लगातार गर्म होने से बचाने के लिए, अन्यथा ताप बढ़ने से प्रतिरोध बदल जाएगा",
+      "वोल्टमीटर को टूटने से बचाने के लिए",
+      "बैटरी की ध्रुवता बदलने के लिए",
+      "कमरे का ताप बढ़ाने के लिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Continuous current heats the wire, violating the constant-temperature requirement of Ohm's law.",
+    "explanation_hi": "लगातार धारा बहने से तार गर्म हो जाता है और उसका प्रतिरोध बदल जाता है, जिससे ओम के नियम की नियत ताप की शर्त भंग होती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "A potential difference of 9 V is applied across a 3 Ω resistor. What current flows through it and how much charge passes in 10 s?",
+    "question_hi": "3 Ω के प्रतिरोधक के सिरों पर 9 V विभवांतर लगाया गया है। इसमें कितनी धारा बहेगी और 10 s में कितना आवेश प्रवाहित होगा?",
+    "options_en": [
+      "27 A, 270 C",
+      "3 A, 30 C",
+      "0.33 A, 3.3 C",
+      "3 A, 3 C"
+    ],
+    "options_hi": [
+      "27 A, 270 C",
+      "3 A, 30 C",
+      "0.33 A, 3.3 C",
+      "3 A, 3 C"
+    ],
+    "correct_index": 1,
+    "explanation_en": "I = V / R = 9 / 3 = 3 A. Charge Q = I × t = 3 × 10 = 30 C.",
+    "explanation_hi": "धारा I = V / R = 9 / 3 = 3 A। आवेश Q = I × t = 3 × 10 = 30 C।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "For a metallic wire, if V = 2 V gives I = 0.4 A, and V = 5 V gives I = 1.0 A, what is the resistance of the wire?",
+    "question_hi": "किसी धात्विक तार में V = 2 V पर I = 0.4 A तथा V = 5 V पर I = 1.0 A है। तार का प्रतिरोध कितना है?",
+    "options_en": [
+      "2 Ω",
+      "0.2 Ω",
+      "5 Ω",
+      "10 Ω"
+    ],
+    "options_hi": [
+      "2 Ω",
+      "0.2 Ω",
+      "5 Ω",
+      "10 Ω"
+    ],
+    "correct_index": 2,
+    "explanation_en": "R = V / I = 2 / 0.4 = 5 Ω (and 5 / 1.0 = 5 Ω), confirming constant ohmic resistance.",
+    "explanation_hi": "R = V / I = 2 / 0.4 = 5 Ω तथा 5 / 1.0 = 5 Ω; यह ओमीय प्रतिरोध 5 Ω है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the resistance of an ideal closed switch (connecting wire) and an ideal open switch respectively?",
+    "question_hi": "एक आदर्श बंद स्विच और एक आदर्श खुले स्विच का प्रतिरोध क्रमशः कितना होता है?",
+    "options_en": [
+      "Infinite, Zero",
+      "Zero, Zero",
+      "1 Ω, 100 Ω",
+      "Zero, Infinite"
+    ],
+    "options_hi": [
+      "अनंत, शून्य",
+      "शून्य, शून्य",
+      "1 Ω, 100 Ω",
+      "शून्य, अनंत"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A closed switch offers negligible (ideally 0 Ω) resistance; an open switch breaks the path with infinite resistance.",
+    "explanation_hi": "बंद स्विच का प्रतिरोध लगभग शून्य (0 Ω) और खुले स्विच का प्रतिरोध अनंत (∞) होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "On which of the following factors does the electrical resistance (R) of a uniform metallic conductor depend?",
+    "question_hi": "एक समान धात्विक चालक का विद्युत प्रतिरोध (R) निम्नलिखित में से किन कारकों पर निर्भर करता है?",
+    "options_en": [
+      "Length, area of cross-section, nature of material, and temperature",
+      "Length only",
+      "Voltage applied across it",
+      "Current flowing through it"
+    ],
+    "options_hi": [
+      "लंबाई, अनुप्रस्थ काट का क्षेत्रफल, पदार्थ की प्रकृति और ताप पर",
+      "केवल लंबाई पर",
+      "लगाए गए वोल्टेज पर",
+      "प्रवाहित धारा पर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Resistance R = ρL/A depends on length L, cross-sectional area A, material resistivity ρ, and temperature.",
+    "explanation_hi": "प्रतिरोध R = ρL/A चालक की लंबाई, अनुप्रस्थ काट के क्षेत्रफल, पदार्थ की प्रकृति (प्रतिरोधकता) और ताप पर निर्भर करता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the SI unit of electrical resistivity (ρ)?",
+    "question_hi": "विद्युत प्रतिरोधकता (Resistivity, ρ) का SI मात्रक क्या होता है?",
+    "options_en": [
+      "Ohm (Ω)",
+      "Ohm-metre (Ω·m)",
+      "Ohm per metre (Ω/m)",
+      "Siemens"
+    ],
+    "options_hi": [
+      "ओम (Ω)",
+      "ओम-मीटर (Ω·m)",
+      "ओम प्रति मीटर (Ω/m)",
+      "सीमेंस"
+    ],
+    "correct_index": 1,
+    "explanation_en": "From R = ρL/A ⇒ ρ = R·A/L, so unit is Ω × m² / m = Ω·m.",
+    "explanation_hi": "R = ρL/A से ρ = R·A/L, अतः SI मात्रक (Ω × m²)/m = ओम-मीटर (Ω·m) होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "On which factors does the resistivity (ρ) of a material depend?",
+    "question_hi": "किसी पदार्थ की प्रतिरोधकता (ρ) किन कारकों पर निर्भर करती है?",
+    "options_en": [
+      "Length and thickness of the wire",
+      "Shape of the cross-section",
+      "Nature of the material and temperature only",
+      "Applied voltage"
+    ],
+    "options_hi": [
+      "तार की लंबाई और मोटाई पर",
+      "अनुप्रस्थ काट के आकार पर",
+      "केवल पदार्थ की प्रकृति और तापमान पर",
+      "आरोपित वोल्टता पर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Resistivity is an intrinsic property of the substance; it does not depend on wire dimensions (L or A), only on material and temperature.",
+    "explanation_hi": "प्रतिरोधकता पदार्थ का अभिलाक्षणिक गुण है; यह तार की लंबाई या मोटाई पर नहीं, बल्कि केवल पदार्थ की प्रकृति और ताप पर निर्भर करती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If a copper wire is stretched to double its length without changing its volume, its resistivity (ρ) will:",
+    "question_hi": "यदि किसी ताँबे के तार को खींचकर उसकी लंबाई दोगुनी कर दी जाए, तो उसकी प्रतिरोधकता (ρ) पर क्या प्रभाव पड़ेगा?",
+    "options_en": [
+      "Double",
+      "Become four times",
+      "Become half",
+      "Remain unchanged"
+    ],
+    "options_hi": [
+      "दोगुनी हो जाएगी",
+      "चार गुनी हो जाएगी",
+      "आधी हो जाएगी",
+      "अपरिवर्तित रहेगी"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Resistivity depends only on the material (copper) and temperature, not on length or thickness.",
+    "explanation_hi": "प्रतिरोधकता केवल पदार्थ और ताप पर निर्भर करती है, लंबाई या मोटाई बदलने से यह अपरिवर्तित रहती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "A wire of resistance 4 Ω is stretched to double its original length (keeping volume constant). What will be its new resistance?",
+    "question_hi": "4 Ω प्रतिरोध वाले एक तार को खींचकर उसकी लंबाई दोगुनी कर दी जाती है (आयतन नियत)। इसका नया प्रतिरोध कितना होगा?",
+    "options_en": [
+      "16 Ω",
+      "4 Ω",
+      "8 Ω",
+      "2 Ω"
+    ],
+    "options_hi": [
+      "16 Ω",
+      "4 Ω",
+      "8 Ω",
+      "2 Ω"
+    ],
+    "correct_index": 0,
+    "explanation_en": "When length doubles (L' = 2L), area halves (A' = A/2) to keep volume LA constant. So R' = ρ(2L)/(A/2) = 4R = 4 × 4 = 16 Ω.",
+    "explanation_hi": "लंबाई दोगुनी (2L) करने पर अनुप्रस्थ काट क्षेत्रफल आधा (A/2) हो जाता है। अतः R' = 4R = 4 × 4 = 16 Ω।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Two wires of the same material have the same length, but wire A has twice the diameter of wire B. What is the ratio of resistance of A to B (R_A : R_B)?",
+    "question_hi": "समान पदार्थ और समान लंबाई के दो तारों में तार A का व्यास तार B के व्यास का दोगुना है। उनके प्रतिरोधों का अनुपात (R_A : R_B) क्या होगा?",
+    "options_en": [
+      "4 : 1",
+      "1 : 4",
+      "2 : 1",
+      "1 : 2"
+    ],
+    "options_hi": [
+      "4 : 1",
+      "1 : 4",
+      "2 : 1",
+      "1 : 2"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Area A = πd²/4. Since d_A = 2 d_B, A_A = 4 A_B. As R ∝ 1/A, R_A / R_B = A_B / A_A = 1 / 4.",
+    "explanation_hi": "क्षेत्रफल A ∝ d², अतः व्यास दोगुना होने पर क्षेत्रफल 4 गुना होता है। चूँकि R ∝ 1/A, इसलिए R_A : R_B = 1 : 4 होगा।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why is a thick wire preferred over a thin wire of the same length and material to carry heavy current?",
+    "question_hi": "समान लंबाई और पदार्थ के पतले तार की अपेक्षा भारी धारा ले जाने के लिए मोटे तार का उपयोग क्यों किया जाता है?",
+    "options_en": [
+      "Thick wire has higher resistivity",
+      "Thick wire has higher voltage",
+      "Thick wire has larger cross-sectional area, hence lower resistance and less heat loss",
+      "Thin wire has lower melting point"
+    ],
+    "options_hi": [
+      "मोटे तार की प्रतिरोधकता अधिक होती है",
+      "मोटे तार में वोल्टता अधिक होती है",
+      "मोटे तार का अनुप्रस्थ काट क्षेत्रफल अधिक होने से प्रतिरोध कम होता है और ऊष्मा हानि घटती है",
+      "पतले तार का गलनांक कम होता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Since R ∝ 1/A, a thicker wire has lower resistance, allowing heavy current without overheating.",
+    "explanation_hi": "चूँकि R ∝ 1/A, मोटे तार का प्रतिरोध कम होता है जिससे भारी धारा बहने पर भी कम ऊष्मा नष्ट होती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why are the heating elements of electric toasters, irons, and room heaters made of an alloy (like nichrome) rather than a pure metal?",
+    "question_hi": "विद्युत टोस्टर, आयरन और हीटर के तापन अवयव शुद्ध धातु के बजाय मिश्रधातु (जैसे नाइक्रोम) के क्यों बनाए जाते हैं?",
+    "options_en": [
+      "Alloys have lower resistivity than pure metals",
+      "Alloys are cheaper than iron",
+      "Alloys melt at very low temperatures",
+      "Alloys have higher resistivity than constituent metals and do not oxidise (burn) readily at high temperatures"
+    ],
+    "options_hi": [
+      "मिश्रधातुओं की प्रतिरोधकता शुद्ध धातुओं से कम होती है",
+      "मिश्रधातुएँ लोहे से सस्ती होती हैं",
+      "मिश्रधातुएँ बहुत कम ताप पर पिघल जाती हैं",
+      "मिश्रधातुओं की प्रतिरोधकता अधिक होती है और वे उच्च ताप पर शीघ्र ऑक्सीकृत (जलती) नहीं हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Alloys like nichrome have high resistivity (producing plenty of heat) and resist oxidation even when red-hot.",
+    "explanation_hi": "नाइक्रोम जैसी मिश्रधातु की प्रतिरोधकता उच्च होती है तथा उच्च ताप पर भी इसका शीघ्र उपचयन (दहन) नहीं होता।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which metal is almost exclusively used for electrical transmission lines and household wiring due to low resistivity and reasonable cost?",
+    "question_hi": "कम प्रतिरोधकता और उचित मूल्य के कारण विद्युत संचरण लाइनों और घरेलू वायरिंग में मुख्यतः किन धातुओं का उपयोग किया जाता है?",
+    "options_en": [
+      "Copper and Aluminium",
+      "Silver and Gold",
+      "Iron and Lead",
+      "Tungsten and Nichrome"
+    ],
+    "options_hi": [
+      "ताँबा (कॉपर) और एल्युमिनियम",
+      "चाँदी और सोना",
+      "लोहा और सीसा",
+      "टंगस्टन और नाइक्रोम"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Copper and aluminium have very low resistivity (just behind silver) and are far more economical than silver.",
+    "explanation_hi": "ताँबा और एल्युमिनियम की प्रतिरोधकता बहुत कम होती है और ये चाँदी की तुलना में किफायती हैं, इसलिए इनका सर्वाधिक उपयोग होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What happens to the resistance of a pure metallic conductor when its temperature increases?",
+    "question_hi": "तापमान बढ़ने पर किसी शुद्ध धात्विक चालक के प्रतिरोध पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "Decreases",
+      "Increases",
+      "Becomes zero",
+      "Remains constant"
+    ],
+    "options_hi": [
+      "घटता है",
+      "बढ़ता है",
+      "शून्य हो जाता है",
+      "अपरिवर्तित रहता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Higher temperature increases thermal vibrations of metal ions, causing more frequent electron collisions and higher resistance.",
+    "explanation_hi": "ताप बढ़ने से धातु के आयनों का ऊष्मीय कंपन बढ़ता है, जिससे इलेक्ट्रॉनों की टक्करें बढ़ती हैं और प्रतिरोध बढ़ जाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What happens to the resistance of a semiconductor (like silicon or germanium) when temperature increases?",
+    "question_hi": "तापमान बढ़ने पर किसी अर्धचालक (जैसे सिलिकॉन या जर्मेनियम) का प्रतिरोध कैसे बदलता है?",
+    "options_en": [
+      "Increases rapidly",
+      "Becomes infinite",
+      "Decreases",
+      "Remains constant"
+    ],
+    "options_hi": [
+      "तेजी से बढ़ता है",
+      "अनंत हो जाता है",
+      "घटता है",
+      "स्थिर रहता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In semiconductors, higher temperature releases many more charge carriers (electrons & holes), reducing their resistivity and resistance.",
+    "explanation_hi": "अर्धचालकों में ताप बढ़ने पर मुक्त आवेश वाहकों की संख्या तेजी से बढ़ती है, जिससे उनका प्रतिरोध घट जाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "A resistance wire of 10 Ω is doubled on itself (folded in half so length becomes L/2 and area becomes 2A). What is its new resistance?",
+    "question_hi": "10 Ω प्रतिरोध वाले एक तार को मोड़कर दोहरा कर दिया जाता है (लंबाई आधी L/2 और क्षेत्रफल दोगुना 2A)। इसका नया प्रतिरोध कितना होगा?",
+    "options_en": [
+      "40 Ω",
+      "5 Ω",
+      "20 Ω",
+      "2.5 Ω"
+    ],
+    "options_hi": [
+      "40 Ω",
+      "5 Ω",
+      "20 Ω",
+      "2.5 Ω"
+    ],
+    "correct_index": 3,
+    "explanation_en": "R' = ρ(L/2)/(2A) = (1/4)(ρL/A) = R/4 = 10/4 = 2.5 Ω.",
+    "explanation_hi": "R' = ρ(L/2)/(2A) = R/4 = 10/4 = 2.5 Ω।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the approximate order of electrical resistivity of good metallic conductors?",
+    "question_hi": "अच्छे धात्विक सुचालकों की विद्युत प्रतिरोधकता की कोटि (order) लगभग कितनी होती है?",
+    "options_en": [
+      "10⁻⁸ to 10⁻⁶ Ω·m",
+      "10⁻¹² to 10⁻¹⁰ Ω·m",
+      "10² to 10⁶ Ω·m",
+      "10¹⁰ to 10¹⁷ Ω·m"
+    ],
+    "options_hi": [
+      "10⁻⁸ से 10⁻⁶ Ω·m",
+      "10⁻¹² से 10⁻¹⁰ Ω·m",
+      "10² से 10⁶ Ω·m",
+      "10¹⁰ से 10¹⁷ Ω·m"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Metals and alloys have very low resistivity ranging from 10⁻⁸ Ω·m to 10⁻⁶ Ω·m, whereas insulators have 10¹² to 10¹⁷ Ω·m.",
+    "explanation_hi": "धातुओं और मिश्रधातुओं की प्रतिरोधकता बहुत कम 10⁻⁸ से 10⁻⁶ Ω·m के बीच होती है (कुचालकों की 10¹² से 10¹⁷ Ω·m)।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Calculate the resistance of a 1 km long copper wire of cross-sectional area 1.7 × 10⁻⁶ m² if resistivity of copper is 1.7 × 10⁻⁸ Ω·m.",
+    "question_hi": "1 km लंबे ताँबे के तार का प्रतिरोध ज्ञात करें जिसका अनुप्रस्थ काट क्षेत्रफल 1.7 × 10⁻⁶ m² तथा प्रतिरोधकता 1.7 × 10⁻⁸ Ω·m है।",
+    "options_en": [
+      "1 Ω",
+      "10 Ω",
+      "100 Ω",
+      "0.1 Ω"
+    ],
+    "options_hi": [
+      "1 Ω",
+      "10 Ω",
+      "100 Ω",
+      "0.1 Ω"
+    ],
+    "correct_index": 1,
+    "explanation_en": "L = 1 km = 1000 m. R = ρL/A = (1.7 × 10⁻⁸ × 1000) / (1.7 × 10⁻⁶) = 10⁻⁵ / 10⁻⁶ = 10 Ω.",
+    "explanation_hi": "L = 1000 m। R = ρL/A = (1.7 × 10⁻⁸ × 1000) / (1.7 × 10⁻⁶) = 10 Ω।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Nichrome is an alloy primarily made of:",
+    "question_hi": "नाइक्रोम (Nichrome) मुख्य रूप से किन धातुओं की मिश्रधातु है?",
+    "options_en": [
+      "Copper and Zinc",
+      "Lead and Tin",
+      "Nickel, Chromium, Manganese, and Iron",
+      "Copper and Tin"
+    ],
+    "options_hi": [
+      "ताँबा और जस्ता",
+      "सीसा और टिन",
+      "निकेल, क्रोमियम, मैंगनीज और लोहा",
+      "ताँबा और टिन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Nichrome is a high-resistivity alloy containing Nickel (~60%), Chromium, Iron, and Manganese.",
+    "explanation_hi": "नाइक्रोम मुख्यतः निकेल, क्रोमियम, मैंगनीज और आयरन की उच्च प्रतिरोधकता वाली मिश्रधातु है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "A wire of length L and resistance R is cut into 5 equal pieces. What is the resistance of each small piece?",
+    "question_hi": "L लंबाई और R प्रतिरोध के एक तार को 5 बराबर टुकड़ों में काटा जाता है। प्रत्येक छोटे टुकड़े का प्रतिरोध कितना होगा?",
+    "options_en": [
+      "5R",
+      "R",
+      "R/25",
+      "R/5"
+    ],
+    "options_hi": [
+      "5R",
+      "R",
+      "R/25",
+      "R/5"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Cutting does not alter cross-sectional area A; each piece has length L/5, so resistance is R/5.",
+    "explanation_hi": "काटने पर क्षेत्रफल समान रहता है और लंबाई L/5 हो जाती है, अतः प्रत्येक टुकड़े का प्रतिरोध R/5 होगा।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Given three materials: Iron (ρ = 1.0 × 10⁻⁷ Ω·m), Mercury (ρ = 9.4 × 10⁻⁷ Ω·m), and Silver (ρ = 1.6 × 10⁻⁸ Ω·m). Which is the best conductor?",
+    "question_hi": "तीन पदार्थ दिए हैं: लोहा (ρ = 1.0 × 10⁻⁷ Ω·m), पारा (ρ = 9.4 × 10⁻⁷ Ω·m), और चाँदी (ρ = 1.6 × 10⁻⁸ Ω·m)। इनमें सर्वश्रेष्ठ चालक कौन है?",
+    "options_en": [
+      "Iron",
+      "Mercury",
+      "Silver",
+      "All equal"
+    ],
+    "options_hi": [
+      "लोहा",
+      "पारा",
+      "चाँदी",
+      "सभी समान"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Lower resistivity means better electrical conductivity; Silver has the smallest ρ (1.6 × 10⁻⁸ Ω·m).",
+    "explanation_hi": "सबसे कम प्रतिरोधकता (1.6 × 10⁻⁸ Ω·m) होने के कारण चाँदी सर्वश्रेष्ठ चालक है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why is a thicker wire connected to an electric geyser or AC compared to a small LED bulb?",
+    "question_hi": "एक छोटे LED बल्ब की तुलना में इलेक्ट्रिक गीजर या AC के लिए मोटे तार का उपयोग क्यों किया जाता है?",
+    "options_en": [
+      "Thin wire cannot fit in plugs",
+      "Geyser draws much larger current, requiring low-resistance thick wire to avoid overheating",
+      "Thick wire increases voltage",
+      "LED works on AC only"
+    ],
+    "options_hi": [
+      "पतला तार प्लग में नहीं आता",
+      "गीजर बहुत अधिक धारा लेता है, अतः अधिक तापन से बचने के लिए कम प्रतिरोध वाला मोटा तार चाहिए",
+      "मोटा तार वोल्टेज बढ़ाता है",
+      "LED केवल AC पर चलती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "High-power appliances draw heavy currents; thick copper wires have lower resistance R, preventing dangerous I²Rt heating.",
+    "explanation_hi": "अधिक शक्ति वाले उपकरण भारी धारा खींचते हैं; मोटे तार का प्रतिरोध कम होने से तार अत्यधिक गर्म होकर जलता नहीं है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "A cylindrical wire has resistance 8 Ω. Another wire of the same material has half the length and double the cross-sectional area. Find its resistance.",
+    "question_hi": "एक बेलनाकार तार का प्रतिरोध 8 Ω है। उसी पदार्थ के दूसरे तार की लंबाई आधी और अनुप्रस्थ काट क्षेत्रफल दोगुना है। इसका प्रतिरोध ज्ञात करें।",
+    "options_en": [
+      "1 Ω",
+      "4 Ω",
+      "2 Ω",
+      "16 Ω"
+    ],
+    "options_hi": [
+      "1 Ω",
+      "4 Ω",
+      "2 Ω",
+      "16 Ω"
+    ],
+    "correct_index": 2,
+    "explanation_en": "R' = ρ(L/2)/(2A) = (1/4)(ρL/A) = 8 / 4 = 2 Ω.",
+    "explanation_hi": "R' = ρ(L/2)/(2A) = R / 4 = 8 / 4 = 2 Ω।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which term is defined as the resistance offered by a cube of a material of side 1 m when current flows perpendicular to opposite faces?",
+    "question_hi": "1 m भुजा वाले किसी पदार्थ के घन के विपरीत फलकों के बीच प्रवाहित धारा के प्रति उत्पन्न प्रतिरोध को क्या कहते हैं?",
+    "options_en": [
+      "Conductance",
+      "Potential difference",
+      "Electric power",
+      "Specific resistance (Resistivity)"
+    ],
+    "options_hi": [
+      "चालकत्व",
+      "विभवांतर",
+      "विद्युत शक्ति",
+      "विशिष्ट प्रतिरोध (प्रतिरोधकता / Resistivity)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "When L = 1 m and A = 1 m², R = ρ(1)/1 = ρ; hence resistivity is numerically the resistance of a unit cube.",
+    "explanation_hi": "जब L = 1 m और A = 1 m² हो, तो R = ρ होता है; इसे विशिष्ट प्रतिरोध या प्रतिरोधकता कहते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "When resistors R₁, R₂, and R₃ are connected end-to-end in series, what is their equivalent resistance (R_s)?",
+    "question_hi": "जब प्रतिरोधक R₁, R₂ तथा R₃ श्रेणी क्रम में जुड़े हों, तो उनका समतुल्य प्रतिरोध (R_s) क्या होता है?",
+    "options_en": [
+      "R_s = R₁ + R₂ + R₃",
+      "1/R_s = 1/R₁ + 1/R₂ + 1/R₃",
+      "R_s = (R₁ + R₂ + R₃)/3",
+      "R_s = R₁ × R₂ × R₃"
+    ],
+    "options_hi": [
+      "R_s = R₁ + R₂ + R₃",
+      "1/R_s = 1/R₁ + 1/R₂ + 1/R₃",
+      "R_s = (R₁ + R₂ + R₃)/3",
+      "R_s = R₁ × R₂ × R₃"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In a series combination, the equivalent resistance equals the sum of individual resistances: R_s = R₁ + R₂ + R₃.",
+    "explanation_hi": "श्रेणी क्रम संयोजन में समतुल्य प्रतिरोध सभी व्यक्तिगत प्रतिरोधों के योग के बराबर होता है: R_s = R₁ + R₂ + R₃।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In a series combination of resistors, which physical quantity remains the SAME across every resistor?",
+    "question_hi": "प्रतिरोधकों के श्रेणी क्रम संयोजन में प्रत्येक प्रतिरोधक से होकर कौन सी भौतिक राशि समान रहती है?",
+    "options_en": [
+      "Potential difference",
+      "Electric current",
+      "Electric power",
+      "Heat produced"
+    ],
+    "options_hi": [
+      "विभवांतर",
+      "विद्युत धारा (Current)",
+      "विद्युत शक्ति",
+      "उत्पन्न ऊष्मा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "There is only one single path for charges in a series circuit, so the exact same current I flows through every resistor.",
+    "explanation_hi": "श्रेणी परिपथ में धारा प्रवाह का केवल एक ही मार्ग होता है, अतः प्रत्येक प्रतिरोधक में समान विद्युत धारा प्रवाहित होती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In a series circuit, how is the total potential difference (V) across the combination related to individual potential differences V₁, V₂, V₃?",
+    "question_hi": "श्रेणी परिपथ में कुल विभवांतर (V) व्यक्तिगत विभवांतरों V₁, V₂, V₃ से कैसे संबंधित होता है?",
+    "options_en": [
+      "V = V₁ = V₂ = V₃",
+      "1/V = 1/V₁ + 1/V₂ + 1/V₃",
+      "V = V₁ + V₂ + V₃",
+      "V = V₁ × V₂ × V₃"
+    ],
+    "options_hi": [
+      "V = V₁ = V₂ = V₃",
+      "1/V = 1/V₁ + 1/V₂ + 1/V₃",
+      "V = V₁ + V₂ + V₃",
+      "V = V₁ × V₂ × V₃"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Total potential difference across resistors in series equals the sum of potential differences across each resistor.",
+    "explanation_hi": "श्रेणी क्रम में कुल विभवांतर प्रत्येक प्रतिरोधक के सिरों पर विभवांतरों के योग (V = V₁ + V₂ + V₃) के बराबर होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "How does the equivalent resistance of a series combination compare to the largest individual resistance?",
+    "question_hi": "श्रेणी क्रम संयोजन का समतुल्य प्रतिरोध सबसे बड़े व्यक्तिगत प्रतिरोध की तुलना में कैसा होता है?",
+    "options_en": [
+      "Smaller than the smallest resistance",
+      "Equal to the average resistance",
+      "Zero",
+      "Greater than the largest individual resistance"
+    ],
+    "options_hi": [
+      "सबसे छोटे प्रतिरोध से कम",
+      "औसत प्रतिरोध के बराबर",
+      "शून्य",
+      "सबसे बड़े व्यक्तिगत प्रतिरोध से भी अधिक"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Since resistances add directly in series, the combined resistance exceeds any single resistor in the chain.",
+    "explanation_hi": "श्रेणी क्रम में सभी प्रतिरोध जुड़ते हैं, इसलिए समतुल्य प्रतिरोध सबसे बड़े एकल प्रतिरोध से भी अधिक होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Three resistors of 2 Ω, 3 Ω, and 5 Ω are connected in series. What is their total resistance?",
+    "question_hi": "2 Ω, 3 Ω और 5 Ω के तीन प्रतिरोधक श्रेणी क्रम में जुड़े हैं। उनका कुल प्रतिरोध कितना होगा?",
+    "options_en": [
+      "10 Ω",
+      "5 Ω",
+      "1 Ω",
+      "30 Ω"
+    ],
+    "options_hi": [
+      "10 Ω",
+      "5 Ω",
+      "1 Ω",
+      "30 Ω"
+    ],
+    "correct_index": 0,
+    "explanation_en": "R_s = 2 + 3 + 5 = 10 Ω.",
+    "explanation_hi": "R_s = 2 + 3 + 5 = 10 Ω।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "An electric lamp of 20 Ω and a conductor of 4 Ω resistance are connected in series to a 6 V battery. Find the current in the circuit.",
+    "question_hi": "20 Ω का एक विद्युत लैंप और 4 Ω का एक चालक 6 V बैटरी के साथ श्रेणी क्रम में जुड़े हैं। परिपथ में धारा ज्ञात करें।",
+    "options_en": [
+      "0.5 A",
+      "0.25 A",
+      "1.0 A",
+      "4.0 A"
+    ],
+    "options_hi": [
+      "0.5 A",
+      "0.25 A",
+      "1.0 A",
+      "4.0 A"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Total resistance R = 20 + 4 = 24 Ω. Current I = V / R = 6 / 24 = 0.25 A.",
+    "explanation_hi": "कुल प्रतिरोध R = 20 + 4 = 24 Ω। धारा I = V / R = 6 / 24 = 0.25 A।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In the circuit above (20 Ω lamp + 4 Ω resistor in series across 6 V, I = 0.25 A), what is the potential difference across the 20 Ω lamp?",
+    "question_hi": "उपर्युक्त परिपथ (20 Ω लैंप + 4 Ω प्रतिरोध श्रेणी में, 6 V बैटरी, I = 0.25 A) में 20 Ω लैंप के सिरों पर विभवांतर कितना होगा?",
+    "options_en": [
+      "1 V",
+      "2 V",
+      "5 V",
+      "6 V"
+    ],
+    "options_hi": [
+      "1 V",
+      "2 V",
+      "5 V",
+      "6 V"
+    ],
+    "correct_index": 2,
+    "explanation_en": "V_lamp = I × R_lamp = 0.25 × 20 = 5 V (and across 4 Ω resistor it is 0.25 × 4 = 1 V; sum = 6 V).",
+    "explanation_hi": "लैंप के सिरों पर विभवांतर V = I × R = 0.25 × 20 = 5 V।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If n identical resistors each of resistance R are connected in series, what is the equivalent resistance?",
+    "question_hi": "यदि R प्रतिरोध के n समान प्रतिरोधकों को श्रेणी क्रम में जोड़ा जाए, तो समतुल्य प्रतिरोध कितना होगा?",
+    "options_en": [
+      "R / n",
+      "n / R",
+      "Rⁿ",
+      "n × R"
+    ],
+    "options_hi": [
+      "R / n",
+      "n / R",
+      "Rⁿ",
+      "n × R"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Adding R a total of n times gives R_s = nR.",
+    "explanation_hi": "R को n बार जोड़ने पर समतुल्य प्रतिरोध R_s = nR प्राप्त होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Five resistors of 0.2 Ω each are connected in series with a 10 V battery. What current flows through the 5th resistor?",
+    "question_hi": "0.2 Ω के पाँच प्रतिरोधक 10 V की बैटरी के साथ श्रेणी क्रम में जुड़े हैं। पाँचवें प्रतिरोधक से कितनी धारा बहेगी?",
+    "options_en": [
+      "10 A",
+      "2 A",
+      "50 A",
+      "1 A"
+    ],
+    "options_hi": [
+      "10 A",
+      "2 A",
+      "50 A",
+      "1 A"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Total resistance R_s = 5 × 0.2 = 1.0 Ω. Current I = 10 / 1.0 = 10 A through every resistor in series.",
+    "explanation_hi": "कुल प्रतिरोध R_s = 5 × 0.2 = 1.0 Ω। श्रेणी में सभी प्रतिरोधकों से धारा I = 10 / 1.0 = 10 A प्रवाहित होगी।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Two resistors of 10 Ω and 20 Ω are connected in series to a 9 V cell. Which resistor has a larger potential difference across it?",
+    "question_hi": "10 Ω और 20 Ω के दो प्रतिरोधक 9 V के सेल से श्रेणी क्रम में जुड़े हैं। किस प्रतिरोधक के सिरों पर अधिक विभवांतर होगा?",
+    "options_en": [
+      "10 Ω resistor",
+      "20 Ω resistor",
+      "Both have 4.5 V",
+      "Both have 9 V"
+    ],
+    "options_hi": [
+      "10 Ω प्रतिरोधक",
+      "20 Ω प्रतिरोधक",
+      "दोनों पर 4.5 V",
+      "दोनों पर 9 V"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In series, current I is the same, so V = IR is directly proportional to R; thus 20 Ω gets 6 V while 10 Ω gets 3 V.",
+    "explanation_hi": "श्रेणी क्रम में धारा समान होने से V = IR प्रतिरोध के समानुपाती होता है; अतः 20 Ω पर अधिक (6 V) विभवांतर होगा।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why are decorative fairy-light bulbs in series a disadvantage if one bulb fuses?",
+    "question_hi": "सजावटी झालर के बल्ब यदि श्रेणी क्रम में जुड़े हों, तो एक बल्ब के फ्यूज होने पर क्या असुविधा होती है?",
+    "options_en": [
+      "All other bulbs glow twice as bright",
+      "Voltage increases to 1000 V",
+      "The entire circuit breaks and all bulbs stop glowing",
+      "Only half the bulbs go off"
+    ],
+    "options_hi": [
+      "बाकी सभी बल्ब दोगुने चमकते हैं",
+      "वोल्टेज 1000 V हो जाता है",
+      "पूरा परिपथ टूट जाता है और सभी बल्ब बुझ जाते हैं",
+      "केवल आधे बल्ब बुझते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In a series string, one broken filament creates an open gap in the single path, turning off every bulb in the string.",
+    "explanation_hi": "श्रेणी क्रम में एक भी बल्ब फ्यूज होने से परिपथ टूट जाता है और पूरी झालर के सभी बल्ब बुझ जाते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why is a series arrangement NOT used for domestic household appliances?",
+    "question_hi": "घरेलू विद्युत उपकरणों को जोड़ने के लिए श्रेणी क्रम व्यवस्था का उपयोग क्यों नहीं किया जाता?",
+    "options_en": [
+      "Series gives 220 V to every bulb regardless of count",
+      "Series wastes zero power",
+      "Series reduces resistance too much",
+      "Different appliances need different currents and independent switches, which series cannot provide"
+    ],
+    "options_hi": [
+      "श्रेणी में सभी को पूरा 220 V मिलता है",
+      "श्रेणी में शक्ति व्यय शून्य होता है",
+      "श्रेणी में प्रतिरोध बहुत घट जाता है",
+      "विभिन्न उपकरणों को अलग-अलग धारा और स्वतंत्र स्विच चाहिए जो श्रेणी में संभव नहीं हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In series, voltage divides among appliances, all turn on/off together, and high-resistance devices prevent proper current for others.",
+    "explanation_hi": "श्रेणी में वोल्टेज बँट जाता है, अलग-अलग स्विच नहीं लगा सकते और एक उपकरण खराब होने पर सब बंद हो जाते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the maximum effective resistance obtainable using four resistors each of 2 Ω?",
+    "question_hi": "प्रत्येक 2 Ω के चार प्रतिरोधकों का उपयोग करके प्राप्त किया जा सकने वाला अधिकतम प्रभावी प्रतिरोध कितना है?",
+    "options_en": [
+      "8 Ω",
+      "2 Ω",
+      "4 Ω",
+      "0.5 Ω"
+    ],
+    "options_hi": [
+      "8 Ω",
+      "2 Ω",
+      "4 Ω",
+      "0.5 Ω"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Maximum resistance is obtained by connecting all resistors in series: R_max = 2 + 2 + 2 + 2 = 8 Ω.",
+    "explanation_hi": "अधिकतम प्रतिरोध प्राप्त करने के लिए सभी को श्रेणी क्रम में जोड़ा जाता है: R_max = 2 × 4 = 8 Ω।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Three resistors 4 Ω, 6 Ω, and R₃ connected in series give a total resistance of 15 Ω. Find R₃.",
+    "question_hi": "श्रेणी क्रम में जुड़े तीन प्रतिरोधकों 4 Ω, 6 Ω और R₃ का कुल प्रतिरोध 15 Ω है। R₃ का मान ज्ञात करें।",
+    "options_en": [
+      "2 Ω",
+      "5 Ω",
+      "10 Ω",
+      "25 Ω"
+    ],
+    "options_hi": [
+      "2 Ω",
+      "5 Ω",
+      "10 Ω",
+      "25 Ω"
+    ],
+    "correct_index": 1,
+    "explanation_en": "4 + 6 + R₃ = 15 ⇒ R₃ = 15 - 10 = 5 Ω.",
+    "explanation_hi": "4 + 6 + R₃ = 15 ⇒ R₃ = 15 - 10 = 5 Ω।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In a series circuit, if a 12 V battery is connected across 3 Ω and 9 Ω resistors, what is the voltage drop across the 3 Ω resistor?",
+    "question_hi": "श्रेणी परिपथ में 12 V की बैटरी 3 Ω और 9 Ω के प्रतिरोधकों के पार जुड़ी है। 3 Ω प्रतिरोधक के सिरों पर विभवांतर कितना होगा?",
+    "options_en": [
+      "9 V",
+      "4 V",
+      "3 V",
+      "12 V"
+    ],
+    "options_hi": [
+      "9 V",
+      "4 V",
+      "3 V",
+      "12 V"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Total R = 3 + 9 = 12 Ω, so I = 12/12 = 1 A. Voltage across 3 Ω = I × 3 = 3 V.",
+    "explanation_hi": "कुल R = 3 + 9 = 12 Ω, धारा I = 12/12 = 1 A। अतः 3 Ω पर विभवांतर = 1 × 3 = 3 V।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Connecting resistors in series is physically equivalent to:",
+    "question_hi": "प्रतिरोधकों को श्रेणी क्रम में जोड़ना भौतिक रूप से किसके समतुल्य है?",
+    "options_en": [
+      "Increasing the cross-sectional area of the conductor",
+      "Cooling the conductor",
+      "Decreasing the resistivity",
+      "Increasing the effective length of the conductor"
+    ],
+    "options_hi": [
+      "चालक के अनुप्रस्थ काट का क्षेत्रफल बढ़ाने के",
+      "चालक को ठंडा करने के",
+      "प्रतिरोधकता घटाने के",
+      "चालक की प्रभावी लंबाई बढ़ाने के"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Since R ∝ L, placing resistors end-to-end acts like increasing conductor length, hence increasing total resistance.",
+    "explanation_hi": "चूँकि R ∝ L है, प्रतिरोधकों को सिरे से सिरा मिलाकर जोड़ना चालक की लंबाई बढ़ाने के समान है जिससे प्रतिरोध बढ़ता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If two resistors R₁ and R₂ are in series carrying current I, what is the ratio of potential differences V₁ / V₂ across them?",
+    "question_hi": "यदि श्रेणी क्रम में जुड़े दो प्रतिरोधकों R₁ और R₂ में धारा I बह रही है, तो उनके सिरों पर विभवांतरों का अनुपात V₁ / V₂ क्या होगा?",
+    "options_en": [
+      "R₁ / R₂",
+      "R₂ / R₁",
+      "1 : 1",
+      "(R₁ / R₂)²"
+    ],
+    "options_hi": [
+      "R₁ / R₂",
+      "R₂ / R₁",
+      "1 : 1",
+      "(R₁ / R₂)²"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Since V₁ = I R₁ and V₂ = I R₂ with identical current I, V₁ / V₂ = R₁ / R₂.",
+    "explanation_hi": "दोनों में धारा I समान होने से V₁ / V₂ = (I R₁) / (I R₂) = R₁ / R₂।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "A 40 Ω resistor and an unknown resistor X are connected in series across a 220 V supply. If the circuit current is 2.2 A, find X.",
+    "question_hi": "40 Ω का प्रतिरोधक और एक अज्ञात प्रतिरोधक X, 220 V स्रोत से श्रेणी क्रम में जुड़े हैं। यदि परिपथ की धारा 2.2 A हो, तो X ज्ञात करें।",
+    "options_en": [
+      "40 Ω",
+      "60 Ω",
+      "50 Ω",
+      "100 Ω"
+    ],
+    "options_hi": [
+      "40 Ω",
+      "60 Ω",
+      "50 Ω",
+      "100 Ω"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Total R = V / I = 220 / 2.2 = 100 Ω. Since 40 + X = 100, X = 60 Ω.",
+    "explanation_hi": "कुल R = V / I = 220 / 2.2 = 100 Ω। अतः 40 + X = 100 ⇒ X = 60 Ω।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What happens to the total resistance of a series circuit when one more resistor is added in series?",
+    "question_hi": "जब किसी श्रेणी परिपथ में एक और प्रतिरोधक श्रेणी में जोड़ा जाता है, तो कुल प्रतिरोध पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "Total resistance decreases",
+      "Total resistance remains unchanged",
+      "Total resistance increases",
+      "Total resistance becomes zero"
+    ],
+    "options_hi": [
+      "कुल प्रतिरोध घटता है",
+      "कुल प्रतिरोध अपरिवर्तित रहता है",
+      "कुल प्रतिरोध बढ़ता है",
+      "कुल प्रतिरोध शून्य हो जाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Adding another positive resistance in series adds to the sum R_s, increasing the overall resistance and decreasing circuit current.",
+    "explanation_hi": "श्रेणी में एक और प्रतिरोध जोड़ने से कुल प्रतिरोध बढ़ जाता है और परिपथ की धारा घट जाती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "A 10 V battery is connected in series with resistors of 0.2 Ω, 0.3 Ω, 0.4 Ω, 0.5 Ω, and 12 Ω. What current flows through the 12 Ω resistor?",
+    "question_hi": "10 V की बैटरी 0.2 Ω, 0.3 Ω, 0.4 Ω, 0.5 Ω और 12 Ω के प्रतिरोधकों के साथ श्रेणी क्रम में जुड़ी है। 12 Ω प्रतिरोधक से कितनी धारा बहेगी?",
+    "options_en": [
+      "0.67 A",
+      "0.83 A",
+      "1.34 A",
+      "0.75 A"
+    ],
+    "options_hi": [
+      "0.67 A",
+      "0.83 A",
+      "1.34 A",
+      "0.75 A"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Total R = 0.2 + 0.3 + 0.4 + 0.5 + 12 = 13.4 Ω. Wait: 10 / 13.4 = 0.746 ≈ 0.75 A (same NCERT question with 9 V gives 0.67 A; with 10 V it is 0.75 A).",
+    "explanation_hi": "कुल R = 0.2 + 0.3 + 0.4 + 0.5 + 12 = 13.4 Ω। धारा I = 10 / 13.4 ≈ 0.75 A।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "When resistors R₁, R₂, and R₃ are connected in parallel, what is the correct formula for equivalent resistance R_p?",
+    "question_hi": "जब प्रतिरोधक R₁, R₂ और R₃ समानांतर (पार्श्व) क्रम में जुड़े हों, तो समतुल्य प्रतिरोध R_p का सही सूत्र क्या है?",
+    "options_en": [
+      "1/R_p = 1/R₁ + 1/R₂ + 1/R₃",
+      "R_p = R₁ + R₂ + R₃",
+      "R_p = 1/R₁ + 1/R₂ + 1/R₃",
+      "R_p = R₁ R₂ R₃"
+    ],
+    "options_hi": [
+      "1/R_p = 1/R₁ + 1/R₂ + 1/R₃",
+      "R_p = R₁ + R₂ + R₃",
+      "R_p = 1/R₁ + 1/R₂ + 1/R₃",
+      "R_p = R₁ R₂ R₃"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The reciprocal of equivalent resistance in parallel equals the sum of reciprocals of individual resistances: 1/R_p = 1/R₁ + 1/R₂ + 1/R₃.",
+    "explanation_hi": "पार्श्व क्रम संयोजन में समतुल्य प्रतिरोध का व्युत्क्रम व्यक्तिगत प्रतिरोधों के व्युत्क्रमों के योग के बराबर होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In a parallel combination of resistors, which physical quantity is the SAME across all branches?",
+    "question_hi": "प्रतिरोधकों के समानांतर (पार्श्व) क्रम संयोजन में सभी शाखाओं पर कौन सी राशि समान रहती है?",
+    "options_en": [
+      "Electric current",
+      "Potential difference (Voltage)",
+      "Heat generated",
+      "Resistance"
+    ],
+    "options_hi": [
+      "विद्युत धारा",
+      "विभवांतर (वोल्टता)",
+      "उत्पन्न ऊष्मा",
+      "प्रतिरोध"
+    ],
+    "correct_index": 1,
+    "explanation_en": "All resistors in parallel are connected between the same two common points, so each experiences the exact same potential difference V.",
+    "explanation_hi": "पार्श्व क्रम में सभी प्रतिरोधक समान दो बिंदुओं के बीच जुड़े होते हैं, इसलिए प्रत्येक के सिरों पर विभवांतर समान रहता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "How does the equivalent resistance of a parallel combination compare to the smallest individual resistance?",
+    "question_hi": "समानांतर क्रम संयोजन का समतुल्य प्रतिरोध सबसे छोटे व्यक्तिगत प्रतिरोध की तुलना में कैसा होता है?",
+    "options_en": [
+      "Greater than the largest resistance",
+      "Equal to the average resistance",
+      "Smaller than the smallest individual resistance",
+      "Equal to the sum of all resistances"
+    ],
+    "options_hi": [
+      "सबसे बड़े प्रतिरोध से अधिक",
+      "औसत प्रतिरोध के बराबर",
+      "सबसे छोटे व्यक्तिगत प्रतिरोध से भी कम",
+      "सभी प्रतिरोधों के योग के बराबर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Adding parallel branches provides extra paths for current, making the net resistance smaller than even the smallest single resistor.",
+    "explanation_hi": "समानांतर शाखाएँ धारा को अतिरिक्त मार्ग देती हैं, जिससे समतुल्य प्रतिरोध सबसे छोटे प्रतिरोध से भी कम हो जाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the equivalent resistance of two resistors of 6 Ω and 3 Ω connected in parallel?",
+    "question_hi": "समानांतर क्रम में जुड़े 6 Ω और 3 Ω के दो प्रतिरोधकों का समतुल्य प्रतिरोध कितना होगा?",
+    "options_en": [
+      "9 Ω",
+      "4.5 Ω",
+      "1.5 Ω",
+      "2 Ω"
+    ],
+    "options_hi": [
+      "9 Ω",
+      "4.5 Ω",
+      "1.5 Ω",
+      "2 Ω"
+    ],
+    "correct_index": 3,
+    "explanation_en": "1/R_p = 1/6 + 1/3 = (1 + 2)/6 = 3/6 = 1/2 ⇒ R_p = 2 Ω.",
+    "explanation_hi": "1/R_p = 1/6 + 1/3 = 3/6 = 1/2 ⇒ R_p = 2 Ω।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Three resistors of 5 Ω, 10 Ω, and 30 Ω are connected in parallel across a 12 V battery. Find the total equivalent resistance.",
+    "question_hi": "5 Ω, 10 Ω और 30 Ω के तीन प्रतिरोधक 12 V की बैटरी से समानांतर क्रम में जुड़े हैं। कुल समतुल्य प्रतिरोध ज्ञात करें।",
+    "options_en": [
+      "3 Ω",
+      "15 Ω",
+      "45 Ω",
+      "1 Ω"
+    ],
+    "options_hi": [
+      "3 Ω",
+      "15 Ω",
+      "45 Ω",
+      "1 Ω"
+    ],
+    "correct_index": 0,
+    "explanation_en": "1/R_p = 1/5 + 1/10 + 1/30 = (6 + 3 + 1)/30 = 10/30 = 1/3 ⇒ R_p = 3 Ω.",
+    "explanation_hi": "1/R_p = 1/5 + 1/10 + 1/30 = 10/30 = 1/3 ⇒ R_p = 3 Ω।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In the previous problem (5 Ω, 10 Ω, 30 Ω in parallel across 12 V), find the total current drawn from the battery.",
+    "question_hi": "पिछले प्रश्न (5 Ω, 10 Ω, 30 Ω समानांतर में, 12 V बैटरी) में बैटरी से ली गई कुल धारा ज्ञात करें।",
+    "options_en": [
+      "2.4 A",
+      "4.0 A",
+      "1.2 A",
+      "0.4 A"
+    ],
+    "options_hi": [
+      "2.4 A",
+      "4.0 A",
+      "1.2 A",
+      "0.4 A"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Since R_p = 3 Ω and V = 12 V, total current I = V / R_p = 12 / 3 = 4.0 A (which equals 2.4 + 1.2 + 0.4 = 4.0 A).",
+    "explanation_hi": "चूँकि R_p = 3 Ω और V = 12 V, अतः कुल धारा I = 12 / 3 = 4.0 A।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "If n identical resistors each of resistance R are connected in parallel, what is their equivalent resistance?",
+    "question_hi": "यदि R प्रतिरोध के n समान प्रतिरोधकों को समानांतर क्रम में जोड़ा जाए, तो उनका समतुल्य प्रतिरोध क्या होगा?",
+    "options_en": [
+      "nR",
+      "n / R",
+      "R / n",
+      "R² / n"
+    ],
+    "options_hi": [
+      "nR",
+      "n / R",
+      "R / n",
+      "R² / n"
+    ],
+    "correct_index": 2,
+    "explanation_en": "1/R_p = n × (1/R) = n/R ⇒ R_p = R / n.",
+    "explanation_hi": "1/R_p = n/R ⇒ समतुल्य प्रतिरोध R_p = R / n।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the minimum effective resistance obtainable using five resistors each of 1/5 Ω?",
+    "question_hi": "प्रत्येक 1/5 Ω के पाँच प्रतिरोधकों का उपयोग करके प्राप्त किया जा सकने वाला न्यूनतम प्रतिरोध कितना है?",
+    "options_en": [
+      "5 Ω",
+      "1/5 Ω",
+      "1 Ω",
+      "1/25 Ω"
+    ],
+    "options_hi": [
+      "5 Ω",
+      "1/5 Ω",
+      "1 Ω",
+      "1/25 Ω"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Minimum resistance occurs in parallel: R_min = R / n = (1/5) / 5 = 1/25 Ω.",
+    "explanation_hi": "न्यूनतम प्रतिरोध समानांतर क्रम में मिलता है: R_min = (1/5) / 5 = 1/25 Ω।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the ratio of maximum resistance to minimum resistance obtainable from n identical resistors each of resistance R?",
+    "question_hi": "प्रत्येक R प्रतिरोध के n समान प्रतिरोधकों से प्राप्त अधिकतम प्रतिरोध और न्यूनतम प्रतिरोध का अनुपात क्या होता है?",
+    "options_en": [
+      "n² : 1",
+      "1 : n",
+      "n : 1",
+      "1 : n²"
+    ],
+    "options_hi": [
+      "n² : 1",
+      "1 : n",
+      "n : 1",
+      "1 : n²"
+    ],
+    "correct_index": 0,
+    "explanation_en": "R_max (series) = nR and R_min (parallel) = R/n. Therefore R_max / R_min = (nR) / (R/n) = n² : 1.",
+    "explanation_hi": "अधिकतम प्रतिरोध (श्रेणी) = nR और न्यूनतम प्रतिरोध (समानांतर) = R/n। अतः अनुपात = (nR)/(R/n) = n² : 1।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In household domestic wiring, all bulbs, fans, and sockets are connected in:",
+    "question_hi": "घरेलू विद्युत वायरिंग में सभी बल्ब, पंखे और सॉकेट किस क्रम में जोड़े जाते हैं?",
+    "options_en": [
+      "Series",
+      "Parallel",
+      "Mixed series only",
+      "Alternating"
+    ],
+    "options_hi": [
+      "श्रेणी क्रम में",
+      "समानांतर (पार्श्व) क्रम में",
+      "केवल मिश्रित श्रेणी क्रम में",
+      "प्रत्यावर्ती क्रम में"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Parallel wiring gives every appliance full mains voltage (220 V), independent switching, and uninterrupted operation if another fails.",
+    "explanation_hi": "समानांतर क्रम में प्रत्येक उपकरण को पूरा 220 V मिलता है, स्वतंत्र स्विच लगाया जा सकता है और एक खराब होने पर बाकी चलते रहते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Two resistors of 4 Ω and 12 Ω are connected in parallel across a 12 V battery. Which resistor carries the LARGER current?",
+    "question_hi": "4 Ω और 12 Ω के दो प्रतिरोधक 12 V की बैटरी से समानांतर क्रम में जुड़े हैं। किस प्रतिरोधक में अधिक धारा बहेगी?",
+    "options_en": [
+      "12 Ω resistor",
+      "4 Ω resistor",
+      "Both carry equal current",
+      "Neither carries current"
+    ],
+    "options_hi": [
+      "12 Ω प्रतिरोधक में",
+      "4 Ω प्रतिरोधक में",
+      "दोनों में समान धारा",
+      "किसी में नहीं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In parallel, V is the same (12 V), so I = V/R is larger for smaller resistance: 4 Ω carries 3 A while 12 Ω carries 1 A.",
+    "explanation_hi": "पार्श्व क्रम में विभवांतर समान होता है, अतः I = V/R से कम प्रतिरोध (4 Ω) में अधिक धारा (3 A) बहेगी।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "How many 176 Ω resistors in parallel are required to carry 5 A on a 220 V line?",
+    "question_hi": "220 V की विद्युत लाइन पर 5 A की धारा प्रवाहित करने के लिए 176 Ω के कितने प्रतिरोधकों को समानांतर क्रम में जोड़ना होगा?",
+    "options_en": [
+      "2",
+      "3",
+      "8",
+      "4"
+    ],
+    "options_hi": [
+      "2",
+      "3",
+      "8",
+      "4"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Required total resistance R_p = V / I = 220 / 5 = 44 Ω. Since R_p = R/n ⇒ 44 = 176/n ⇒ n = 176/44 = 4 resistors.",
+    "explanation_hi": "आवश्यक कुल प्रतिरोध R_p = 220 / 5 = 44 Ω। चूँकि R_p = 176 / n ⇒ n = 176 / 44 = 4 प्रतिरोधक।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "A wire of resistance 20 Ω is cut into 4 equal parts and these 4 parts are connected in parallel. Find the equivalent resistance.",
+    "question_hi": "20 Ω प्रतिरोध वाले तार को 4 बराबर भागों में काटकर उन्हें समानांतर क्रम में जोड़ा जाता है। समतुल्य प्रतिरोध ज्ञात करें।",
+    "options_en": [
+      "1.25 Ω",
+      "2.5 Ω",
+      "5 Ω",
+      "20 Ω"
+    ],
+    "options_hi": [
+      "1.25 Ω",
+      "2.5 Ω",
+      "5 Ω",
+      "20 Ω"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Each of the 4 parts has resistance 20/4 = 5 Ω. In parallel, R_p = 5 / 4 = 1.25 Ω.",
+    "explanation_hi": "प्रत्येक 4 भाग का प्रतिरोध = 20/4 = 5 Ω होगा। इन्हें समानांतर जोड़ने पर R_p = 5 / 4 = 1.25 Ω।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "An electric lamp (100 Ω), a toaster (50 Ω), and a water filter (500 Ω) are connected in parallel to a 220 V source. What is the resistance of an electric iron connected to the same source that takes as much current as all three appliances?",
+    "question_hi": "100 Ω का लैंप, 50 Ω का टोस्टर और 500 Ω का जल फिल्टर 220 V स्रोत से समानांतर जुड़े हैं। उस विद्युत आयरन का प्रतिरोध क्या होगा जो तीनों के बराबर धारा लेता है?",
+    "options_en": [
+      "650 Ω",
+      "31.25 Ω",
+      "16 Ω",
+      "50 Ω"
+    ],
+    "options_hi": [
+      "650 Ω",
+      "31.25 Ω",
+      "16 Ω",
+      "50 Ω"
+    ],
+    "correct_index": 1,
+    "explanation_en": "1/R_p = 1/100 + 1/50 + 1/500 = (5 + 10 + 1)/500 = 16/500 ⇒ R_p = 500/16 = 31.25 Ω.",
+    "explanation_hi": "1/R_p = 1/100 + 1/50 + 1/500 = 16/500 ⇒ R_p = 500/16 = 31.25 Ω।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Connecting resistors in parallel is physically equivalent to:",
+    "question_hi": "प्रतिरोधकों को समानांतर क्रम में जोड़ना भौतिक रूप से किसके समतुल्य है?",
+    "options_en": [
+      "Increasing the length of the conductor",
+      "Increasing resistivity",
+      "Increasing the effective cross-sectional area of the conductor",
+      "Decreasing electron count"
+    ],
+    "options_hi": [
+      "चालक की लंबाई बढ़ाने के",
+      "प्रतिरोधकता बढ़ाने के",
+      "चालक का प्रभावी अनुप्रस्थ काट क्षेत्रफल बढ़ाने के",
+      "इलेक्ट्रॉन संख्या घटाने के"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel branches provide side-by-side pathways, equivalent to increasing cross-sectional area A and thus lowering resistance.",
+    "explanation_hi": "समानांतर शाखाएँ अगल-बगल मार्ग देती हैं, जो प्रभावी अनुप्रस्थ काट क्षेत्रफल बढ़ाने और प्रतिरोध घटाने के समतुल्य है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "If a resistor of 1 Ω and a resistor of 10⁶ Ω are connected in parallel, what is the approximate equivalent resistance?",
+    "question_hi": "यदि 1 Ω और 10⁶ Ω के दो प्रतिरोधकों को समानांतर क्रम में जोड़ा जाए, तो समतुल्य प्रतिरोध लगभग कितना होगा?",
+    "options_en": [
+      "10⁶ Ω",
+      "5 × 10⁵ Ω",
+      "2 Ω",
+      "Slightly less than 1 Ω"
+    ],
+    "options_hi": [
+      "10⁶ Ω",
+      "5 × 10⁵ Ω",
+      "2 Ω",
+      "1 Ω से थोड़ा कम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "1/R_p = 1/1 + 1/10⁶ ≈ 1.000001 ⇒ R_p ≈ 0.999999 Ω (always slightly less than the smallest resistance 1 Ω).",
+    "explanation_hi": "1/R_p = 1/1 + 1/10⁶ ⇒ समतुल्य प्रतिरोध सबसे छोटे प्रतिरोध (1 Ω) से थोड़ा कम होगा।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Two coils of resistances 12 Ω and 24 Ω are connected in parallel. If total current entering the combination is 6 A, find the current through the 12 Ω coil.",
+    "question_hi": "12 Ω और 24 Ω के दो प्रतिरोध समानांतर क्रम में जुड़े हैं। यदि संयोजन में कुल 6 A की धारा प्रवेश करती है, तो 12 Ω वाले प्रतिरोध में कितनी धारा जाएगी?",
+    "options_en": [
+      "4 A",
+      "3 A",
+      "2 A",
+      "6 A"
+    ],
+    "options_hi": [
+      "4 A",
+      "3 A",
+      "2 A",
+      "6 A"
+    ],
+    "correct_index": 0,
+    "explanation_en": "R_p = (12 × 24)/(12 + 24) = 8 Ω. Voltage V = I × R_p = 6 × 8 = 48 V. Current through 12 Ω = 48 / 12 = 4 A.",
+    "explanation_hi": "R_p = (12×24)/36 = 8 Ω। अतः V = 6 × 8 = 48 V। 12 Ω में धारा = 48 / 12 = 4 A।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What happens to the total current drawn from a battery when an extra appliance is switched ON in a parallel domestic circuit?",
+    "question_hi": "समानांतर घरेलू परिपथ में एक अतिरिक्त उपकरण चालू (ON) करने पर बैटरी/मेन्स से ली जाने वाली कुल धारा पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "Total current decreases",
+      "Total current increases",
+      "Total current remains unchanged",
+      "Voltage drops to zero"
+    ],
+    "options_hi": [
+      "कुल धारा घटती है",
+      "कुल धारा बढ़ती है",
+      "कुल धारा अपरिवर्तित रहती है",
+      "वोल्टता शून्य हो जाती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Turning on another parallel branch reduces equivalent resistance R_p, so total current drawn from the mains increases.",
+    "explanation_hi": "एक और समानांतर शाखा जुड़ने से कुल प्रतिरोध घटता है, जिससे मुख्य लाइन से ली जाने वाली कुल धारा बढ़ जाती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why is a parallel circuit used to obtain a resistance smaller than any available resistor?",
+    "question_hi": "किसी भी उपलब्ध प्रतिरोधक से कम प्रतिरोध प्राप्त करने के लिए समानांतर क्रम का उपयोग क्यों किया जाता है?",
+    "options_en": [
+      "Because voltages multiply",
+      "Because current becomes zero",
+      "Because total resistance in parallel is less than the smallest component resistance",
+      "Because resistors melt together"
+    ],
+    "options_hi": [
+      "क्योंकि वोल्टता गुणा होती है",
+      "क्योंकि धारा शून्य हो जाती है",
+      "क्योंकि समानांतर में कुल प्रतिरोध सबसे छोटे घटक प्रतिरोध से भी कम होता है",
+      "क्योंकि प्रतिरोधक पिघल जाते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Adding reciprocals (1/R_p = Σ 1/R_i) always produces R_p smaller than every individual R_i.",
+    "explanation_hi": "व्युत्क्रमों के योग (1/R_p = Σ 1/R_i) के कारण समतुल्य प्रतिरोध सदैव प्रत्येक व्यक्तिगत प्रतिरोध से कम होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "If two resistors R₁ and R₂ are connected in parallel, which formula directly gives R_p?",
+    "question_hi": "यदि दो प्रतिरोधक R₁ और R₂ समानांतर क्रम में जुड़े हों, तो R_p का सीधा सूत्र कौन सा है?",
+    "options_en": [
+      "(R₁ + R₂) / (R₁ R₂)",
+      "√(R₁ R₂)",
+      "R₁ + R₂",
+      "(R₁ R₂) / (R₁ + R₂)"
+    ],
+    "options_hi": [
+      "(R₁ + R₂) / (R₁ R₂)",
+      "√(R₁ R₂)",
+      "R₁ + R₂",
+      "(R₁ R₂) / (R₁ + R₂)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "1/R_p = 1/R₁ + 1/R₂ = (R₁ + R₂)/(R₁ R₂) ⇒ R_p = (R₁ R₂)/(R₁ + R₂).",
+    "explanation_hi": "1/R_p = (R₁ + R₂)/(R₁ R₂) को उलटने पर R_p = (R₁ R₂)/(R₁ + R₂) प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "How can three resistors of 2 Ω, 3 Ω, and 6 Ω be connected to obtain a total resistance of 4 Ω?",
+    "question_hi": "2 Ω, 3 Ω और 6 Ω के तीन प्रतिरोधकों को किस प्रकार संयोजित किया जाए कि कुल प्रतिरोध 4 Ω प्राप्त हो?",
+    "options_en": [
+      "3 Ω and 6 Ω in parallel, then in series with 2 Ω",
+      "All three in parallel",
+      "All three in series",
+      "2 Ω and 3 Ω in parallel, then in series with 6 Ω"
+    ],
+    "options_hi": [
+      "3 Ω और 6 Ω को समानांतर में, तथा इसके साथ 2 Ω को श्रेणी क्रम में",
+      "तीनों को समानांतर क्रम में",
+      "तीनों को श्रेणी क्रम में",
+      "2 Ω और 3 Ω को समानांतर में, तथा 6 Ω को श्रेणी में"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Parallel of 3 Ω and 6 Ω gives (3×6)/(3+6) = 2 Ω. Adding 2 Ω in series yields 2 + 2 = 4 Ω.",
+    "explanation_hi": "3 Ω और 6 Ω का समानांतर संयोजन = 2 Ω होता है; इसके साथ 2 Ω श्रेणी में जोड़ने पर 2 + 2 = 4 Ω प्राप्त होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How can three resistors of 2 Ω, 3 Ω, and 6 Ω be connected to get a total resistance of 1 Ω?",
+    "question_hi": "2 Ω, 3 Ω और 6 Ω के तीन प्रतिरोधकों को किस प्रकार जोड़ा जाए कि कुल प्रतिरोध 1 Ω प्राप्त हो?",
+    "options_en": [
+      "All three in series",
+      "All three in parallel",
+      "2 Ω and 6 Ω in parallel, with 3 Ω in series",
+      "2 Ω and 3 Ω in series, with 6 Ω in parallel"
+    ],
+    "options_hi": [
+      "तीनों को श्रेणी क्रम में",
+      "तीनों को समानांतर क्रम में",
+      "2 Ω और 6 Ω को समानांतर, 3 Ω श्रेणी में",
+      "2 Ω और 3 Ω श्रेणी, 6 Ω समानांतर में"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In parallel: 1/R_p = 1/2 + 1/3 + 1/6 = (3 + 2 + 1)/6 = 6/6 = 1 ⇒ R_p = 1 Ω.",
+    "explanation_hi": "तीनों को समानांतर जोड़ने पर 1/R_p = 1/2 + 1/3 + 1/6 = 6/6 = 1 ⇒ R_p = 1 Ω।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "You have three resistors of 6 Ω each. Which combination gives an equivalent resistance of 9 Ω?",
+    "question_hi": "आपके पास 6 Ω के तीन प्रतिरोधक हैं। किस संयोजन से समतुल्य प्रतिरोध 9 Ω प्राप्त होगा?",
+    "options_en": [
+      "All three in series",
+      "All three in parallel",
+      "Two 6 Ω in parallel, connected in series with the third 6 Ω",
+      "Two 6 Ω in series, connected in parallel with the third 6 Ω"
+    ],
+    "options_hi": [
+      "तीनों श्रेणी क्रम में",
+      "तीनों समानांतर क्रम में",
+      "दो 6 Ω समानांतर में और तीसरा 6 Ω उनके साथ श्रेणी में",
+      "दो 6 Ω श्रेणी में और तीसरा 6 Ω समानांतर में"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Two 6 Ω in parallel give 6/2 = 3 Ω. In series with the third 6 Ω gives 3 + 6 = 9 Ω.",
+    "explanation_hi": "दो 6 Ω समानांतर में 3 Ω देंगे; तीसरे 6 Ω को श्रेणी में जोड़ने पर 3 + 6 = 9 Ω होगा।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Using three resistors of 6 Ω each, which arrangement gives an equivalent resistance of 4 Ω?",
+    "question_hi": "6 Ω के तीन प्रतिरोधकों से 4 Ω का समतुल्य प्रतिरोध किस संयोजन से प्राप्त होगा?",
+    "options_en": [
+      "All three in parallel",
+      "All three in series",
+      "Two 6 Ω in parallel, series with third",
+      "Two 6 Ω in series (12 Ω), connected in parallel with the third 6 Ω"
+    ],
+    "options_hi": [
+      "तीनों समानांतर में",
+      "तीनों श्रेणी में",
+      "दो समानांतर, तीसरा श्रेणी में",
+      "दो 6 Ω श्रेणी क्रम में (12 Ω) और तीसरा 6 Ω उनके समानांतर में"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Series pair = 6 + 6 = 12 Ω. Parallel with 6 Ω gives (12 × 6)/(12 + 6) = 72/18 = 4 Ω.",
+    "explanation_hi": "दो का श्रेणी संयोजन = 12 Ω; तीसरे 6 Ω के साथ समानांतर में (12×6)/(12+6) = 4 Ω प्राप्त होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "A circuit has a 4 Ω resistor in series with a parallel combination of two 8 Ω resistors, connected to an 8 V battery. Find the current drawn from the battery.",
+    "question_hi": "एक परिपथ में 4 Ω का प्रतिरोधक, दो 8 Ω प्रतिरोधकों के समानांतर संयोजन के साथ श्रेणी में 8 V बैटरी से जुड़ा है। बैटरी से ली गई धारा ज्ञात करें।",
+    "options_en": [
+      "1.0 A",
+      "0.5 A",
+      "2.0 A",
+      "4.0 A"
+    ],
+    "options_hi": [
+      "1.0 A",
+      "0.5 A",
+      "2.0 A",
+      "4.0 A"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Parallel of two 8 Ω resistors = 8/2 = 4 Ω. Total R = 4 + 4 = 8 Ω. Current I = 8 V / 8 Ω = 1.0 A.",
+    "explanation_hi": "दो 8 Ω समानांतर में = 4 Ω। कुल R = 4 + 4 = 8 Ω। धारा I = 8 / 8 = 1.0 A।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "A uniform wire of resistance 12 Ω is bent into a closed equilateral triangle. What is the equivalent resistance between any two corners of the triangle?",
+    "question_hi": "12 Ω प्रतिरोध वाले एकसमान तार को मोड़कर एक बंद समबाहु त्रिभुज बनाया जाता है। इसके किन्हीं दो कोनों के बीच समतुल्य प्रतिरोध कितना होगा?",
+    "options_en": [
+      "4 Ω",
+      "8/3 Ω (≈ 2.67 Ω)",
+      "6 Ω",
+      "12 Ω"
+    ],
+    "options_hi": [
+      "4 Ω",
+      "8/3 Ω (≈ 2.67 Ω)",
+      "6 Ω",
+      "12 Ω"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Each side has 12/3 = 4 Ω. Between two corners, one side (4 Ω) is in parallel with the other two sides in series (4 + 4 = 8 Ω): R = (4×8)/(4+8) = 32/12 = 8/3 Ω.",
+    "explanation_hi": "प्रत्येक भुजा = 4 Ω। दो कोनों के बीच एक भुजा (4 Ω) और शेष दो भुजाएँ श्रेणी में (8 Ω) समानांतर होती हैं: R = (4×8)/12 = 8/3 Ω।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "A uniform wire of resistance 20 Ω is bent into a complete circle. Find the equivalent resistance across two diametrically opposite points.",
+    "question_hi": "20 Ω प्रतिरोध वाले एकसमान तार को मोड़कर एक पूर्ण वृत्त बनाया जाता है। व्यास के विपरीत दो सिरों के बीच समतुल्य प्रतिरोध क्या होगा?",
+    "options_en": [
+      "20 Ω",
+      "10 Ω",
+      "5 Ω",
+      "2.5 Ω"
+    ],
+    "options_hi": [
+      "20 Ω",
+      "10 Ω",
+      "5 Ω",
+      "2.5 Ω"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Each semicircular half has resistance 20/2 = 10 Ω. Across a diameter, the two 10 Ω halves are in parallel: R_p = 10 / 2 = 5 Ω.",
+    "explanation_hi": "प्रत्येक अर्धवृत्त का प्रतिरोध 10 Ω होगा। व्यास के सिरों पर ये दोनों 10 Ω समानांतर क्रम में हैं, अतः R_p = 10 / 2 = 5 Ω।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "A wire of resistance 16 Ω is bent in the form of a square. What is the effective resistance between two diagonally opposite corners?",
+    "question_hi": "16 Ω प्रतिरोध वाले तार को मोड़कर एक वर्ग बनाया जाता है। दो विकर्णीय विपरीत कोनों के बीच प्रभावी प्रतिरोध ज्ञात करें।",
+    "options_en": [
+      "16 Ω",
+      "8 Ω",
+      "2 Ω",
+      "4 Ω"
+    ],
+    "options_hi": [
+      "16 Ω",
+      "8 Ω",
+      "2 Ω",
+      "4 Ω"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Each side = 4 Ω. Between opposite corners, two branches of (4 + 4 = 8 Ω) each lie in parallel: R = 8 / 2 = 4 Ω.",
+    "explanation_hi": "प्रत्येक भुजा = 4 Ω। विकर्ण के विपरीत कोनों के बीच 8 Ω की दो शाखाएँ समानांतर होंगी, अतः R = 8 / 2 = 4 Ω।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In the square wire above (each side 4 Ω), what is the effective resistance between two ADJACENT corners?",
+    "question_hi": "उपर्युक्त वर्ग तार (प्रत्येक भुजा 4 Ω) में दो आसन्न (बगल वाले) कोनों के बीच प्रभावी प्रतिरोध क्या होगा?",
+    "options_en": [
+      "3 Ω",
+      "4 Ω",
+      "2 Ω",
+      "12 Ω"
+    ],
+    "options_hi": [
+      "3 Ω",
+      "4 Ω",
+      "2 Ω",
+      "12 Ω"
+    ],
+    "correct_index": 0,
+    "explanation_en": "One side (4 Ω) is in parallel with the remaining three sides in series (4 + 4 + 4 = 12 Ω). So R = (4 × 12)/(4 + 12) = 48/16 = 3 Ω.",
+    "explanation_hi": "दो आसन्न कोनों के बीच एक भुजा (4 Ω) शेष तीन भुजाओं के श्रेणी क्रम (12 Ω) के समानांतर है: R = (4×12)/(4+12) = 3 Ω।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Two resistors of 10 Ω each are connected in parallel, and this combination is connected in series with another 10 Ω resistor. Find total resistance.",
+    "question_hi": "10 Ω के दो प्रतिरोधक समानांतर में जुड़े हैं, और यह संयोजन एक अन्य 10 Ω प्रतिरोधक के साथ श्रेणी क्रम में जुड़ा है। कुल प्रतिरोध ज्ञात करें।",
+    "options_en": [
+      "5 Ω",
+      "15 Ω",
+      "20 Ω",
+      "30 Ω"
+    ],
+    "options_hi": [
+      "5 Ω",
+      "15 Ω",
+      "20 Ω",
+      "30 Ω"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Parallel pair = 10/2 = 5 Ω. In series with 10 Ω: R_total = 5 + 10 = 15 Ω.",
+    "explanation_hi": "दोनों समानांतर = 5 Ω। इसके साथ 10 Ω श्रेणी में: कुल प्रतिरोध = 5 + 10 = 15 Ω।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How many distinct equivalent resistance values can be made using two identical 10 Ω resistors (either alone, in series, or in parallel)?",
+    "question_hi": "दो समान 10 Ω प्रतिरोधकों (केवल एक, श्रेणी या समानांतर) के उपयोग से कितने अलग-अलग समतुल्य प्रतिरोध मान बनाए जा सकते हैं?",
+    "options_en": [
+      "1",
+      "2",
+      "3 (5 Ω, 10 Ω, 20 Ω)",
+      "4"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "3 (5 Ω, 10 Ω, 20 Ω)",
+      "4"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Using one = 10 Ω; using both in series = 20 Ω; using both in parallel = 5 Ω — total 3 distinct values.",
+    "explanation_hi": "एक से 10 Ω, दोनों श्रेणी में 20 Ω, तथा दोनों समानांतर में 5 Ω — कुल 3 मान संभव हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Two resistors R₁ = 3 Ω and R₂ = 6 Ω are connected in parallel, and a 2 Ω resistor is in series with them across a 12 V battery. What is the potential difference across the 2 Ω resistor?",
+    "question_hi": "3 Ω और 6 Ω के प्रतिरोधक समानांतर में हैं, और उनके साथ 2 Ω का प्रतिरोधक श्रेणी में 12 V की बैटरी से जुड़ा है। 2 Ω प्रतिरोधक के सिरों पर विभवांतर क्या होगा?",
+    "options_en": [
+      "3 V",
+      "4 V",
+      "8 V",
+      "6 V"
+    ],
+    "options_hi": [
+      "3 V",
+      "4 V",
+      "8 V",
+      "6 V"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Parallel of 3 Ω and 6 Ω = 2 Ω. Total R = 2 + 2 = 4 Ω. Total current I = 12 / 4 = 3 A. Voltage across 2 Ω = 3 × 2 = 6 V.",
+    "explanation_hi": "3 Ω और 6 Ω का समानांतर = 2 Ω। कुल R = 2 + 2 = 4 Ω, धारा I = 12/4 = 3 A। अतः 2 Ω पर विभवांतर = 3 × 2 = 6 V।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In a circuit, two 4 Ω resistors are in series in branch A, and one 8 Ω resistor is in branch B. Branch A and branch B are connected in parallel. What is the total resistance?",
+    "question_hi": "किसी परिपथ में शाखा A में दो 4 Ω प्रतिरोधक श्रेणी में हैं, और शाखा B में एक 8 Ω का प्रतिरोधक है। शाखा A और B समानांतर जुड़ी हैं। कुल प्रतिरोध क्या है?",
+    "options_en": [
+      "4 Ω",
+      "8 Ω",
+      "16 Ω",
+      "2 Ω"
+    ],
+    "options_hi": [
+      "4 Ω",
+      "8 Ω",
+      "16 Ω",
+      "2 Ω"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Branch A = 4 + 4 = 8 Ω. Branch B = 8 Ω. Parallel of 8 Ω and 8 Ω gives 8 / 2 = 4 Ω.",
+    "explanation_hi": "शाखा A = 4 + 4 = 8 Ω तथा शाखा B = 8 Ω। दोनों समानांतर में होने से कुल R = 8 / 2 = 4 Ω।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In the two-branch circuit above (branch A = 8 Ω, branch B = 8 Ω) connected across 16 V, what current flows through each 4 Ω resistor in branch A?",
+    "question_hi": "उपर्युक्त दो-शाखा परिपथ (शाखा A = 8 Ω, शाखा B = 8 Ω) को 16 V से जोड़ने पर, शाखा A के प्रत्येक 4 Ω प्रतिरोधक में कितनी धारा बहेगी?",
+    "options_en": [
+      "1 A",
+      "2 A",
+      "4 A",
+      "8 A"
+    ],
+    "options_hi": [
+      "1 A",
+      "2 A",
+      "4 A",
+      "8 A"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Voltage across branch A is 16 V and its resistance is 8 Ω, so current in branch A is 16 / 8 = 2 A through both 4 Ω resistors.",
+    "explanation_hi": "शाखा A के सिरों पर विभवांतर 16 V और कुल प्रतिरोध 8 Ω है, अतः दोनों 4 Ω प्रतिरोधकों से 16 / 8 = 2 A धारा बहेगी।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Three resistors 10 Ω, 20 Ω, and 20 Ω: first two 20 Ω are in parallel, and this is in series with 10 Ω. If connected to a 20 V source, find the current in one of the 20 Ω resistors.",
+    "question_hi": "दो 20 Ω के प्रतिरोधक समानांतर में हैं और उनके साथ 10 Ω श्रेणी में 20 V स्रोत से जुड़ा है। किसी एक 20 Ω प्रतिरोधक में कितनी धारा बहेगी?",
+    "options_en": [
+      "2.0 A",
+      "1.0 A",
+      "0.5 A",
+      "0.25 A"
+    ],
+    "options_hi": [
+      "2.0 A",
+      "1.0 A",
+      "0.5 A",
+      "0.25 A"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Parallel of two 20 Ω = 10 Ω. Total R = 10 + 10 = 20 Ω. Total current = 20 / 20 = 1 A, which splits equally into 0.5 A in each 20 Ω branch.",
+    "explanation_hi": "दो 20 Ω का समानांतर = 10 Ω; कुल R = 10 + 10 = 20 Ω, कुल धारा = 1 A। यह दोनों 20 Ω में बराबर 0.5 A बँट जाएगी।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which resistor combination gives an equivalent resistance of 2.4 Ω from 4 Ω and 6 Ω?",
+    "question_hi": "4 Ω और 6 Ω प्रतिरोधकों के किस संयोजन से 2.4 Ω का समतुल्य प्रतिरोध प्राप्त होता है?",
+    "options_en": [
+      "Series",
+      "Shorted",
+      "One removed",
+      "Parallel"
+    ],
+    "options_hi": [
+      "श्रेणी क्रम",
+      "लघुपथन द्वारा",
+      "एक को हटाकर",
+      "समानांतर क्रम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In parallel: R_p = (4 × 6) / (4 + 6) = 24 / 10 = 2.4 Ω.",
+    "explanation_hi": "समानांतर क्रम में: R_p = (4 × 6) / (4 + 6) = 24 / 10 = 2.4 Ω।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If two wires A (3 Ω) and B (6 Ω) are connected in parallel, in which ratio do the currents I_A : I_B divide?",
+    "question_hi": "यदि दो तार A (3 Ω) और B (6 Ω) समानांतर क्रम में जुड़े हैं, तो उनमें धाराएँ I_A : I_B किस अनुपात में विभाजित होंगी?",
+    "options_en": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 1",
+      "3 : 1"
+    ],
+    "options_hi": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 1",
+      "3 : 1"
+    ],
+    "correct_index": 0,
+    "explanation_en": "At equal V, I ∝ 1/R, so I_A / I_B = R_B / R_A = 6 / 3 = 2 : 1.",
+    "explanation_hi": "समान विभवांतर पर I ∝ 1/R, अतः I_A : I_B = 6 : 3 = 2 : 1।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "A 12 Ω resistor is connected in parallel with an unknown resistor R. Their equivalent resistance is 4 Ω. Find R.",
+    "question_hi": "12 Ω के प्रतिरोधक के साथ एक अज्ञात प्रतिरोधक R समानांतर में जुड़ा है और समतुल्य प्रतिरोध 4 Ω है। R का मान ज्ञात करें।",
+    "options_en": [
+      "4 Ω",
+      "6 Ω",
+      "8 Ω",
+      "16 Ω"
+    ],
+    "options_hi": [
+      "4 Ω",
+      "6 Ω",
+      "8 Ω",
+      "16 Ω"
+    ],
+    "correct_index": 1,
+    "explanation_en": "1/R = 1/4 - 1/12 = (3 - 1)/12 = 2/12 = 1/6 ⇒ R = 6 Ω.",
+    "explanation_hi": "1/R = 1/4 - 1/12 = 2/12 = 1/6 ⇒ R = 6 Ω।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If four resistors of 1 Ω, 2 Ω, 3 Ω, and 4 Ω are connected in parallel, which statement is definitely true about their equivalent resistance R_p?",
+    "question_hi": "यदि 1 Ω, 2 Ω, 3 Ω और 4 Ω के चार प्रतिरोधक समानांतर में जुड़े हों, तो समतुल्य प्रतिरोध R_p के बारे में कौन सा कथन निश्चित रूप से सत्य है?",
+    "options_en": [
+      "R_p > 4 Ω",
+      "1 Ω < R_p < 4 Ω",
+      "R_p < 1 Ω",
+      "R_p = 2.5 Ω"
+    ],
+    "options_hi": [
+      "R_p > 4 Ω",
+      "1 Ω < R_p < 4 Ω",
+      "R_p < 1 Ω",
+      "R_p = 2.5 Ω"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In parallel, R_p is always strictly less than the smallest resistor (1 Ω); here R_p = 12/25 = 0.48 Ω < 1 Ω.",
+    "explanation_hi": "समानांतर क्रम में समतुल्य प्रतिरोध सदैव सबसे छोटे प्रतिरोध (1 Ω) से भी कम होता है (यहाँ 0.48 Ω)।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Two 10 Ω resistors are connected in series, and two other 10 Ω resistors are connected in parallel. If both combinations are joined in series, what is the total resistance?",
+    "question_hi": "दो 10 Ω प्रतिरोधक श्रेणी में हैं, दो अन्य 10 Ω प्रतिरोधक समानांतर में हैं। यदि दोनों संयोजनों को श्रेणी में जोड़ा जाए, तो कुल प्रतिरोध क्या होगा?",
+    "options_en": [
+      "15 Ω",
+      "20 Ω",
+      "30 Ω",
+      "25 Ω"
+    ],
+    "options_hi": [
+      "15 Ω",
+      "20 Ω",
+      "30 Ω",
+      "25 Ω"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Series pair = 10 + 10 = 20 Ω. Parallel pair = 10/2 = 5 Ω. Total = 20 + 5 = 25 Ω.",
+    "explanation_hi": "श्रेणी जोड़ा = 20 Ω, समानांतर जोड़ा = 5 Ω। दोनों श्रेणी में जुड़कर = 20 + 5 = 25 Ω।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "According to Joule's law of heating, the heat H produced in a resistor of resistance R carrying current I for time t is:",
+    "question_hi": "जूल के तापन नियम के अनुसार, R प्रतिरोध के तार में t समय तक I धारा प्रवाहित होने पर उत्पन्न ऊष्मा H होती है:",
+    "options_en": [
+      "H = I² R t",
+      "H = I R t",
+      "H = I R² t",
+      "H = V² R t"
+    ],
+    "options_hi": [
+      "H = I² R t",
+      "H = I R t",
+      "H = I R² t",
+      "H = V² R t"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Joule's law states that heat produced H = I²Rt (directly proportional to I², R, and t).",
+    "explanation_hi": "जूल के तापन नियम के अनुसार उत्पन्न ऊष्मा H = I²Rt होती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If the current flowing through a fixed resistor is doubled (for the same duration), the heat produced becomes:",
+    "question_hi": "यदि किसी नियत प्रतिरोधक से बहने वाली धारा को दोगुना कर दिया जाए (समान समय के लिए), तो उत्पन्न ऊष्मा कितनी हो जाएगी?",
+    "options_en": [
+      "Half",
+      "Four times",
+      "Double",
+      "Eight times"
+    ],
+    "options_hi": [
+      "आधी",
+      "चार गुनी",
+      "दोगुनी",
+      "आठ गुनी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Since H = I²Rt and R, t are constant, H ∝ I²; doubling I increases heat by 2² = 4 times.",
+    "explanation_hi": "चूँकि H ∝ I², अतः धारा दोगुनी करने पर उत्पन्न ऊष्मा 2² = 4 गुनी हो जाएगी।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "100 J of heat is produced each second in a 4 Ω resistance. Find the potential difference across the resistor.",
+    "question_hi": "किसी 4 Ω प्रतिरोधक से प्रति सेकंड 100 J ऊष्मा उत्पन्न हो रही है। प्रतिरोधक के सिरों पर विभवांतर ज्ञात करें।",
+    "options_en": [
+      "10 V",
+      "25 V",
+      "20 V",
+      "400 V"
+    ],
+    "options_hi": [
+      "10 V",
+      "25 V",
+      "20 V",
+      "400 V"
+    ],
+    "correct_index": 2,
+    "explanation_en": "H = I²Rt ⇒ 100 = I² × 4 × 1 ⇒ I² = 25 ⇒ I = 5 A. Therefore V = IR = 5 × 4 = 20 V.",
+    "explanation_hi": "H = I²Rt ⇒ 100 = I² × 4 × 1 ⇒ I = 5 A। अतः विभवांतर V = IR = 5 × 4 = 20 V।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How much heat is generated in a 20 Ω electric iron taking 5 A current in 30 seconds?",
+    "question_hi": "20 Ω प्रतिरोध की कोई विद्युत इस्तरी 5 A विद्युत धारा लेती है। 30 सेकंड में उत्पन्न ऊष्मा परिकलित करें।",
+    "options_en": [
+      "3000 J",
+      "30000 J",
+      "600 J",
+      "15000 J (15 kJ)"
+    ],
+    "options_hi": [
+      "3000 J",
+      "30000 J",
+      "600 J",
+      "15000 J (15 kJ)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "H = I²Rt = 5² × 20 × 30 = 25 × 20 × 30 = 15,000 J = 15 kJ.",
+    "explanation_hi": "H = I²Rt = 25 × 20 × 30 = 15,000 J (15 kJ)।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which metal is used to make the filament of an incandescent electric bulb?",
+    "question_hi": "विद्युत बल्ब का तंतु (फिलामेंट) बनाने के लिए किस धातु का उपयोग किया जाता है?",
+    "options_en": [
+      "Tungsten",
+      "Aluminium",
+      "Copper",
+      "Nichrome"
+    ],
+    "options_hi": [
+      "टंगस्टन",
+      "एल्युमिनियम",
+      "ताँबा",
+      "नाइक्रोम"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Tungsten has an extremely high melting point (3380 °C) and high tensile strength, making it ideal for incandescent filaments.",
+    "explanation_hi": "टंगस्टन का गलनांक अत्यंत उच्च (लगभग 3380 °C) होता है, इसलिए यह बल्ब के तंतु के लिए उपयुक्त है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the approximate melting point of tungsten used in bulb filaments?",
+    "question_hi": "बल्ब के तंतु में प्रयुक्त टंगस्टन का गलनांक लगभग कितना होता है?",
+    "options_en": [
+      "338 °C",
+      "3380 °C",
+      "1538 °C",
+      "1085 °C"
+    ],
+    "options_hi": [
+      "338 °C",
+      "3380 °C",
+      "1538 °C",
+      "1085 °C"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Tungsten has the highest melting point among pure metals, around 3380 °C (3422 °C).",
+    "explanation_hi": "शुद्ध धातुओं में टंगस्टन का गलनांक सर्वाधिक लगभग 3380 °C होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which gases are filled inside an electric bulb to prolong the life of the tungsten filament?",
+    "question_hi": "टंगस्टन तंतु की आयु बढ़ाने के लिए विद्युत बल्ब के भीतर कौन सी गैसें भरी जाती हैं?",
+    "options_en": [
+      "Oxygen and Hydrogen",
+      "Carbon dioxide and Chlorine",
+      "Chemically inactive Nitrogen and Argon",
+      "Methane and Air"
+    ],
+    "options_hi": [
+      "ऑक्सीजन और हाइड्रोजन",
+      "कार्बन डाइऑक्साइड और क्लोरीन",
+      "रासायनिक रूप से निष्क्रिय नाइट्रोजन और आर्गन",
+      "मीथेन और वायु"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Inert nitrogen and argon prevent oxidation of the white-hot tungsten filament and suppress its evaporation.",
+    "explanation_hi": "निष्क्रिय नाइट्रोजन और आर्गन गैसें गर्म टंगस्टन तंतु के ऑक्सीकरण (जलने) और वाष्पन को रोकती हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why is the cord (connecting wire) of an electric heater NOT glowing red-hot while its heating element glows brightly?",
+    "question_hi": "विद्युत हीटर का तापन अवयव तो लाल-तप्त होकर चमकता है, जबकि उसका संयोजक तार (डोरी) क्यों नहीं चमकता?",
+    "options_en": [
+      "The cord is in parallel",
+      "No current flows in the cord",
+      "Plastic cools the cord",
+      "The cord has very low resistance (copper) compared to the high-resistance nichrome element"
+    ],
+    "options_hi": [
+      "डोरी समानांतर में होती है",
+      "डोरी में धारा नहीं बहती",
+      "प्लास्टिक डोरी को ठंडा करता है",
+      "संयोजक तार (ताँबे) का प्रतिरोध तापन अवयव (नाइक्रोम) की तुलना में बहुत कम होता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Since both carry the same current I, heat H = I²Rt is proportional to R; high-R nichrome heats intensely while low-R copper cord stays cool.",
+    "explanation_hi": "दोनों में समान धारा बहने पर ऊष्मा H ∝ R होती है; नाइक्रोम का प्रतिरोध बहुत अधिक और ताँबे की डोरी का बहुत कम होने से केवल अवयव तप्त होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the primary function of an electric fuse in a circuit?",
+    "question_hi": "किसी विद्युत परिपथ में विद्युत फ्यूज का मुख्य कार्य क्या होता है?",
+    "options_en": [
+      "To protect circuits and appliances by melting and breaking the circuit during excessive current",
+      "To increase voltage",
+      "To store electrical energy",
+      "To measure current"
+    ],
+    "options_hi": [
+      "अत्यधिक धारा आने पर पिघलकर परिपथ को तोड़ना तथा उपकरणों की सुरक्षा करना",
+      "वोल्टेज बढ़ाना",
+      "ऊर्जा संचित करना",
+      "धारा मापना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A fuse acts as a safety device based on Joule heating; when current exceeds a safe limit (short-circuit/overload), it melts and disconnects the supply.",
+    "explanation_hi": "फ्यूज एक सुरक्षा युक्ति है जो अतिभारण या लघुपथन में अत्यधिक धारा आने पर जूल तापन से पिघलकर परिपथ को सुरक्षित रूप से काट देता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What properties should a good electric fuse wire possess?",
+    "question_hi": "एक अच्छे विद्युत फ्यूज तार में कौन से गुण होने चाहिए?",
+    "options_en": [
+      "High melting point and low resistance",
+      "Low melting point and relatively high resistance (resistivity)",
+      "Infinite melting point",
+      "Zero resistance"
+    ],
+    "options_hi": [
+      "उच्च गलनांक और कम प्रतिरोध",
+      "निम्न गलनांक और अपेक्षाकृत उच्च प्रतिरोधकता",
+      "अनंत गलनांक",
+      "शून्य प्रतिरोध"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A fuse wire (typically an alloy of tin and lead, or copper-tin) needs high resistivity to heat up quickly and a low melting point to melt promptly.",
+    "explanation_hi": "फ्यूज तार (टिन-सीसा मिश्रधातु) में उच्च प्रतिरोधकता व निम्न गलनांक होना चाहिए ताकि अधिक धारा पर वह तुरंत पिघल जाए।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How is an electric fuse ALWAYS connected in a household circuit?",
+    "question_hi": "घरेलू विद्युत परिपथ में फ्यूज को सदैव किस तार में और किस क्रम में जोड़ा जाता है?",
+    "options_en": [
+      "In parallel with the neutral wire",
+      "In parallel with the earth wire",
+      "In series with the live (phase) wire",
+      "In parallel across the meter"
+    ],
+    "options_hi": [
+      "उदासीन तार के साथ समानांतर में",
+      "भू-संपर्क तार के समानांतर में",
+      "विद्युन्मय (Live/Phase) तार के साथ श्रेणी क्रम में",
+      "मीटर के समानांतर में"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Connecting the fuse in series with the live wire ensures that when it blows, the appliance is completely disconnected from high voltage.",
+    "explanation_hi": "फ्यूज को सदैव लाइव (विद्युन्मय) तार के श्रेणी क्रम में जोड़ा जाता है ताकि टूटने पर उपकरण उच्च वोल्टेज से अलग हो जाए।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which alloy is commonly used to make traditional electric fuse wires?",
+    "question_hi": "पारंपरिक विद्युत फ्यूज तार बनाने के लिए किस मिश्रधातु का उपयोग किया जाता है?",
+    "options_en": [
+      "Brass (Cu + Zn)",
+      "Bronze (Cu + Sn)",
+      "Steel (Fe + C)",
+      "Solder / Lead-Tin alloy"
+    ],
+    "options_hi": [
+      "पीतल",
+      "कांसा",
+      "इस्पात",
+      "सीसा और टिन की मिश्रधातु"
+    ],
+    "correct_index": 3,
+    "explanation_en": "An alloy of tin and lead (or aluminium/copper/iron of rated gauge) has a low melting point suited for fuse wires.",
+    "explanation_hi": "टिन और सीसा (या तदनुरूप पतला ताँबा/एल्युमिनियम) की मिश्रधातु का गलनांक कम होने से फ्यूज तार में प्रयोग होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which modern safety device automatically trips (switches off) during overloading or short-circuiting and can be reset manually?",
+    "question_hi": "अतिभारण या लघुपथन के समय अपने आप बंद (ट्रिप) हो जाने वाली और पुनः चालू की जा सकने वाली आधुनिक सुरक्षा युक्ति कौन सी है?",
+    "options_en": [
+      "MCB (Miniature Circuit Breaker)",
+      "Rheostat",
+      "Galvanometer",
+      "Transformer"
+    ],
+    "options_hi": [
+      "MCB (लघु परिपथ विच्छेदक)",
+      "रियोस्टेट",
+      "गैल्वेनोमीटर",
+      "ट्रांसफार्मर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "MCBs act on the magnetic/thermal effect of excess current to trip open immediately without needing wire replacement.",
+    "explanation_hi": "MCB (Miniature Circuit Breaker) अधिक धारा आने पर स्वतः ट्रिप हो जाती है और बिना तार बदले पुनः ऑन की जा सकती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Two resistors of 2 Ω and 4 Ω are connected in SERIES to a 6 V battery. What is the ratio of heat produced in 2 Ω to 4 Ω in the same time?",
+    "question_hi": "2 Ω और 4 Ω के दो प्रतिरोधक 6 V बैटरी से श्रेणी क्रम में जुड़े हैं। समान समय में उनमें उत्पन्न ऊष्मा का अनुपात (H₂ : H₄) क्या होगा?",
+    "options_en": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 4",
+      "4 : 1"
+    ],
+    "options_hi": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 4",
+      "4 : 1"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In series, I is the same; H = I²Rt ⇒ H ∝ R. Thus H₂ / H₄ = 2 / 4 = 1 : 2.",
+    "explanation_hi": "श्रेणी क्रम में धारा समान होने से H = I²Rt के अनुसार H ∝ R होगा। अतः H₂ : H₄ = 2 : 4 = 1 : 2।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Two resistors of 2 Ω and 4 Ω are connected in PARALLEL to a 6 V battery. What is the ratio of heat produced in 2 Ω to 4 Ω in the same time?",
+    "question_hi": "2 Ω और 4 Ω के दो प्रतिरोधक 6 V बैटरी से समानांतर क्रम में जुड़े हैं। समान समय में उनमें उत्पन्न ऊष्मा का अनुपात (H₂ : H₄) क्या होगा?",
+    "options_en": [
+      "1 : 2",
+      "1 : 4",
+      "2 : 1",
+      "4 : 1"
+    ],
+    "options_hi": [
+      "1 : 2",
+      "1 : 4",
+      "2 : 1",
+      "4 : 1"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In parallel, V is the same; using H = V²t/R ⇒ H ∝ 1/R. Thus H₂ / H₄ = 4 / 2 = 2 : 1.",
+    "explanation_hi": "समानांतर क्रम में विभवांतर समान होने से H = V²t/R के अनुसार H ∝ 1/R होगा। अतः H₂ : H₄ = 4 : 2 = 2 : 1।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "An electric heater of resistance 8 Ω draws 15 A from the service mains for 2 hours. Calculate the rate at which heat is developed in the heater.",
+    "question_hi": "8 Ω प्रतिरोध का कोई विद्युत हीटर विद्युत मेन्स से 2 घंटे तक 15 A की धारा लेता है। हीटर में ऊष्मा उत्पन्न होने की दर परिकलित करें।",
+    "options_en": [
+      "120 W",
+      "3600 W",
+      "900 W",
+      "1800 W (1800 J/s)"
+    ],
+    "options_hi": [
+      "120 W",
+      "3600 W",
+      "900 W",
+      "1800 W (1800 J/s)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Rate of heat development = Power P = I²R = 15² × 8 = 225 × 8 = 1800 W (1800 J/s).",
+    "explanation_hi": "ऊष्मा उत्पन्न होने की दर = शक्ति P = I²R = 15² × 8 = 225 × 8 = 1800 W (1800 J/s)।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Compute the heat generated while transferring 96,000 C of charge in 1 hour through a potential difference of 50 V.",
+    "question_hi": "50 V विभवांतर से 1 घंटे में 96,000 C आवेश को स्थानांतरित करने में उत्पन्न ऊष्मा परिकलित करें।",
+    "options_en": [
+      "4.8 × 10⁶ J",
+      "4.8 × 10⁵ J",
+      "1.92 × 10³ J",
+      "4.8 × 10⁴ J"
+    ],
+    "options_hi": [
+      "4.8 × 10⁶ J",
+      "4.8 × 10⁵ J",
+      "1.92 × 10³ J",
+      "4.8 × 10⁴ J"
+    ],
+    "correct_index": 0,
+    "explanation_en": "H = V × Q = 50 V × 96,000 C = 4,800,000 J = 4.8 × 10⁶ J (4.8 MJ).",
+    "explanation_hi": "H = V × Q = 50 × 96,000 = 4,800,000 J = 4.8 × 10⁶ J।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which formula for heat produced in a resistor is ALWAYS valid for a pure ohmic resistor?",
+    "question_hi": "शुद्ध ओमीय प्रतिरोधक में उत्पन्न ऊष्मा के लिए कौन से सूत्र मान्य हैं?",
+    "options_en": [
+      "H = I²Rt only",
+      "H = VIt, I²Rt, and V²t/R are all equivalent",
+      "H = VIt/R",
+      "H = I²R/t"
+    ],
+    "options_hi": [
+      "केवल H = I²Rt",
+      "H = VIt, I²Rt तथा V²t/R तीनों समतुल्य हैं",
+      "H = VIt/R",
+      "H = I²R/t"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Substituting V = IR into W = VIt yields H = I²Rt and H = V²t/R — all three give identical values for a pure resistor.",
+    "explanation_hi": "V = IR रखने पर VIt, I²Rt और V²t/R तीनों सूत्र एक ही ऊष्मा का मान देते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why is a 1 A fuse NOT suitable for an electric iron rated 1000 W, 220 V?",
+    "question_hi": "1000 W, 220 V के विद्युत आयरन के लिए 1 A का फ्यूज उपयुक्त क्यों नहीं है?",
+    "options_en": [
+      "1 A fuse has too high melting point",
+      "The iron needs 0.1 A",
+      "The iron draws about 4.55 A, so a 1 A fuse will blow immediately when switched on",
+      "It works only on DC"
+    ],
+    "options_hi": [
+      "1 A फ्यूज का गलनांक बहुत अधिक है",
+      "आयरन को 0.1 A चाहिए",
+      "आयरन लगभग 4.55 A धारा लेता है, अतः चालू करते ही 1 A का फ्यूज तुरंत उड़ जाएगा",
+      "यह केवल DC पर काम करता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Normal current I = P/V = 1000/220 ≈ 4.55 A, so a 5 A fuse is needed; a 1 A fuse melts instantly.",
+    "explanation_hi": "आयरन की सामान्य धारा I = 1000/220 ≈ 4.55 A है, इसलिए 1 A का फ्यूज तुरंत पिघल जाएगा; इसके लिए 5 A फ्यूज चाहिए।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In an incandescent electric bulb, most of the electrical energy consumed appears as ______, while only a small part appears as light.",
+    "question_hi": "एक सामान्य तंतु वाले विद्युत बल्ब में खर्च होने वाली अधिकांश विद्युत ऊर्जा ______ के रूप में प्रकट होती है और बहुत छोटा भाग प्रकाश के रूप में।",
+    "options_en": [
+      "Sound",
+      "Chemical energy",
+      "Magnetic energy",
+      "Heat"
+    ],
+    "options_hi": [
+      "ध्वनि",
+      "रासायनिक ऊर्जा",
+      "चुंबकीय ऊर्जा",
+      "ऊष्मा (Heat)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Filament bulbs convert over 90% of electrical energy into heat and only a small fraction into visible light.",
+    "explanation_hi": "तंतु बल्ब में अधिकांश विद्युत ऊर्जा ऊष्मा के रूप में निकलती है और केवल छोटा अंश प्रकाश में बदलता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the SI unit of electric power?",
+    "question_hi": "विद्युत शक्ति (Electric power) का SI मात्रक क्या होता है?",
+    "options_en": [
+      "Watt (W)",
+      "Joule",
+      "Kilowatt-hour",
+      "Volt-ampere-hour"
+    ],
+    "options_hi": [
+      "वाट (W)",
+      "जूल",
+      "किलोवाट-घंटा",
+      "वोल्ट-एम्पियर-घंटा"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Electric power is the rate of electrical energy consumption, and its SI unit is watt (W) = 1 J/s.",
+    "explanation_hi": "विद्युत शक्ति का SI मात्रक वाट (W) है, जहाँ 1 वाट = 1 जूल/सेकंड होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which of the following formulas does NOT represent electric power (P)?",
+    "question_hi": "निम्नलिखित में से कौन सा पद विद्युत शक्ति (P) को निरूपित नहीं करता है?",
+    "options_en": [
+      "I²R",
+      "IR²",
+      "VI",
+      "V²/R"
+    ],
+    "options_hi": [
+      "I²R",
+      "IR²",
+      "VI",
+      "V²/R"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Electric power P = VI = I²R = V²/R. Therefore, IR² does NOT represent electric power.",
+    "explanation_hi": "विद्युत शक्ति के सही सूत्र VI, I²R और V²/R हैं; अतः IR² विद्युत शक्ति को निरूपित नहीं करता।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "1 watt (1 W) of power is equal to:",
+    "question_hi": "1 वाट (1 W) शक्ति किसके बराबर होती है?",
+    "options_en": [
+      "1 volt × 1 ohm",
+      "1 coulomb × 1 second",
+      "1 volt × 1 ampere",
+      "1 ampere / 1 volt"
+    ],
+    "options_hi": [
+      "1 वोल्ट × 1 ओम",
+      "1 कूलॉम × 1 सेकंड",
+      "1 वोल्ट × 1 एम्पियर",
+      "1 एम्पियर / 1 वोल्ट"
+    ],
+    "correct_index": 2,
+    "explanation_en": "From P = V × I, 1 watt is the power consumed by a device carrying 1 A current at 1 V potential difference.",
+    "explanation_hi": "P = V × I से, 1 वाट = 1 वोल्ट × 1 एम्पियर (1 V·A = 1 J/s)।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the commercial unit of electrical energy?",
+    "question_hi": "विद्युत ऊर्जा का व्यावसायिक (व्यापारिक) मात्रक क्या है?",
+    "options_en": [
+      "Watt",
+      "Joule",
+      "Kilowatt",
+      "Kilowatt-hour (kWh)"
+    ],
+    "options_hi": [
+      "वाट",
+      "जूल",
+      "किलोवाट",
+      "किलोवाट-घंटा (kWh)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Electricity consumption on domestic meters is measured in 'units', where 1 unit = 1 kilowatt-hour (kWh).",
+    "explanation_hi": "घरेलू बिजली मीटर में विद्युत ऊर्जा की खपत को किलोवाट-घंटा (kWh या 'यूनिट') में मापा जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "How many joules are equal to 1 kilowatt-hour (1 kWh)?",
+    "question_hi": "1 किलोवाट-घंटा (1 kWh) कितने जूल के बराबर होता है?",
+    "options_en": [
+      "3.6 × 10⁶ J",
+      "3.6 × 10⁵ J",
+      "3.6 × 10³ J",
+      "3.6 × 10⁹ J"
+    ],
+    "options_hi": [
+      "3.6 × 10⁶ J",
+      "3.6 × 10⁵ J",
+      "3.6 × 10³ J",
+      "3.6 × 10⁹ J"
+    ],
+    "correct_index": 0,
+    "explanation_en": "1 kWh = 1000 W × 3600 s = 3,600,000 J = 3.6 × 10⁶ J.",
+    "explanation_hi": "1 kWh = 1000 वाट × 3600 सेकंड = 3.6 × 10⁶ जूल।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "1 horsepower (HP) is equal to:",
+    "question_hi": "1 अश्वशक्ति (1 HP) कितने वाट के बराबर होती है?",
+    "options_en": [
+      "500 W",
+      "746 W",
+      "1000 W",
+      "3600 W"
+    ],
+    "options_hi": [
+      "500 W",
+      "746 W",
+      "1000 W",
+      "3600 W"
+    ],
+    "correct_index": 1,
+    "explanation_en": "1 mechanical/electrical horsepower (HP) = 746 watts.",
+    "explanation_hi": "1 अश्वशक्ति (Horsepower) = 746 वाट होती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "An electric bulb is rated 220 V and 100 W. When it is operated on 110 V, what will be the power consumed?",
+    "question_hi": "एक विद्युत बल्ब पर 220 V तथा 100 W अंकित है। जब इसे 110 V पर प्रचालित किया जाता है, तब इसके द्वारा उपभुक्त शक्ति कितनी होगी?",
+    "options_en": [
+      "100 W",
+      "75 W",
+      "25 W",
+      "50 W"
+    ],
+    "options_hi": [
+      "100 W",
+      "75 W",
+      "25 W",
+      "50 W"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Resistance of bulb R = V²/P = 220² / 100 = 484 Ω. At 110 V, P' = V'²/R = 110² / 484 = 12100 / 484 = 25 W.",
+    "explanation_hi": "बल्ब का प्रतिरोध R = 220² / 100 = 484 Ω। 110 V पर शक्ति P' = 110² / 484 = 25 W होगी।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "An electric bulb is connected to a 220 V generator. The current drawn is 0.50 A. What is the power of the bulb?",
+    "question_hi": "एक विद्युत बल्ब 220 V के जनित्र से जुड़ा है। यदि बल्ब से 0.50 A की धारा प्रवाहित होती है, तो बल्ब की शक्ति क्या है?",
+    "options_en": [
+      "55 W",
+      "440 W",
+      "220 W",
+      "110 W"
+    ],
+    "options_hi": [
+      "55 W",
+      "440 W",
+      "220 W",
+      "110 W"
+    ],
+    "correct_index": 3,
+    "explanation_en": "P = V × I = 220 V × 0.50 A = 110 W.",
+    "explanation_hi": "शक्ति P = V × I = 220 × 0.50 = 110 W।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Two bulbs are rated (100 W, 220 V) and (40 W, 220 V). Which bulb has a HIGHER filament resistance?",
+    "question_hi": "दो बल्बों की रेटिंग क्रमशः (100 W, 220 V) और (40 W, 220 V) है। किस बल्ब के तंतु का प्रतिरोध अधिक होगा?",
+    "options_en": [
+      "100 W bulb",
+      "40 W bulb",
+      "Both have equal resistance",
+      "Cannot be determined"
+    ],
+    "options_hi": [
+      "100 W बल्ब का",
+      "40 W बल्ब का",
+      "दोनों का प्रतिरोध समान होगा",
+      "निर्धारित नहीं किया जा सकता"
+    ],
+    "correct_index": 1,
+    "explanation_en": "At the same rated voltage V, R = V²/P is inversely proportional to P. Hence the lower-wattage 40 W bulb has higher resistance (1210 Ω vs 484 Ω).",
+    "explanation_hi": "समान वोल्टेज पर R = V²/P शक्ति के व्युत्क्रमानुपाती है, अतः कम वाट (40 W) वाले बल्ब का प्रतिरोध अधिक होगा।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If the above two bulbs (100 W and 40 W, both 220 V) are connected in SERIES across a 220 V supply, which bulb will glow brighter?",
+    "question_hi": "यदि उपर्युक्त दोनों बल्बों (100 W और 40 W, दोनों 220 V) को 220 V स्रोत से श्रेणी क्रम में जोड़ा जाए, तो कौन सा बल्ब अधिक चमकेगा?",
+    "options_en": [
+      "100 W bulb",
+      "40 W bulb",
+      "Both glow equally",
+      "Neither glows"
+    ],
+    "options_hi": [
+      "100 W वाला बल्ब",
+      "40 W वाला बल्ब",
+      "दोनों समान चमकेंगे",
+      "कोई नहीं चमकेगा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In series, current I is identical; power dissipated P = I²R is larger in the higher-resistance 40 W bulb, so the 40 W bulb glows brighter!",
+    "explanation_hi": "श्रेणी क्रम में धारा समान होती है, इसलिए P = I²R के अनुसार अधिक प्रतिरोध वाला 40 W बल्ब अधिक चमकेगा!",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If the same two bulbs (100 W and 40 W, both 220 V) are connected in PARALLEL across 220 V, which bulb glows brighter?",
+    "question_hi": "यदि उन्हीं दोनों बल्बों (100 W और 40 W, दोनों 220 V) को 220 V स्रोत से समानांतर क्रम में जोड़ा जाए, तो कौन सा अधिक चमकेगा?",
+    "options_en": [
+      "40 W bulb",
+      "100 W bulb",
+      "Both glow equally",
+      "100 W bulb fuses"
+    ],
+    "options_hi": [
+      "40 W वाला बल्ब",
+      "100 W वाला बल्ब",
+      "दोनों समान चमकेंगे",
+      "100 W बल्ब फ्यूज होगा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In parallel, both get full rated 220 V, so each dissipates its rated power; 100 W > 40 W, so the 100 W bulb glows brighter.",
+    "explanation_hi": "समानांतर में दोनों को पूरा 220 V मिलता है, अतः 100 W वाला बल्ब अपनी पूरी 100 W शक्ति से अधिक चमकेगा।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "An electric refrigerator rated 400 W operates 8 hours/day. What is the cost of the energy to operate it for 30 days at ₹ 3.00 per kWh?",
+    "question_hi": "400 W का एक विद्युत रेफ्रिजरेटर प्रतिदिन 8 घंटे चलाया जाता है। ₹ 3.00 प्रति kWh की दर से इसे 30 दिनों तक चलाने में ऊर्जा का मूल्य क्या होगा?",
+    "options_en": [
+      "₹ 96",
+      "₹ 144",
+      "₹ 360",
+      "₹ 288"
+    ],
+    "options_hi": [
+      "₹ 96",
+      "₹ 144",
+      "₹ 360",
+      "₹ 288"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Total energy = (400 W × 8 h/day × 30 days) / 1000 = 96,000 Wh / 1000 = 96 kWh. Cost = 96 × 3 = ₹ 288.",
+    "explanation_hi": "कुल ऊर्जा = (400 × 8 × 30) / 1000 = 96 kWh। कुल खर्च = 96 × 3 = ₹ 288।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "How many units (kWh) of electricity are consumed by a 2 kW geyser running for 30 minutes?",
+    "question_hi": "2 kW का गीजर 30 मिनट तक चलने पर कितनी यूनिट (kWh) बिजली की खपत करेगा?",
+    "options_en": [
+      "1.0 unit",
+      "0.5 unit",
+      "2.0 units",
+      "60 units"
+    ],
+    "options_hi": [
+      "1.0 यूनिट",
+      "0.5 यूनिट",
+      "2.0 यूनिट",
+      "60 यूनिट"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Time = 30 min = 0.5 h. Energy = 2 kW × 0.5 h = 1.0 kWh = 1 unit.",
+    "explanation_hi": "समय = 30 मिनट = 0.5 घंटा। ऊर्जा = 2 kW × 0.5 h = 1.0 kWh = 1 यूनिट।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the resistance of a 100 W, 200 V lamp?",
+    "question_hi": "100 W, 200 V के एक लैंप का प्रतिरोध कितना होगा?",
+    "options_en": [
+      "2 Ω",
+      "400 Ω",
+      "200 Ω",
+      "2000 Ω"
+    ],
+    "options_hi": [
+      "2 Ω",
+      "400 Ω",
+      "200 Ω",
+      "2000 Ω"
+    ],
+    "correct_index": 1,
+    "explanation_en": "R = V² / P = (200 × 200) / 100 = 40,000 / 100 = 400 Ω.",
+    "explanation_hi": "R = V² / P = (200 × 200) / 100 = 400 Ω।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Compare the power used in the 2 Ω resistor in a circuit with a 6 V battery in series with 1 Ω and 2 Ω resistors.",
+    "question_hi": "6 V की बैटरी से श्रेणी क्रम में जुड़े 1 Ω और 2 Ω के प्रतिरोधकों में 2 Ω प्रतिरोधक द्वारा उपभुक्त शक्ति ज्ञात करें।",
+    "options_en": [
+      "4 W",
+      "12 W",
+      "8 W",
+      "18 W"
+    ],
+    "options_hi": [
+      "4 W",
+      "12 W",
+      "8 W",
+      "18 W"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Total R = 1 + 2 = 3 Ω, so current I = 6 / 3 = 2 A. Power in 2 Ω = I²R = 2² × 2 = 8 W.",
+    "explanation_hi": "कुल R = 1 + 2 = 3 Ω, धारा I = 6/3 = 2 A। 2 Ω में शक्ति = I²R = 2² × 2 = 8 W।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Compare the power used in the 2 Ω resistor when a 4 V battery is connected in PARALLEL with 12 Ω and 2 Ω resistors.",
+    "question_hi": "4 V की बैटरी से समानांतर क्रम में जुड़े 12 Ω और 2 Ω के प्रतिरोधकों में 2 Ω प्रतिरोधक द्वारा उपभुक्त शक्ति ज्ञात करें।",
+    "options_en": [
+      "4 W",
+      "2 W",
+      "16 W",
+      "8 W"
+    ],
+    "options_hi": [
+      "4 W",
+      "2 W",
+      "16 W",
+      "8 W"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In parallel across 4 V, voltage across 2 Ω is 4 V. Power P = V²/R = 4² / 2 = 16 / 2 = 8 W.",
+    "explanation_hi": "समानांतर में 2 Ω के सिरों पर विभवांतर 4 V है। अतः शक्ति P = V²/R = 4² / 2 = 8 W।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Two conducting wires of the same material and of equal lengths and equal diameters are first connected in series and then in parallel in a circuit across the same potential difference. What is the ratio of heat produced in series and parallel combinations?",
+    "question_hi": "समान पदार्थ, लंबाई और व्यास के दो चालक तार पहले श्रेणी क्रम में और फिर पार्श्व क्रम में समान विभवांतर के आर-पार जोड़े जाते हैं। श्रेणी और पार्श्व संयोजनों में उत्पन्न ऊष्माओं का अनुपात क्या होगा?",
+    "options_en": [
+      "1 : 4",
+      "2 : 1",
+      "1 : 2",
+      "4 : 1"
+    ],
+    "options_hi": [
+      "1 : 4",
+      "2 : 1",
+      "1 : 2",
+      "4 : 1"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Each wire has resistance R. R_s = 2R and R_p = R/2. For same V and t, H = V²t/R ⇒ H_s / H_p = R_p / R_s = (R/2)/(2R) = 1 : 4.",
+    "explanation_hi": "प्रत्येक तार का प्रतिरोध R मानने पर R_s = 2R और R_p = R/2। समान V पर H ∝ 1/R, अतः H_s : H_p = R_p : R_s = 1 : 4।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "A house uses five 60 W bulbs for 4 hours daily and one 1000 W iron for 1 hour daily. What is the daily electrical energy consumption?",
+    "question_hi": "एक घर में 60 W के पाँच बल्ब प्रतिदिन 4 घंटे और 1000 W की एक इस्तरी प्रतिदिन 1 घंटे चलाई जाती है। प्रतिदिन की कुल विद्युत ऊर्जा खपत कितनी है?",
+    "options_en": [
+      "1.2 kWh",
+      "2.2 kWh",
+      "3.4 kWh",
+      "4.0 kWh"
+    ],
+    "options_hi": [
+      "1.2 kWh",
+      "2.2 kWh",
+      "3.4 kWh",
+      "4.0 kWh"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Bulbs: 5 × 60 × 4 = 1200 Wh = 1.2 kWh. Iron: 1000 × 1 = 1000 Wh = 1.0 kWh. Total = 1.2 + 1.0 = 2.2 kWh.",
+    "explanation_hi": "बल्ब: 5 × 60 × 4 = 1200 Wh (1.2 kWh)। इस्तरी: 1000 × 1 = 1000 Wh (1.0 kWh)। कुल = 2.2 kWh।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which physical quantity is measured in kilowatt (kW), and which in kilowatt-hour (kWh)?",
+    "question_hi": "किलोवाट (kW) तथा किलोवाट-घंटा (kWh) क्रमशः किन भौतिक राशियों के मात्रक हैं?",
+    "options_en": [
+      "Energy, Power",
+      "Current, Charge",
+      "Power, Energy",
+      "Voltage, Power"
+    ],
+    "options_hi": [
+      "ऊर्जा, शक्ति",
+      "धारा, आवेश",
+      "शक्ति (Power), ऊर्जा (Energy)",
+      "वोल्टता, शक्ति"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Kilowatt (kW = 1000 W) is a unit of power, whereas kilowatt-hour (kWh = Power × time) is a unit of electrical energy.",
+    "explanation_hi": "किलोवाट (kW) विद्युत शक्ति का मात्रक है, जबकि किलोवाट-घंटा (kWh) विद्युत ऊर्जा का मात्रक है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Two lamps, one rated 100 W at 220 V, and the other 60 W at 220 V, are connected in parallel to electric mains supply of 220 V. What total current is drawn from the line?",
+    "question_hi": "दो विद्युत लैंप, जिनमें एक की रेटिंग 100 W; 220 V और दूसरे की 60 W; 220 V है, विद्युत मेन्स के 220 V से समानांतर जुड़े हैं। विद्युत मेन्स से कुल कितनी धारा ली जाती है?",
+    "options_en": [
+      "0.27 A",
+      "0.45 A",
+      "1.36 A",
+      "0.73 A"
+    ],
+    "options_hi": [
+      "0.27 A",
+      "0.45 A",
+      "1.36 A",
+      "0.73 A"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In parallel across 220 V, total power P = 100 + 60 = 160 W. Total current I = P / V = 160 / 220 = 8/11 ≈ 0.727 ≈ 0.73 A.",
+    "explanation_hi": "समानांतर में कुल शक्ति P = 100 + 60 = 160 W। कुल धारा I = P / V = 160 / 220 ≈ 0.73 A।",
+    "batch_number": 10
+  }
+]

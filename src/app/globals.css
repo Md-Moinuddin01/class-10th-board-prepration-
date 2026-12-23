@@ -133,15 +133,13 @@ body {
   }
 }
 
-/* Reference-inspired obsidian glass card */
+/* Reference-inspired obsidian glass card (compositor-fast without 30x blur overhead) */
 .glass-card {
-  background: var(--surface-obsidian);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: rgba(14, 17, 25, 0.90);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-xl);
   padding: 16px;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.34);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.34);
 }
 
 /* Hero Earnings-style striped dark card */

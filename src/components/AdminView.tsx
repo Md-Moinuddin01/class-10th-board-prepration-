@@ -9,10 +9,13 @@ import {
   CalendarClock,
   Check,
   CheckCheck,
+  ChevronDown,
   ChevronRight,
+  ChevronUp,
   Clock,
   ExternalLink,
   FileText,
+  History,
   Pencil,
   Plus,
   Search,
@@ -48,6 +51,9 @@ interface AdminUserRow {
   accuracyPct: number;
   studyDaysCount: number;
   pushDevices: number;
+  lastPracticedTitle?: string;
+  lastPracticedSubject?: string;
+  lastPracticedAt?: string;
 }
 
 interface SubjectBreakdownItem {
@@ -81,6 +87,19 @@ interface ChapterBreakdownItem {
   status: "completed" | "in_progress" | "remaining";
 }
 
+interface SessionItemDetail {
+  questionId: string;
+  question_en: string;
+  question_hi: string;
+  options_en: string[];
+  options_hi: string[];
+  correct_index: number;
+  selected_index: number;
+  is_correct: boolean;
+  explanation_en: string;
+  explanation_hi: string;
+}
+
 interface RecentSessionSummary {
   id: string;
   chapterId: string;
@@ -91,6 +110,20 @@ interface RecentSessionSummary {
   correctCount: number;
   wrongCount: number;
   completedAt: string;
+  items?: SessionItemDetail[];
+}
+
+interface LatestAttemptPreview {
+  questionId: string;
+  chapterId: string;
+  chapterTitle: string;
+  subjectName: string;
+  questionEn: string;
+  optionsEn: string[];
+  correctIndex: number;
+  selectedIndex: number;
+  isCorrect: boolean;
+  updatedAt: string;
 }
 
 interface DetailedUserProfileResponse {
@@ -98,6 +131,7 @@ interface DetailedUserProfileResponse {
   subjectBreakdown: SubjectBreakdownItem[];
   chapterBreakdown: ChapterBreakdownItem[];
   recentSessions: RecentSessionSummary[];
+  latestAttempts?: LatestAttemptPreview[];
 }
 
 interface BatchItem {
@@ -199,6 +233,7 @@ export function AdminView({
   const [profileLoading, setProfileLoading] = useState(false);
   const [profileError, setProfileError] = useState<string | null>(null);
   const [chapterFilterMode, setChapterFilterMode] = useState<"remaining" | "solved">("remaining");
+  const [expandedSessionId, setExpandedSessionId] = useState<string | null>(null);
 
   // MCQ Manager state
   const [counts, setCounts] = useState<{
@@ -253,7 +288,21 @@ export function AdminView({
   }, [selectedSubject]);
 
   async function loadUsersAnalytics() {
-    setUsersLoading(true);
+    if (typeof window !== "undefined") {
+      try {
+        const cached = window.sessionStorage.getItem("jauhar_admin_users_v1");
+        if (cached) {
+          setUserStats(JSON.parse(cached));
+          setUsersLoading(false);
+        } else {
+          setUsersLoading(true);
+        }
+      } catch {
+        setUsersLoading(true);
+      }
+    } else {
+      setUsersLoading(true);
+    }
     setUsersError(null);
     try {
       const res = await fetch("/api/admin/users");
@@ -263,6 +312,13 @@ export function AdminView({
         return;
       }
       setUserStats(data);
+      if (typeof window !== "undefined") {
+        try {
+          window.sessionStorage.setItem("jauhar_admin_users_v1", JSON.stringify(data));
+        } catch {
+          // ignore quota
+        }
+      }
     } catch {
       setUsersError("Network error loading user analytics.");
     } finally {
@@ -274,6 +330,7 @@ export function AdminView({
     setProfileLoading(true);
     setProfileError(null);
     setSelectedProfile(null);
+    setExpandedSessionId(null);
     try {
       const res = await fetch(`/api/admin/users/${encodeURIComponent(userId)}`);
       const data = await res.json();
@@ -282,6 +339,9 @@ export function AdminView({
         return;
       }
       setSelectedProfile(data);
+      if (Array.isArray(data.recentSessions) && data.recentSessions.length > 0) {
+        setExpandedSessionId(data.recentSessions[0].id);
+      }
       setNotifyTarget(userId);
     } catch {
       setProfileError("Network error loading user profile.");
@@ -1033,45 +1093,129 @@ export function AdminView({
                   </div>
                 </div>
 
-                {/* Recent 10-MCQ Session History */}
-                <div className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 8 }}>
-                  <h3 style={{ margin: 0, fontSize: 14, fontWeight: 700 }}>
-                    Recent 10-MCQ Practice Sessions ({selectedProfile.recentSessions.length})
+                {/* Last History Preview: Completed Sets + Individual Latest MCQ Answers */}
+                <div className="glass-card" style={{ padding: 14, display: "flex", flexDirection: "column", gap: 10 }}>
+                  <h3 style={{ margin: 0, fontSize: 15, fontWeight: 800, display: "flex", alignItems: "center", gap: 6 }}>
+                    <History size={16} color="#ff5a1f" />
+                    <span>Last History Preview ({selectedProfile.recentSessions.length} sets)</span>
                   </h3>
+
                   {selectedProfile.recentSessions.length === 0 ? (
                     <p style={{ margin: 0, fontSize: 12, color: "var(--text-muted)" }}>
                       No completed 10-MCQ sessions yet.
                     </p>
                   ) : (
-                    selectedProfile.recentSessions.map((s) => (
-                      <div
-                        key={s.id}
-                        style={{
-                          padding: 8,
-                          borderRadius: 8,
-                          background: "rgba(15,23,42,0.75)",
-                          border: "1px solid var(--border-subtle)",
-                          fontSize: 12,
-                          display: "flex",
-                          justifyContent: "space-between",
-                          gap: 8,
-                        }}
-                      >
-                        <div>
-                          <strong>{s.subjectName}</strong>: {s.chapterTitle}
-                          <div style={{ fontSize: 11, color: "var(--text-muted)" }}>
-                            {formatIst(s.completedAt)} IST
+                    selectedProfile.recentSessions.map((s, idx) => {
+                      const isExpanded = expandedSessionId === s.id;
+                      const pct = s.totalQuestions > 0 ? Math.round((s.correctCount / s.totalQuestions) * 100) : 0;
+                      const items = s.items || [];
+                      return (
+                        <div
+                          key={s.id}
+                          style={{
+                            padding: 10,
+                            borderRadius: 10,
+                            background: idx === 0 ? "rgba(255, 90, 31, 0.08)" : "rgba(15,23,42,0.75)",
+                            border: idx === 0 ? "1px solid rgba(255, 90, 31, 0.45)" : "1px solid var(--border-subtle)",
+                            fontSize: 12,
+                          }}
+                        >
+                          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
+                            <div style={{ minWidth: 0 }}>
+                              <div style={{ fontWeight: 700, color: "#f8fafc" }}>
+                                {idx === 0 ? "Latest Set • " : ""}
+                                <strong>{s.subjectName}</strong>: {s.chapterTitle}
+                              </div>
+                              <div style={{ fontSize: 11, color: "var(--text-muted)", marginTop: 2 }}>
+                                {s.correctCount}/{s.totalQuestions} ({pct}%) • {s.wrongCount} wrong •{" "}
+                                {formatIst(s.completedAt)} IST
+                              </div>
+                            </div>
+                            {items.length > 0 ? (
+                              <button
+                                type="button"
+                                onClick={() => setExpandedSessionId(isExpanded ? null : s.id)}
+                                className="btn-secondary"
+                                style={{ minHeight: 32, padding: "4px 10px", fontSize: 11, flexShrink: 0 }}
+                              >
+                                {isExpanded ? <ChevronUp size={13} /> : <ChevronDown size={13} />}
+                                <span>{isExpanded ? "Hide" : "Preview"}</span>
+                              </button>
+                            ) : null}
                           </div>
+
+                          {isExpanded && items.length > 0 ? (
+                            <div style={{ display: "flex", flexDirection: "column", gap: 6, marginTop: 10, maxHeight: 280, overflowY: "auto" }}>
+                              {items.map((it, qIdx) => (
+                                <div
+                                  key={`${s.id}-${it.questionId}-${qIdx}`}
+                                  style={{
+                                    padding: 8,
+                                    borderRadius: 8,
+                                    background: "rgba(255,255,255,0.03)",
+                                    border: it.is_correct
+                                      ? "1px solid rgba(16, 185, 129, 0.3)"
+                                      : "1px solid rgba(244, 63, 94, 0.35)",
+                                    overflowWrap: "anywhere",
+                                  }}
+                                >
+                                  <div style={{ fontWeight: 700, marginBottom: 3 }}>
+                                    {qIdx + 1}. {it.question_en}
+                                  </div>
+                                  <div style={{ color: it.is_correct ? "#6ee7b7" : "#fda4af" }}>
+                                    {it.is_correct ? "✓" : "✗"} User answered:{" "}
+                                    {it.options_en?.[it.selected_index] ?? "—"}
+                                  </div>
+                                  {!it.is_correct ? (
+                                    <div style={{ color: "#6ee7b7" }}>
+                                      ✓ Correct: {it.options_en?.[it.correct_index] ?? "—"}
+                                    </div>
+                                  ) : null}
+                                </div>
+                              ))}
+                            </div>
+                          ) : null}
                         </div>
-                        <div style={{ textAlign: "right", flexShrink: 0 }}>
-                          <strong style={{ color: "#6ee7b7" }}>
-                            {s.correctCount}/{s.totalQuestions}
-                          </strong>
-                          <div style={{ fontSize: 11, color: "#fda4af" }}>{s.wrongCount} wrong</div>
-                        </div>
-                      </div>
-                    ))
+                      );
+                    })
                   )}
+
+                  {selectedProfile.latestAttempts && selectedProfile.latestAttempts.length > 0 ? (
+                    <div style={{ marginTop: 4 }}>
+                      <div style={{ fontSize: 12, fontWeight: 700, color: "var(--accent-lime)", marginBottom: 6 }}>
+                        Most Recent Individual MCQ Answers ({selectedProfile.latestAttempts.length})
+                      </div>
+                      <div style={{ display: "flex", flexDirection: "column", gap: 6, maxHeight: 260, overflowY: "auto" }}>
+                        {selectedProfile.latestAttempts.map((a, idx) => (
+                          <div
+                            key={`${a.questionId}-${idx}`}
+                            style={{
+                              padding: 8,
+                              borderRadius: 8,
+                              background: "rgba(15,23,42,0.75)",
+                              border: a.isCorrect
+                                ? "1px solid rgba(16, 185, 129, 0.25)"
+                                : "1px solid rgba(244, 63, 94, 0.3)",
+                              fontSize: 11,
+                              overflowWrap: "anywhere",
+                            }}
+                          >
+                            <div style={{ display: "flex", justifyContent: "space-between", gap: 6, color: "var(--text-muted)", marginBottom: 3 }}>
+                              <span>{a.subjectName} • {a.chapterTitle}</span>
+                              <span style={{ flexShrink: 0 }}>{formatIst(a.updatedAt)} IST</span>
+                            </div>
+                            <div style={{ fontWeight: 700, color: "#f8fafc", marginBottom: 2 }}>
+                              {a.questionEn}
+                            </div>
+                            <div style={{ color: a.isCorrect ? "#6ee7b7" : "#fda4af" }}>
+                              {a.isCorrect ? "✓ Correct:" : "✗ Wrong:"} {a.optionsEn[a.selectedIndex] ?? "—"}
+                              {!a.isCorrect ? ` (Ans: ${a.optionsEn[a.correctIndex] ?? "—"})` : ""}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  ) : null}
                 </div>
 
                 {/* Direct Push to this User */}
@@ -1326,6 +1470,11 @@ export function AdminView({
 
                       <div style={{ fontSize: 11, color: "var(--text-muted)", marginTop: 6 }}>
                         Last opened: {formatIst(latestOpen)} IST
+                        {u.lastPracticedTitle ? (
+                          <div style={{ color: "#7dd3fc", marginTop: 2 }}>
+                            Last history: {u.lastPracticedSubject} • {u.lastPracticedTitle}
+                          </div>
+                        ) : null}
                       </div>
                     </div>
                   );

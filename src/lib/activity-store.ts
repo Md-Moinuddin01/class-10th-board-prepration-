@@ -1,8 +1,8 @@
 import { get, list, put } from "@vercel/blob";
 import { getDb } from "./db";
 import { listAllPushRecords } from "./push-store";
-import { ensureCoreSeeded, ensureQuestionsSeeded } from "./seed";
-import { hydrateAllUserPracticeFromBlob } from "./practice-store";
+import { ensureCoreSeeded, ensureQuestionsSeeded, getSeededQuestionCounts } from "./seed";
+import { hydrateAllUserPracticeFromBlob, PracticeSessionItemDetail } from "./practice-store";
 
 const ACTIVITY_PREFIX = "activity/users/";
 const MAX_OPEN_TIMESTAMPS = 100;
@@ -27,6 +27,9 @@ export interface UserActivitySnapshot {
   totalCorrect: number;
   accuracyPct: number;
   studyDaysCount: number;
+  lastPracticedTitle?: string;
+  lastPracticedSubject?: string;
+  lastPracticedAt?: string;
 }
 
 export interface AdminUserReport extends UserActivitySnapshot {
@@ -74,6 +77,20 @@ export interface RecentSessionSummary {
   correctCount: number;
   wrongCount: number;
   completedAt: string;
+  items: PracticeSessionItemDetail[];
+}
+
+export interface LatestAttemptPreview {
+  questionId: string;
+  chapterId: string;
+  chapterTitle: string;
+  subjectName: string;
+  questionEn: string;
+  optionsEn: string[];
+  correctIndex: number;
+  selectedIndex: number;
+  isCorrect: boolean;
+  updatedAt: string;
 }
 
 export interface DetailedUserReport {
@@ -81,6 +98,7 @@ export interface DetailedUserReport {
   subjectBreakdown: SubjectBreakdownItem[];
   chapterBreakdown: ChapterBreakdownItem[];
   recentSessions: RecentSessionSummary[];
+  latestAttempts: LatestAttemptPreview[];
 }
 
 function blobEnabled(): boolean {
@@ -195,6 +213,20 @@ function computeLocalSnapshot(userId: string): UserActivitySnapshot | null {
     .prepare("SELECT COUNT(*) as c FROM study_activity_days WHERE user_id = ?")
     .get(userId) as { c: number };
 
+  const lastWorkRow = db
+    .prepare(
+      `SELECT c.title_en as chapter_title, s.name_en as subject_name, p.last_practiced_at as practiced_at
+       FROM user_chapter_progress p
+       JOIN chapters c ON c.id = p.chapter_id
+       JOIN subjects s ON s.id = c.subject_id
+       WHERE p.user_id = ? AND p.last_practiced_at IS NOT NULL
+       ORDER BY p.last_practiced_at DESC
+       LIMIT 1`
+    )
+    .get(userId) as
+    | { chapter_title: string; subject_name: string; practiced_at: string }
+    | undefined;
+
   const totalChapters = chapterStats.total_chapters || 0;
   const completedChapters = chapterStats.completed_chapters || 0;
   const totalAnswered = attemptStats.total_answered || 0;
@@ -223,6 +255,9 @@ function computeLocalSnapshot(userId: string): UserActivitySnapshot | null {
     totalCorrect,
     accuracyPct: totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : 0,
     studyDaysCount: daysRow.c || 0,
+    lastPracticedTitle: lastWorkRow?.chapter_title,
+    lastPracticedSubject: lastWorkRow?.subject_name,
+    lastPracticedAt: lastWorkRow?.practiced_at,
   };
 }
 
@@ -347,6 +382,12 @@ export async function syncUserActivitySnapshot(
         totalAnswered: Math.max(localSnapshot.totalAnswered, existingBlob.totalAnswered),
         totalCorrect: Math.max(localSnapshot.totalCorrect, existingBlob.totalCorrect),
         studyDaysCount: Math.max(localSnapshot.studyDaysCount, existingBlob.studyDaysCount),
+        lastPracticedTitle: localSnapshot.lastPracticedTitle || existingBlob.lastPracticedTitle,
+        lastPracticedSubject: localSnapshot.lastPracticedSubject || existingBlob.lastPracticedSubject,
+        lastPracticedAt:
+          (localSnapshot.lastPracticedAt || "") > (existingBlob.lastPracticedAt || "")
+            ? localSnapshot.lastPracticedAt
+            : existingBlob.lastPracticedAt,
         syllabusPct: 0,
         accuracyPct: 0,
       }
@@ -436,6 +477,18 @@ export async function listAllUserActivities(): Promise<AdminUserReport[]> {
           totalCorrect,
           accuracyPct: totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : 0,
           studyDaysCount: Math.max(existing.studyDaysCount, rec.studyDaysCount),
+          lastPracticedTitle:
+            (existing.lastPracticedAt || "") >= (rec.lastPracticedAt || "")
+              ? existing.lastPracticedTitle || rec.lastPracticedTitle
+              : rec.lastPracticedTitle,
+          lastPracticedSubject:
+            (existing.lastPracticedAt || "") >= (rec.lastPracticedAt || "")
+              ? existing.lastPracticedSubject || rec.lastPracticedSubject
+              : rec.lastPracticedSubject,
+          lastPracticedAt:
+            (existing.lastPracticedAt || "") >= (rec.lastPracticedAt || "")
+              ? existing.lastPracticedAt
+              : rec.lastPracticedAt,
         });
       }
     }
@@ -458,7 +511,6 @@ export async function listAllUserActivities(): Promise<AdminUserReport[]> {
 
 export async function getDetailedUserActivity(userId: string): Promise<DetailedUserReport | null> {
   ensureCoreSeeded();
-  ensureQuestionsSeeded();
 
   const allUsers = await listAllUserActivities();
   const profileMatch = allUsers.find((u) => u.userId === userId);
@@ -478,8 +530,9 @@ export async function getDetailedUserActivity(userId: string): Promise<DetailedU
     profileMatch.createdAt
   );
 
-  await hydrateAllUserPracticeFromBlob(profileMatch.userId).catch(() => {});
+  await hydrateAllUserPracticeFromBlob(profileMatch.userId, { force: true }).catch(() => {});
 
+  const seededCounts = getSeededQuestionCounts();
   const activeSecondLang = profileMatch.secondLanguage === "urdu" ? "urdu" : "sanskrit";
 
   const subjects = db
@@ -531,6 +584,7 @@ export async function getDetailedUserActivity(userId: string): Promise<DetailedU
   }>;
 
   const chapterBreakdown: ChapterBreakdownItem[] = chapterRows.map((c) => {
+    const publishedCount = Math.max(c.published_count, seededCounts.get(c.id) ?? 0);
     const isCompleted = c.is_completed === 1;
     const status: ChapterBreakdownItem["status"] = isCompleted
       ? "completed"
@@ -545,7 +599,7 @@ export async function getDetailedUserActivity(userId: string): Promise<DetailedU
       chapterNumber: c.chapter_number,
       titleEn: c.title_en,
       titleHi: c.title_hi,
-      publishedCount: c.published_count,
+      publishedCount,
       answeredCount: c.answered_count,
       correctCount: c.correct_count,
       retryCount: c.retry_count,
@@ -609,13 +663,13 @@ export async function getDetailedUserActivity(userId: string): Promise<DetailedU
   const sessionRows = db
     .prepare(
       `SELECT ps.id, ps.chapter_id, c.title_en as chapter_title, s.name_en as subject_name,
-              ps.mode, ps.total_questions, ps.correct_count, ps.wrong_count, ps.completed_at
+              ps.mode, ps.total_questions, ps.correct_count, ps.wrong_count, ps.items_json, ps.completed_at
        FROM practice_sessions ps
        JOIN chapters c ON c.id = ps.chapter_id
        JOIN subjects s ON s.id = c.subject_id
        WHERE ps.user_id = ?
        ORDER BY ps.completed_at DESC
-       LIMIT 25`
+       LIMIT 15`
     )
     .all(profileMatch.userId) as Array<{
     id: string;
@@ -626,19 +680,78 @@ export async function getDetailedUserActivity(userId: string): Promise<DetailedU
     total_questions: number;
     correct_count: number;
     wrong_count: number;
+    items_json: string;
     completed_at: string;
   }>;
 
-  const recentSessions: RecentSessionSummary[] = sessionRows.map((r) => ({
-    id: r.id,
-    chapterId: r.chapter_id,
-    chapterTitle: r.chapter_title,
-    subjectName: r.subject_name,
-    mode: r.mode,
-    totalQuestions: r.total_questions,
-    correctCount: r.correct_count,
-    wrongCount: r.wrong_count,
-    completedAt: r.completed_at,
+  const recentSessions: RecentSessionSummary[] = sessionRows.map((r) => {
+    let items: PracticeSessionItemDetail[] = [];
+    try {
+      const parsed = JSON.parse(r.items_json);
+      if (Array.isArray(parsed)) items = parsed;
+    } catch {
+      items = [];
+    }
+    return {
+      id: r.id,
+      chapterId: r.chapter_id,
+      chapterTitle: r.chapter_title,
+      subjectName: r.subject_name,
+      mode: r.mode,
+      totalQuestions: r.total_questions,
+      correctCount: r.correct_count,
+      wrongCount: r.wrong_count,
+      completedAt: r.completed_at,
+      items,
+    };
+  });
+
+  const recentAttemptChapterRows = db
+    .prepare(
+      `SELECT DISTINCT chapter_id FROM user_question_attempts
+       WHERE user_id = ? ORDER BY updated_at DESC LIMIT 15`
+    )
+    .all(profileMatch.userId) as Array<{ chapter_id: string }>;
+  for (const r of recentAttemptChapterRows) {
+    ensureQuestionsSeeded(r.chapter_id);
+  }
+
+  const attemptRows = db
+    .prepare(
+      `SELECT a.question_id, a.chapter_id, c.title_en as chapter_title, s.name_en as subject_name,
+              q.question_en, q.options_en_json, q.correct_index, a.selected_index, a.is_correct, a.updated_at
+       FROM user_question_attempts a
+       JOIN questions q ON q.id = a.question_id
+       JOIN chapters c ON c.id = a.chapter_id
+       JOIN subjects s ON s.id = c.subject_id
+       WHERE a.user_id = ?
+       ORDER BY a.updated_at DESC
+       LIMIT 15`
+    )
+    .all(profileMatch.userId) as Array<{
+    question_id: string;
+    chapter_id: string;
+    chapter_title: string;
+    subject_name: string;
+    question_en: string;
+    options_en_json: string;
+    correct_index: number;
+    selected_index: number;
+    is_correct: number;
+    updated_at: string;
+  }>;
+
+  const latestAttempts: LatestAttemptPreview[] = attemptRows.map((a) => ({
+    questionId: a.question_id,
+    chapterId: a.chapter_id,
+    chapterTitle: a.chapter_title,
+    subjectName: a.subject_name,
+    questionEn: a.question_en,
+    optionsEn: JSON.parse(a.options_en_json) as string[],
+    correctIndex: a.correct_index,
+    selectedIndex: a.selected_index,
+    isCorrect: a.is_correct === 1,
+    updatedAt: a.updated_at,
   }));
 
   return {
@@ -655,5 +768,6 @@ export async function getDetailedUserActivity(userId: string): Promise<DetailedU
     subjectBreakdown,
     chapterBreakdown,
     recentSessions,
+    latestAttempts,
   };
 }

@@ -1,0 +1,4002 @@
+[
+  {
+    "question_en": "Which transparent bulge on the front surface of the eyeball allows light to enter the eye and performs most of the refraction?",
+    "question_hi": "नेत्र गोलक के सामने की सतह पर स्थित कौन सा पारदर्शी उभार प्रकाश को आँख में प्रवेश करने देता है और अधिकांश अपवर्तन करता है?",
+    "options_en": [
+      "Cornea",
+      "Retina",
+      "Iris",
+      "Sclera"
+    ],
+    "options_hi": [
+      "कॉर्निया (स्वच्छ मंडल)",
+      "रेटिना (दृष्टिपटल)",
+      "परितारिका (आइरिस)",
+      "श्वेत पटल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Most of the refraction for the light rays entering the eye occurs at the outer surface of the transparent cornea.",
+    "explanation_hi": "आँख में प्रवेश करने वाली प्रकाश किरणों का अधिकांश अपवर्तन पारदर्शी कॉर्निया की बाहरी सतह पर ही होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which part of the human eye acts as a dark muscular diaphragm that controls the size of the pupil?",
+    "question_hi": "मानव नेत्र का कौन सा भाग गहरे रंग की पेशीय डायाफ्राम के रूप में कार्य करता है जो पुतली के आकार को नियंत्रित करता है?",
+    "options_en": [
+      "Cornea",
+      "Iris",
+      "Ciliary muscles",
+      "Retina"
+    ],
+    "options_hi": [
+      "कॉर्निया",
+      "परितारिका (आइरिस)",
+      "पक्ष्माभी पेशियाँ",
+      "रेटिना"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The iris is a dark muscular diaphragm behind the cornea that regulates the diameter of the pupil.",
+    "explanation_hi": "परितारिका (आइरिस) कॉर्निया के पीछे स्थित गहरी पेशीय संरचना है जो पुतली के आकार को नियंत्रित करती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which part of the eye regulates and controls the amount of light entering the eye?",
+    "question_hi": "आँख में प्रवेश करने वाले प्रकाश की मात्रा को कौन सा भाग नियंत्रित और नियमित करता है?",
+    "options_en": [
+      "Vitreous humour",
+      "Optic nerve",
+      "Pupil",
+      "Retina"
+    ],
+    "options_hi": [
+      "काचाभ द्रव",
+      "दृक् तंत्रिका",
+      "पुतली (Pupil)",
+      "रेटिना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The pupil is the central opening in the iris that regulates the amount of light entering the eye.",
+    "explanation_hi": "पुतली आइरिस के बीच का छिद्र है जो नेत्र में प्रवेश करने वाले प्रकाश की मात्रा को नियंत्रित करती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What gives a person's eyes their characteristic colour (such as brown, blue, or green)?",
+    "question_hi": "किसी व्यक्ति की आँखों को उनका विशिष्ट रंग (जैसे भूरा, नीला या हरा) किस भाग से मिलता है?",
+    "options_en": [
+      "Pupil",
+      "Cornea",
+      "Eye lens",
+      "Iris"
+    ],
+    "options_hi": [
+      "पुतली",
+      "कॉर्निया",
+      "नेत्र लेंस",
+      "परितारिका (आइरिस)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The pigmentation in the iris determines the visible colour of a person's eyes.",
+    "explanation_hi": "परितारिका (आइरिस) में उपस्थित वर्णक (पिगमेंट) ही आँखों के रंग का निर्धारण करते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "On which delicate light-sensitive membrane of the human eye is the image of an object formed?",
+    "question_hi": "मानव नेत्र की किस कोमल प्रकाश-सुग्राही झिल्ली पर वस्तु का प्रतिबिंब बनता है?",
+    "options_en": [
+      "Retina",
+      "Iris",
+      "Cornea",
+      "Choroid"
+    ],
+    "options_hi": [
+      "रेटिना (दृष्टिपटल)",
+      "परितारिका",
+      "कॉर्निया",
+      "कोरॉइड"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The retina is the innermost light-sensitive screen containing photoreceptor cells where the eye lens focuses a real inverted image.",
+    "explanation_hi": "रेटिना आँख के भीतर स्थित प्रकाश-सुग्राही पर्दा है जहाँ नेत्र लेंस वास्तविक एवं उल्टा प्रतिबिंब बनाता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which muscles hold the crystalline eye lens in place and change its curvature and focal length?",
+    "question_hi": "कौन सी पेशियाँ क्रिस्टलीय नेत्र लेंस को पकड़े रहती हैं तथा उसकी वक्रता व फोकस दूरी को बदलती हैं?",
+    "options_en": [
+      "Iris muscles",
+      "Ciliary muscles",
+      "Eyelid muscles",
+      "Retinal muscles"
+    ],
+    "options_hi": [
+      "आइरिस पेशियाँ",
+      "पक्ष्माभी (सिलियरी) पेशियाँ",
+      "पलक पेशियाँ",
+      "रेटिना पेशियाँ"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Ciliary muscles relax or contract to alter the curvature and hence the focal length of the flexible eye lens.",
+    "explanation_hi": "पक्ष्माभी (सिलियरी) पेशियाँ शिथिल या संकुचित होकर नेत्र लेंस की वक्रता और फोकस दूरी को बदलती हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the nature of the image formed on the retina of the human eye?",
+    "question_hi": "मानव नेत्र के रेटिना पर बनने वाले प्रतिबिंब की प्रकृति कैसी होती है?",
+    "options_en": [
+      "Virtual and erect",
+      "Real and erect",
+      "Real and inverted",
+      "Virtual and inverted"
+    ],
+    "options_hi": [
+      "आभासी और सीधा",
+      "वास्तविक और सीधा",
+      "वास्तविक और उल्टा",
+      "आभासी और उल्टा"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The eye lens is a converging (convex) lens that forms a real and inverted image on the retina; the brain interprets it as upright.",
+    "explanation_hi": "नेत्र लेंस एक उत्तल लेंस है जो रेटिना पर वास्तविक और उल्टा प्रतिबिंब बनाता है, जिसे मस्तिष्क सीधा अनुभव करता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which two types of light-sensitive photoreceptor cells are present in the retina?",
+    "question_hi": "रेटिना में कौन से दो प्रकार की प्रकाश-सुग्राही कोशिकाएँ पाई जाती हैं?",
+    "options_en": [
+      "Neurons and platelets",
+      "Fibres and tendons",
+      "Axons and dendrites",
+      "Rods and cones"
+    ],
+    "options_hi": [
+      "न्यूरॉन और प्लेटलेट्स",
+      "तंतु और कंडरा",
+      "एक्सॉन और डेंड्राइट्स",
+      "शलाका (रॉड्स) और शंकु (कोन्स)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The retina contains rod cells (sensitive to light intensity/dim light) and cone cells (sensitive to colour and bright light).",
+    "explanation_hi": "रेटिना में शलाका कोशिकाएँ (प्रकाश की तीव्रता/मंद प्रकाश के लिए) तथा शंकु कोशिकाएँ (रंग पहचान के लिए) होती हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which photoreceptor cells in the retina are responsible for colour vision?",
+    "question_hi": "रेटिना की कौन सी प्रकाश-सुग्राही कोशिकाएँ रंगों की पहचान के लिए उत्तरदायी होती हैं?",
+    "options_en": [
+      "Cone cells",
+      "Rod cells",
+      "Bipolar cells",
+      "Ganglion cells"
+    ],
+    "options_hi": [
+      "शंकु (कोन) कोशिकाएँ",
+      "शलाका कोशिकाएँ",
+      "द्विध्रुवी कोशिकाएँ",
+      "गैंग्लियन कोशिकाएँ"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Cone cells respond to different wavelengths (red, green, blue) in bright light and enable colour perception.",
+    "explanation_hi": "शंकु कोशिकाएँ तीव्र प्रकाश में विभिन्न रंगों के प्रति संवेदनशील होती हैं और रंग दृष्टि प्रदान करती हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which photoreceptor cells enable us to see in dim light (twilight vision)?",
+    "question_hi": "कौन सी प्रकाश-सुग्राही कोशिकाएँ हमें मंद प्रकाश में देखने में सहायता करती हैं?",
+    "options_en": [
+      "Cone cells",
+      "Rod cells",
+      "Ciliary cells",
+      "Corneal cells"
+    ],
+    "options_hi": [
+      "शंकु कोशिकाएँ",
+      "शलाका (रॉड) कोशिकाएँ",
+      "सिलियरी कोशिकाएँ",
+      "कॉर्नियल कोशिकाएँ"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Rod cells are highly sensitive to low light levels and help us see shapes in dim light, though they do not detect colour.",
+    "explanation_hi": "शलाका कोशिकाएँ कम प्रकाश के प्रति अत्यधिक संवेदनशील होती हैं और मंद प्रकाश में देखने में मदद करती हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the approximate diameter of a normal human eyeball?",
+    "question_hi": "सामान्य मानव नेत्र गोलक का व्यास लगभग कितना होता है?",
+    "options_en": [
+      "1.2 cm",
+      "4.5 cm",
+      "2.3 cm",
+      "5.0 cm"
+    ],
+    "options_hi": [
+      "1.2 cm",
+      "4.5 cm",
+      "2.3 cm",
+      "5.0 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The human eyeball is roughly spherical with a diameter of about 2.3 cm (23 mm).",
+    "explanation_hi": "मानव नेत्र गोलक लगभग गोलाकार होता है और इसका व्यास लगभग 2.3 cm होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which nerve carries electrical signals generated by the retina to the brain?",
+    "question_hi": "रेटिना द्वारा उत्पन्न विद्युत संकेतों को मस्तिष्क तक कौन सी तंत्रिका पहुँचाती है?",
+    "options_en": [
+      "Auditory nerve",
+      "Olfactory nerve",
+      "Spinal nerve",
+      "Optic nerve"
+    ],
+    "options_hi": [
+      "श्रवण तंत्रिका",
+      "घ्राण तंत्रिका",
+      "मेरु तंत्रिका",
+      "दृक् तंत्रिका (ऑप्टिक नर्व)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Photoreceptors convert light into electrical signals which travel to the brain via the optic nerve.",
+    "explanation_hi": "प्रकाश-सुग्राही कोशिकाएँ प्रकाश को विद्युत संकेतों में बदलती हैं, जिन्हें दृक् तंत्रिका मस्तिष्क तक ले जाती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the 'blind spot' (अंध बिंदु) in the human eye?",
+    "question_hi": "मानव नेत्र में 'अंध बिंदु' (Blind spot) क्या होता है?",
+    "options_en": [
+      "The region on the retina where the optic nerve exits and no photoreceptors exist",
+      "The centre of the pupil",
+      "The front surface of the cornea",
+      "The yellow spot of sharpest vision"
+    ],
+    "options_hi": [
+      "रेटिना का वह बिंदु जहाँ से दृक् तंत्रिका बाहर निकलती है और कोई प्रकाश-सुग्राही कोशिका नहीं होती",
+      "पुतली का केंद्र",
+      "कॉर्निया की बाहरी सतह",
+      "तीक्ष्णतम दृष्टि वाला पीत बिंदु"
+    ],
+    "correct_index": 0,
+    "explanation_en": "At the junction where the optic nerve leaves the eyeball, there are no rods or cones, so no image is detected there.",
+    "explanation_hi": "जहाँ से दृक् तंत्रिका नेत्र गोलक से निकलती है, वहाँ शलाका या शंकु कोशिकाएँ नहीं होतीं, इसलिए वहाँ बनने वाला प्रतिबिंब दिखाई नहीं देता।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which region on the retina provides the sharpest vision and has the highest concentration of cone cells?",
+    "question_hi": "रेटिना के किस क्षेत्र में शंकु कोशिकाओं की संख्या सर्वाधिक होती है और सबसे स्पष्ट दृष्टि प्राप्त होती है?",
+    "options_en": [
+      "Blind spot",
+      "Yellow spot (Fovea centralis)",
+      "Ciliary body",
+      "Sclera"
+    ],
+    "options_hi": [
+      "अंध बिंदु",
+      "पीत बिंदु (फोविया सेंट्रालिस)",
+      "पक्ष्माभी काय",
+      "श्वेत पटल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The yellow spot (macula lutea / fovea) lies on the optical axis and is packed with cones for maximum visual acuity.",
+    "explanation_hi": "पीत बिंदु (फोविया) में शंकु कोशिकाएँ सर्वाधिक घनी होती हैं, जिससे वहाँ सबसे स्पष्ट प्रतिबिंब बनता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the watery fluid present between the cornea and the eye lens called?",
+    "question_hi": "कॉर्निया और नेत्र लेंस के बीच भरे जलीय द्रव को क्या कहते हैं?",
+    "options_en": [
+      "Vitreous humour",
+      "Synovial fluid",
+      "Aqueous humour",
+      "Lymph"
+    ],
+    "options_hi": [
+      "काचाभ द्रव",
+      "श्लेष्म द्रव",
+      "नेत्रोद (जलीय द्रव / Aqueous humour)",
+      "लसीका"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Aqueous humour fills the anterior chamber between the cornea and eye lens, maintaining pressure and nourishing them.",
+    "explanation_hi": "कॉर्निया और नेत्र लेंस के बीच नेत्रोद (Aqueous humour) भरा होता है जो दाब बनाए रखता है व पोषण देता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the jelly-like transparent substance filling the large space between the eye lens and the retina?",
+    "question_hi": "नेत्र लेंस और रेटिना के बीच के बड़े स्थान में भरा जेली जैसा पारदर्शी पदार्थ क्या कहलाता है?",
+    "options_en": [
+      "Aqueous humour",
+      "Mucus",
+      "Tear fluid",
+      "Vitreous humour"
+    ],
+    "options_hi": [
+      "नेत्रोद",
+      "श्लेष्म",
+      "अश्रु द्रव",
+      "काचाभ द्रव (Vitreous humour)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Vitreous humour supports the spherical shape of the eyeball and keeps the retina pressed gently in place.",
+    "explanation_hi": "काचाभ द्रव (Vitreous humour) नेत्र गोलक के गोलाकार आकार को बनाए रखता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Of what material is the crystalline lens of the human eye composed?",
+    "question_hi": "मानव नेत्र का क्रिस्टलीय लेंस किस प्रकार के पदार्थ का बना होता है?",
+    "options_en": [
+      "Fibrous, jelly-like transparent proteinaceous material",
+      "Hard plastic",
+      "Solid glass",
+      "Liquid crystal"
+    ],
+    "options_hi": [
+      "रेशेदार, जेली जैसा पारदर्शी प्रोटीनयुक्त पदार्थ",
+      "कठोर प्लास्टिक का",
+      "ठोस काँच का",
+      "द्रव क्रिस्टल का"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The crystalline eye lens is made of flexible fibrous jelly-like transparent material whose curvature can be altered.",
+    "explanation_hi": "नेत्र लेंस रेशेदार, जेली जैसे लचीले पारदर्शी पदार्थ का बना होता है जिसकी वक्रता बदली जा सकती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which part of a donor's eye is actually transplanted during eye donation?",
+    "question_hi": "नेत्रदान में दाता की आँख के किस भाग का वास्तविक प्रत्यारोपण किया जाता है?",
+    "options_en": [
+      "Entire eyeball",
+      "Cornea",
+      "Retina",
+      "Optic nerve"
+    ],
+    "options_hi": [
+      "संपूर्ण नेत्र गोलक",
+      "कॉर्निया",
+      "रेटिना",
+      "दृक् तंत्रिका"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In eye donation, only the transparent front cornea is transplanted to restore sight in cases of corneal blindness.",
+    "explanation_hi": "नेत्रदान में केवल पारदर्शी कॉर्निया का प्रत्यारोपण किया जाता है जिससे कॉर्नियल अंधता दूर की जाती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Within how many hours after death must eyes ideally be removed for eye donation?",
+    "question_hi": "नेत्रदान के लिए मृत्यु के कितने घंटों के भीतर नेत्र निकाल लिए जाने चाहिए?",
+    "options_en": [
+      "Within 3 days",
+      "Within 24 to 48 hours",
+      "Within 4 to 6 hours",
+      "Within 1 week"
+    ],
+    "options_hi": [
+      "3 दिनों के भीतर",
+      "24 से 48 घंटों के भीतर",
+      "4 से 6 घंटों के भीतर",
+      "1 सप्ताह के भीतर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Donated eyes must be collected within 4 to 6 hours after death to preserve corneal viability.",
+    "explanation_hi": "कॉर्निया को जीवित और उपयोगी बनाए रखने के लिए मृत्यु के 4 से 6 घंटों के भीतर नेत्र प्राप्त कर लेना आवश्यक है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which outer tough, white opaque coat protects the eyeball?",
+    "question_hi": "नेत्र गोलक की रक्षा करने वाला बाहरी कठोर, सफेद अपारदर्शी आवरण क्या कहलाता है?",
+    "options_en": [
+      "Retina",
+      "Iris",
+      "Choroid",
+      "Sclera"
+    ],
+    "options_hi": [
+      "रेटिना",
+      "आइरिस",
+      "कोरॉइड",
+      "श्वेत पटल (Sclera)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The sclera is the tough white protective outer layer of the eyeball, continuous with the transparent cornea in front.",
+    "explanation_hi": "श्वेत पटल (स्क्लेरा) आँख की बाहरी कठोर सफेद सुरक्षात्मक परत है जो आगे चलकर पारदर्शी कॉर्निया बनाती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What happens to the size of the pupil when you step from a dimly lit room into bright sunlight?",
+    "question_hi": "जब आप कम रोशनी वाले कमरे से तेज धूप में जाते हैं, तो पुतली के आकार पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "The pupil contracts (becomes smaller)",
+      "The pupil expands (dilates)",
+      "The pupil disappears",
+      "The pupil remains unchanged"
+    ],
+    "options_hi": [
+      "पुतली सिकुड़ (छोटी हो) जाती है",
+      "पुतली फैल (बड़ी हो) जाती है",
+      "पुतली गायब हो जाती है",
+      "पुतली अपरिवर्तित रहती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In bright light, the iris expands to constrict the pupil, reducing the amount of light entering the eye to protect the retina.",
+    "explanation_hi": "तेज प्रकाश में आइरिस पुतली को सिकोड़ कर छोटा कर देता है ताकि आँख में कम प्रकाश जाए और रेटिना सुरक्षित रहे।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why are you unable to see objects clearly for a few seconds when entering a dark cinema hall from bright sunlight?",
+    "question_hi": "तेज धूप से अंधेरे सिनेमा हॉल में प्रवेश करने पर कुछ सेकंड तक वस्तुएँ स्पष्ट क्यों नहीं दिखाई देतीं?",
+    "options_en": [
+      "The cornea becomes opaque",
+      "The pupil takes some time to expand (dilate) and allow more light in",
+      "The eye lens breaks",
+      "The retina stops working permanently"
+    ],
+    "options_hi": [
+      "कॉर्निया अपारदर्शी हो जाता है",
+      "पुतली को फैलकर अधिक प्रकाश अंदर लेने में थोड़ा समय लगता है",
+      "नेत्र लेंस टूट जाता है",
+      "रेटिना स्थायी रूप से बंद हो जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In sunlight, the pupil is very small; in a dark room, the iris takes a short time to relax and dilate the pupil for dim light.",
+    "explanation_hi": "धूप में पुतली बहुत छोटी होती है; अंधेरे कमरे में पुतली को फैलने (बड़ा होने) में कुछ समय लगता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why does the sky or an object appear coloured rather than black-and-white to humans?",
+    "question_hi": "मनुष्यों को संसार श्वेत-श्याम के बजाय रंगीन क्यों दिखाई देता है?",
+    "options_en": [
+      "Due to rod cells",
+      "Due to the aqueous humour",
+      "Due to cone cells in the retina",
+      "Due to blinking"
+    ],
+    "options_hi": [
+      "शलाका कोशिकाओं के कारण",
+      "नेत्रोद के कारण",
+      "रेटिना की शंकु कोशिकाओं के कारण",
+      "पलक झपकने के कारण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Cone cells in the human retina are sensitive to red, green, and blue light, enabling full colour perception.",
+    "explanation_hi": "मानव रेटिना में उपस्थित शंकु कोशिकाएँ लाल, हरे और नीले रंग के प्रति संवेदनशील होती हैं, जिससे रंगीन दृष्टि मिलती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Colour blindness is a genetic eye condition caused by:",
+    "question_hi": "वर्णांधता (Colour blindness) एक आनुवंशिक नेत्र विकार है जो किस कारण होता है?",
+    "options_en": [
+      "Hardening of the eye lens",
+      "Opacity of the cornea",
+      "Weakness of ciliary muscles",
+      "Absence or defect of specific cone cells in the retina"
+    ],
+    "options_hi": [
+      "नेत्र लेंस का कठोर होना",
+      "कॉर्निया का धुंधला होना",
+      "पक्ष्माभी पेशियों की कमजोरी",
+      "रेटिना में विशिष्ट शंकु कोशिकाओं की कमी या दोष"
+    ],
+    "correct_index": 3,
+    "explanation_en": "People with colour blindness lack one or more types of cone cells (often red or green cones) and cannot distinguish those colours.",
+    "explanation_hi": "वर्णांधता रेटिना में कुछ विशेष शंकु कोशिकाओं की अनुपस्थिति या दोष के कारण होती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "How long does the impression of an image persist on the human retina after the object is removed?",
+    "question_hi": "वस्तु के हट जाने के बाद भी मानव रेटिना पर प्रतिबिंब का प्रभाव लगभग कितने समय तक बना रहता है?",
+    "options_en": [
+      "1/16 second",
+      "1/100 second",
+      "1 second",
+      "10 seconds"
+    ],
+    "options_hi": [
+      "1/16 सेकंड",
+      "1/100 सेकंड",
+      "1 सेकंड",
+      "10 सेकंड"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Persistence of vision lasts for about 1/16th of a second, which is why cinema frames shown at 24 fps appear as continuous motion.",
+    "explanation_hi": "दृष्टि निर्बंध (Persistence of vision) लगभग 1/16 सेकंड तक रहता है, इसी कारण चलचित्र (सिनेमा) निरंतर गतिमान दिखता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the approximate horizontal field of view of a human being with ONE eye open?",
+    "question_hi": "केवल एक आँख खुली होने पर मनुष्य का क्षैतिज दृष्टि क्षेत्र लगभग कितना होता है?",
+    "options_en": [
+      "90°",
+      "150°",
+      "120°",
+      "180°"
+    ],
+    "options_hi": [
+      "90°",
+      "150°",
+      "120°",
+      "180°"
+    ],
+    "correct_index": 1,
+    "explanation_en": "One human eye gives a horizontal field of view of about 150°, whereas two eyes together expand it to about 180°.",
+    "explanation_hi": "एक आँख से लगभग 150° का क्षैतिज दृष्टि क्षेत्र मिलता है, जबकि दोनों आँखों से यह बढ़कर लगभग 180° हो जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the approximate horizontal field of view of a human being with BOTH eyes open?",
+    "question_hi": "दोनों आँखें खुली होने पर मनुष्य का क्षैतिज दृष्टि क्षेत्र लगभग कितना होता है?",
+    "options_en": [
+      "120°",
+      "150°",
+      "180°",
+      "360°"
+    ],
+    "options_hi": [
+      "120°",
+      "150°",
+      "180°",
+      "360°"
+    ],
+    "correct_index": 2,
+    "explanation_en": "With two eyes positioned at the front of the head, humans get a combined horizontal field of view of about 180°.",
+    "explanation_hi": "चेहरे के सामने स्थित दोनों आँखों के साथ मनुष्य का कुल क्षैतिज दृष्टि क्षेत्र लगभग 180° होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the primary advantage of having TWO eyes instead of one?",
+    "question_hi": "एक आँख के बजाय दो आँखें होने का मुख्य लाभ क्या है?",
+    "options_en": [
+      "Objects look twice as bright only",
+      "No blind spot exists",
+      "We can see behind our head",
+      "Wider field of view (180°) and accurate 3D depth/distance perception"
+    ],
+    "options_hi": [
+      "वस्तुएँ केवल दोगुनी चमकीली दिखती हैं",
+      "अंध बिंदु नहीं होता",
+      "हम अपने सिर के पीछे देख सकते हैं",
+      "विस्तृत दृष्टि क्षेत्र (180°) तथा दूरी/गहराई का सही 3D अनुमान"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Two eyes view an object from slightly different angles (binocular vision), giving depth perception and expanding the field of view to 180°.",
+    "explanation_hi": "दोनों आँखें थोड़े अलग कोण से देखती हैं, जिससे गहराई व दूरी का सटीक अनुमान (त्रिविमीय दृष्टि) और 180° का विस्तृत क्षेत्र मिलता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why do nocturnal birds like owls have a large cornea and a large pupil with mostly rod cells?",
+    "question_hi": "उल्लू जैसे रात्रिचर पक्षियों की आँखों में बड़ा कॉर्निया, बड़ी पुतली और अधिक शलाका कोशिकाएँ क्यों होती हैं?",
+    "options_en": [
+      "To collect maximum light and see well in very dim night light",
+      "To detect bright colours at noon",
+      "To focus distant stars only",
+      "To prevent tearing"
+    ],
+    "options_hi": [
+      "अधिकतम प्रकाश ग्रहण कर रात के मंद प्रकाश में स्पष्ट देखने के लिए",
+      "दोपहर में चमकीले रंग पहचानने के लिए",
+      "केवल दूर के तारों को देखने के लिए",
+      "आँसू रोकने के लिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A large pupil lets in more light and abundant rod cells are super-sensitive to dim light, aiding nocturnal vision.",
+    "explanation_hi": "बड़ी पुतली अधिक प्रकाश अंदर जाने देती है और अधिक शलाका कोशिकाएँ मंद प्रकाश में स्पष्ट देखने में सहायता करती हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "If you look at a very bright light source and then close your eyes, you still see a brief after-image because of:",
+    "question_hi": "बहुत चमकीले प्रकाश स्रोत को देखने के बाद आँखें बंद करने पर भी कुछ क्षण तक प्रतिबिंब दिखना किसके कारण होता है?",
+    "options_en": [
+      "Astigmatism",
+      "Persistence of vision",
+      "Myopia",
+      "Atmospheric refraction"
+    ],
+    "options_hi": [
+      "अबिंदुकता",
+      "दृष्टि निर्बंध (Persistence of vision)",
+      "निकट दृष्टि दोष",
+      "वायुमंडलीय अपवर्तन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Stimulation of retinal photoreceptors continues briefly (~1/16 s or slightly longer for very bright flashes) after the stimulus ceases.",
+    "explanation_hi": "प्रकाश हटने के बाद भी रेटिना की संवेदना कुछ समय तक बनी रहती है, जिसे दृष्टि निर्बंध कहते हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which part of the human eye functions similarly to the photographic film or image sensor of a camera?",
+    "question_hi": "मानव नेत्र का कौन सा भाग कैमरे की फोटोग्राफिक फिल्म या इमेज सेंसर की भाँति कार्य करता है?",
+    "options_en": [
+      "Cornea",
+      "Iris",
+      "Retina",
+      "Pupil"
+    ],
+    "options_hi": [
+      "कॉर्निया",
+      "परितारिका",
+      "रेटिना",
+      "पुतली"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Just like camera film captures the real inverted image, the retina receives the image and converts it into nerve signals.",
+    "explanation_hi": "जिस प्रकार कैमरे की फिल्म पर प्रतिबिंब बनता है, उसी प्रकार नेत्र में रेटिना पर वास्तविक प्रतिबिंब बनता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In an eye-camera analogy, which part of the eye corresponds to the aperture/diaphragm of a camera?",
+    "question_hi": "आँख और कैमरे की तुलना में, आँख का कौन सा भाग कैमरे के अपर्चर/डायाफ्राम के समान होता है?",
+    "options_en": [
+      "Retina",
+      "Vitreous humour",
+      "Optic nerve",
+      "Iris and Pupil"
+    ],
+    "options_hi": [
+      "रेटिना",
+      "काचाभ द्रव",
+      "दृक् तंत्रिका",
+      "परितारिका और पुतली"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The iris controls the size of the pupil opening just as a camera diaphragm regulates the aperture size.",
+    "explanation_hi": "जिस प्रकार कैमरे का डायाफ्राम छिद्र का आकार नियंत्रित करता है, उसी प्रकार परितारिका पुतली के आकार को नियंत्रित करती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why do bees have cone cells sensitive to ultraviolet light while humans do not?",
+    "question_hi": "मधुमक्खियों में पराबैंगनी (UV) प्रकाश के प्रति संवेदनशील शंकु कोशिकाएँ होती हैं जो मनुष्यों में नहीं होतीं; इससे उन्हें क्या लाभ होता है?",
+    "options_en": [
+      "They can locate UV nectar patterns on flowers",
+      "They can see in total darkness",
+      "They have no blind spot",
+      "They do not need a cornea"
+    ],
+    "options_hi": [
+      "वे फूलों पर पराबैंगनी मकरंद के पैटर्न देख सकती हैं",
+      "वे पूर्ण अंधकार में देख सकती हैं",
+      "उनमें अंध बिंदु नहीं होता",
+      "उन्हें कॉर्निया की जरूरत नहीं होती"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Bees detect UV light via specialised retinal cones, helping them spot nectar guides on petals.",
+    "explanation_hi": "विशेष शंकु कोशिकाओं के कारण मधुमक्खियाँ फूलों पर पराबैंगनी पैटर्न देखकर मकरंद पहचान लेती हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What happens when light falls on the retina?",
+    "question_hi": "जब प्रकाश रेटिना पर पड़ता है, तो क्या होता है?",
+    "options_en": [
+      "It heats up the vitreous humour",
+      "Light-sensitive cells get activated and generate electrical signals",
+      "The pupil enlarges",
+      "The optic nerve absorbs the light"
+    ],
+    "options_hi": [
+      "काचाभ द्रव गर्म हो जाता है",
+      "प्रकाश-सुग्राही कोशिकाएँ सक्रिय होकर विद्युत सिग्नल उत्पन्न करती हैं",
+      "पुतली बड़ी हो जाती है",
+      "दृक् तंत्रिका प्रकाश को सोख लेती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Rods and cones on the retina generate electrical impulses upon illumination, which travel via the optic nerve to the brain.",
+    "explanation_hi": "रेटिना की प्रकाश-सुग्राही कोशिकाएँ प्रदीप्त होने पर सक्रिय होकर विद्युत सिग्नल उत्पन्न करती हैं जिन्हें मस्तिष्क संसाधित करता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which animals typically have two eyes on opposite sides of their heads to get the widest possible field of view against predators?",
+    "question_hi": "शिकारियों से बचने के लिए सर्वाधिक विस्तृत दृष्टि क्षेत्र हेतु किन जंतुओं की दो आँखें सिर के विपरीत किनारों पर होती हैं?",
+    "options_en": [
+      "Predators like tigers and lions",
+      "Humans",
+      "Prey animals like rabbits and deer",
+      "Owls"
+    ],
+    "options_hi": [
+      "बाघ और शेर जैसे शिकारी",
+      "मनुष्य",
+      "खरगोश और हिरण जैसे शिकार जंतु",
+      "उल्लू"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Prey animals have eyes on opposite sides of the head for nearly 360° surveillance against predators.",
+    "explanation_hi": "खरगोश व हिरण जैसे शिकार जंतुओं की आँखें सिर के दोनों तरफ होती हैं ताकि उन्हें चारों ओर का विस्तृत दृश्य दिख सके।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why is the crystalline lens able to focus both nearby and distant objects without moving back and forth like a camera lens?",
+    "question_hi": "कैमरे के लेंस की तरह आगे-पीछे खिसके बिना ही मानव नेत्र लेंस पास और दूर दोनों वस्तुओं को कैसे फोकस कर लेता है?",
+    "options_en": [
+      "By changing the size of the eyeball",
+      "By changing the refractive index of air",
+      "By moving the retina",
+      "By changing its own curvature and focal length via ciliary muscles"
+    ],
+    "options_hi": [
+      "नेत्र गोलक का आकार बदलकर",
+      "वायु का अपवर्तनांक बदलकर",
+      "रेटिना को खिसकाकर",
+      "पक्ष्माभी पेशियों द्वारा अपनी वक्रता व फोकस दूरी बदलकर"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Because the distance between the lens and retina is fixed (~2.3 cm), the eye adjusts the focal length of its flexible lens instead.",
+    "explanation_hi": "लेंस और रेटिना की दूरी स्थिर होती है, इसलिए नेत्र लेंस अपनी वक्रता और फोकस दूरी बदलकर वस्तुओं को फोकस करता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "When we look at an object, the image formed on the retina is inverted, yet we see the object upright because:",
+    "question_hi": "जब हम किसी वस्तु को देखते हैं तो रेटिना पर उल्टा प्रतिबिंब बनता है, फिर भी हमें वस्तु सीधी दिखाई देती है क्योंकि:",
+    "options_en": [
+      "The brain processes and interprets the inverted retinal signals as upright",
+      "The cornea flips it back",
+      "The vitreous humour reflects it",
+      "The pupil turns it upside down"
+    ],
+    "options_hi": [
+      "मस्तिष्क रेटिना के संकेतों की व्याख्या करके उसे सीधा अनुभव कराता है",
+      "कॉर्निया उसे वापस पलट देता है",
+      "काचाभ द्रव उसे परावर्तित करता है",
+      "पुतली उसे पलट देती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The brain learns to interpret the inverted electrical pattern from the retina so that our perception matches reality.",
+    "explanation_hi": "मस्तिष्क दृक् तंत्रिका से प्राप्त उल्टे प्रतिबिंब के संकेतों को सीधा करके पहचानता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which vitamin deficiency is primarily responsible for night blindness (failure of rod cells to function well in dim light)?",
+    "question_hi": "रतौंधी (मंद प्रकाश में न दिखना, शलाका कोशिकाओं की कमजोरी) मुख्यतः किस विटामिन की कमी से होती है?",
+    "options_en": [
+      "Vitamin C",
+      "Vitamin A",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "options_hi": [
+      "विटामिन C",
+      "विटामिन A",
+      "विटामिन D",
+      "विटामिन K"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Vitamin A is essential for synthesising rhodopsin pigment in retinal rod cells; its deficiency causes night blindness.",
+    "explanation_hi": "रेटिना की शलाका कोशिकाओं के रोडोप्सिन वर्णक के लिए विटामिन A आवश्यक है; इसकी कमी से रतौंधी होती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "When moving from a dark room into bright light, why do you momentarily feel a dazzling sensation?",
+    "question_hi": "अंधेरे कमरे से अचानक तेज रोशनी में आने पर आँखें क्षणभर के लिए चौंधिया क्यों जाती हैं?",
+    "options_en": [
+      "The optic nerve disconnects",
+      "The lens becomes concave",
+      "The pupil is initially wide open and lets excess light hit the retina before constricting",
+      "The cornea dries up"
+    ],
+    "options_hi": [
+      "दृक् तंत्रिका टूट जाती है",
+      "लेंस अवतल हो जाता है",
+      "प्रारंभ में पुतली बड़ी खुली होती है जिससे अधिक प्रकाश रेटिना पर पड़ता है",
+      "कॉर्निया सूख जाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In darkness the pupil is fully dilated; sudden bright light overstimulates the retina until the iris constricts the pupil.",
+    "explanation_hi": "अंधेरे में पुतली फैली रहती है; अचानक तेज रोशनी पड़ने से पुतली के सिकुड़ने तक अत्यधिक प्रकाश रेटिना पर पड़ता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What happens to the image distance inside a normal human eye when you shift your gaze from a distant mountain to a book in your hand?",
+    "question_hi": "जब आप अपनी दृष्टि दूर के पहाड़ से हटाकर हाथ की किताब पर लाते हैं, तो सामान्य मानव नेत्र के अंदर प्रतिबिंब दूरी का क्या होता है?",
+    "options_en": [
+      "It increases",
+      "It decreases",
+      "It becomes zero",
+      "It remains constant (equal to lens-retina distance)"
+    ],
+    "options_hi": [
+      "बढ़ती है",
+      "घटती है",
+      "शून्य हो जाती है",
+      "स्थिर (लेंस और रेटिना के बीच की दूरी के बराबर) रहती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In the human eye, the image must always form on the retina, so image distance v remains fixed while focal length f decreases.",
+    "explanation_hi": "मानव नेत्र में प्रतिबिंब सदैव रेटिना पर ही बनना होता है, इसलिए प्रतिबिंब दूरी v स्थिर रहती है और फोकस दूरी f बदलती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "The ability of the eye lens to adjust its focal length to see both distant and nearby objects clearly is called:",
+    "question_hi": "नेत्र लेंस की वह क्षमता जिसके कारण वह अपनी फोकस दूरी को समायोजित करके दूर और पास दोनों की वस्तुओं को स्पष्ट देख लेता है, कहलाती है:",
+    "options_en": [
+      "Power of accommodation",
+      "Persistence of vision",
+      "Refractive index",
+      "Binocular vision"
+    ],
+    "options_hi": [
+      "समंजन क्षमता (Power of accommodation)",
+      "दृष्टि निर्बंध",
+      "अपवर्तनांक",
+      "द्विनेत्री दृष्टि"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Power of accommodation is the ability of the eye lens (controlled by ciliary muscles) to change its focal length.",
+    "explanation_hi": "पक्ष्माभी पेशियों की सहायता से नेत्र लेंस द्वारा अपनी फोकस दूरी बदलने की क्षमता को नेत्र की समंजन क्षमता कहते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the least distance of distinct vision (near point) for a young adult with normal vision?",
+    "question_hi": "सामान्य दृष्टि वाले वयस्क के लिए सुस्पष्ट दर्शन की अल्पतम दूरी (निकट बिंदु) कितनी होती है?",
+    "options_en": [
+      "15 cm",
+      "25 cm",
+      "50 cm",
+      "2.5 m"
+    ],
+    "options_hi": [
+      "15 cm",
+      "25 cm",
+      "50 cm",
+      "2.5 m"
+    ],
+    "correct_index": 1,
+    "explanation_en": "For a normal human eye, the minimum distance at which objects can be seen most distinctly without strain is 25 cm.",
+    "explanation_hi": "सामान्य नेत्र के लिए बिना तनाव के स्पष्ट देखने की न्यूनतम दूरी (निकट बिंदु) 25 cm होती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the far point of a normal human eye?",
+    "question_hi": "सामान्य मानव नेत्र का दूर बिंदु कहाँ होता है?",
+    "options_en": [
+      "25 cm",
+      "100 cm",
+      "Infinity",
+      "25 m"
+    ],
+    "options_hi": [
+      "25 cm",
+      "100 cm",
+      "अनंत (Infinity)",
+      "25 m"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A normal eye can clearly see objects all the way up to infinity; hence its far point is at infinity.",
+    "explanation_hi": "सामान्य नेत्र अनंत दूरी तक की वस्तुओं को स्पष्ट देख सकता है, अतः उसका दूर बिंदु अनंत पर होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the range of vision for a normal human eye?",
+    "question_hi": "सामान्य मानव नेत्र का दृष्टि परास (Range of vision) कितना होता है?",
+    "options_en": [
+      "From 0 cm to 25 cm",
+      "From 25 cm to 100 m",
+      "From 1 m to infinity",
+      "From 25 cm to infinity"
+    ],
+    "options_hi": [
+      "0 cm से 25 cm तक",
+      "25 cm से 100 m तक",
+      "1 m से अनंत तक",
+      "25 cm से अनंत तक"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The distance between the near point (25 cm) and the far point (infinity) is the range of vision of a normal human eye.",
+    "explanation_hi": "निकट बिंदु (25 cm) से दूर बिंदु (अनंत) तक की दूरी को सामान्य नेत्र का दृष्टि परास कहते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "When viewing a very distant object (like a star), what is the state of the ciliary muscles and the eye lens?",
+    "question_hi": "बहुत दूर की वस्तु (जैसे तारे) को देखते समय पक्ष्माभी पेशियाँ और नेत्र लेंस किस अवस्था में होते हैं?",
+    "options_en": [
+      "Muscles relax; lens becomes thin (maximum focal length)",
+      "Muscles contract; lens becomes thick",
+      "Muscles contract; lens becomes flat",
+      "Muscles relax; lens becomes thick"
+    ],
+    "options_hi": [
+      "पेशियाँ शिथिल होती हैं; लेंस पतला होता है (अधिकतम फोकस दूरी)",
+      "पेशियाँ सिकुड़ती हैं; लेंस मोटा होता है",
+      "पेशियाँ सिकुड़ती हैं; लेंस चपटा होता है",
+      "पेशियाँ शिथिल होती हैं; लेंस मोटा होता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "When looking at distant objects, ciliary muscles are completely relaxed, making the lens thin so its focal length increases.",
+    "explanation_hi": "दूर की वस्तु देखते समय पक्ष्माभी पेशियाँ शिथिल होती हैं, जिससे नेत्र लेंस पतला हो जाता है और उसकी फोकस दूरी बढ़ जाती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "When looking at a nearby object (say at 25 cm), what happens to the ciliary muscles and focal length of the eye lens?",
+    "question_hi": "पास की वस्तु (जैसे 25 cm पर) देखते समय पक्ष्माभी पेशियों और नेत्र लेंस की फोकस दूरी पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "Muscles relax; focal length increases",
+      "Muscles contract; lens becomes thicker and focal length decreases",
+      "Muscles relax; focal length decreases",
+      "No change occurs"
+    ],
+    "options_hi": [
+      "पेशियाँ शिथिल होती हैं; फोकस दूरी बढ़ती है",
+      "पेशियाँ संकुचित होती हैं; लेंस मोटा होता है और फोकस दूरी घटती है",
+      "पेशियाँ शिथिल होती हैं; फोकस दूरी घटती है",
+      "कोई परिवर्तन नहीं होता"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Ciliary muscles contract to bulge (thicken) the eye lens, increasing its curvature and decreasing its focal length to focus nearby objects.",
+    "explanation_hi": "पास की वस्तु देखने पर पक्ष्माभी पेशियाँ सिकुड़कर लेंस को मोटा कर देती हैं, जिससे उसकी वक्रता बढ़ती है और फोकस दूरी घट जाती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why can a normal eye NOT see an object clearly when it is held closer than 25 cm (e.g., at 5 cm)?",
+    "question_hi": "सामान्य नेत्र 25 cm से कम दूरी (जैसे 5 cm) पर रखी वस्तु को स्पष्ट क्यों नहीं देख पाता?",
+    "options_en": [
+      "The pupil closes completely",
+      "Light does not reach the cornea",
+      "Focal length of the eye lens cannot be decreased below a certain minimum limit",
+      "The retina moves backwards"
+    ],
+    "options_hi": [
+      "पुतली पूरी तरह बंद हो जाती है",
+      "प्रकाश कॉर्निया तक नहीं पहुँचता",
+      "नेत्र लेंस की फोकस दूरी एक निश्चित न्यूनतम सीमा से कम नहीं की जा सकती",
+      "रेटिना पीछे खिसक जाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Ciliary muscles cannot contract beyond a limit, so the eye lens cannot decrease its focal length further below its minimum value.",
+    "explanation_hi": "पक्ष्माभी पेशियाँ एक सीमा से अधिक नहीं सिकुड़ सकतीं, इसलिए नेत्र लेंस की फोकस दूरी एक निश्चित सीमा से कम नहीं हो पाती।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the approximate power of accommodation of a normal young human eye (difference between maximum and minimum lens power)?",
+    "question_hi": "एक सामान्य युवा मानव नेत्र की समंजन क्षमता लगभग कितनी होती है?",
+    "options_en": [
+      "1 D",
+      "2 D",
+      "10 D",
+      "4 D"
+    ],
+    "options_hi": [
+      "1 D",
+      "2 D",
+      "10 D",
+      "4 D"
+    ],
+    "correct_index": 3,
+    "explanation_en": "When relaxed (for ∞), optical power is about +40 D (total eye ~60 D); at 25 cm near point, power increases by 1/0.25 m = +4 D.",
+    "explanation_hi": "सामान्य युवा नेत्र की समंजन क्षमता (न्यूनतम व अधिकतम क्षमता का अंतर) लगभग 4 डायोप्टर (4 D) होती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "If the distance between the eye lens and retina is roughly 2.5 cm, what is the focal length of the eye lens when viewing an object at infinity?",
+    "question_hi": "यदि नेत्र लेंस और रेटिना के बीच की दूरी लगभग 2.5 cm है, तो अनंत पर स्थित वस्तु को देखते समय नेत्र लेंस की फोकस दूरी क्या होगी?",
+    "options_en": [
+      "2.5 cm",
+      "25 cm",
+      "5.0 cm",
+      "Infinity"
+    ],
+    "options_hi": [
+      "2.5 cm",
+      "25 cm",
+      "5.0 cm",
+      "अनंत"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Parallel rays from infinity focus at the focal point, which must lie on the retina, so f = 2.5 cm.",
+    "explanation_hi": "अनंत से आने वाली समानांतर किरणें फोकस पर मिलती हैं, जो रेटिना पर है, अतः फोकस दूरी f = 2.5 cm होगी।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In the eye above (lens-retina distance v = 2.5 cm), what is the focal length of the eye lens when viewing an object at the near point (u = -25 cm)?",
+    "question_hi": "उपर्युक्त नेत्र (v = +2.5 cm) में निकट बिंदु (u = -25 cm) पर रखी वस्तु को देखते समय नेत्र लेंस की फोकस दूरी कितनी होगी?",
+    "options_en": [
+      "2.5 cm",
+      "25/11 cm (≈ 2.27 cm)",
+      "2.0 cm",
+      "5.0 cm"
+    ],
+    "options_hi": [
+      "2.5 cm",
+      "25/11 cm (≈ 2.27 cm)",
+      "2.0 cm",
+      "5.0 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Using 1/f = 1/v - 1/u = 1/2.5 - 1/(-25) = 10/25 + 1/25 = 11/25 ⇒ f = 25/11 ≈ 2.27 cm.",
+    "explanation_hi": "लेंस सूत्र 1/f = 1/2.5 - 1/(-25) = 11/25 ⇒ f = 25/11 ≈ 2.27 cm।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the eye defect called 'Cataract' (मोतियाबिंद)?",
+    "question_hi": "आँखों का 'मोतियाबिंद' (Cataract) रोग क्या होता है?",
+    "options_en": [
+      "Elongation of the eyeball",
+      "Absence of cone cells",
+      "The crystalline lens becomes milky and cloudy in old age",
+      "Excessive curvature of the cornea"
+    ],
+    "options_hi": [
+      "नेत्र गोलक का लंबा हो जाना",
+      "शंकु कोशिकाओं की कमी",
+      "वृद्धावस्था में क्रिस्टलीय लेंस का दूधिया तथा धुंधला हो जाना",
+      "कॉर्निया की वक्रता अत्यधिक बढ़ना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In cataract, the crystalline eye lens becomes milky and cloudy due to protein clumping, causing partial or complete loss of vision.",
+    "explanation_hi": "मोतियाबिंद में वृद्धावस्था में नेत्र का क्रिस्टलीय लेंस दूधिया व धुंधला हो जाता है, जिससे आंशिक या पूर्ण दृष्टि हानि होती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How can vision be restored in a person suffering from cataract?",
+    "question_hi": "मोतियाबिंद से पीड़ित व्यक्ति की दृष्टि कैसे वापस लाई जा सकती है?",
+    "options_en": [
+      "Using a concave spectacle lens",
+      "Using a convex spectacle lens",
+      "Using cylindrical glasses",
+      "Through cataract surgery (replacing the cloudy lens with an artificial IOL)"
+    ],
+    "options_hi": [
+      "अवतल चश्मे के लेंस से",
+      "उत्तल चश्मे के लेंस से",
+      "बेलनाकार चश्मे से",
+      "शल्य चिकित्सा (सर्जरी) द्वारा धुंधले लेंस को कृत्रिम लेंस से बदलकर"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Spectacles cannot clear a cloudy lens; cataract is cured by surgical removal of the opaque lens and implanting an intraocular lens.",
+    "explanation_hi": "चश्मे से धुंधलापन दूर नहीं होता; मोतियाबिंद की शल्य चिकित्सा द्वारा खराब लेंस हटाकर कृत्रिम लेंस लगाया जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How does the near point of an elderly person usually change compared to 25 cm?",
+    "question_hi": "वृद्धावस्था में किसी व्यक्ति का निकट बिंदु सामान्य 25 cm की तुलना में कैसे बदलता है?",
+    "options_en": [
+      "It recedes farther away beyond 25 cm",
+      "It comes closer to 5 cm",
+      "It remains fixed at 25 cm",
+      "It becomes zero"
+    ],
+    "options_hi": [
+      "25 cm से अधिक दूर हट जाता है",
+      "5 cm के करीब आ जाता है",
+      "25 cm पर स्थिर रहता है",
+      "शून्य हो जाता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "With age, flexibility of the eye lens decreases and ciliary muscles weaken, causing the near point to recede beyond 25 cm.",
+    "explanation_hi": "बढ़ती उम्र के साथ लेंस का लचीलापन घटता है और पक्ष्माभी पेशियाँ कमजोर होती हैं, जिससे निकट बिंदु 25 cm से दूर हट जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which statement is TRUE about the focal length of a normal human eye lens?",
+    "question_hi": "सामान्य मानव नेत्र लेंस की फोकस दूरी के बारे में कौन सा कथन सत्य है?",
+    "options_en": [
+      "It is fixed permanently at 25 cm",
+      "It varies within a small range (around 2.27 cm to 2.5 cm)",
+      "It can become infinite",
+      "It is negative"
+    ],
+    "options_hi": [
+      "यह स्थायी रूप से 25 cm होती है",
+      "यह एक सीमित परास (लगभग 2.27 cm से 2.5 cm) में बदलती है",
+      "यह अनंत हो सकती है",
+      "यह ऋणात्मक होती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The eye lens only needs to vary its focal length slightly (from ~2.5 cm for infinity to ~2.27 cm for 25 cm) to focus all objects.",
+    "explanation_hi": "मानव नेत्र लेंस की फोकस दूरी लगभग 2.27 cm से 2.5 cm के बीच बदलकर सभी दूरियों की वस्तुओं को फोकस कर लेती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "If the power of the eye lens increases when focusing on a nearby page, what happens to its focal length and radius of curvature?",
+    "question_hi": "पास के पृष्ठ पर फोकस करते समय यदि नेत्र लेंस की क्षमता बढ़ती है, तो उसकी फोकस दूरी और वक्रता त्रिज्या पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "Both increase",
+      "Both decrease",
+      "Focal length increases, curvature decreases",
+      "No change"
+    ],
+    "options_hi": [
+      "दोनों बढ़ते हैं",
+      "दोनों घटते हैं",
+      "फोकस दूरी बढ़ती है, वक्रता घटती है",
+      "कोई परिवर्तन नहीं होता"
+    ],
+    "correct_index": 1,
+    "explanation_en": "P = 1/f; higher power means smaller focal length, achieved by bulging the lens (smaller radius of curvature).",
+    "explanation_hi": "P = 1/f; क्षमता बढ़ने का अर्थ फोकस दूरी का घटना है, जो लेंस के मोटा होने (वक्रता त्रिज्या घटने) से होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why is it harmful to read a book while lying down in dim light or very close to the eyes?",
+    "question_hi": "कम रोशनी में या आँखों के बहुत पास किताब रखकर पढ़ना हानिकारक क्यों होता है?",
+    "options_en": [
+      "It causes colour blindness",
+      "It melts the cornea",
+      "It causes cataract immediately",
+      "It puts excessive strain on the ciliary muscles"
+    ],
+    "options_hi": [
+      "इससे वर्णांधता होती है",
+      "इससे कॉर्निया पिघल जाता है",
+      "इससे तुरंत मोतियाबिंद होता है",
+      "इससे पक्ष्माभी पेशियों पर अत्यधिक तनाव पड़ता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Reading too close forces ciliary muscles into maximum continuous contraction, causing eye strain and headaches.",
+    "explanation_hi": "बहुत पास से पढ़ने पर पक्ष्माभी पेशियों को लगातार अत्यधिक सिकुड़े रहना पड़ता है, जिससे आँखों में थकान व सिरदर्द होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In an eye model, if the lens becomes too stiff and loses all power of accommodation, the eye can only focus objects at:",
+    "question_hi": "यदि नेत्र लेंस पूरी तरह कठोर हो जाए और समंजन क्षमता समाप्त हो जाए, तो आँख केवल कहाँ स्थित वस्तु को स्पष्ट देख पाएगी?",
+    "options_en": [
+      "One fixed distance only",
+      "Every distance from 25 cm to infinity",
+      "Nowhere",
+      "Only behind the eye"
+    ],
+    "options_hi": [
+      "केवल एक निश्चित दूरी पर",
+      "25 cm से अनंत तक हर दूरी पर",
+      "कहीं भी नहीं",
+      "केवल आँख के पीछे"
+    ],
+    "correct_index": 0,
+    "explanation_en": "With a fixed focal length and fixed lens-to-retina distance v, only one value of u satisfies the lens formula.",
+    "explanation_hi": "निश्चित फोकस दूरी और निश्चित v होने पर लेंस सूत्र के अनुसार केवल एक ही निश्चित दूरी u की वस्तु स्पष्ट दिखेगी।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the power of the relaxed human eye (combining cornea + lens) with focal length ~2.5 cm?",
+    "question_hi": "लगभग 2.5 cm फोकस दूरी वाले शिथिल मानव नेत्र (कॉर्निया + लेंस) की कुल क्षमता कितनी होती है?",
+    "options_en": [
+      "+4 D",
+      "+40 D",
+      "+25 D",
+      "+100 D"
+    ],
+    "options_hi": [
+      "+4 D",
+      "+40 D",
+      "+25 D",
+      "+100 D"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Effective focal length f = 2.5 cm = 0.025 m, so total converging power P = 1 / 0.025 = +40 D (some textbooks quote ~+60 D for lens-in-humour).",
+    "explanation_hi": "प्रभावी फोकस दूरी f = 2.5 cm = 0.025 m होने पर कुल क्षमता P = 100 / 2.5 = +40 D होती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the main refractive structure responsible for about two-thirds of the eye's total bending of light?",
+    "question_hi": "आँख में प्रकाश को मोड़ने (अपवर्तन) के लगभग दो-तिहाई भाग के लिए मुख्य रूप से कौन जिम्मेदार है?",
+    "options_en": [
+      "Retina",
+      "Crystalline lens",
+      "Outer surface of the cornea",
+      "Vitreous humour"
+    ],
+    "options_hi": [
+      "रेटिना",
+      "क्रिस्टलीय लेंस",
+      "कॉर्निया की बाहरी सतह",
+      "काचाभ द्रव"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Because the largest refractive index jump occurs from air (1.00) to cornea (1.38), the cornea provides most of the refraction while the lens provides fine adjustment.",
+    "explanation_hi": "वायु (1.00) से कॉर्निया (1.38) में अपवर्तनांक का अंतर सर्वाधिक होने से अधिकांश अपवर्तन कॉर्निया की बाहरी सतह पर होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which statement correctly defines the 'far point' of an eye?",
+    "question_hi": "नेत्र के 'दूर बिंदु' की सही परिभाषा कौन सी है?",
+    "options_en": [
+      "The point behind the retina",
+      "The nearest point an eye can see",
+      "Always 25 cm",
+      "The farthest point up to which the eye can see objects clearly"
+    ],
+    "options_hi": [
+      "रेटिना के पीछे का बिंदु",
+      "वह निकटतम बिंदु जिसे आँख देख सके",
+      "सदैव 25 cm",
+      "वह अधिकतम दूरी का बिंदु जहाँ तक नेत्र वस्तुओं को स्पष्ट देख सकता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The far point is the farthest point up to which the eye can see objects distinctly; it is infinity for a normal eye.",
+    "explanation_hi": "वह दूरतम बिंदु जहाँ तक कोई नेत्र वस्तुओं को सुस्पष्ट देख सकता है, नेत्र का दूर बिंदु कहलाता है (सामान्य नेत्र के लिए अनंत)।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "A person with myopia (near-sightedness) can clearly see:",
+    "question_hi": "निकट दृष्टि दोष (मायोपिया) से पीड़ित व्यक्ति स्पष्ट रूप से देख सकता है:",
+    "options_en": [
+      "Distant objects clearly, but not nearby objects",
+      "Nearby objects clearly, but not distant objects",
+      "Neither nearby nor distant objects",
+      "Only objects at infinity"
+    ],
+    "options_hi": [
+      "दूर की वस्तुएँ स्पष्ट, पर पास की नहीं",
+      "पास की वस्तुएँ स्पष्ट, पर दूर की नहीं",
+      "न पास की न दूर की वस्तुएँ",
+      "केवल अनंत पर रखी वस्तुएँ"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In myopia (short-sightedness), nearby objects are clear while distant objects appear blurred.",
+    "explanation_hi": "निकट दृष्टि दोष में व्यक्ति निकट की वस्तुओं को तो स्पष्ट देख सकता है परंतु दूर की वस्तुओं को स्पष्ट नहीं देख पाता।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In a myopic eye, where is the image of a distant object formed?",
+    "question_hi": "निकट दृष्टि दोष (मायोपिया) युक्त नेत्र में किसी दूर की वस्तु का प्रतिबिंब कहाँ बनता है?",
+    "options_en": [
+      "On the retina",
+      "In front of the retina",
+      "Behind the retina",
+      "On the cornea"
+    ],
+    "options_hi": [
+      "रेटिना पर",
+      "रेटिना के सामने (पहले)",
+      "रेटिना के पीछे",
+      "कॉर्निया पर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In a myopic eye, rays from a distant object converge too strongly and focus in front of the retina.",
+    "explanation_hi": "निकट दृष्टि दोष में दूर की वस्तु से आने वाली किरणें रेटिना से पहले ही (रेटिना के सामने) फोकस हो जाती हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What are the two main causes of myopia?",
+    "question_hi": "निकट दृष्टि दोष (मायोपिया) के दो मुख्य कारण क्या हैं?",
+    "options_en": [
+      "Too low converging power and too short eyeball",
+      "Weak ciliary muscles and short eyeball",
+      "Excessive curvature of the eye lens and elongation of the eyeball",
+      "Cloudy lens and damage to optic nerve"
+    ],
+    "options_hi": [
+      "लेंस की क्षमता कम होना और नेत्र गोलक छोटा होना",
+      "कमजोर पक्ष्माभी पेशियाँ और छोटा नेत्र गोलक",
+      "नेत्र लेंस की वक्रता का अत्यधिक बढ़ना और नेत्र गोलक का लंबा हो जाना",
+      "धुंधला लेंस और दृक् तंत्रिका की क्षति"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Myopia arises from either excessive curvature (too small focal length) of the eye lens or elongation of the eyeball.",
+    "explanation_hi": "मायोपिया या तो नेत्र लेंस की वक्रता अत्यधिक बढ़ने (फोकस दूरी घटने) से या नेत्र गोलक के लंबा हो जाने से होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which type of lens is used to correct myopia (near-sightedness)?",
+    "question_hi": "निकट दृष्टि दोष (मायोपिया) को दूर करने के लिए किस प्रकार के लेंस का उपयोग किया जाता है?",
+    "options_en": [
+      "Convex lens",
+      "Cylindrical lens",
+      "Bifocal lens",
+      "Concave lens"
+    ],
+    "options_hi": [
+      "उत्तल लेंस",
+      "बेलनाकार लेंस",
+      "द्विफोकसी लेंस",
+      "अवतल लेंस"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A concave (diverging) lens of suitable power diverges parallel rays from infinity so they appear to come from the myopic eye's far point and focus on the retina.",
+    "explanation_hi": "उपयुक्त क्षमता का अवतल (अपसारी) लेंस दूर की किरणों को अपसरित करके उन्हें रेटिना पर फोकस कर देता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In a myopic eye, the far point shifts from infinity to:",
+    "question_hi": "निकट दृष्टि दोष युक्त नेत्र का दूर बिंदु अनंत से हटकर कहाँ आ जाता है?",
+    "options_en": [
+      "A finite distance nearer than infinity",
+      "Beyond infinity",
+      "Less than 25 cm only",
+      "Behind the retina"
+    ],
+    "options_hi": [
+      "अनंत से कम किसी निश्चित दूरी पर",
+      "अनंत से परे",
+      "केवल 25 cm से कम पर",
+      "रेटिना के पीछे"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Instead of infinity, a myopic eye has its far point at some finite distance (e.g., 80 cm or 2 m) in front of the eye.",
+    "explanation_hi": "निकट दृष्टि दोष में दूर बिंदु अनंत से खिसककर नेत्र के पास किसी निश्चित दूरी पर आ जाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "How does a concave lens help a myopic person see distant objects clearly?",
+    "question_hi": "अवतल लेंस निकट दृष्टि दोष वाले व्यक्ति को दूर की वस्तु स्पष्ट देखने में कैसे मदद करता है?",
+    "options_en": [
+      "It forms a real image on the cornea",
+      "It forms a virtual image of the distant object at the person's far point",
+      "It magnifies the object 10 times",
+      "It shortens the eyeball"
+    ],
+    "options_hi": [
+      "यह कॉर्निया पर वास्तविक प्रतिबिंब बनाता है",
+      "यह दूर की वस्तु का आभासी प्रतिबिंब व्यक्ति के दूर बिंदु पर बनाता है",
+      "यह वस्तु को 10 गुना बड़ा कर देता है",
+      "यह नेत्र गोलक को छोटा कर देता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The concave lens creates a virtual image of an object at infinity right at the eye's defective far point, which the eye can then focus onto the retina.",
+    "explanation_hi": "अवतल लेंस अनंत पर स्थित वस्तु का आभासी प्रतिबिंब व्यक्ति के दूर बिंदु पर बना देता है, जिसे नेत्र स्पष्ट देख लेता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "A myopic person has a far point at 80 cm in front of the eye. What is the focal length of the corrective lens required?",
+    "question_hi": "एक निकट दृष्टि दोष वाले व्यक्ति का दूर बिंदु नेत्र के सामने 80 cm पर है। दोष निवारण के लिए आवश्यक लेंस की फोकस दूरी क्या होगी?",
+    "options_en": [
+      "+80 cm",
+      "-40 cm",
+      "-80 cm",
+      "+40 cm"
+    ],
+    "options_hi": [
+      "+80 cm",
+      "-40 cm",
+      "-80 cm",
+      "+40 cm"
+    ],
+    "correct_index": 2,
+    "explanation_en": "For distant object u = -∞ and desired virtual image at far point v = -80 cm: 1/f = 1/(-80) - 1/(-∞) ⇒ f = -80 cm.",
+    "explanation_hi": "u = -∞ और v = -80 cm के लिए, लेंस सूत्र से 1/f = -1/80 ⇒ फोकस दूरी f = -80 cm (अवतल लेंस)।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the power of the corrective lens needed by a myopic person whose far point is 80 cm?",
+    "question_hi": "जिस निकट दृष्टि दोष वाले व्यक्ति का दूर बिंदु 80 cm है, उसे कितनी क्षमता के लेंस की आवश्यकता होगी?",
+    "options_en": [
+      "+1.25 D",
+      "+0.80 D",
+      "-0.80 D",
+      "-1.25 D"
+    ],
+    "options_hi": [
+      "+1.25 D",
+      "+0.80 D",
+      "-0.80 D",
+      "-1.25 D"
+    ],
+    "correct_index": 3,
+    "explanation_en": "f = -80 cm = -0.8 m. Power P = 1 / (-0.8) = -1.25 D.",
+    "explanation_hi": "f = -80 cm = -0.8 m। क्षमता P = 1 / (-0.8) = -1.25 D।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "A student cannot see objects beyond 2 m clearly. What type and power of lens should be prescribed?",
+    "question_hi": "एक छात्र 2 m से अधिक दूर की वस्तुओं को स्पष्ट नहीं देख सकता। उसे किस प्रकार और कितनी क्षमता का लेंस लगाना चाहिए?",
+    "options_en": [
+      "Concave, -0.5 D",
+      "Convex, +0.5 D",
+      "Concave, -2.0 D",
+      "Convex, +2.0 D"
+    ],
+    "options_hi": [
+      "अवतल, -0.5 D",
+      "उत्तल, +0.5 D",
+      "अवतल, -2.0 D",
+      "उत्तल, +2.0 D"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Far point = 2 m, so f = -2 m. Power P = 1 / (-2) = -0.5 D (concave lens).",
+    "explanation_hi": "दूर बिंदु 2 m है, अतः f = -2 m। क्षमता P = 1/(-2) = -0.5 D (अवतल लेंस)।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "A person wears spectacles of power -2.0 D for distant vision. What is his defect and far point without spectacles?",
+    "question_hi": "एक व्यक्ति दूर की वस्तु देखने के लिए -2.0 D क्षमता का चश्मा पहनता है। उसका दृष्टि दोष और बिना चश्मे के दूर बिंदु क्या है?",
+    "options_en": [
+      "Hypermetropia; 50 cm",
+      "Myopia; 50 cm",
+      "Myopia; 200 cm",
+      "Hypermetropia; 2 m"
+    ],
+    "options_hi": [
+      "दूर दृष्टि दोष; 50 cm",
+      "निकट दृष्टि दोष; 50 cm",
+      "निकट दृष्टि दोष; 200 cm",
+      "दूर दृष्टि दोष; 2 m"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Negative power (-2.0 D) indicates myopia. f = 1/(-2.0) = -0.5 m = -50 cm, so his far point is 50 cm.",
+    "explanation_hi": "ऋणात्मक क्षमता (-2.0 D) निकट दृष्टि दोष दर्शाती है। f = -0.5 m = -50 cm, अतः उसका दूर बिंदु 50 cm है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "A student sitting on the last bench cannot read the blackboard clearly, though she can read her book comfortably. She suffers from:",
+    "question_hi": "अंतिम बेंच पर बैठी एक छात्रा श्यामपट्ट (ब्लैकबोर्ड) को स्पष्ट नहीं पढ़ पाती, पर अपनी पुस्तक आसानी से पढ़ लेती है। उसे कौन सा दोष है?",
+    "options_en": [
+      "Hypermetropia",
+      "Cataract",
+      "Myopia",
+      "Presbyopia"
+    ],
+    "options_hi": [
+      "दूर दृष्टि दोष",
+      "मोतियाबिंद",
+      "निकट दृष्टि दोष (मायोपिया)",
+      "जरा-दूरदृष्टिता"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Inability to see distant objects (blackboard) while seeing nearby objects (book) clearly is myopia.",
+    "explanation_hi": "पास की पुस्तक स्पष्ट दिखना किंतु दूर का ब्लैकबोर्ड धुंधला दिखना निकट दृष्टि दोष (मायोपिया) है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If a person's far point is 1.2 m, what power of concave lens is needed to see distant objects clearly?",
+    "question_hi": "यदि किसी व्यक्ति का दूर बिंदु 1.2 m है, तो दूर की वस्तुओं को स्पष्ट देखने के लिए उसे कितनी क्षमता का अवतल लेंस चाहिए?",
+    "options_en": [
+      "-2.4 D",
+      "+0.83 D",
+      "-1.2 D",
+      "-0.83 D"
+    ],
+    "options_hi": [
+      "-2.4 D",
+      "+0.83 D",
+      "-1.2 D",
+      "-0.83 D"
+    ],
+    "correct_index": 3,
+    "explanation_en": "f = -1.2 m ⇒ P = 1 / (-1.2) = -5/6 D ≈ -0.83 D.",
+    "explanation_hi": "f = -1.2 m ⇒ P = 1 / (-1.2) ≈ -0.83 D।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the focal length of the corrective lens required if a myopic eye can see clearly only up to 40 cm?",
+    "question_hi": "यदि निकट दृष्टि दोष से पीड़ित आँख केवल 40 cm तक ही स्पष्ट देख पाती है, तो सुधार के लिए आवश्यक लेंस की फोकस दूरी क्या होगी?",
+    "options_en": [
+      "-40 cm",
+      "+40 cm",
+      "-20 cm",
+      "-80 cm"
+    ],
+    "options_hi": [
+      "-40 cm",
+      "+40 cm",
+      "-20 cm",
+      "-80 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "To focus infinity at v = -40 cm, focal length f = -40 cm (power = -2.5 D).",
+    "explanation_hi": "अनंत की वस्तु का प्रतिबिंब v = -40 cm पर बनाने के लिए f = -40 cm आवश्यक है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the power of the corrective lens for the above case (far point = 40 cm)?",
+    "question_hi": "उपर्युक्त स्थिति (दूर बिंदु = 40 cm) के लिए आवश्यक संशोधक लेंस की क्षमता क्या होगी?",
+    "options_en": [
+      "+2.5 D",
+      "-2.5 D",
+      "-4.0 D",
+      "-0.4 D"
+    ],
+    "options_hi": [
+      "+2.5 D",
+      "-2.5 D",
+      "-4.0 D",
+      "-0.4 D"
+    ],
+    "correct_index": 1,
+    "explanation_en": "f = -40 cm = -0.4 m. Power P = 1 / (-0.4) = -2.5 D.",
+    "explanation_hi": "f = -40 cm = -0.4 m। क्षमता P = 1 / (-0.4) = -2.5 D।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why does a myopic eye have excessive converging power?",
+    "question_hi": "निकट दृष्टि दोष युक्त नेत्र की अभिसारी क्षमता अत्यधिक क्यों होती है?",
+    "options_en": [
+      "Because its focal length is abnormally large",
+      "Because the pupil is too wide",
+      "Because the eye lens is too thick/curved, giving an abnormally short focal length",
+      "Because the retina is insensitive"
+    ],
+    "options_hi": [
+      "क्योंकि इसकी फोकस दूरी असामान्य रूप से बड़ी होती है",
+      "क्योंकि पुतली बहुत चौड़ी होती है",
+      "क्योंकि नेत्र लेंस अधिक मोटा/वक्र होता है जिससे फोकस दूरी कम हो जाती है",
+      "क्योंकि रेटिना असंवेदनशील होता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Greater curvature of the eye lens decreases its focal length, increasing converging power (P = 1/f) so rays focus ahead of the retina.",
+    "explanation_hi": "नेत्र लेंस की वक्रता बढ़ने से फोकस दूरी घटती है और अभिसारी क्षमता बढ़ जाती है, जिससे किरणें रेटिना से पहले ही मिल जाती हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Does a concave lens used for myopia affect the near point significantly if the person's eye has good accommodation?",
+    "question_hi": "यदि निकट दृष्टि दोष वाले व्यक्ति की समंजन क्षमता अच्छी है, तो क्या अवतल चश्मा लगाने पर वह पास की वस्तुएँ भी देख पाएगा?",
+    "options_en": [
+      "No, he becomes completely blind to nearby objects",
+      "Only in red light",
+      "Only if he uses a mirror",
+      "Yes, he can accommodate to see nearby objects clearly as well"
+    ],
+    "options_hi": [
+      "नहीं, वह पास की वस्तुओं को बिल्कुल नहीं देख पाएगा",
+      "केवल लाल प्रकाश में",
+      "केवल दर्पण के उपयोग से",
+      "हाँ, समंजन क्षमता से वह पास की वस्तुओं को भी स्पष्ट देख सकेगा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "With the concave lens, distant objects appear at the far point and nearby objects (25 cm) appear slightly closer, within the healthy accommodation range.",
+    "explanation_hi": "अवतल लेंस लगाने पर भी स्वस्थ समंजन क्षमता की सहायता से व्यक्ति पास की वस्तुओं को स्पष्ट देख सकता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If a person's far point is 5 m, what power of spectacles does he require?",
+    "question_hi": "यदि किसी व्यक्ति का दूर बिंदु 5 m है, तो उसे कितनी क्षमता के चश्मे की आवश्यकता होगी?",
+    "options_en": [
+      "-0.2 D",
+      "+0.2 D",
+      "-5.0 D",
+      "+5.0 D"
+    ],
+    "options_hi": [
+      "-0.2 D",
+      "+0.2 D",
+      "-5.0 D",
+      "+5.0 D"
+    ],
+    "correct_index": 0,
+    "explanation_en": "f = -5 m ⇒ P = 1 / (-5) = -0.2 D.",
+    "explanation_hi": "f = -5 m ⇒ क्षमता P = 1 / (-5) = -0.2 D।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which statement is INCORRECT regarding myopia?",
+    "question_hi": "निकट दृष्टि दोष (मायोपिया) के संदर्भ में कौन सा कथन असत्य है?",
+    "options_en": [
+      "Image of distant object forms in front of retina",
+      "Eyeball is shortened",
+      "Corrected by a concave lens",
+      "Far point is less than infinity"
+    ],
+    "options_hi": [
+      "दूर की वस्तु का प्रतिबिंब रेटिना के सामने बनता है",
+      "नेत्र गोलक छोटा हो जाता है",
+      "अवतल लेंस द्वारा ठीक किया जाता है",
+      "दूर बिंदु अनंत से कम हो जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In myopia, the eyeball gets elongated (not shortened); shortening of the eyeball causes hypermetropia.",
+    "explanation_hi": "निकट दृष्टि दोष में नेत्र गोलक लंबा हो जाता है (छोटा नहीं होता); छोटा होना दूर दृष्टि दोष का कारण है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "A myopic person can see clearly up to 1 m. What is the focal length of the lens needed to see an object at 4 m clearly?",
+    "question_hi": "एक निकट दृष्टि दोष वाला व्यक्ति 1 m तक स्पष्ट देख सकता है। 4 m पर रखी वस्तु को स्पष्ट देखने के लिए उसे किस फोकस दूरी के लेंस की आवश्यकता होगी?",
+    "options_en": [
+      "-4 m",
+      "+4/3 m",
+      "-4/3 m",
+      "-1 m"
+    ],
+    "options_hi": [
+      "-4 m",
+      "+4/3 m",
+      "-4/3 m",
+      "-1 m"
+    ],
+    "correct_index": 2,
+    "explanation_en": "u = -4 m, v = -1 m. 1/f = 1/v - 1/u = -1/1 - (-1/4) = -3/4 ⇒ f = -4/3 m (power = -0.75 D).",
+    "explanation_hi": "u = -4 m, v = -1 m। 1/f = -1 + 1/4 = -3/4 ⇒ f = -4/3 m।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why is a diverging lens chosen for myopia rather than a converging lens?",
+    "question_hi": "मायोपिया के सुधार के लिए अभिसारी लेंस के स्थान पर अपसारी लेंस क्यों चुना जाता है?",
+    "options_en": [
+      "Because diverging lenses magnify distant stars",
+      "Because diverging lenses are cheaper",
+      "Because converging lenses absorb blue light",
+      "Because a myopic eye already converges light too much and needs slight divergence before entering the eye"
+    ],
+    "options_hi": [
+      "क्योंकि अपसारी लेंस तारों को बड़ा करते हैं",
+      "क्योंकि अपसारी लेंस सस्ते होते हैं",
+      "क्योंकि अभिसारी लेंस नीला प्रकाश सोखते हैं",
+      "क्योंकि मायोपिक नेत्र पहले से ही किरणों को अधिक अभिसरित करता है, अतः पहले थोड़ा अपसरण आवश्यक है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A diverging (concave) lens slightly spreads the incoming rays so the over-converging myopic eye focuses them back onto the retina.",
+    "explanation_hi": "अपसारी (अवतल) लेंस आने वाली किरणों को थोड़ा फैला देता है ताकि अधिक अभिसारी नेत्र लेंस उन्हें ठीक रेटिना पर फोकस कर सके।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "A person suffering from hypermetropia (far-sightedness) can see:",
+    "question_hi": "दूर दृष्टि दोष (हाइपरमेट्रोपिया) से पीड़ित व्यक्ति देख सकता है:",
+    "options_en": [
+      "Distant objects clearly, nearby objects blurred",
+      "Nearby objects clearly, distant objects blurred",
+      "No objects at any distance",
+      "Only objects closer than 10 cm"
+    ],
+    "options_hi": [
+      "दूर की वस्तुएँ स्पष्ट, पास की धुंधली",
+      "पास की वस्तुएँ स्पष्ट, दूर की धुंधली",
+      "किसी भी दूरी की वस्तुएँ नहीं",
+      "केवल 10 cm से कम दूरी की वस्तुएँ"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In hypermetropia (long-sightedness), distant objects are seen clearly, whereas nearby objects appear indistinct.",
+    "explanation_hi": "दूर दृष्टि दोष में व्यक्ति दूर की वस्तुओं को स्पष्ट देख सकता है, परंतु पास रखी वस्तुओं को स्पष्ट नहीं देख पाता।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In a hypermetropic eye, where is the image of a nearby object (placed at 25 cm) focused?",
+    "question_hi": "दूर दृष्टि दोष (हाइपरमेट्रोपिया) वाले नेत्र में पास की वस्तु (25 cm पर) का प्रतिबिंब कहाँ बनता है?",
+    "options_en": [
+      "In front of the retina",
+      "Behind the retina",
+      "On the retina",
+      "At the blind spot"
+    ],
+    "options_hi": [
+      "रेटिना के सामने",
+      "रेटिना के पीछे",
+      "रेटिना पर",
+      "अंध बिंदु पर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Rays from a nearby object are not converged enough by the hypermetropic eye, so they would meet at a point behind the retina.",
+    "explanation_hi": "दूर दृष्टि दोष में पास की वस्तु से आने वाली किरणें पर्याप्त अभिसरित नहीं हो पातीं और रेटिना के पीछे फोकस होती हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What are the two main causes of hypermetropia?",
+    "question_hi": "दूर दृष्टि दोष (हाइपरमेट्रोपिया) के दो मुख्य कारण क्या हैं?",
+    "options_en": [
+      "Cloudy cornea or damaged optic nerve",
+      "Focal length is too short or eyeball is elongated",
+      "Focal length of eye lens is too long or eyeball has become too small",
+      "Lack of rods or cones"
+    ],
+    "options_hi": [
+      "कॉर्निया धुंधला होना या तंत्रिका क्षति",
+      "फोकस दूरी कम होना या नेत्र गोलक लंबा होना",
+      "नेत्र लेंस की फोकस दूरी अधिक हो जाना या नेत्र गोलक का छोटा हो जाना",
+      "शलाका या शंकु की कमी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Hypermetropia occurs when (i) the focal length of the eye lens is too long, or (ii) the eyeball has become too short.",
+    "explanation_hi": "दूर दृष्टि दोष तब होता है जब (i) नेत्र लेंस की फोकस दूरी अत्यधिक बढ़ जाए, या (ii) नेत्र गोलक छोटा हो जाए।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which type of lens is used to correct hypermetropia (far-sightedness)?",
+    "question_hi": "दूर दृष्टि दोष (हाइपरमेट्रोपिया) के निवारण के लिए किस लेंस का उपयोग किया जाता है?",
+    "options_en": [
+      "Concave lens",
+      "Plane glass",
+      "Cylindrical lens",
+      "Convex lens"
+    ],
+    "options_hi": [
+      "अवतल लेंस",
+      "समतल काँच",
+      "बेलनाकार लेंस",
+      "उत्तल लेंस"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A convex (converging) lens provides the additional focusing power needed to bring the image from behind the retina onto the retina.",
+    "explanation_hi": "उत्तल (अभिसारी) लेंस अतिरिक्त अभिसरण क्षमता प्रदान कर प्रतिबिंब को रेटिना पर केंद्रित कर देता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In a hypermetropic eye, the near point shifts from 25 cm to:",
+    "question_hi": "दूर दृष्टि दोष युक्त नेत्र का निकट बिंदु 25 cm से हटकर कहाँ चला जाता है?",
+    "options_en": [
+      "Farther away (> 25 cm)",
+      "Less than 25 cm",
+      "Infinity",
+      "0 cm"
+    ],
+    "options_hi": [
+      "25 cm से अधिक दूर",
+      "25 cm से कम दूरी पर",
+      "अनंत पर",
+      "0 cm पर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The near point of a hypermetropic person lies farther than the normal 25 cm (e.g., 50 cm, 75 cm, or 1 m).",
+    "explanation_hi": "दूर दृष्टि दोष वाले व्यक्ति का निकट बिंदु सामान्य 25 cm से दूर हटकर (जैसे 50 cm या 1 m पर) चला जाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "The near point of a hypermetropic eye is 1 m. What is the focal length of the convex lens needed so the person can read a book at 25 cm?",
+    "question_hi": "एक दूर दृष्टि दोष वाले नेत्र का निकट बिंदु 1 m है। 25 cm पर रखी पुस्तक पढ़ने के लिए आवश्यक उत्तल लेंस की फोकस दूरी क्या होगी?",
+    "options_en": [
+      "-33.3 cm",
+      "+33.3 cm",
+      "+100 cm",
+      "+25 cm"
+    ],
+    "options_hi": [
+      "-33.3 cm",
+      "+33.3 cm",
+      "+100 cm",
+      "+25 cm"
+    ],
+    "correct_index": 1,
+    "explanation_en": "u = -25 cm, v = -100 cm (1 m). 1/f = 1/v - 1/u = -1/100 - (-1/25) = (-1 + 4)/100 = +3/100 ⇒ f = +100/3 ≈ +33.3 cm.",
+    "explanation_hi": "u = -25 cm, v = -100 cm। 1/f = -1/100 + 1/25 = +3/100 ⇒ f = +100/3 ≈ +33.3 cm।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "For the hypermetropic eye above (near point = 1 m, reading at 25 cm), what is the power of the corrective convex lens?",
+    "question_hi": "उपर्युक्त दूर दृष्टि दोष (निकट बिंदु = 1 m, पठन दूरी = 25 cm) को ठीक करने के लिए आवश्यक लेंस की क्षमता क्या है?",
+    "options_en": [
+      "+1.0 D",
+      "-3.0 D",
+      "+3.0 D",
+      "+4.0 D"
+    ],
+    "options_hi": [
+      "+1.0 D",
+      "-3.0 D",
+      "+3.0 D",
+      "+4.0 D"
+    ],
+    "correct_index": 2,
+    "explanation_en": "f = +1/3 m, so Power P = 1 / f = +3.0 D.",
+    "explanation_hi": "f = +1/3 m, अतः लेंस की क्षमता P = 1 / f = +3.0 D।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "The near point of a hypermetropic person is 50 cm. Find the power of the lens required to see objects at 25 cm clearly.",
+    "question_hi": "एक दूर दृष्टि दोष वाले व्यक्ति का निकट बिंदु 50 cm है। 25 cm पर रखी वस्तु को स्पष्ट देखने के लिए कितनी क्षमता का लेंस चाहिए?",
+    "options_en": [
+      "+1.0 D",
+      "+4.0 D",
+      "-2.0 D",
+      "+2.0 D"
+    ],
+    "options_hi": [
+      "+1.0 D",
+      "+4.0 D",
+      "-2.0 D",
+      "+2.0 D"
+    ],
+    "correct_index": 3,
+    "explanation_en": "u = -0.25 m, v = -0.50 m. P = 1/f = 1/v - 1/u = 1/(-0.50) - 1/(-0.25) = -2 + 4 = +2.0 D.",
+    "explanation_hi": "u = -0.25 m, v = -0.50 m। P = 1/(-0.50) - 1/(-0.25) = -2 + 4 = +2.0 D।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "A person's near point is 75 cm. What focal length of convex lens is needed to read at 25 cm?",
+    "question_hi": "एक व्यक्ति का निकट बिंदु 75 cm है। 25 cm पर पढ़ने के लिए उसे किस फोकस दूरी का उत्तल लेंस चाहिए?",
+    "options_en": [
+      "+37.5 cm",
+      "-37.5 cm",
+      "+50 cm",
+      "+75 cm"
+    ],
+    "options_hi": [
+      "+37.5 cm",
+      "-37.5 cm",
+      "+50 cm",
+      "+75 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "u = -25 cm, v = -75 cm. 1/f = -1/75 + 1/25 = (-1 + 3)/75 = 2/75 ⇒ f = +37.5 cm (P ≈ +2.67 D).",
+    "explanation_hi": "u = -25 cm, v = -75 cm। 1/f = -1/75 + 1/25 = 2/75 ⇒ f = +37.5 cm।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "A person uses spectacles with a lens of power +1.5 D. Which eye defect does he have?",
+    "question_hi": "एक व्यक्ति +1.5 D क्षमता वाले लेंस का चश्मा पहनता है। उसे कौन सा दृष्टि दोष है?",
+    "options_en": [
+      "Myopia",
+      "Hypermetropia",
+      "Cataract",
+      "Astigmatism"
+    ],
+    "options_hi": [
+      "निकट दृष्टि दोष",
+      "दूर दृष्टि दोष (हाइपरमेट्रोपिया)",
+      "मोतियाबिंद",
+      "अबिंदुकता"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Positive power (+1.5 D) means a convex lens, which is prescribed for hypermetropia (or reading in presbyopia).",
+    "explanation_hi": "धनात्मक क्षमता (+1.5 D) उत्तल लेंस को दर्शाती है, जिसका उपयोग दूर दृष्टि दोष के सुधार के लिए किया जाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is 'Presbyopia' (जरा-दूरदृष्टिता)?",
+    "question_hi": "'जरा-दूरदृष्टिता' (Presbyopia) क्या है?",
+    "options_en": [
+      "A birth defect of the optic nerve",
+      "Inflammation of the cornea",
+      "Loss of accommodation power of the eye due to ageing",
+      "Inability to see red colour"
+    ],
+    "options_hi": [
+      "दृक् तंत्रिका का जन्मजात दोष",
+      "कॉर्निया की सूजन",
+      "वृद्धावस्था के कारण नेत्र की समंजन क्षमता कम हो जाना",
+      "लाल रंग न देख पाना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In old age, ciliary muscles weaken and the eye lens loses flexibility, reducing accommodation and causing difficulty in seeing nearby (and sometimes distant) objects.",
+    "explanation_hi": "बुढ़ापे में पक्ष्माभी पेशियों के दुर्बल होने व लेंस का लचीलापन घटने से नेत्र की समंजन क्षमता कम हो जाती है, जिसे जरा-दूरदृष्टिता कहते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which type of lens is prescribed when an elderly person suffers from BOTH myopia and hypermetropia (presbyopia)?",
+    "question_hi": "जब किसी वृद्ध व्यक्ति को निकट और दूर दोनों दृष्टि दोष (जरा-दूरदृष्टिता) हों, तो कौन सा लेंस दिया जाता है?",
+    "options_en": [
+      "Simple concave lens",
+      "Simple convex lens",
+      "Plane glass",
+      "Bifocal lens"
+    ],
+    "options_hi": [
+      "केवल अवतल लेंस",
+      "केवल उत्तल लेंस",
+      "समतल काँच",
+      "द्विफोकसी लेंस (Bifocal lens)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A bifocal lens contains two parts: upper concave portion for distant vision and lower convex portion for near reading.",
+    "explanation_hi": "द्विफोकसी लेंस में ऊपरी भाग अवतल लेंस (दूर देखने के लिए) और निचला भाग उत्तल लेंस (पास पढ़ने के लिए) होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In a common bifocal lens, which part is concave and which part is convex?",
+    "question_hi": "सामान्य द्विफोकसी लेंस (Bifocal lens) में कौन सा भाग अवतल और कौन सा भाग उत्तल होता है?",
+    "options_en": [
+      "Upper convex, lower concave",
+      "Upper concave, lower convex",
+      "Both halves convex",
+      "Left concave, right convex"
+    ],
+    "options_hi": [
+      "ऊपरी भाग उत्तल, निचला अवतल",
+      "ऊपरी भाग अवतल, निचला उत्तल",
+      "दोनों भाग उत्तल",
+      "बायाँ अवतल, दायाँ उत्तल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "We look straight/upwards for distant objects (upper concave part) and downwards while reading (lower convex part).",
+    "explanation_hi": "दूर देखने के लिए ऊपरी भाग (अवतल लेंस) और पढ़ने के लिए निचला भाग (उत्तल लेंस) प्रयोग होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which eye defect is caused by uneven curvature of the cornea or eye lens, making horizontal and vertical lines look differently focused?",
+    "question_hi": "कॉर्निया या नेत्र लेंस की असमान वक्रता के कारण होने वाला कौन सा दोष है जिसमें क्षैतिज व ऊर्ध्वाधर रेखाएँ एक साथ स्पष्ट नहीं दिखतीं?",
+    "options_en": [
+      "Myopia",
+      "Astigmatism",
+      "Hypermetropia",
+      "Cataract"
+    ],
+    "options_hi": [
+      "निकट दृष्टि दोष",
+      "अबिंदुकता (Astigmatism)",
+      "दूर दृष्टि दोष",
+      "मोतियाबिंद"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Astigmatism occurs when the cornea is not perfectly spherical, causing blurred vision at certain orientations.",
+    "explanation_hi": "अबिंदुकता में कॉर्निया पूर्णतः गोलीय नहीं रहता, जिससे अलग-अलग दिशाओं की रेखाएँ एक साथ फोकस नहीं हो पातीं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which type of lens is used to correct astigmatism?",
+    "question_hi": "अबिंदुकता (Astigmatism) दोष को दूर करने के लिए किस प्रकार के लेंस का उपयोग किया जाता है?",
+    "options_en": [
+      "Spherical convex lens",
+      "Spherical concave lens",
+      "Cylindrical lens",
+      "Plano-convex lens"
+    ],
+    "options_hi": [
+      "गोलीय उत्तल लेंस",
+      "गोलीय अवतल लेंस",
+      "बेलनाकार लेंस (Cylindrical lens)",
+      "समतलोत्तल लेंस"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Astigmatism is corrected using a cylindrical lens oriented to compensate for the asymmetric corneal curvature.",
+    "explanation_hi": "अबिंदुकता को ठीक करने के लिए उपयुक्त अक्ष वाले बेलनाकार लेंस का प्रयोग किया जाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why does a person with hypermetropia hold a newspaper far away from their eyes to read it?",
+    "question_hi": "दूर दृष्टि दोष वाला व्यक्ति अखबार पढ़ने के लिए उसे आँखों से दूर क्यों रखता है?",
+    "options_en": [
+      "To make the letters smaller",
+      "To prevent astigmatism",
+      "To reduce light intensity",
+      "Because his near point has receded beyond 25 cm"
+    ],
+    "options_hi": [
+      "अक्षरों को छोटा करने के लिए",
+      "अबिंदुकता से बचने के लिए",
+      "प्रकाश की तीव्रता कम करने के लिए",
+      "क्योंकि उसका निकट बिंदु 25 cm से अधिक दूर खिसक गया है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Since his near point is farther than 25 cm, holding the paper further away brings it beyond his near point so it can focus on the retina.",
+    "explanation_hi": "निकट बिंदु 25 cm से दूर हट जाने के कारण वह अखबार को दूर रखकर स्पष्ट देखने का प्रयास करता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "A person needs a lens of power -5.5 D for correcting his distant vision and +1.5 D for correcting his near vision. Find the focal length of the lens required for near vision.",
+    "question_hi": "एक व्यक्ति को अपनी दूर की दृष्टि सुधारने के लिए -5.5 D तथा पास की दृष्टि सुधारने के लिए +1.5 D क्षमता के लेंस की आवश्यकता है। पास की दृष्टि के लिए लेंस की फोकस दूरी ज्ञात करें।",
+    "options_en": [
+      "+66.7 cm",
+      "-18.2 cm",
+      "+150 cm",
+      "-66.7 cm"
+    ],
+    "options_hi": [
+      "+66.7 cm",
+      "-18.2 cm",
+      "+150 cm",
+      "-66.7 cm"
+    ],
+    "correct_index": 0,
+    "explanation_en": "For near vision, P = +1.5 D, so f = 1 / (+1.5) = +2/3 m ≈ +0.667 m = +66.7 cm.",
+    "explanation_hi": "पास की दृष्टि के लिए P = +1.5 D, अतः f = 1 / 1.5 = +0.667 m = +66.7 cm।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In the previous question, what is the focal length of the lens required for correcting distant vision (P = -5.5 D)?",
+    "question_hi": "पिछले प्रश्न में, दूर की दृष्टि सुधारने (P = -5.5 D) के लिए आवश्यक लेंस की फोकस दूरी कितनी होगी?",
+    "options_en": [
+      "+0.182 m (+18.2 cm)",
+      "-0.182 m (-18.2 cm)",
+      "-5.5 m",
+      "-0.55 m"
+    ],
+    "options_hi": [
+      "+0.182 m (+18.2 cm)",
+      "-0.182 m (-18.2 cm)",
+      "-5.5 m",
+      "-0.55 m"
+    ],
+    "correct_index": 1,
+    "explanation_en": "f = 1 / P = 1 / (-5.5) = -2/11 m ≈ -0.182 m = -18.2 cm.",
+    "explanation_hi": "f = 1 / (-5.5) = -2/11 m ≈ -0.182 m = -18.2 cm।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In hypermetropia, what kind of virtual image does the corrective convex lens form of an object placed at 25 cm?",
+    "question_hi": "दूर दृष्टि दोष में संशोधक उत्तल लेंस 25 cm पर रखी वस्तु का कैसा आभासी प्रतिबिंब बनाता है?",
+    "options_en": [
+      "Smaller and closer than 25 cm",
+      "Inverted and on the retina",
+      "Enlarged and farther away at the eye's actual near point",
+      "At infinity always"
+    ],
+    "options_hi": [
+      "छोटा और 25 cm से पास",
+      "उल्टा और रेटिना पर",
+      "बड़ा और आँख के वास्तविक निकट बिंदु पर अधिक दूरी पर",
+      "सदैव अनंत पर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The convex lens creates a virtual, erect, enlarged image of the 25 cm object at the person's receded near point (> 25 cm), which the eye focuses easily.",
+    "explanation_hi": "उत्तल लेंस 25 cm पर रखी वस्तु का सीधा व आभासी प्रतिबिंब व्यक्ति के खिसके हुए निकट बिंदु पर बना देता है, जिसे नेत्र आसानी से देख लेता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which pair correctly matches the eye defect with its corrective lens?",
+    "question_hi": "नेत्र दोष और उसके निवारक लेंस का सही मिलान कौन सा है?",
+    "options_en": [
+      "Myopia – Convex; Hypermetropia – Concave",
+      "Cataract – Concave; Myopia – Bifocal",
+      "Presbyopia – Cylindrical; Astigmatism – Bifocal",
+      "Myopia – Concave; Hypermetropia – Convex"
+    ],
+    "options_hi": [
+      "निकट दृष्टि – उत्तल; दूर दृष्टि – अवतल",
+      "मोतियाबिंद – अवतल; निकट दृष्टि – द्विफोकसी",
+      "जरा-दूरदृष्टिता – बेलनाकार; अबिंदुकता – द्विफोकसी",
+      "निकट दृष्टि – अवतल; दूर दृष्टि – उत्तल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Myopia is corrected by a concave lens, and hypermetropia is corrected by a convex lens.",
+    "explanation_hi": "निकट दृष्टि दोष को अवतल लेंस से और दूर दृष्टि दोष को उत्तल लेंस से दूर किया जाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How many rectangular lateral surfaces and triangular bases does a standard triangular glass prism have?",
+    "question_hi": "एक मानक त्रिभुजाकार काँच के प्रिज्म में कितने आयताकार पार्श्व पृष्ठ और कितने त्रिभुजाकार आधार होते हैं?",
+    "options_en": [
+      "3 rectangular, 2 triangular",
+      "2 rectangular, 3 triangular",
+      "4 rectangular, 1 triangular",
+      "3 rectangular, 3 triangular"
+    ],
+    "options_hi": [
+      "3 आयताकार, 2 त्रिभुजाकार",
+      "2 आयताकार, 3 त्रिभुजाकार",
+      "4 आयताकार, 1 त्रिभुजाकार",
+      "3 आयताकार, 3 त्रिभुजाकार"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A triangular glass prism consists of two triangular bases and three rectangular lateral surfaces inclined to each other.",
+    "explanation_hi": "एक त्रिभुजाकार प्रिज्म में दो त्रिभुजाकार आधार तथा तीन आयताकार पार्श्व पृष्ठ होते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The angle between the two inclined lateral refracting surfaces of a prism is called the:",
+    "question_hi": "प्रिज्म के दो झुके हुए पार्श्व अपवर्तक पृष्ठों के बीच के कोण को क्या कहते हैं?",
+    "options_en": [
+      "Angle of incidence",
+      "Angle of the prism",
+      "Angle of deviation",
+      "Critical angle"
+    ],
+    "options_hi": [
+      "आपतन कोण",
+      "प्रिज्म कोण (Angle of the prism)",
+      "विचलन कोण",
+      "क्रांतिक कोण"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The angle between the two refracting faces of a prism is known as the angle of the prism (A), commonly 60° for an equilateral prism.",
+    "explanation_hi": "प्रिज्म के दो अपवर्तक पृष्ठों के बीच के कोण को प्रिज्म कोण (A) कहते हैं (समबाहु प्रिज्म के लिए सामान्यतः 60°)।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In a prism, the angle between the incident ray (extended forward) and the emergent ray (extended backward) is called:",
+    "question_hi": "प्रिज्म में आगे बढ़ाई गई आपतित किरण और पीछे बढ़ाई गई निर्गत किरण के बीच के कोण को क्या कहते हैं?",
+    "options_en": [
+      "Angle of prism (A)",
+      "Angle of emergence (e)",
+      "Angle of deviation (D or δ)",
+      "Angle of refraction (r)"
+    ],
+    "options_hi": [
+      "प्रिज्म कोण (A)",
+      "निर्गत कोण (e)",
+      "विचलन कोण (D या δ)",
+      "अपवर्तन कोण (r)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The peculiar triangular shape of a prism makes the emergent ray bend at an angle to the incident ray; this angle is the angle of deviation.",
+    "explanation_hi": "प्रिज्म से गुजरने पर आपतित किरण और निर्गत किरण के बीच बना कोण विचलन कोण (δ) कहलाता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Towards which part of an upright triangular glass prism does a ray of light bend after passing through it?",
+    "question_hi": "सीधे रखे त्रिभुजाकार काँच के प्रिज्म से गुजरने के बाद प्रकाश किरण किस ओर मुड़ती है?",
+    "options_en": [
+      "Towards the apex (top)",
+      "Back towards the source",
+      "Remains undeviated",
+      "Towards the base of the prism"
+    ],
+    "options_hi": [
+      "शीर्ष (ऊपर) की ओर",
+      "स्रोत की ओर वापस",
+      "बिना मुड़े सीधी निकलती है",
+      "प्रिज्म के आधार की ओर"
+    ],
+    "correct_index": 3,
+    "explanation_en": "At the air-glass face light bends towards the normal (downwards toward base), and at the glass-air face it bends away from the normal (again toward the base).",
+    "explanation_hi": "दोनों अपवर्तक पृष्ठों पर अपवर्तन के कारण प्रकाश किरण दोनों बार प्रिज्म के आधार की ओर झुकती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why does a triangular glass prism produce a net deviation of light whereas a parallel-sided glass slab does not?",
+    "question_hi": "काँच के आयताकार स्लैब की तुलना में त्रिभुजाकार प्रिज्म प्रकाश में नेट विचलन क्यों उत्पन्न करता है?",
+    "options_en": [
+      "The two refracting faces of a prism are inclined at an angle, not parallel",
+      "Prism is made of plastic",
+      "Light cannot refract in a glass slab",
+      "Prism reflects light internally only"
+    ],
+    "options_hi": [
+      "प्रिज्म के दोनों अपवर्तक पृष्ठ समानांतर न होकर एक कोण पर झुके होते हैं",
+      "प्रिज्म प्लास्टिक का बना होता है",
+      "स्लैब में अपवर्तन नहीं होता",
+      "प्रिज्म केवल आंतरिक परावर्तन करता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In a glass slab, opposite faces are parallel so the two refractions cancel angular deviation; in a prism, inclined faces add up the bending.",
+    "explanation_hi": "काँच के स्लैब के विपरीत पृष्ठ समानांतर होते हैं जिससे विचलन शून्य हो जाता है, जबकि प्रिज्म के पृष्ठ झुके होने से किरण विचलित हो जाती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the exact geometric relation connecting angle of incidence (i), angle of emergence (e), angle of prism (A), and angle of deviation (D)?",
+    "question_hi": "आपतन कोण (i), निर्गत कोण (e), प्रिज्म कोण (A) तथा विचलन कोण (D) के बीच सही संबंध क्या है?",
+    "options_en": [
+      "i + A = e + D",
+      "i + e = A + D",
+      "i - e = A - D",
+      "A + e = i + D"
+    ],
+    "options_hi": [
+      "i + A = e + D",
+      "i + e = A + D",
+      "i - e = A - D",
+      "A + e = i + D"
+    ],
+    "correct_index": 1,
+    "explanation_en": "For any ray passing through a triangular prism, i + e = A + D (or D = i + e - A).",
+    "explanation_hi": "किसी प्रिज्म से गुजरने वाली किरण के लिए सदैव i + e = A + D (या D = i + e - A) संबंध सत्य होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In a glass prism experiment, if angle of prism A = 60°, angle of incidence i = 45°, and angle of emergence e = 55°, find the angle of deviation D.",
+    "question_hi": "प्रिज्म के प्रयोग में यदि प्रिज्म कोण A = 60°, आपतन कोण i = 45° और निर्गत कोण e = 55° हो, तो विचलन कोण D ज्ञात करें।",
+    "options_en": [
+      "30°",
+      "50°",
+      "40°",
+      "60°"
+    ],
+    "options_hi": [
+      "30°",
+      "50°",
+      "40°",
+      "60°"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Using i + e = A + D ⇒ D = i + e - A = 45° + 55° - 60° = 40°.",
+    "explanation_hi": "सूत्र i + e = A + D से, D = 45° + 55° - 60° = 40°।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In the condition of minimum deviation (Dₘ) through an equilateral prism (A = 60°), what is true about i and e?",
+    "question_hi": "समबाहु प्रिज्म (A = 60°) से न्यूनतम विचलन (Dₘ) की स्थिति में i और e के बारे में क्या सत्य है?",
+    "options_en": [
+      "i = 2e",
+      "e = 0°",
+      "i + e = 90°",
+      "i = e"
+    ],
+    "options_hi": [
+      "i = 2e",
+      "e = 0°",
+      "i + e = 90°",
+      "i = e"
+    ],
+    "correct_index": 3,
+    "explanation_en": "At minimum deviation, the light ray passes symmetrically through the prism, so angle of incidence equals angle of emergence (i = e) and r₁ = r₂.",
+    "explanation_hi": "न्यूनतम विचलन की स्थिति में प्रकाश किरण प्रिज्म से सममित रूप से गुजरती है, अतः i = e तथा r₁ = r₂ होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "During minimum deviation through a prism, how does the refracted ray inside the prism travel relative to the base?",
+    "question_hi": "प्रिज्म में न्यूनतम विचलन की अवस्था में प्रिज्म के भीतर अपवर्तित किरण आधार के सापेक्ष कैसे चलती है?",
+    "options_en": [
+      "Parallel to the base",
+      "Perpendicular to the base",
+      "At 45° to the base",
+      "Along the normal of the second face"
+    ],
+    "options_hi": [
+      "आधार के समानांतर",
+      "आधार के लंबवत",
+      "आधार से 45° पर",
+      "दूसरे पृष्ठ के अभिलंब के अनुदिश"
+    ],
+    "correct_index": 0,
+    "explanation_en": "For an equilateral/isosceles prism at minimum deviation, r₁ = r₂ = A/2, making the internal ray parallel to the base.",
+    "explanation_hi": "न्यूनतम विचलन की स्थिति में प्रिज्म के अंदर अपवर्तित किरण प्रिज्म के आधार के समानांतर हो जाती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If an equilateral prism (A = 60°) produces minimum deviation of 38°, what is the angle of incidence i?",
+    "question_hi": "यदि एक समबाहु प्रिज्म (A = 60°) 38° का न्यूनतम विचलन उत्पन्न करता है, तो आपतन कोण i कितना होगा?",
+    "options_en": [
+      "38°",
+      "49°",
+      "60°",
+      "98°"
+    ],
+    "options_hi": [
+      "38°",
+      "49°",
+      "60°",
+      "98°"
+    ],
+    "correct_index": 1,
+    "explanation_en": "At minimum deviation, i = e, so 2i = A + Dₘ = 60° + 38° = 98° ⇒ i = 49°.",
+    "explanation_hi": "न्यूनतम विचलन में i = e, अतः 2i = A + Dₘ = 60° + 38° = 98° ⇒ i = 49°।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "When light enters the first face of a glass prism from air, it bends:",
+    "question_hi": "जब प्रकाश वायु से काँच के प्रिज्म के पहले पृष्ठ में प्रवेश करता है, तो वह मुड़ता है:",
+    "options_en": [
+      "Away from the normal",
+      "Back into air",
+      "Towards the normal",
+      "Undeviated always"
+    ],
+    "options_hi": [
+      "अभिलंब से दूर",
+      "वायु में वापस",
+      "अभिलंब की ओर",
+      "सदैव बिना मुड़े"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Entering from rarer medium (air) into denser medium (glass), the ray bends towards the normal.",
+    "explanation_hi": "विरल माध्यम (वायु) से सघन माध्यम (काँच) में प्रवेश करने पर प्रकाश किरण अभिलंब की ओर मुड़ती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "When light exits the second face of a glass prism back into air, it bends:",
+    "question_hi": "जब प्रकाश काँच के प्रिज्म के दूसरे पृष्ठ से बाहर वायु में निकलता है, तो वह मुड़ता है:",
+    "options_en": [
+      "Towards the normal",
+      "Along the surface",
+      "Towards the apex",
+      "Away from the normal"
+    ],
+    "options_hi": [
+      "अभिलंब की ओर",
+      "सतह के अनुदिश",
+      "शीर्ष की ओर",
+      "अभिलंब से दूर"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Exiting from denser glass into rarer air, the ray bends away from the normal (which again points toward the prism base).",
+    "explanation_hi": "सघन काँच से विरल वायु में निकलते समय किरण अभिलंब से दूर (जो कि फिर से आधार की ओर ही है) मुड़ती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "How does the angle of deviation depend on the refractive index of the prism material?",
+    "question_hi": "प्रिज्म द्वारा उत्पन्न विचलन कोण प्रिज्म के पदार्थ के अपवर्तनांक पर कैसे निर्भर करता है?",
+    "options_en": [
+      "Higher refractive index gives greater deviation",
+      "Higher refractive index gives smaller deviation",
+      "Independent of refractive index",
+      "Deviation is always zero"
+    ],
+    "options_hi": [
+      "अधिक अपवर्तनांक पर विचलन अधिक होता है",
+      "अधिक अपवर्तनांक पर विचलन कम होता है",
+      "अपवर्तनांक पर निर्भर नहीं करता",
+      "विचलन सदैव शून्य होता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Greater optical density (higher refractive index n) bends light more strongly, increasing the angle of deviation.",
+    "explanation_hi": "पदार्थ का अपवर्तनांक जितना अधिक होता है, प्रकाश का मुड़ाव और विचलन कोण उतना ही अधिक होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What happens to the angle of deviation as the angle of incidence is gradually increased from a small value?",
+    "question_hi": "आपतन कोण को छोटे मान से धीरे-धीरे बढ़ाने पर विचलन कोण में क्या परिवर्तन होता है?",
+    "options_en": [
+      "It increases continuously",
+      "It first decreases to a minimum value and then increases",
+      "It decreases continuously",
+      "It remains constant"
+    ],
+    "options_hi": [
+      "लगातार बढ़ता है",
+      "पहले घटकर न्यूनतम मान तक पहुँचता है और फिर बढ़ता है",
+      "लगातार घटता है",
+      "स्थिर रहता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The D vs i curve is U-shaped: deviation first decreases, reaches a unique minimum Dₘ at i = e, and then rises again.",
+    "explanation_hi": "विचलन कोण पहले घटता है, एक न्यूनतम मान (Dₘ) पर पहुँचता है और फिर आपतन कोण बढ़ाने पर पुनः बढ़ता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "How does the angle of deviation depend on the angle of the prism A (for small angles)?",
+    "question_hi": "प्रिज्म कोण A बढ़ने पर (छोटे कोणों के लिए) विचलन कोण पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "Decreases",
+      "Becomes negative",
+      "Increases",
+      "Does not change"
+    ],
+    "options_hi": [
+      "घटता है",
+      "ऋणात्मक हो जाता है",
+      "बढ़ता है",
+      "नहीं बदलता"
+    ],
+    "correct_index": 2,
+    "explanation_en": "For thin prisms, D ≈ (n - 1)A, so a larger prism angle produces a larger deviation.",
+    "explanation_hi": "पतले प्रिज्म के लिए D ≈ (n - 1)A, अतः प्रिज्म कोण A बढ़ने पर विचलन कोण बढ़ता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In a prism, the sum of the two angles of refraction inside the prism (r₁ + r₂) equals:",
+    "question_hi": "प्रिज्म के भीतर दोनों अपवर्तन कोणों का योग (r₁ + r₂) किसके बराबर होता है?",
+    "options_en": [
+      "i + e",
+      "90°",
+      "Angle of deviation D",
+      "Angle of prism A"
+    ],
+    "options_hi": [
+      "i + e",
+      "90°",
+      "विचलन कोण D",
+      "प्रिज्म कोण A"
+    ],
+    "correct_index": 3,
+    "explanation_en": "By triangle geometry of normals inside the prism, r₁ + r₂ = A.",
+    "explanation_hi": "प्रिज्म के भीतर अभिलंबों की ज्यामिति से दोनों अपवर्तन कोणों का योग प्रिज्म कोण A के बराबर (r₁ + r₂ = A) होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If A = 60° and light is at minimum deviation inside a glass prism, what is each angle of refraction r₁ and r₂?",
+    "question_hi": "यदि समबाहु प्रिज्म (A = 60°) में न्यूनतम विचलन की स्थिति हो, तो अंदर के दोनों अपवर्तन कोण r₁ और r₂ कितने होंगे?",
+    "options_en": [
+      "30°",
+      "15°",
+      "45°",
+      "60°"
+    ],
+    "options_hi": [
+      "30°",
+      "15°",
+      "45°",
+      "60°"
+    ],
+    "correct_index": 0,
+    "explanation_en": "At minimum deviation, r₁ = r₂ = A/2 = 60°/2 = 30°.",
+    "explanation_hi": "न्यूनतम विचलन में r₁ = r₂ = A/2 = 60°/2 = 30° होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If a monochromatic yellow ray enters a glass prism, what happens on emerging?",
+    "question_hi": "यदि एकवर्णी (monochromatic) पीली प्रकाश किरण काँच के प्रिज्म में प्रवेश करे, तो बाहर निकलने पर क्या होगा?",
+    "options_en": [
+      "It splits into 7 colours",
+      "It bends towards the base without splitting into colours",
+      "It turns white",
+      "It stops inside the prism"
+    ],
+    "options_hi": [
+      "यह 7 रंगों में बँट जाएगी",
+      "यह रंगों में बँटे बिना केवल आधार की ओर मुड़ेगी (विचलित होगी)",
+      "यह श्वेत हो जाएगी",
+      "यह प्रिज्म में रुक जाएगी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Monochromatic light has a single wavelength, so it undergoes deviation without dispersion into multiple colours.",
+    "explanation_hi": "एकवर्णी प्रकाश में केवल एक तरंगदैर्ध्य होती है, अतः यह विभाजित हुए बिना केवल विचलित होती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which side of the prism is thicker?",
+    "question_hi": "त्रिभुजाकार प्रिज्म का कौन सा सिरा अधिक मोटा होता है?",
+    "options_en": [
+      "The apex (refracting edge)",
+      "The base",
+      "Both are equal",
+      "Only the middle"
+    ],
+    "options_hi": [
+      "शीर्ष (अपवर्तक कोर)",
+      "आधार (Base)",
+      "दोनों बराबर",
+      "केवल मध्य भाग"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A prism tapers from a broad base to a narrow apex; light bends towards the thicker base.",
+    "explanation_hi": "प्रिज्म का आधार चौड़ा व मोटा होता है और शीर्ष संकरा; प्रकाश सदैव मोटे आधार की ओर मुड़ता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why is the emergent ray drawn straight in air while changing direction twice at the prism surfaces?",
+    "question_hi": "प्रिज्म के बाहर वायु में निर्गत किरण सीधी क्यों चलती है, जबकि प्रिज्म की सतहों पर दिशा दो बार बदलती है?",
+    "options_en": [
+      "Gravity pulls it straight",
+      "Air blocks refraction",
+      "Light loses speed in air",
+      "Air is uniform and transparent"
+    ],
+    "options_hi": [
+      "गुरुत्व इसे सीधा खींचता है",
+      "वायु अपवर्तन रोकती है",
+      "वायु में चाल घटती है",
+      "वायु समांगी और पारदर्शी माध्यम है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Direction changes only at boundaries where refractive index changes; inside uniform glass or uniform air, light travels straight.",
+    "explanation_hi": "प्रकाश केवल दो माध्यमों की सीमा सतह पर मुड़ता है; समांगी माध्यम (वायु या काँच) के अंदर यह सीधी रेखा में चलता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "The splitting of white light into its constituent seven colours when passing through a glass prism is called:",
+    "question_hi": "काँच के प्रिज्म से गुजरने पर श्वेत प्रकाश का अपने सात अवयवी रंगों में विभक्त होने की घटना क्या कहलाती है?",
+    "options_en": [
+      "Dispersion",
+      "Reflection",
+      "Scattering",
+      "Diffraction"
+    ],
+    "options_hi": [
+      "वर्ण-विक्षेपण (Dispersion)",
+      "परावर्तन",
+      "प्रकीर्णन",
+      "विवर्तन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Dispersion is the separation of polychromatic white light into its component spectral colours by refraction.",
+    "explanation_hi": "श्वेत प्रकाश का प्रिज्म से गुजरकर अपने सात अवयवी रंगों में बँट जाना प्रकाश का वर्ण-विक्षेपण कहलाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "The band of seven coloured components obtained on a screen after dispersion of white light is called a:",
+    "question_hi": "श्वेत प्रकाश के वर्ण-विक्षेपण के बाद पर्दे पर प्राप्त सात रंगों की पट्टी को क्या कहते हैं?",
+    "options_en": [
+      "Shadow",
+      "Spectrum",
+      "Beam",
+      "Halo"
+    ],
+    "options_hi": [
+      "छाया",
+      "स्पेक्ट्रम (वर्णक्रम)",
+      "किरण-पुंज",
+      "प्रभामंडल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The ordered coloured band (VIBGYOR) formed on a screen is called the spectrum of white light.",
+    "explanation_hi": "पर्दे पर प्राप्त सात रंगों (बैंगनी से लाल) की इस रंगीन पट्टी को श्वेत प्रकाश का स्पेक्ट्रम (वर्णक्रम) कहते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the correct sequence of colours in the visible spectrum from bottom (most bent) to top (least bent) in an upright prism?",
+    "question_hi": "सीधे रखे प्रिज्म से प्राप्त स्पेक्ट्रम में नीचे (सर्वाधिक मुड़े) से ऊपर (सबसे कम मुड़े) तक रंगों का सही क्रम क्या है?",
+    "options_en": [
+      "ROYGBIV",
+      "BGYORIV",
+      "VIBGYOR",
+      "VIGBYOR"
+    ],
+    "options_hi": [
+      "लाल-नारंगी-पीला-हरा-नीला-जामुनी-बैंगनी",
+      "नीला-हरा-पीला-नारंगी-लाल-जामुनी-बैंगनी",
+      "बैंगनी-जामुनी-नीला-हरा-पीला-नारंगी-लाल (VIBGYOR)",
+      "बैंगनी-जामुनी-हरा-नीला-पीला-नारंगी-लाल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "From bottom to top (most deviated to least deviated), the colours are Violet, Indigo, Blue, Green, Yellow, Orange, Red (VIBGYOR).",
+    "explanation_hi": "नीचे से ऊपर की ओर रंगों का क्रम बैंगनी, जामुनी, नीला, हरा, पीला, नारंगी और लाल (बैजानीहपीनाला / VIBGYOR) होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which colour of white light bends (deviates) the MOST when passing through a glass prism?",
+    "question_hi": "काँच के प्रिज्म से गुजरने पर श्वेत प्रकाश का कौन सा रंग सबसे अधिक झुकता (विचलित होता) है?",
+    "options_en": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Violet"
+    ],
+    "options_hi": [
+      "लाल",
+      "पीला",
+      "हरा",
+      "बैंगनी"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Violet light has the shortest wavelength, faces the highest refractive index in glass, and therefore bends the most.",
+    "explanation_hi": "बैंगनी रंग की तरंगदैर्ध्य सबसे कम होने के कारण काँच में इसका अपवर्तनांक सर्वाधिक होता है, अतः यह सबसे अधिक मुड़ता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which colour of white light bends (deviates) the LEAST when passing through a glass prism?",
+    "question_hi": "काँच के प्रिज्म से गुजरने पर श्वेत प्रकाश का कौन सा रंग सबसे कम झुकता (विचलित होता) है?",
+    "options_en": [
+      "Red",
+      "Blue",
+      "Green",
+      "Violet"
+    ],
+    "options_hi": [
+      "लाल",
+      "नीला",
+      "हरा",
+      "बैंगनी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Red light has the longest wavelength in the visible spectrum, experiences the lowest refractive index in glass, and bends the least.",
+    "explanation_hi": "लाल रंग की तरंगदैर्ध्य सर्वाधिक होने के कारण काँच में इसका अपवर्तनांक सबसे कम होता है, अतः यह सबसे कम झुकता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the fundamental cause of dispersion of white light through a glass prism?",
+    "question_hi": "काँच के प्रिज्म से श्वेत प्रकाश के वर्ण-विक्षेपण का मूल कारण क्या है?",
+    "options_en": [
+      "The prism produces new colours inside glass",
+      "Different colours travel at different speeds in glass and refract at slightly different angles",
+      "Glass absorbs red light",
+      "Air reflects violet light"
+    ],
+    "options_hi": [
+      "प्रिज्म काँच के अंदर नए रंग बनाता है",
+      "काँच में विभिन्न रंगों के प्रकाश की चाल अलग-अलग होती है जिससे वे अलग-अलग कोणों पर अपवर्तित होते हैं",
+      "काँच लाल प्रकाश को सोख लेता है",
+      "वायु बैंगनी प्रकाश को परावर्तित करती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Because refractive index of glass varies with wavelength (higher for violet, lower for red), each colour bends by a different angle.",
+    "explanation_hi": "काँच में विभिन्न रंगों की चाल भिन्न-भिन्न होने से प्रत्येक रंग का अपवर्तनांक और विचलन कोण अलग-अलग होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which scientist first used a glass prism to obtain the spectrum of sunlight and proved white light consists of seven colours?",
+    "question_hi": "सूर्य के प्रकाश का स्पेक्ट्रम प्राप्त करने और श्वेत प्रकाश में सात रंग होने का प्रमाण देने के लिए सर्वप्रथम काँच के प्रिज्म का उपयोग किस वैज्ञानिक ने किया?",
+    "options_en": [
+      "Albert Einstein",
+      "Galileo Galilei",
+      "Isaac Newton",
+      "C. V. Raman"
+    ],
+    "options_hi": [
+      "अल्बर्ट आइंस्टीन",
+      "गैलीलियो गैलीली",
+      "आइजैक न्यूटन",
+      "सी. वी. रमन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Sir Isaac Newton demonstrated dispersion of sunlight through a prism and recombined the spectrum back into white light.",
+    "explanation_hi": "सर आइजैक न्यूटन ने सर्वप्रथम काँच के प्रिज्म से सूर्य के प्रकाश का स्पेक्ट्रम प्राप्त कर यह सिद्ध किया कि श्वेत प्रकाश सात रंगों से बना है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "How did Isaac Newton recombine the seven colours of the spectrum back into white light?",
+    "question_hi": "आइजैक न्यूटन ने स्पेक्ट्रम के सात रंगों को पुनः श्वेत प्रकाश में कैसे संयोजित किया?",
+    "options_en": [
+      "By heating the screen",
+      "By spinning a concave mirror",
+      "By passing the spectrum through water",
+      "By placing a second identical prism in an inverted position next to the first prism"
+    ],
+    "options_hi": [
+      "पर्दे को गर्म करके",
+      "अवतल दर्पण घुमाकर",
+      "स्पेक्ट्रम को पानी से गुजारकर",
+      "पहले प्रिज्म के पास एक दूसरा समान प्रिज्म उल्टी स्थिति में रखकर"
+    ],
+    "correct_index": 3,
+    "explanation_en": "An identical inverted second prism introduces equal and opposite dispersion, recombining the seven colours into an emerging beam of white light.",
+    "explanation_hi": "दूसरे समान प्रिज्म को उल्टा रखने पर विपरीत दिशा में विचलन होता है और सातों रंग पुनः मिलकर श्वेत प्रकाश बना देते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which colour in the visible spectrum has the LONGEST wavelength?",
+    "question_hi": "दृश्य प्रकाश के स्पेक्ट्रम में किस रंग की तरंगदैर्ध्य सबसे अधिक (लंबी) होती है?",
+    "options_en": [
+      "Red",
+      "Blue",
+      "Yellow",
+      "Violet"
+    ],
+    "options_hi": [
+      "लाल",
+      "नीला",
+      "पीला",
+      "बैंगनी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Red light has the longest visible wavelength (~700 nm), whereas violet has the shortest (~400 nm).",
+    "explanation_hi": "लाल रंग की तरंगदैर्ध्य दृश्य स्पेक्ट्रम में सर्वाधिक (लगभग 700 nm) होती है, जबकि बैंगनी की सबसे कम होती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which colour in the visible spectrum has the HIGHEST frequency?",
+    "question_hi": "दृश्य प्रकाश के स्पेक्ट्रम में किस रंग की आवृत्ति सर्वाधिक होती है?",
+    "options_en": [
+      "Red",
+      "Violet",
+      "Green",
+      "Orange"
+    ],
+    "options_hi": [
+      "लाल",
+      "बैंगनी",
+      "हरा",
+      "नारंगी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Since c = νλ, frequency ν is inversely proportional to wavelength λ; thus violet (shortest λ) has the highest frequency.",
+    "explanation_hi": "चूँकि c = νλ, सबसे कम तरंगदैर्ध्य वाले बैंगनी रंग की आवृत्ति सर्वाधिक होती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In VACUUM, how do the speeds of red and violet light compare?",
+    "question_hi": "निर्वात (Vacuum) में लाल और बैंगनी प्रकाश की चालों की तुलना कैसी होती है?",
+    "options_en": [
+      "Red travels faster than violet",
+      "Violet travels faster than red",
+      "Both travel at the exact same speed c",
+      "Violet stops in vacuum"
+    ],
+    "options_hi": [
+      "लाल प्रकाश बैंगनी से तेज चलता है",
+      "बैंगनी प्रकाश लाल से तेज चलता है",
+      "दोनों बिल्कुल समान चाल c से चलते हैं",
+      "बैंगनी निर्वात में रुक जाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In vacuum, all colours of electromagnetic radiation travel at the same speed c = 3 × 10⁸ m/s; dispersion occurs only in material media.",
+    "explanation_hi": "निर्वात में सभी रंगों का प्रकाश एक ही चाल (3 × 10⁸ m/s) से चलता है; चाल में अंतर केवल काँच या जल जैसे माध्यमों में आता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In GLASS, which colour of light travels the fastest?",
+    "question_hi": "काँच में किस रंग का प्रकाश सबसे तेज गति से चलता है?",
+    "options_en": [
+      "Violet",
+      "Indigo",
+      "Green",
+      "Red"
+    ],
+    "options_hi": [
+      "बैंगनी",
+      "जामुनी",
+      "हरा",
+      "लाल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Red light has the smallest refractive index in glass (v = c/n), so red light travels fastest inside glass.",
+    "explanation_hi": "काँच में लाल रंग का अपवर्तनांक सबसे कम होने के कारण लाल प्रकाश सबसे तेज चलता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why does a parallel-sided glass slab NOT show a visible spectrum on emergence even though dispersion occurs inside it?",
+    "question_hi": "काँच के आयताकार स्लैब के अंदर वर्ण-विक्षेपण होने के बावजूद बाहर निकलने पर स्पष्ट स्पेक्ट्रम क्यों नहीं दिखता?",
+    "options_en": [
+      "Rays of all colours emerge parallel to each other and overlap to re-form white light",
+      "White light reflects back",
+      "Glass slab absorbs all colours except white",
+      "Refraction does not happen in slabs"
+    ],
+    "options_hi": [
+      "सभी रंगों की किरणें बाहर निकलते समय एक-दूसरे के समानांतर होकर पुनः मिल जाती हैं",
+      "श्वेत प्रकाश वापस परावर्तित हो जाता है",
+      "स्लैब सभी रंग सोख लेता है",
+      "स्लैब में अपवर्तन नहीं होता"
+    ],
+    "correct_index": 0,
+    "explanation_en": "At the second parallel face, every colour exits parallel to the incident beam and overlaps, recombining into white light (except tiny coloured edges).",
+    "explanation_hi": "दूसरे समानांतर पृष्ठ से निकलने पर सभी रंगों की किरणें एक-दूसरे के समानांतर हो जाती हैं और मिलकर पुनः श्वेत प्रकाश बना देती हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which colour lies exactly in the middle of the seven VIBGYOR colours of a spectrum?",
+    "question_hi": "स्पेक्ट्रम के सात रंगों (VIBGYOR) के ठीक बीच में कौन सा रंग आता है?",
+    "options_en": [
+      "Yellow",
+      "Green",
+      "Blue",
+      "Orange"
+    ],
+    "options_hi": [
+      "पीला",
+      "हरा",
+      "नीला",
+      "नारंगी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In V-I-B-G-Y-O-R, Green (4th out of 7) lies in the middle; (yellow is often taken as mean colour optically due to eye sensitivity/average deviation).",
+    "explanation_hi": "V-I-B-G-Y-O-R क्रम में हरा रंग (चौथे स्थान पर) ठीक बीच में आता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the approximate wavelength range of visible light?",
+    "question_hi": "दृश्य प्रकाश की तरंगदैर्ध्य का परास लगभग कितना होता है?",
+    "options_en": [
+      "10 nm to 100 nm",
+      "1 mm to 10 mm",
+      "400 nm to 700 nm",
+      "1 m to 100 m"
+    ],
+    "options_hi": [
+      "10 nm से 100 nm",
+      "1 mm से 10 mm",
+      "400 nm से 700 nm",
+      "1 m से 100 m"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Human eyes are sensitive to electromagnetic wavelengths roughly from 400 nm (violet) to 700 nm (red).",
+    "explanation_hi": "मानव नेत्र लगभग 400 nm (बैंगनी) से 700 nm (लाल) तरंगदैर्ध्य तक के दृश्य प्रकाश को देख सकते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What happens when a beam of white light passes through a hollow prism filled with air?",
+    "question_hi": "जब श्वेत प्रकाश का पुंज वायु से भरे खोखले प्रिज्म से गुजरता है, तो क्या होता है?",
+    "options_en": [
+      "It produces a bright spectrum",
+      "It undergoes total reflection",
+      "It turns into green light",
+      "It neither deviates nor disperses significantly"
+    ],
+    "options_hi": [
+      "यह चमकदार स्पेक्ट्रम बनाता है",
+      "पूर्ण परावर्तन होता है",
+      "यह हरे प्रकाश में बदल जाता है",
+      "इसमें न तो विचलन होता है और न ही वर्ण-विक्षेपण"
+    ],
+    "correct_index": 3,
+    "explanation_en": "With air both inside and outside the thin glass walls, there is no net refraction or dispersion.",
+    "explanation_hi": "खोखले प्रिज्म के अंदर और बाहर दोनों तरफ वायु होने से कोई नेट अपवर्तन या वर्ण-विक्षेपण नहीं होता।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "If Newton's disc painted with the seven rainbow colours is rotated very fast, what colour does it appear?",
+    "question_hi": "इंद्रधनुष के सात रंगों से रंगी न्यूटन की चकती (Newton's disc) को तेजी से घुमाने पर वह किस रंग की दिखाई देती है?",
+    "options_en": [
+      "White (or off-white)",
+      "Grey",
+      "Black",
+      "Violet"
+    ],
+    "options_hi": [
+      "सफेद (श्वेत)",
+      "भूरा",
+      "काला",
+      "बैंगनी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Due to persistence of vision, the seven colours blend in the eye/brain and the spinning disc appears white.",
+    "explanation_hi": "दृष्टि निर्बंध के कारण घूमती हुई चकती के सातों रंग आँख में मिलकर श्वेत (सफेद) दिखाई देते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What does Newton's double-prism experiment prove?",
+    "question_hi": "न्यूटन का दो प्रिज्मों वाला प्रयोग क्या सिद्ध करता है?",
+    "options_en": [
+      "Prisms create colours out of nothing",
+      "Sunlight (white light) is made up of seven colours",
+      "Red light has higher frequency than blue",
+      "Light is a sound wave"
+    ],
+    "options_hi": [
+      "प्रिज्म शून्य से रंग उत्पन्न करते हैं",
+      "सूर्य का प्रकाश (श्वेत प्रकाश) सात रंगों से मिलकर बना है",
+      "लाल प्रकाश की आवृत्ति नीले से अधिक है",
+      "प्रकाश एक ध्वनि तरंग है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Splitting white light in one prism and recombining the exact same rays into white light in an inverted prism proves white light is a mixture of seven colours.",
+    "explanation_hi": "एक प्रिज्म द्वारा श्वेत प्रकाश को सात रंगों में बाँटना और उल्टे प्रिज्म द्वारा पुनः श्वेत प्रकाश बनाना सिद्ध करता है कि श्वेत प्रकाश सात रंगों का मिश्रण है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which term describes light consisting of a single wavelength or single colour?",
+    "question_hi": "एक ही तरंगदैर्ध्य या एक ही रंग वाले प्रकाश को क्या कहा जाता है?",
+    "options_en": [
+      "Polychromatic light",
+      "White light",
+      "Monochromatic light",
+      "Infrared light"
+    ],
+    "options_hi": [
+      "बहुवर्णी प्रकाश",
+      "श्वेत प्रकाश",
+      "एकवर्णी प्रकाश (Monochromatic light)",
+      "अवरक्त प्रकाश"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Light of a single wavelength/frequency (like sodium yellow light or laser light) is called monochromatic light.",
+    "explanation_hi": "केवल एक तरंगदैर्ध्य या रंग वाले प्रकाश को एकवर्णी प्रकाश कहते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In an inverted glass prism (apex pointing downwards), which colour appears at the TOP of the spectrum on the screen?",
+    "question_hi": "उल्टे रखे गए काँच के प्रिज्म (शीर्ष नीचे की ओर) से प्राप्त स्पेक्ट्रम में पर्दे पर सबसे ऊपर कौन सा रंग होगा?",
+    "options_en": [
+      "Red",
+      "Green",
+      "Yellow",
+      "Violet"
+    ],
+    "options_hi": [
+      "लाल",
+      "हरा",
+      "पीला",
+      "बैंगनी"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In an inverted prism, the base is at the top, so light bends upwards toward the base; violet bends the most and reaches the top.",
+    "explanation_hi": "उल्टे प्रिज्म में आधार ऊपर होता है; किरणें ऊपर आधार की ओर मुड़ती हैं और सर्वाधिक मुड़ने वाला बैंगनी रंग सबसे ऊपर आता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "A rainbow is a natural spectrum appearing in the sky after a rain shower. Which phenomena are involved in forming a rainbow?",
+    "question_hi": "वर्षा के बाद आकाश में दिखने वाला इंद्रधनुष एक प्राकृतिक स्पेक्ट्रम है। इंद्रधनुष बनने में कौन सी घटनाएँ शामिल होती हैं?",
+    "options_en": [
+      "Refraction, dispersion, and internal reflection",
+      "Reflection and scattering only",
+      "Diffraction and polarisation",
+      "Absorption and interference"
+    ],
+    "options_hi": [
+      "अपवर्तन, वर्ण-विक्षेपण तथा आंतरिक परावर्तन",
+      "केवल परावर्तन और प्रकीर्णन",
+      "विवर्तन और ध्रुवण",
+      "अवशोषण और व्यतिकरण"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Water droplets refract and disperse sunlight entering them, reflect it internally from the back, and refract it again on exiting.",
+    "explanation_hi": "जल की बूँदें सूर्य के प्रकाश का अपवर्तन और वर्ण-विक्षेपण करती हैं, फिर आंतरिक परावर्तन और बाहर निकलते समय पुनः अपवर्तन करती हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "During rainbow formation, tiny water droplets suspended in the atmosphere act like:",
+    "question_hi": "इंद्रधनुष के निर्माण के समय वायुमंडल में तैरती जल की सूक्ष्म बूँदें किसकी तरह कार्य करती हैं?",
+    "options_en": [
+      "Plane mirrors",
+      "Small prisms",
+      "Concave mirrors",
+      "Opaque obstacles"
+    ],
+    "options_hi": [
+      "समतल दर्पण",
+      "छोटे प्रिज्मों",
+      "अवतल दर्पण",
+      "अपारदर्शी अवरोध"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The suspended spherical raindrops act as tiny prisms that refract, disperse, and internally reflect sunlight.",
+    "explanation_hi": "वायुमंडल में निलंबित वर्षा की सूक्ष्म बूँदें छोटे प्रिज्मों की भाँति कार्य करती हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In which direction relative to the Sun is a rainbow always formed?",
+    "question_hi": "सूर्य की स्थिति के सापेक्ष इंद्रधनुष सदैव किस दिशा में बनता है?",
+    "options_en": [
+      "In the same direction as the Sun",
+      "Directly overhead at noon",
+      "Directly opposite to the Sun",
+      "Towards the north always"
+    ],
+    "options_hi": [
+      "सूर्य की ही दिशा में",
+      "दोपहर में ठीक सिर के ऊपर",
+      "सूर्य के ठीक विपरीत दिशा में",
+      "सदैव उत्तर दिशा में"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A rainbow is always formed in a direction opposite to that of the Sun (e.g., in the west in the morning, in the east in the evening).",
+    "explanation_hi": "इंद्रधनुष सदैव सूर्य के विपरीत दिशा में बनता है (सुबह पश्चिम में और शाम को पूर्व में)।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If you see a rainbow at 4:30 PM in the evening, in which direction are you facing?",
+    "question_hi": "यदि आप शाम 4:30 बजे इंद्रधनुष देख रहे हैं, तो आपका मुख किस दिशा में होगा?",
+    "options_en": [
+      "West",
+      "South",
+      "North",
+      "East"
+    ],
+    "options_hi": [
+      "पश्चिम",
+      "दक्षिण",
+      "उत्तर",
+      "पूर्व"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In the evening, the Sun is in the west, so the rainbow forms opposite to the Sun in the east.",
+    "explanation_hi": "शाम को सूर्य पश्चिम में होता है, अतः इंद्रधनुष विपरीत दिशा अर्थात् पूर्व में दिखाई देगा।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If you see a rainbow at 7:30 AM in the morning, in which direction does it appear?",
+    "question_hi": "यदि प्रातः 7:30 बजे इंद्रधनुष दिखाई दे, तो वह किस दिशा में होगा?",
+    "options_en": [
+      "West",
+      "East",
+      "South",
+      "North"
+    ],
+    "options_hi": [
+      "पश्चिम",
+      "पूर्व",
+      "दक्षिण",
+      "उत्तर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "In the morning, the Sun is in the east, so the rainbow appears opposite to it in the west.",
+    "explanation_hi": "प्रातःकाल सूर्य पूर्व में होता है, इसलिए इंद्रधनुष विपरीत दिशा (पश्चिम) में दिखाई देगा।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why is a rainbow NOT normally seen at noon?",
+    "question_hi": "दोपहर के समय सामान्यतः इंद्रधनुष क्यों नहीं दिखाई देता?",
+    "options_en": [
+      "There are no raindrops at noon",
+      "The Sun is nearly overhead, so any rainbow cone points downward toward the ground",
+      "Sunlight has no colours at noon",
+      "Air refractive index becomes 1 at noon"
+    ],
+    "options_hi": [
+      "दोपहर में बूँदें नहीं होतीं",
+      "सूर्य लगभग सिर के ऊपर होता है जिससे इंद्रधनुष का कोण पृथ्वी के नीचे की ओर चला जाता है",
+      "दोपहर में सूर्य के प्रकाश में रंग नहीं होते",
+      "दोपहर में वायु का अपवर्तनांक 1 हो जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Because a primary rainbow appears ~42° around the antisolar point, when the Sun is high above 42° altitude, the arc falls below the horizon.",
+    "explanation_hi": "दोपहर में सूर्य सिर के काफी ऊपर (42° से अधिक ऊँचाई पर) होने से इंद्रधनुष का चाप क्षितिज से नीचे चला जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In a primary rainbow, which colour is on the outer (top) arch and which is on the inner (bottom) arch?",
+    "question_hi": "प्राथमिक इंद्रधनुष में सबसे बाहरी (ऊपरी) चाप पर कौन सा रंग और सबसे भीतरी (निचले) चाप पर कौन सा रंग होता है?",
+    "options_en": [
+      "Outer Violet, Inner Red",
+      "Outer Green, Inner Blue",
+      "Outer Red, Inner Violet",
+      "Outer Yellow, Inner Red"
+    ],
+    "options_hi": [
+      "बाहर बैंगनी, अंदर लाल",
+      "बाहर हरा, अंदर नीला",
+      "बाहर लाल, अंदर बैंगनी",
+      "बाहर पीला, अंदर लाल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In a primary rainbow, red is on the outer edge (~42° from antisolar axis) and violet is on the inner edge (~40°).",
+    "explanation_hi": "प्राथमिक इंद्रधनुष में लाल रंग बाहरी किनारे पर तथा बैंगनी रंग भीतरी किनारे पर होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Where can you also observe a rainbow on a sunny day besides after rainfall?",
+    "question_hi": "वर्षा के अलावा किसी धूप वाले दिन आप इंद्रधनुष कहाँ देख सकते हैं?",
+    "options_en": [
+      "Inside a dark room",
+      "Under a mirror",
+      "Looking directly at a street lamp",
+      "Looking through a waterfall or water fountain with the Sun behind you"
+    ],
+    "options_hi": [
+      "अंधेरे कमरे में",
+      "दर्पण के नीचे",
+      "सीधे स्ट्रीट लाइट देखकर",
+      "सूर्य को अपनी पीठ के पीछे रखकर झरने या फव्वारे की फुहार में"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Fine water mist from a fountain or waterfall acts like raindrops when sunlight shines from behind the observer.",
+    "explanation_hi": "सूर्य को पीछे रखकर झरने या फव्वारे की जल-फुहार की ओर देखने पर भी इंद्रधनुष दिखाई देता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "At what stage inside a spherical raindrop does internal reflection take place during primary rainbow formation?",
+    "question_hi": "प्राथमिक इंद्रधनुष बनते समय गोलाकार वर्षा की बूँद के भीतर आंतरिक परावर्तन किस स्थान पर होता है?",
+    "options_en": [
+      "At the back (rear) inner surface of the raindrop",
+      "At the front surface facing the Sun",
+      "At the centre of the raindrop",
+      "Outside the raindrop"
+    ],
+    "options_hi": [
+      "बूँद की पिछली भीतरी सतह पर",
+      "सूर्य के सामने वाली बाहरी सतह पर",
+      "बूँद के केंद्र पर",
+      "बूँद के बाहर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sunlight enters the front of the raindrop (refracts & disperses), reflects internally off the back inner wall, and refracts out toward the observer.",
+    "explanation_hi": "प्रकाश बूँद के सामने से प्रवेश कर अपवर्तित होता है, पिछली भीतरी सतह से आंतरिक परावर्तित होता है और बाहर निकलकर प्रेक्षक तक पहुँचता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In the secondary (fainter outer) rainbow, how many internal reflections occur inside a raindrop?",
+    "question_hi": "द्वितीयक (बाहरी धुंधले) इंद्रधनुष में वर्षा की बूँद के भीतर कितनी बार आंतरिक परावर्तन होता है?",
+    "options_en": [
+      "Zero",
+      "Two",
+      "One",
+      "Three"
+    ],
+    "options_hi": [
+      "शून्य",
+      "दो",
+      "एक",
+      "तीन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A primary rainbow involves 1 internal reflection; a fainter secondary rainbow involves 2 internal reflections (reversing the colour order).",
+    "explanation_hi": "प्राथमिक इंद्रधनुष में 1 तथा द्वितीयक इंद्रधनुष में 2 बार आंतरिक परावर्तन होता है, जिससे रंगों का क्रम उलट जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the shape of a full rainbow when viewed from a high-flying airplane?",
+    "question_hi": "ऊँचाई पर उड़ते हुए हवाई जहाज से देखने पर पूरा इंद्रधनुष किस आकार का दिखाई देता है?",
+    "options_en": [
+      "A straight line",
+      "A triangle",
+      "A complete circle",
+      "A square"
+    ],
+    "options_hi": [
+      "एक सीधी रेखा",
+      "एक त्रिभुज",
+      "एक पूर्ण वृत्त",
+      "एक वर्ग"
+    ],
+    "correct_index": 2,
+    "explanation_en": "From the ground the horizon cuts off the lower half, making it an arc; from high altitude it appears as a full circle.",
+    "explanation_hi": "धरती से क्षितिज के कारण आधा भाग कट जाता है और वह अर्धवृत्ताकार दिखता है, पर हवाई जहाज से वह पूर्ण वृत्त जैसा दिखता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which condition is ESSENTIAL to see a rainbow in the sky?",
+    "question_hi": "आकाश में इंद्रधनुष देखने के लिए कौन सी शर्त अनिवार्य है?",
+    "options_en": [
+      "The Sun must be in front of the observer",
+      "The sky must be completely overcast with no sunlight",
+      "It must be midnight",
+      "The Sun must be shining behind the observer and raindrops in front"
+    ],
+    "options_hi": [
+      "सूर्य प्रेक्षक के सामने होना चाहिए",
+      "सूर्य का प्रकाश बिल्कुल न हो",
+      "मध्यरात्रि होनी चाहिए",
+      "सूर्य प्रेक्षक के पीछे चमक रहा हो और सामने वर्षा की बूँदें हों"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Both bright sunlight (behind the observer) and suspended water droplets (in front) are essential to form and see a rainbow.",
+    "explanation_hi": "इंद्रधनुष देखने के लिए प्रेक्षक के पीछे सूर्य की धूप और सामने वायुमंडल में वर्षा की बूँदों का होना आवश्यक है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How many total refractions occur at the surface of a raindrop when light forms a primary rainbow?",
+    "question_hi": "प्राथमिक इंद्रधनुष बनते समय एक वर्षा की बूँद की सतह पर कुल कितनी बार अपवर्तन होता है?",
+    "options_en": [
+      "Two (once entering, once exiting)",
+      "One",
+      "Three",
+      "Zero"
+    ],
+    "options_hi": [
+      "दो बार (प्रवेश और निकास पर)",
+      "एक बार",
+      "तीन बार",
+      "शून्य"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Light refracts when entering the droplet and refracts a second time when exiting after one internal reflection.",
+    "explanation_hi": "बूँद में प्रवेश करते समय तथा आंतरिक परावर्तन के बाद बाहर निकलते समय—कुल दो बार अपवर्तन होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why is a secondary rainbow much fainter than a primary rainbow?",
+    "question_hi": "द्वितीयक इंद्रधनुष प्राथमिक इंद्रधनुष की तुलना में अधिक धुंधला क्यों होता है?",
+    "options_en": [
+      "Because light travels slower in it",
+      "Because extra light is lost at the second internal reflection",
+      "Because it has only 3 colours",
+      "Because it forms at night"
+    ],
+    "options_hi": [
+      "क्योंकि इसमें प्रकाश धीमा चलता है",
+      "क्योंकि दूसरे आंतरिक परावर्तन पर अतिरिक्त प्रकाश बाहर निकलकर नष्ट हो जाता है",
+      "क्योंकि इसमें केवल 3 रंग होते हैं",
+      "क्योंकि यह रात में बनता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "At each internal reflection, part of the light escapes out of the droplet instead of reflecting, so two internal reflections leave much less intensity.",
+    "explanation_hi": "प्रत्येक आंतरिक परावर्तन पर कुछ प्रकाश बूँद से बाहर निकल जाता है, अतः दो बार परावर्तन होने से तीव्रता कम हो जाती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which natural phenomenon proves that sunlight is polychromatic?",
+    "question_hi": "कौन सी प्राकृतिक घटना यह प्रमाणित करती है कि सूर्य का प्रकाश बहुवर्णी (अनेक रंगों का मिश्रण) है?",
+    "options_en": [
+      "Formation of shadows",
+      "Reflection from a lake",
+      "Formation of a rainbow",
+      "Twinkling of stars"
+    ],
+    "options_hi": [
+      "छाया का बनना",
+      "झील से परावर्तन",
+      "इंद्रधनुष का बनना",
+      "तारों का टिमटिमाना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Rainbow formation splits sunlight into its constituent colours, demonstrating that white sunlight is polychromatic.",
+    "explanation_hi": "इंद्रधनुष का बनना सूर्य के प्रकाश को उसके अवयवी रंगों में विभाजित कर यह सिद्ध करता है कि सूर्य का प्रकाश बहुवर्णी है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the order of colours from outer edge to inner edge in a SECONDARY rainbow?",
+    "question_hi": "द्वितीयक इंद्रधनुष में बाहरी किनारे से भीतरी किनारे की ओर रंगों का क्रम क्या होता है?",
+    "options_en": [
+      "Red outer, Violet inner",
+      "Yellow outer, Green inner",
+      "Green outer, Blue inner",
+      "Violet outer, Red inner"
+    ],
+    "options_hi": [
+      "बाहर लाल, अंदर बैंगनी",
+      "बाहर पीला, अंदर हरा",
+      "बाहर हरा, अंदर नीला",
+      "बाहर बैंगनी, अंदर लाल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Due to two internal reflections, the colour order in a secondary rainbow is reversed: violet on the outside and red on the inside.",
+    "explanation_hi": "दो बार आंतरिक परावर्तन के कारण द्वितीयक इंद्रधनुष में रंगों का क्रम उलट जाता है: बाहर बैंगनी और अंदर लाल।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why is no rainbow seen on the Moon even if astronauts spray water droplets?",
+    "question_hi": "चाँद पर अंतरिक्ष यात्री पानी की फुहार छोड़ें तब भी वहाँ प्राकृतिक वर्षा का इंद्रधनुष नहीं दिखता; वास्तव में चंद्रमा पर प्राकृतिक इंद्रधनुष क्यों नहीं बनता?",
+    "options_en": [
+      "The Moon has no atmosphere or liquid water rainclouds",
+      "Sunlight doesn't reach the Moon",
+      "Moon's gravity bends light away",
+      "Moonlight is monochromatic"
+    ],
+    "options_hi": [
+      "चंद्रमा पर वायुमंडल और प्राकृतिक वर्षा की बूँदें नहीं हैं",
+      "सूर्य का प्रकाश चंद्रमा तक नहीं पहुँचता",
+      "चंद्रमा का गुरुत्व प्रकाश को मोड़ देता है",
+      "चाँद पर प्रकाश एकवर्णी है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Without an atmosphere, clouds, or rain on the Moon, natural rainbows cannot form.",
+    "explanation_hi": "चंद्रमा पर वायुमंडल और वर्षा की बूँदें न होने के कारण वहाँ प्राकृतिक इंद्रधनुष नहीं बन सकता।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "A student asks whether the rainbow is a physical object located at a fixed distance in the sky. Which answer is correct?",
+    "question_hi": "क्या इंद्रधनुष आकाश में किसी निश्चित दूरी पर स्थित कोई भौतिक वस्तु है? सही उत्तर क्या है?",
+    "options_en": [
+      "Yes, it hangs at 1 km height",
+      "No, it is an optical phenomenon viewed along specific angles relative to the Sun",
+      "Yes, it touches the ground physically",
+      "Yes, it is made of solid ice"
+    ],
+    "options_hi": [
+      "हाँ, यह 1 km ऊँचाई पर लटका रहता है",
+      "नहीं, यह सूर्य के सापेक्ष विशेष कोणों पर दिखने वाली एक प्रकाशिक घटना है",
+      "हाँ, यह जमीन को छूता है",
+      "हाँ, यह ठोस बर्फ का बना होता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A rainbow has no physical location; each observer sees light refracted from a different set of droplets along a 40°–42° cone.",
+    "explanation_hi": "इंद्रधनुष किसी निश्चित स्थान पर स्थित भौतिक वस्तु नहीं है; यह सूर्य के सापेक्ष विशेष कोणों पर दिखने वाली प्रकाशिक घटना है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which ray path happens FIRST when sunlight strikes a suspended raindrop to create a rainbow?",
+    "question_hi": "इंद्रधनुष बनाने के लिए जब सूर्य का प्रकाश हवा में लटकी बूँद से टकराता है, तो सबसे पहले कौन सी घटना होती है?",
+    "options_en": [
+      "Internal reflection",
+      "Diffraction",
+      "Refraction and dispersion as light enters from air into water",
+      "Polarisation"
+    ],
+    "options_hi": [
+      "आंतरिक परावर्तन",
+      "विवर्तन",
+      "वायु से जल में प्रवेश करते समय अपवर्तन और वर्ण-विक्षेपण",
+      "ध्रुवण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "First, sunlight enters the water droplet and undergoes refraction along with dispersion into spectral colours.",
+    "explanation_hi": "सबसे पहले सूर्य का प्रकाश वायु से जल की बूँद में प्रवेश करते समय अपवर्तित और वर्ण-विक्षेपित होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "When sunlight falls on a soap bubble, colourful bands appear mainly due to thin-film interference, whereas a rainbow in rain droplets is due to:",
+    "question_hi": "साबुन के बुलबुले पर रंग व्यतिकरण के कारण दिखते हैं, जबकि वर्षा की बूँदों में इंद्रधनुष किसके कारण बनता है?",
+    "options_en": [
+      "Absorption",
+      "Scattering only",
+      "Magnetism",
+      "Dispersion, refraction, and internal reflection"
+    ],
+    "options_hi": [
+      "अवशोषण",
+      "केवल प्रकीर्णन",
+      "चुंबकत्व",
+      "वर्ण-विक्षेपण, अपवर्तन और आंतरिक परावर्तन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Unlike soap-film interference, a rainbow results from geometric refraction, dispersion, and internal reflection inside raindrops.",
+    "explanation_hi": "इंद्रधनुष का निर्माण वर्षा की बूँदों में अपवर्तन, वर्ण-विक्षेपण और आंतरिक परावर्तन द्वारा होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "The twinkling of stars is caused by:",
+    "question_hi": "तारों का टिमटिमाना किस घटना के कारण होता है?",
+    "options_en": [
+      "Atmospheric refraction of starlight through varying air layers",
+      "Dispersion of starlight by water droplets",
+      "Total internal reflection in space",
+      "Scattering by the Moon"
+    ],
+    "options_hi": [
+      "वायुमंडल की परिवर्ती परतों से तारों के प्रकाश का वायुमंडलीय अपवर्तन",
+      "जल की बूँदों द्वारा वर्ण-विक्षेपण",
+      "अंतरिक्ष में पूर्ण आंतरिक परावर्तन",
+      "चंद्रमा द्वारा प्रकीर्णन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Continuous changes in the refractive index of Earth's turbulent atmospheric layers cause the apparent position and brightness of a star to fluctuate.",
+    "explanation_hi": "पृथ्वी के वायुमंडल की बदलती परतों के अपवर्तनांक में निरंतर परिवर्तन के कारण तारों से आने वाला प्रकाश अपवर्तित होकर घटता-बढ़ता रहता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why do planets NOT twinkle like stars?",
+    "question_hi": "ग्रह तारों की भाँति क्यों नहीं टिमटिमाते?",
+    "options_en": [
+      "Planets emit their own steady light",
+      "Planets are much closer to Earth and act as extended sources (collection of many point sources)",
+      "Planets are outside the reach of atmospheric refraction",
+      "Planets are bigger than stars"
+    ],
+    "options_hi": [
+      "ग्रह अपना स्वयं का स्थिर प्रकाश उत्सर्जित करते हैं",
+      "ग्रह पृथ्वी के बहुत पास हैं और विस्तृत स्रोत (अनेक बिंदु स्रोतों का समूह) की तरह कार्य करते हैं",
+      "ग्रहों पर वायुमंडलीय अपवर्तन नहीं होता",
+      "ग्रह तारों से बड़े होते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Planets appear as small discs made of many point-sized sources; fluctuations from individual points average out to zero, giving steady brightness.",
+    "explanation_hi": "ग्रह पृथ्वी के निकट होने से विस्तृत स्रोत जैसे दिखते हैं; उनके विभिन्न बिंदु स्रोतों से आने वाले प्रकाश के विचलन का औसत प्रभाव शून्य हो जाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Due to atmospheric refraction, a star appears slightly ______ than its actual position when viewed near the horizon.",
+    "question_hi": "वायुमंडलीय अपवर्तन के कारण क्षितिज के निकट देखने पर कोई तारा अपनी वास्तविक स्थिति से थोड़ा ______ दिखाई देता है।",
+    "options_en": [
+      "Lower",
+      "Smaller",
+      "Higher",
+      "Closer to Earth"
+    ],
+    "options_hi": [
+      "नीचा",
+      "छोटा",
+      "ऊँचा",
+      "पृथ्वी के अधिक पास"
+    ],
+    "correct_index": 2,
+    "explanation_en": "As starlight enters denser lower layers of the atmosphere, it bends progressively towards the normal, making the star appear higher than it actually is.",
+    "explanation_hi": "ऊपर से नीचे आने पर वायुमंडल सघन होता जाता है, जिससे तारे का प्रकाश अभिलंब की ओर मुड़ता है और तारा वास्तविक स्थिति से कुछ ऊँचा प्रतीत होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How much earlier is the Sun visible to us before actual sunrise due to atmospheric refraction?",
+    "question_hi": "वायुमंडलीय अपवर्तन के कारण सूर्य हमें वास्तविक सूर्योदय से लगभग कितने समय पहले दिखाई देने लगता है?",
+    "options_en": [
+      "About 2 seconds",
+      "About 1 hour",
+      "About 15 minutes",
+      "About 2 minutes"
+    ],
+    "options_hi": [
+      "लगभग 2 सेकंड",
+      "लगभग 1 घंटा",
+      "लगभग 15 मिनट",
+      "लगभग 2 मिनट"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Atmospheric refraction bends sunlight around the horizon, making the Sun visible about 2 minutes before it geometrically crosses the horizon.",
+    "explanation_hi": "वायुमंडलीय अपवर्तन के कारण सूर्य क्षितिज से ऊपर आने के वास्तविक समय से लगभग 2 मिनट पहले ही दिखाई देने लगता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How much longer does the Sun remain visible after actual sunset due to atmospheric refraction?",
+    "question_hi": "वायुमंडलीय अपवर्तन के कारण वास्तविक सूर्यास्त के लगभग कितने समय बाद तक सूर्य दिखाई देता रहता है?",
+    "options_en": [
+      "About 2 minutes",
+      "About 10 minutes",
+      "About 30 seconds",
+      "About 30 minutes"
+    ],
+    "options_hi": [
+      "लगभग 2 मिनट",
+      "लगभग 10 मिनट",
+      "लगभग 30 सेकंड",
+      "लगभग 30 मिनट"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Just as sunrise appears ~2 minutes early, sunset appears ~2 minutes delayed because of atmospheric bending of light.",
+    "explanation_hi": "वायुमंडलीय अपवर्तन के कारण वास्तविक सूर्यास्त के लगभग 2 मिनट बाद तक भी सूर्य हमें दिखाई देता रहता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "By roughly how much is the total length of a day increased due to advance sunrise and delayed sunset?",
+    "question_hi": "अग्रिम सूर्योदय और विलंबित सूर्यास्त के कारण दिन की कुल अवधि लगभग कितनी बढ़ जाती है?",
+    "options_en": [
+      "2 minutes",
+      "4 minutes",
+      "8 minutes",
+      "24 minutes"
+    ],
+    "options_hi": [
+      "2 मिनट",
+      "4 मिनट",
+      "8 मिनट",
+      "24 मिनट"
+    ],
+    "correct_index": 1,
+    "explanation_en": "2 minutes earlier at sunrise + 2 minutes later at sunset increases the apparent duration of daylight by about 4 minutes.",
+    "explanation_hi": "सूर्योदय 2 मिनट पहले और सूर्यास्त 2 मिनट बाद होने से दिन की कुल लंबाई लगभग 4 मिनट बढ़ जाती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why does the Sun's disc appear slightly flattened (oval) at sunrise and sunset?",
+    "question_hi": "सूर्योदय और सूर्यास्त के समय सूर्य की आकृति थोड़ी चपटी (अंडाकार) क्यों दिखाई देती है?",
+    "options_en": [
+      "Due to Earth's rotation",
+      "Due to scattering of blue light",
+      "Due to unequal atmospheric refraction of light from the lower and upper edges of the Sun",
+      "Due to solar eclipses"
+    ],
+    "options_hi": [
+      "पृथ्वी के घूर्णन के कारण",
+      "नीले प्रकाश के प्रकीर्णन के कारण",
+      "सूर्य के निचले और ऊपरी किनारों से आने वाले प्रकाश के असमान वायुमंडलीय अपवर्तन के कारण",
+      "सूर्य ग्रहण के कारण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Light from the lower edge passes through denser air closer to the horizon and refracts upward more than light from the upper edge, flattening the disc.",
+    "explanation_hi": "सूर्य के निचले किनारे का प्रकाश अधिक घनी निचली वायु से होकर अधिक अपवर्तित होता है, जिससे ऊर्ध्वाधर व्यास कम होकर सूर्य चपटा दिखता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why do objects viewed through hot rising air above a fire or radiator appear to waver/flicker?",
+    "question_hi": "आग या हीटर के ऊपर उठती गर्म हवा के पार देखने पर वस्तुएँ हिलती या झिलमिलाती हुई क्यों दिखाई देती हैं?",
+    "options_en": [
+      "Because fire produces smoke only",
+      "Because the eye lens vibrates",
+      "Because light reflects off oxygen",
+      "Because hot air is less dense (lower refractive index) than cooler air, causing fluctuating refraction"
+    ],
+    "options_hi": [
+      "क्योंकि आग से धुआँ निकलता है",
+      "क्योंकि नेत्र लेंस काँपता है",
+      "क्योंकि ऑक्सीजन प्रकाश परावर्तित करती है",
+      "क्योंकि गर्म वायु ठंडी वायु की तुलना में कम सघन (कम अपवर्तनांक) होती है जिससे परिवर्ती अपवर्तन होता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Turbulent mixing of hotter (optically rarer) and cooler (optically denser) air shifts the refractive index continuously, making the apparent image waver.",
+    "explanation_hi": "गर्म (विरल) और ठंडी (सघन) हवा के लगातार मिलने से अपवर्तनांक बदलता रहता है, जिससे अपवर्तित प्रतिबिंब झिलमिलाता हुआ दिखता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If the Earth had NO atmosphere, how would stars appear to an observer on the ground?",
+    "question_hi": "यदि पृथ्वी पर वायुमंडल न होता, तो धरती से देखने पर तारे कैसे दिखाई देते?",
+    "options_en": [
+      "They would NOT twinkle at all (they would shine steadily)",
+      "They would twinkle faster",
+      "They would look larger",
+      "They would disappear"
+    ],
+    "options_hi": [
+      "वे बिल्कुल नहीं टिमटिमाते (स्थिर चमकते दिखते)",
+      "वे और तेजी से टिमटिमाते",
+      "वे बड़े दिखाई देते",
+      "वे गायब हो जाते"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Without an atmosphere there would be no atmospheric refraction fluctuations, so stars would shine steadily without twinkling.",
+    "explanation_hi": "वायुमंडल न होने पर वायुमंडलीय अपवर्तन भी नहीं होता, अतः तारे टिमटिमाए बिना स्थिर चमकते दिखाई देते।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "As you go deeper towards Earth's surface from upper space, what happens to the refractive index of the atmosphere?",
+    "question_hi": "बाहरी अंतरिक्ष से पृथ्वी की सतह की ओर नीचे आने पर वायुमंडल के अपवर्तनांक में क्या परिवर्तन होता है?",
+    "options_en": [
+      "It decreases",
+      "It increases gradually as air becomes denser",
+      "It remains constant",
+      "It becomes negative"
+    ],
+    "options_hi": [
+      "घटता है",
+      "वायु के सघन होने के साथ धीरे-धीरे बढ़ता है",
+      "समान रहता है",
+      "ऋणात्मक हो जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Air density and pressure increase near Earth's surface, so refractive index of atmospheric air increases downward.",
+    "explanation_hi": "पृथ्वी की सतह के पास हवा का घनत्व अधिक होता है, इसलिए नीचे आने पर वायुमंडल का अपवर्तनांक बढ़ता जाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why is twinkling NOT observed when astronauts view stars from outer space?",
+    "question_hi": "अंतरिक्ष यात्रियों को बाहरी अंतरिक्ष से तारे टिमटिमाते हुए क्यों नहीं दिखाई देते?",
+    "options_en": [
+      "Stars stop twinkling in space",
+      "Astronauts wear special helmets",
+      "There is no atmosphere in outer space to refract starlight",
+      "Light travels slower in space"
+    ],
+    "options_hi": [
+      "अंतरिक्ष में तारे टिमटिमाना बंद कर देते हैं",
+      "अंतरिक्ष यात्री विशेष हेलमेट पहनते हैं",
+      "बाहरी अंतरिक्ष में प्रकाश को अपवर्तित करने वाला वायुमंडल नहीं होता",
+      "अंतरिक्ष में प्रकाश धीमा चलता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Twinkling is purely an atmospheric effect; in the vacuum of space, starlight travels straight without fluctuating refraction.",
+    "explanation_hi": "टिमटिमाना केवल वायुमंडलीय अपवर्तन के कारण होता है; अंतरिक्ष के निर्वात में कोई वायुमंडल नहीं होता।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why do stars near the horizon twinkle MORE than stars directly overhead (at the zenith)?",
+    "question_hi": "सिर के ठीक ऊपर स्थित तारों की तुलना में क्षितिज के पास वाले तारे अधिक क्यों टिमटिमाते हैं?",
+    "options_en": [
+      "Horizon stars are older",
+      "Overhead stars are planets",
+      "Horizon stars are colder",
+      "Light from horizon stars travels through a much thicker layer of turbulent atmosphere"
+    ],
+    "options_hi": [
+      "क्षितिज के तारे पुराने होते हैं",
+      "ऊपर के तारे ग्रह होते हैं",
+      "क्षितिज के तारे ठंडे होते हैं",
+      "क्षितिज के तारों का प्रकाश वायुमंडल की अधिक मोटी और विक्षुब्ध परत से होकर आता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "At low angles near the horizon, starlight traverses a much longer atmospheric path, experiencing greater refraction turbulence.",
+    "explanation_hi": "क्षितिज के पास से आने वाले प्रकाश को वायुमंडल में अधिक लंबी दूरी तय करनी पड़ती है, जिससे अपवर्तन में अधिक उतार-चढ़ाव होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which statement accurately compares stars and planets regarding apparent size and twinkling?",
+    "question_hi": "आभासी आकार और टिमटिमाने के संबंध में तारों और ग्रहों की सही तुलना कौन सी है?",
+    "options_en": [
+      "Stars are extended sources; planets are point sources",
+      "Stars act as point sources and twinkle; planets act as extended sources and do not twinkle",
+      "Both are point sources",
+      "Neither is affected by atmosphere"
+    ],
+    "options_hi": [
+      "तारे विस्तृत स्रोत हैं; ग्रह बिंदु स्रोत हैं",
+      "तारे बिंदु स्रोत हैं और टिमटिमाते हैं; ग्रह विस्तृत स्रोत हैं और नहीं टिमटिमाते",
+      "दोनों बिंदु स्रोत हैं",
+      "किसी पर वायुमंडल का प्रभाव नहीं पड़ता"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Stars are extremely far away so they appear as point sources whose light easily fluctuates; planets are much closer and appear as extended sources.",
+    "explanation_hi": "तारे बहुत दूर होने से बिंदु स्रोत जैसे दिखते हैं और टिमटिमाते हैं, जबकि ग्रह पास होने से विस्तृत स्रोत जैसे दिखते हैं और नहीं टिमटिमाते।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "During an eclipse or when watching a distant lamp across a hot tarmac road, shimmering puddles appear on the road due to:",
+    "question_hi": "गर्म सड़क पर दूर से पानी जैसा झिलमिलाता आभास (मरीचिका/अपवर्तन प्रभाव) मुख्यतः किसके कारण होता है?",
+    "options_en": [
+      "Scattering of red light",
+      "Refraction of light through hot air layers near the road surface",
+      "Diffraction",
+      "Dispersion by clouds"
+    ],
+    "options_hi": [
+      "लाल प्रकाश का प्रकीर्णन",
+      "सड़क की सतह के पास गर्म हवा की परतों से प्रकाश का अपवर्तन",
+      "विवर्तन",
+      "बादलों द्वारा वर्ण-विक्षेपण"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Hot air right above the heated road has lower refractive index than cooler air above, bending sky light upwards toward the viewer.",
+    "explanation_hi": "गर्म सड़क के ठीक ऊपर की गर्म हवा विरल (कम अपवर्तनांक) होती है, जिससे प्रकाश मुड़कर झिलमिलाहट व मरीचिका का आभास देता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which optical phenomenon is responsible for BOTH twinkling of stars and delayed sunset?",
+    "question_hi": "तारों के टिमटिमाने और सूर्यास्त में देरी—दोनों के लिए कौन सी प्रकाशिक घटना उत्तरदायी है?",
+    "options_en": [
+      "Scattering of light",
+      "Dispersion of light",
+      "Atmospheric refraction",
+      "Tyndall effect"
+    ],
+    "options_hi": [
+      "प्रकाश का प्रकीर्णन",
+      "प्रकाश का वर्ण-विक्षेपण",
+      "वायुमंडलीय अपवर्तन",
+      "टिंडल प्रभाव"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Both twinkling of stars and the ~2 minute advance sunrise / delayed sunset are caused by atmospheric refraction.",
+    "explanation_hi": "तारों का टिमटिमाना तथा अग्रिम सूर्योदय व विलंबित सूर्यास्त दोनों वायुमंडलीय अपवर्तन के कारण होते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is meant by 'actual sunrise'?",
+    "question_hi": "'वास्तविक सूर्योदय' (Actual sunrise) से क्या तात्पर्य है?",
+    "options_en": [
+      "When the Sun reaches noon",
+      "2 minutes after the Sun sets",
+      "When the sky turns orange",
+      "Actual crossing of the horizon by the Sun"
+    ],
+    "options_hi": [
+      "जब सूर्य दोपहर पर पहुँचता है",
+      "सूर्यास्त के 2 मिनट बाद",
+      "जब आकाश नारंगी हो जाए",
+      "सूर्य द्वारा क्षितिज को वास्तव में पार करना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Actual sunrise means the geometric crossing of the horizon by the Sun; we see it ~2 minutes earlier due to atmospheric refraction.",
+    "explanation_hi": "वास्तविक सूर्योदय का अर्थ सूर्य का वास्तव में क्षितिज से ऊपर आना है, जो वायुमंडलीय अपवर्तन से 2 मिनट पहले दिखता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Compared to cold air, warm air has:",
+    "question_hi": "ठंडी हवा की तुलना में गर्म हवा का:",
+    "options_en": [
+      "Lower density and lower refractive index",
+      "Higher density and higher refractive index",
+      "Higher density and lower refractive index",
+      "Same refractive index"
+    ],
+    "options_hi": [
+      "कम घनत्व और कम अपवर्तनांक होता है",
+      "अधिक घनत्व और अधिक अपवर्तनांक होता है",
+      "अधिक घनत्व और कम अपवर्तनांक होता है",
+      "समान अपवर्तनांक होता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Heating expands air, reducing its density and making it optically rarer (lower refractive index) than cooler air.",
+    "explanation_hi": "गर्म होने पर हवा फैलती है, जिससे उसका घनत्व और अपवर्तनांक ठंडी हवा की तुलना में कम हो जाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If Earth's atmosphere were completely uniform in density with altitude, would advance sunrise occur?",
+    "question_hi": "यदि पृथ्वी के वायुमंडल का घनत्व ऊँचाई के साथ सर्वत्र एकसमान होता, तो क्या समय से पहले सूर्योदय दिखता?",
+    "options_en": [
+      "Yes, by 10 minutes",
+      "No continuous bending inside the atmosphere, only one refraction at the outer boundary",
+      "Stars would twinkle more",
+      "Sun would look green"
+    ],
+    "options_hi": [
+      "हाँ, 10 मिनट पहले",
+      "वायुमंडल के भीतर निरंतर मुड़ाव नहीं होता, केवल बाहरी सीमा पर एक अपवर्तन होता",
+      "तारे अधिक टिमटिमाते",
+      "सूर्य हरा दिखता"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Continuous progressive bending happens because atmospheric density increases steadily downward toward Earth's surface.",
+    "explanation_hi": "वायुमंडल का घनत्व नीचे की ओर क्रमशः बढ़ता है, इसी कारण किरणें लगातार मुड़ती हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why is the apparent position of a star NOT fixed, but keeps changing slightly?",
+    "question_hi": "किसी तारे की आभासी स्थिति स्थिर न रहकर थोड़ा-थोड़ा बदलती क्यों रहती है?",
+    "options_en": [
+      "The star moves rapidly every second",
+      "The Earth stops spinning",
+      "Physical conditions of Earth's atmosphere (temperature, density, winds) are not stationary",
+      "The human retina shifts"
+    ],
+    "options_hi": [
+      "तारा हर सेकंड तेजी से घूमता है",
+      "पृथ्वी घूमना बंद कर देती है",
+      "पृथ्वी के वायुमंडल की भौतिक अवस्थाएँ (ताप, घनत्व, हवाएँ) स्थायी नहीं होतीं",
+      "मानव रेटिना खिसकता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Since atmospheric winds and temperature fluctuate constantly, the refractive index along the star's path keeps varying.",
+    "explanation_hi": "वायुमंडल की भौतिक परिस्थितियाँ स्थायी न होने से अपवर्तनांक लगातार बदलता है, अतः तारे की आभासी स्थिति भी बदलती रहती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Without atmospheric refraction, how much shorter would each solar day appear on Earth?",
+    "question_hi": "यदि वायुमंडलीय अपवर्तन न होता, तो पृथ्वी पर सूर्य के दिखने की अवधि प्रत्येक दिन लगभग कितनी कम होती?",
+    "options_en": [
+      "About 1 minute",
+      "About 1 hour",
+      "About 20 minutes",
+      "About 4 minutes"
+    ],
+    "options_hi": [
+      "लगभग 1 मिनट",
+      "लगभग 1 घंटा",
+      "लगभग 20 मिनट",
+      "लगभग 4 मिनट"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Without the ~2 min early sunrise and ~2 min delayed sunset, daylight would be shorter by roughly 4 minutes per day.",
+    "explanation_hi": "2 मिनट पहले सूर्योदय और 2 मिनट बाद सूर्यास्त न होने पर दिन की अवधि लगभग 4 मिनट कम होती।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "The phenomenon of scattering of a beam of light by colloidal particles, making the path of light visible, is called:",
+    "question_hi": "कोलॉइडी कणों द्वारा प्रकाश पुंज के प्रकीर्णन की घटना, जिससे प्रकाश का मार्ग दिखाई देने लगता है, कहलाती है:",
+    "options_en": [
+      "Tyndall effect",
+      "Dispersion",
+      "Atmospheric refraction",
+      "Total internal reflection"
+    ],
+    "options_hi": [
+      "टिंडल प्रभाव (Tyndall effect)",
+      "वर्ण-विक्षेपण",
+      "वायुमंडलीय अपवर्तन",
+      "पूर्ण आंतरिक परावर्तन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The Tyndall effect occurs when fine particles (smoke, dust, mist, colloids) scatter light and reveal the light beam.",
+    "explanation_hi": "धुएँ, धूल या कोलॉइडी कणों द्वारा प्रकाश के प्रकीर्णन से प्रकाश-पथ का दृश्यमान होना टिंडल प्रभाव कहलाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which of the following is an example of the Tyndall effect in daily life?",
+    "question_hi": "निम्नलिखित में से कौन सा दैनिक जीवन में टिंडल प्रभाव का उदाहरण है?",
+    "options_en": [
+      "Twinkling of stars",
+      "Sunlight passing through the canopy of a dense forest or a dusty room through a small hole",
+      "Image formation in a plane mirror",
+      "Bending of a pencil in water"
+    ],
+    "options_hi": [
+      "तारों का टिमटिमाना",
+      "घने जंगल के वितान या छोटे छेद से धूल भरे कमरे में प्रवेश करती सूर्य किरणों का दिखना",
+      "समतल दर्पण में प्रतिबिंब बनना",
+      "पानी में पेंसिल का मुड़ा दिखना"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Tiny water droplets in forest mist or dust particles in a room scatter sunlight, demonstrating the Tyndall effect.",
+    "explanation_hi": "जंगल के कुहासे की सूक्ष्म बूँदें या कमरे के धूल कण सूर्य के प्रकाश को प्रकीर्णित कर टिंडल प्रभाव दिखाते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "How does the colour of scattered light depend on the size of the scattering particles?",
+    "question_hi": "प्रकीर्णित प्रकाश का रंग प्रकीर्णन करने वाले कणों के आकार पर कैसे निर्भर करता है?",
+    "options_en": [
+      "Very fine particles scatter mainly red light",
+      "All particles scatter only green light",
+      "Very fine particles scatter mainly blue light, whereas very large particles scatter all wavelengths (white)",
+      "Particle size has no effect"
+    ],
+    "options_hi": [
+      "अति सूक्ष्म कण मुख्यतः लाल रंग प्रकीर्णित करते हैं",
+      "सभी कण केवल हरा रंग प्रकीर्णित करते हैं",
+      "अति सूक्ष्म कण मुख्यतः नीला प्रकाश और बड़े कण सभी रंग (श्वेत) प्रकीर्णित करते हैं",
+      "कणों के आकार का कोई प्रभाव नहीं पड़ता"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Very fine air molecules scatter short-wavelength blue light strongly; larger dust/water droplets scatter all wavelengths roughly equally, appearing white.",
+    "explanation_hi": "अति सूक्ष्म कण कम तरंगदैर्ध्य वाले नीले प्रकाश का प्रकीर्णन करते हैं, जबकि बड़े कण सभी तरंगदैर्ध्य को समान प्रकीर्णित कर श्वेत दिखते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why does the clear daytime sky appear blue to us?",
+    "question_hi": "स्वच्छ आकाश दिन के समय हमें नीला क्यों दिखाई देता है?",
+    "options_en": [
+      "Oceans reflect blue colour onto the sky",
+      "Nitrogen gas is dark blue",
+      "The Sun emits only blue light",
+      "Fine air molecules scatter shorter wavelengths (blue) much more strongly than red"
+    ],
+    "options_hi": [
+      "समुद्र का नीला रंग आकाश में परावर्तित होता है",
+      "नाइट्रोजन गैस गहरे नीले रंग की होती है",
+      "सूर्य केवल नीला प्रकाश छोड़ता है",
+      "वायु के सूक्ष्म कण लाल की अपेक्षा कम तरंगदैर्ध्य वाले नीले प्रकाश का अधिक प्रकीर्णन करते हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Air molecules have sizes smaller than visible wavelengths and scatter blue light far more strongly than red light (Rayleigh scattering: I ∝ 1/λ⁴).",
+    "explanation_hi": "वायुमंडल के सूक्ष्म अणु लाल की तुलना में कम तरंगदैर्ध्य वाले नीले प्रकाश को बहुत अधिक प्रकीर्णित करते हैं, जिससे आकाश नीला दिखता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Although violet light has a shorter wavelength than blue and scatters even more, why does the sky appear blue rather than violet?",
+    "question_hi": "यद्यपि बैंगनी प्रकाश की तरंगदैर्ध्य नीले से कम है और इसका प्रकीर्णन अधिक होता है, फिर भी आकाश बैंगनी के बजाय नीला क्यों दिखता है?",
+    "options_en": [
+      "Sunlight contains much more blue than violet and human eyes are more sensitive to blue",
+      "Violet is absorbed completely by ozone",
+      "Violet travels only downward",
+      "Blue reflects off clouds"
+    ],
+    "options_hi": [
+      "सूर्य के प्रकाश में नीले की मात्रा अधिक है और मानव नेत्र नीले रंग के प्रति अधिक संवेदनशील हैं",
+      "ओजोन सारा बैंगनी प्रकाश सोख लेती है",
+      "बैंगनी केवल नीचे चलता है",
+      "नीला बादलों से परावर्तित होता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The solar spectrum has higher intensity in blue than in violet, and human cone receptors are far more sensitive to blue light.",
+    "explanation_hi": "सूर्य के प्रकाश में नीले प्रकाश का अंश अधिक है तथा हमारी आँखें बैंगनी की अपेक्षा नीले रंग के प्रति अधिक सुग्राही हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "How does the sky appear to an astronaut flying in outer space (or on the Moon)?",
+    "question_hi": "अंतरिक्ष में यात्रा कर रहे अंतरिक्ष यात्री को (या चंद्रमा से) आकाश कैसा दिखाई देता है?",
+    "options_en": [
+      "Bright blue",
+      "Dark / Black",
+      "Deep red",
+      "White"
+    ],
+    "options_hi": [
+      "चमकीला नीला",
+      "काला (अंधकारमय)",
+      "गहरा लाल",
+      "सफेद"
+    ],
+    "correct_index": 1,
+    "explanation_en": "At very high altitudes or on the Moon there is no atmosphere to scatter sunlight, so the sky appears dark/black.",
+    "explanation_hi": "अंतरिक्ष या चंद्रमा पर वायुमंडल न होने से सूर्य के प्रकाश का प्रकीर्णन नहीं होता, इसलिए आकाश काला दिखाई देता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If the Earth had no atmosphere, what colour would the daytime sky look like from the surface?",
+    "question_hi": "यदि पृथ्वी पर वायुमंडल न होता, तो सतह से दिन के समय आकाश कैसा दिखाई देता?",
+    "options_en": [
+      "Light blue",
+      "Orange",
+      "Black (dark)",
+      "Yellow"
+    ],
+    "options_hi": [
+      "हल्का नीला",
+      "नारंगी",
+      "काला",
+      "पीला"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Without atmospheric scattering, sunlight would only be seen when looking directly at the Sun, leaving the rest of the sky pitch black.",
+    "explanation_hi": "वायुमंडल न होने पर प्रकाश का प्रकीर्णन नहीं होता और दिन में भी आकाश काला दिखाई देता।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why are 'danger' signal lights and traffic stop lights ALWAYS red in colour?",
+    "question_hi": "'खतरे' के संकेत और ट्रैफिक स्टॉप सिग्नल सदैव लाल रंग के क्यों बनाए जाते हैं?",
+    "options_en": [
+      "Red is the cheapest dye",
+      "Red has the highest frequency",
+      "Red scares birds away",
+      "Red light has the longest wavelength and is least scattered by fog or smoke, so it is visible from afar"
+    ],
+    "options_hi": [
+      "लाल रंग सबसे सस्ता होता है",
+      "लाल रंग की आवृत्ति सर्वाधिक होती है",
+      "लाल रंग पक्षियों को भगाता है",
+      "लाल रंग की तरंगदैर्ध्य सर्वाधिक होने से कोहरे व धुएँ में इसका प्रकीर्णन सबसे कम होता है और यह दूर से दिखता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Because red light has the longest visible wavelength, fog and smoke particles scatter it the least, allowing it to travel far clearly.",
+    "explanation_hi": "लाल रंग की तरंगदैर्ध्य सबसे अधिक होती है, अतः कोहरे या धुएँ से यह सबसे कम प्रकीर्णित होकर दूर से भी स्पष्ट दिखाई देता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why does the Sun appear reddish at sunrise and sunset?",
+    "question_hi": "सूर्योदय और सूर्यास्त के समय सूर्य रक्ताभ (लाल) क्यों प्रतीत होता है?",
+    "options_en": [
+      "Sunlight passes through a thick atmospheric layer near the horizon, scattering away most blue light and leaving red light",
+      "The Sun cools down at sunset",
+      "Red light bends downwards only",
+      "Earth's shadow turns it red"
+    ],
+    "options_hi": [
+      "क्षितिज के पास सूर्य के प्रकाश को वायुमंडल की मोटी परत से गुजरना पड़ता है, जिससे नीला प्रकाश प्रकीर्णित होकर हट जाता है और लाल आँखों तक पहुँचता है",
+      "सूर्यास्त पर सूर्य ठंडा हो जाता है",
+      "केवल लाल प्रकाश नीचे मुड़ता है",
+      "पृथ्वी की छाया इसे लाल करती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Near the horizon, sunlight travels a longer distance through thick air; shorter blue wavelengths scatter away, leaving longer red wavelengths to reach our eyes.",
+    "explanation_hi": "क्षितिज के पास प्रकाश वायुमंडल में लंबी दूरी तय करता है, जिससे नीला व छोटा तरंगदैर्ध्य प्रकीर्णित हो जाता है और लाल रंग आँखों तक पहुँचता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why does the Sun appear white when overhead at noon?",
+    "question_hi": "दोपहर के समय सिर के ऊपर होने पर सूर्य श्वेत (सफेद) क्यों दिखाई देता है?",
+    "options_en": [
+      "All scattering stops at noon",
+      "Light travels a relatively short distance through the atmosphere, so only a little blue/violet light is scattered",
+      "Clouds paint it white",
+      "The Sun moves closer at noon"
+    ],
+    "options_hi": [
+      "दोपहर में प्रकीर्णन रुक जाता है",
+      "सूर्य के प्रकाश को वायुमंडल में अपेक्षाकृत कम दूरी तय करनी पड़ती है, जिससे बहुत कम नीला/बैंगनी प्रकीर्णित होता है",
+      "बादल उसे सफेद करते हैं",
+      "दोपहर में सूर्य पास आ जाता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "At noon the atmospheric path is shortest, so almost all colours reach the observer nearly intact, combining to look white.",
+    "explanation_hi": "दोपहर में सूर्य का प्रकाश वायुमंडल में कम दूरी तय करता है, जिससे नीले रंग का बहुत कम भाग प्रकीर्णित होता है और सूर्य श्वेत दिखता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why do clouds usually appear white?",
+    "question_hi": "बादल सामान्यतः सफेद क्यों दिखाई देते हैं?",
+    "options_en": [
+      "Clouds reflect blue ocean water",
+      "Clouds emit white light",
+      "Water droplets and ice crystals in clouds are much larger than wavelengths of light and scatter all colours equally",
+      "Clouds contain chalk"
+    ],
+    "options_hi": [
+      "बादल समुद्र का नीला रंग परावर्तित करते हैं",
+      "बादल स्वयं श्वेत प्रकाश छोड़ते हैं",
+      "बादलों में पानी की बूँदें प्रकाश की तरंगदैर्ध्य से बड़ी होती हैं और सभी रंगों को लगभग समान प्रकीर्णित करती हैं",
+      "बादलों में चॉक होता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Large cloud droplets scatter all visible wavelengths equally (non-selective Mie scattering), producing white light.",
+    "explanation_hi": "बादलों के बड़े कण (बूँदें) सभी रंगों के प्रकाश को लगभग समान रूप से प्रकीर्णित करते हैं, जिससे बादल सफेद दिखते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "According to Rayleigh's scattering law, the intensity of scattered light (I) by very fine particles is proportional to:",
+    "question_hi": "रेले के प्रकीर्णन नियम के अनुसार, अति सूक्ष्म कणों द्वारा प्रकीर्णित प्रकाश की तीव्रता (I) किसके समानुपाती होती है?",
+    "options_en": [
+      "λ²",
+      "λ⁴",
+      "1 / λ²",
+      "1 / λ⁴"
+    ],
+    "options_hi": [
+      "λ²",
+      "λ⁴",
+      "1 / λ²",
+      "1 / λ⁴"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Rayleigh scattering intensity is inversely proportional to the fourth power of wavelength: I ∝ 1/λ⁴.",
+    "explanation_hi": "रेले के नियम के अनुसार प्रकीर्णित प्रकाश की तीव्रता तरंगदैर्ध्य के चतुर्थ घात के व्युत्क्रमानुपाती (I ∝ 1/λ⁴) होती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "How many times more strongly does blue light (~400 nm) scatter than red light (~800 nm) in Rayleigh scattering?",
+    "question_hi": "रेले प्रकीर्णन में लगभग 400 nm का प्रकाश 800 nm के प्रकाश की तुलना में कितने गुना अधिक प्रकीर्णित होता है?",
+    "options_en": [
+      "16 times",
+      "4 times",
+      "8 times",
+      "2 times"
+    ],
+    "options_hi": [
+      "16 गुना",
+      "4 गुना",
+      "8 गुना",
+      "2 गुना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Since I ∝ 1/λ⁴, halving the wavelength increases scattering by 2⁴ = 16 times.",
+    "explanation_hi": "चूँकि I ∝ 1/λ⁴, तरंगदैर्ध्य आधी होने पर प्रकीर्णन 2⁴ = 16 गुना बढ़ जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In an experiment passing white light through a tank containing sodium thiosulphate (hypo) and sulphuric acid, colloidal sulphur particles precipitate. Initially the side of the tank glows blue while the transmitted light on the screen appears:",
+    "question_hi": "सोडियम थायोसल्फेट और सल्फ्यूरिक अम्ल के घोल में बने कोलॉइडी सल्फर कणों से जब श्वेत प्रकाश गुजारा जाता है, तो तीन तरफ से नीला प्रकाश और पर्दे पर पारगत प्रकाश किस रंग का दिखता है?",
+    "options_en": [
+      "Violet",
+      "Orange-red",
+      "Green",
+      "Black"
+    ],
+    "options_hi": [
+      "बैंगनी",
+      "नारंगी-लाल",
+      "हरा",
+      "काला"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Fine sulphur particles scatter blue light sideways, leaving the remaining transmitted beam rich in orange-red wavelengths (simulating sunset).",
+    "explanation_hi": "सूक्ष्म सल्फर कण नीले रंग को पार्श्व में प्रकीर्णित कर देते हैं, जिससे सामने पर्दे पर नारंगी-लाल प्रकाश (सूर्यास्त जैसा) दिखता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why is a clear sky at high mountain peaks darker blue than at sea level?",
+    "question_hi": "समुद्र तल की तुलना में ऊँचे पर्वत शिखरों से स्वच्छ आकाश गहरा नीला क्यों दिखाई देता है?",
+    "options_en": [
+      "More dust at high altitude",
+      "Sun is colder on mountains",
+      "Atmosphere is thinner with fewer air molecules above high mountains, producing less total scattering",
+      "Snow absorbs blue light"
+    ],
+    "options_hi": [
+      "ऊँचाई पर धूल अधिक होती है",
+      "पहाड़ों पर सूर्य ठंडा होता है",
+      "ऊँचे पर्वतों के ऊपर वायुमंडल विरल होता है जिससे कुल प्रकीर्णन कम होता है",
+      "बर्फ नीला प्रकाश सोखती है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Thinner air at high altitudes scatters less overall white/sky light, making the blue sky look deeper and darker.",
+    "explanation_hi": "ऊँचाई पर वायुमंडल पतला (विरल) होने से कम प्रकीर्णन होता है, जिससे आकाश गहरा नीला दिखता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which statement distinguishes dispersion from scattering?",
+    "question_hi": "वर्ण-विक्षेपण और प्रकीर्णन के बीच सही अंतर कौन सा कथन स्पष्ट करता है?",
+    "options_en": [
+      "Dispersion happens by reflection; scattering by absorption",
+      "Dispersion splits white light by differential refraction; scattering redirects light in all directions by particles",
+      "Both are identical",
+      "Scattering only occurs in glass prisms"
+    ],
+    "options_hi": [
+      "वर्ण-विक्षेपण परावर्तन से और प्रकीर्णन अवशोषण से होता है",
+      "वर्ण-विक्षेपण अलग-अलग अपवर्तन से रंग बाँटता है, जबकि प्रकीर्णन कणों द्वारा प्रकाश को सभी दिशाओं में फैलाता है",
+      "दोनों एक ही हैं",
+      "प्रकीर्णन केवल काँच के प्रिज्म में होता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Dispersion separates wavelengths through wavelength-dependent refractive index; scattering bounces light off fine suspended particles.",
+    "explanation_hi": "वर्ण-विक्षेपण विभिन्न अपवर्तन कोणों से रंगों को अलग करता है, जबकि प्रकीर्णन सूक्ष्म कणों द्वारा प्रकाश को विभिन्न दिशाओं में फैलाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why are stars NOT visible during the daytime to the naked eye?",
+    "question_hi": "दिन के समय नग्न आँखों से तारे क्यों नहीं दिखाई देते?",
+    "options_en": [
+      "Bright sunlight scattered by Earth's atmosphere completely outshines faint starlight",
+      "Stars turn off during daytime",
+      "Stars move behind the Moon every day",
+      "Air blocks all starlight completely"
+    ],
+    "options_hi": [
+      "वायुमंडल द्वारा प्रकीर्णित तेज सूर्य प्रकाश तारों के मंद प्रकाश को ढक लेता है",
+      "दिन में तारे बुझ जाते हैं",
+      "तारे रोज चंद्रमा के पीछे चले जाते हैं",
+      "वायु तारों के प्रकाश को पूरी तरह रोक लेती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The intense blue scattered sunlight across the atmosphere overwhelms the faint light coming from distant stars.",
+    "explanation_hi": "वायुमंडल द्वारा प्रकीर्णित सूर्य के तीव्र प्रकाश के सामने तारों का बहुत मंद प्रकाश दिखाई नहीं देता।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why does smoke coming out of a chimney often look bluish against a dark background?",
+    "question_hi": "गहरी पृष्ठभूमि के सामने चिमनी से निकलता हुआ पतला धुआँ अक्सर हल्का नीला क्यों दिखाई देता है?",
+    "options_en": [
+      "Because carbon dioxide is blue",
+      "Fine smoke particles scatter shorter blue wavelengths more strongly",
+      "Because heat creates violet gas",
+      "Due to dispersion inside smoke"
+    ],
+    "options_hi": [
+      "क्योंकि कार्बन डाइऑक्साइड नीली होती है",
+      "धुएँ के अति सूक्ष्म कण छोटी तरंगदैर्ध्य वाले नीले प्रकाश का अधिक प्रकीर्णन करते हैं",
+      "क्योंकि ऊष्मा बैंगनी गैस बनाती है",
+      "धुएँ में वर्ण-विक्षेपण से"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Tiny smoke particulates preferentially scatter shorter blue wavelengths (Tyndall/Rayleigh scattering), giving thin smoke a bluish tint.",
+    "explanation_hi": "धुएँ के अति सूक्ष्म कण नीले प्रकाश का अधिक प्रकीर्णन करते हैं, जिससे गहरी पृष्ठभूमि पर धुआँ हल्का नीला दिखता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why does an approaching beam from a cinema projector become visible across a dark hall?",
+    "question_hi": "अंधेरे सिनेमा हॉल में प्रोजेक्टर से निकलने वाला प्रकाश का मार्ग स्पष्ट क्यों दिखाई देता है?",
+    "options_en": [
+      "Refraction by seats",
+      "Dispersion by the screen",
+      "Scattering of light by tiny dust particles suspended in air (Tyndall effect)",
+      "Magnetic deflection"
+    ],
+    "options_hi": [
+      "सीटों द्वारा अपवर्तन",
+      "पर्दे द्वारा वर्ण-विक्षेपण",
+      "हवा में तैरते सूक्ष्म धूल कणों द्वारा प्रकाश का प्रकीर्णन (टिंडल प्रभाव)",
+      "चुंबकीय विक्षेपण"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Suspended dust particles in the dark room scatter light from the projector beam toward our eyes (Tyndall effect).",
+    "explanation_hi": "हॉल की हवा में मौजूद सूक्ष्म धूल कण प्रोजेक्टर के प्रकाश को प्रकीर्णित करते हैं, जिससे टिंडल प्रभाव के कारण किरण-पुंज दिखता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which phenomenon makes deep clean ocean water appear blue?",
+    "question_hi": "गहरे स्वच्छ समुद्री जल का रंग नीला किस कारण दिखाई देता है?",
+    "options_en": [
+      "Salt turns water blue",
+      "Refraction of moonlight",
+      "Total reflection of the seabed",
+      "Selective absorption of red wavelengths and scattering of blue light by water molecules"
+    ],
+    "options_hi": [
+      "नमक पानी को नीला कर देता है",
+      "चाँदनी का अपवर्तन",
+      "समुद्र तल का पूर्ण परावर्तन",
+      "जल के अणुओं द्वारा लाल तरंगदैर्ध्य का अवशोषण और नीले प्रकाश का प्रकीर्णन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Water absorbs longer red wavelengths more strongly and scatters shorter blue wavelengths, giving deep clean water a blue hue.",
+    "explanation_hi": "जल लाल रंग को अधिक अवशोषित करता है और नीले प्रकाश को प्रकीर्णित करता है, जिससे गहरा स्वच्छ जल नीला दिखता है।",
+    "batch_number": 10
+  }
+]

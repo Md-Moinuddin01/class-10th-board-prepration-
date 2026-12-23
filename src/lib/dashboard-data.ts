@@ -1,6 +1,6 @@
 import { AuthUser } from "./auth";
 import { getDb, getIstDateString } from "./db";
-import { ensureCoreSeeded, ensureQuestionsSeeded } from "./seed";
+import { ensureCoreSeeded, getSeededQuestionCounts } from "./seed";
 import { hydrateAllUserPracticeFromBlob, hydrateStudyDaysFromBlob } from "./practice-store";
 
 function computeStreak(dates: string[]): number {
@@ -23,11 +23,12 @@ function computeStreak(dates: string[]): number {
 
 export async function getDashboardDataForUser(user: AuthUser) {
   ensureCoreSeeded();
-  ensureQuestionsSeeded();
   await Promise.all([
     hydrateAllUserPracticeFromBlob(user.id).catch(() => {}),
     hydrateStudyDaysFromBlob(user.id).catch(() => {}),
   ]);
+
+  const seededCounts = getSeededQuestionCounts();
 
   const db = getDb();
 
@@ -91,7 +92,10 @@ export async function getDashboardDataForUser(user: AuthUser) {
     correct_count: number;
     retry_count: number;
   }>;
-  const chapters = rawChapters.map((c) => ({ ...c }));
+  const chapters = rawChapters.map((c) => ({
+    ...c,
+    published_count: Math.max(c.published_count, seededCounts.get(c.id) ?? 0),
+  }));
 
   const activeSecondLang = user.second_language === "urdu" ? "urdu" : "sanskrit";
   const relevantChapters = chapters.filter(

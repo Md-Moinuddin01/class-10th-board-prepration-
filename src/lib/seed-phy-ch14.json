@@ -1,0 +1,4002 @@
+[
+  {
+    "question_en": "Which of the following is NOT a characteristic of a good source of energy?",
+    "question_hi": "निम्नलिखित में से कौन-सा एक उत्तम ऊर्जा स्रोत का लक्षण नहीं है?",
+    "options_en": [
+      "Does a large amount of work per unit volume or mass",
+      "Produces huge amounts of smoke and ash on burning",
+      "Is easily accessible and economical",
+      "Is easy to store and transport"
+    ],
+    "options_hi": [
+      "प्रति एकांक आयतन अथवा द्रव्यमान अधिक कार्य करना",
+      "जलने पर अत्यधिक धुआँ और राख उत्पन्न करना",
+      "सरलता से सुलभ और सस्ता होना",
+      "भंडारण तथा परिवहन में आसान होना"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A good fuel should produce minimal pollution/smoke, have high calorific value, be affordable, and be easy to store and transport.",
+    "explanation_hi": "उत्तम ऊर्जा स्रोत को कम प्रदूषण करना चाहिए, उच्च ऊष्मीय मान रखना चाहिए, और भंडारण व परिवहन में आसान होना चाहिए।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the calorific value of a fuel?",
+    "question_hi": "किसी ईंधन का ऊष्मीय मान (कैलोरी मान) क्या होता है?",
+    "options_en": [
+      "Amount of smoke released per gram of fuel",
+      "Heat energy produced by complete combustion of 1 kg (unit mass) of the fuel",
+      "Mass of ash left after burning 1 kg of fuel",
+      "Temperature at which the fuel catches fire"
+    ],
+    "options_hi": [
+      "प्रति ग्राम ईंधन से निकलने वाले धुएँ की मात्रा",
+      "1 kg (एकांक द्रव्यमान) ईंधन के पूर्ण दहन से उत्पन्न ऊष्मा ऊर्जा",
+      "1 kg ईंधन जलाने पर बची राख का द्रव्यमान",
+      "वह तापमान जिस पर ईंधन आग पकड़ता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Calorific value is measured in kJ/kg or J/g and tells how much heat energy unit mass of a fuel releases on complete burning.",
+    "explanation_hi": "ऊष्मीय मान (kJ/kg) वह ऊष्मा ऊर्जा है जो 1 kg ईंधन के पूर्ण दहन से प्राप्त होती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which fuel has the highest calorific value among common fuels?",
+    "question_hi": "सामान्य ईंधनों में से किसका ऊष्मीय मान सबसे अधिक होता है?",
+    "options_en": [
+      "Cow-dung cake",
+      "Hydrogen (H₂)",
+      "Wood",
+      "Coal"
+    ],
+    "options_hi": [
+      "उपला (गोबर का कंडा)",
+      "हाइड्रोजन (H₂)",
+      "लकड़ी",
+      "कोयला"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Hydrogen has an exceptionally high calorific value (~150,000 kJ/kg) and produces only water upon burning.",
+    "explanation_hi": "हाइड्रोजन का ऊष्मीय मान सर्वाधिक (लगभग 150,000 kJ/kg) होता है और इसके दहन से केवल जलवाष्प बनती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why is hydrogen NOT commonly used as a domestic cooking fuel despite having the highest calorific value?",
+    "question_hi": "सर्वाधिक ऊष्मीय मान होने के बावजूद हाइड्रोजन का उपयोग सामान्य घरेलू रसोई ईंधन के रूप में क्यों नहीं किया जाता है?",
+    "options_en": [
+      "It is highly explosive and very difficult to store and transport safely",
+      "It produces toxic carbon monoxide gas",
+      "It has a very high ignition temperature",
+      "It leaves behind heavy ash"
+    ],
+    "options_hi": [
+      "यह अत्यंत विस्फोटक है और इसका सुरक्षित भंडारण व परिवहन बहुत कठिन है",
+      "यह विषैली कार्बन मोनोऑक्साइड गैस छोड़ती है",
+      "इसका प्रज्वलन ताप बहुत अधिक होता है",
+      "यह भारी राख छोड़ती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Hydrogen gas burns explosively in air and requires high-pressure or cryogenic storage, making domestic use hazardous.",
+    "explanation_hi": "हाइड्रोजन वायु में विस्फोट के साथ जलती है और इसका सुरक्षित भंडारण व परिवहन कठिन होने से घरेलू उपयोग जोखिम भरा है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What does the Law of Conservation of Energy state?",
+    "question_hi": "ऊर्जा संरक्षण का नियम क्या कहता है?",
+    "options_en": [
+      "Energy can be created in generators from nothing",
+      "Energy can neither be created nor destroyed; it can only be converted from one form to another",
+      "Only kinetic energy is conserved in all processes",
+      "Total energy of the universe keeps decreasing to zero"
+    ],
+    "options_hi": [
+      "जनित्रों में ऊर्जा बिना किसी स्रोत के उत्पन्न की जा सकती है",
+      "ऊर्जा को न तो उत्पन्न किया जा सकता है और न ही नष्ट किया जा सकता है; यह केवल एक रूप से दूसरे रूप में रूपांतरित होती है",
+      "केवल गतिज ऊर्जा ही सभी प्रक्रमों में संरक्षित रहती है",
+      "ब्रह्मांड की कुल ऊर्जा घटकर शून्य हो जाती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In any physical or chemical process, total energy remains conserved, though useful energy degrades into less usable heat.",
+    "explanation_hi": "किसी भी प्रक्रम में कुल ऊर्जा संरक्षित रहती है; इसे न तो बनाया जा सकता है और न ही नष्ट किया जा सकता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "When a candle burns, which main energy conversion takes place?",
+    "question_hi": "मोमबत्ती के जलने पर मुख्यतः कौन-सा ऊर्जा रूपांतरण होता है?",
+    "options_en": [
+      "Mechanical energy into potential energy",
+      "Chemical energy into heat and light energy",
+      "Electrical energy into chemical energy",
+      "Nuclear energy into sound energy"
+    ],
+    "options_hi": [
+      "यांत्रिक ऊर्जा का स्थितिज ऊर्जा में",
+      "रासायनिक ऊर्जा का ऊष्मा और प्रकाश ऊर्जा में",
+      "विद्युत ऊर्जा का रासायनिक ऊर्जा में",
+      "नाभिकीय ऊर्जा का ध्वनि ऊर्जा में"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Wax stores chemical energy, which upon combustion is converted into thermal (heat) and luminous (light) energy.",
+    "explanation_hi": "मोम में संचित रासायनिक ऊर्जा दहन के समय ऊष्मा और प्रकाश ऊर्जा में परिवर्तित हो जाती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "If energy can never be destroyed, why do we still face an 'energy crisis'?",
+    "question_hi": "यदि ऊर्जा कभी नष्ट नहीं होती, तो फिर हम 'ऊर्जा संकट' का सामना क्यों करते हैं?",
+    "options_en": [
+      "Usable forms of energy degrade into unusable heat dispersed into the surroundings",
+      "The Law of Conservation of Energy fails for fossil fuels",
+      "Energy vanishes permanently after passing through wires",
+      "The Sun stops radiating energy at night"
+    ],
+    "options_hi": [
+      "उपयोगी ऊर्जा रूप वातावरण में बिखरकर अनुपयोगी ऊष्मा में बदल जाते हैं",
+      "जीवाश्म ईंधनों पर ऊर्जा संरक्षण का नियम लागू नहीं होता",
+      "तारों से गुजरने के बाद ऊर्जा स्थायी रूप से गायब हो जाती है",
+      "सूर्य रात में ऊर्जा विकिरित करना बंद कर देता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Once concentrated chemical energy in fuel converts into heat that spreads out, it cannot be easily reconcentrated to do useful work.",
+    "explanation_hi": "ईंधन की उपयोगी ऊर्जा उपयोग के बाद ऊष्मा बनकर वातावरण में फैल जाती है, जिसे पुनः उपयोगी कार्य में बदलना संभव नहीं होता।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the 'ignition temperature' of a fuel?",
+    "question_hi": "किसी ईंधन का 'प्रज्वलन ताप' (इग्निशन टेम्परेचर) क्या होता है?",
+    "options_en": [
+      "The maximum temperature reached inside a furnace",
+      "The freezing point of kerosene",
+      "The minimum temperature to which a substance must be heated before it catches fire",
+      "The boiling point of liquid water"
+    ],
+    "options_hi": [
+      "भट्टी के अंदर पहुँचने वाला अधिकतम तापमान",
+      "मिट्टी के तेल का हिमांक",
+      "वह न्यूनतम तापमान जिस पर कोई पदार्थ जलना प्रारंभ करता है",
+      "द्रव जल का क्वथनांक"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A good fuel should have a moderate ignition temperature—neither dangerously low (fire risk) nor too high (hard to light).",
+    "explanation_hi": "अच्छे ईंधन का प्रज्वलन ताप मध्यम होना चाहिए—न इतना कम कि स्वतः आग लग जाए और न इतना अधिक कि जलाना कठिन हो।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is the ultimate source of almost all energy available on Earth (except nuclear and geothermal)?",
+    "question_hi": "पृथ्वी पर उपलब्ध लगभग सभी ऊर्जा स्रोतों (नाभिकीय व भूतापीय को छोड़कर) का मूल स्रोत कौन है?",
+    "options_en": [
+      "Ocean tides alone",
+      "The Sun",
+      "The Moon",
+      "Jupiter"
+    ],
+    "options_hi": [
+      "केवल महासागरीय ज्वार",
+      "सूर्य",
+      "चंद्रमा",
+      "बृहस्पति"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Solar energy drives the water cycle, winds, biomass growth, and ancient photosynthesis that formed fossil fuels.",
+    "explanation_hi": "सौर ऊर्जा ही जल चक्र, पवन, जैव-मात्रा तथा प्राचीन जीवाश्म ईंधनों के निर्माण का मूल स्रोत है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What happens when you drop a metal plate from a height onto a hard floor?",
+    "question_hi": "किसी धातु की प्लेट को ऊँचाई से कठोर फर्श पर गिराने पर उसकी ऊर्जा का क्या होता है?",
+    "options_en": [
+      "Potential energy converts to kinetic energy and finally dissipates as sound and heat",
+      "Potential energy disappears from the universe",
+      "Kinetic energy turns into nuclear energy",
+      "The plate gains electrical charge permanently"
+    ],
+    "options_hi": [
+      "स्थितिज ऊर्जा गतिज ऊर्जा में और अंततः ध्वनि व ऊष्मा में बदल जाती है",
+      "स्थितिज ऊर्जा ब्रह्मांड से गायब हो जाती है",
+      "गतिज ऊर्जा नाभिकीय ऊर्जा में बदल जाती है",
+      "प्लेट पर स्थायी विद्युत आवेश आ जाता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "This classic NCERT example illustrates energy degradation: ordered mechanical energy turns into dispersed sound and thermal energy.",
+    "explanation_hi": "गिरती प्लेट की स्थितिज ऊर्जा गतिज ऊर्जा से होते हुए अंत में ध्वनि और ऊष्मा में बदल जाती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which energy source is classified as a non-conventional (alternative) source of energy?",
+    "question_hi": "निम्नलिखित में से किस ऊर्जा स्रोत को गैर-पारंपरिक (वैकल्पिक) ऊर्जा स्रोत के रूप में वर्गीकृत किया जाता है?",
+    "options_en": [
+      "Coal",
+      "Natural gas",
+      "Solar energy",
+      "Petroleum"
+    ],
+    "options_hi": [
+      "कोयला",
+      "प्राकृतिक गैस",
+      "सौर ऊर्जा",
+      "पेट्रोलियम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Solar, wind, tidal, wave, OTEC, geothermal, and nuclear energy are non-conventional sources, whereas fossil fuels are conventional.",
+    "explanation_hi": "सौर, पवन, ज्वारीय, तरंग, भूतापीय और नाभिकीय ऊर्जा गैर-पारंपरिक स्रोत हैं, जबकि जीवाश्म ईंधन पारंपरिक स्रोत हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which fuel is preferred for domestic cooking in cities because it burns cleanly with high calorific value (~55 kJ/g)?",
+    "question_hi": "शहरों में घरेलू खाना पकाने के लिए किस ईंधन को प्राथमिकता दी जाती है क्योंकि यह उच्च ऊष्मीय मान (~55 kJ/g) के साथ स्वच्छ जलता है?",
+    "options_en": [
+      "Bituminous coal",
+      "Wet firewood",
+      "Cow-dung cakes",
+      "LPG (Liquefied Petroleum Gas)"
+    ],
+    "options_hi": [
+      "बिटुमिनस कोयला",
+      "गीली लकड़ी",
+      "गोबर के उपले",
+      "एलपीजी (द्रवित पेट्रोलियम गैस)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "LPG burns with a smokeless blue flame, leaves no ash, has high calorific value (~55,000 kJ/kg), and is easy to store in cylinders.",
+    "explanation_hi": "LPG बिना धुएँ की नीली लौ से जलती है, कोई राख नहीं छोड़ती और इसका ऊष्मीय मान बहुत अधिक (~55,000 kJ/kg) होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which gas constitutes the major portion of LPG cylinders?",
+    "question_hi": "घरेलू एलपीजी (LPG) सिलेंडर में मुख्य रूप से कौन-सी गैस होती है?",
+    "options_en": [
+      "Butane (along with propane and isobutane)",
+      "Methane",
+      "Hydrogen",
+      "Carbon dioxide"
+    ],
+    "options_hi": [
+      "ब्यूटेन (प्रोपेन और आइसोब्यूटेन के साथ)",
+      "मीथेन",
+      "हाइड्रोजन",
+      "कार्बन डाइऑक्साइड"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Liquefied Petroleum Gas consists primarily of butane (C₄H₁₀) mixed with small amounts of propane and isobutane.",
+    "explanation_hi": "द्रवित पेट्रोलियम गैस (LPG) का मुख्य घटक ब्यूटेन (C₄H₁₀) है, जिसमें थोड़ी मात्रा प्रोपेन व आइसोब्यूटेन की होती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which foul-smelling chemical is added to LPG cylinders to detect gas leakage easily?",
+    "question_hi": "गैस रिसाव का आसानी से पता लगाने के लिए एलपीजी सिलेंडर में कौन-सा तीव्र गंध वाला रसायन मिलाया जाता है?",
+    "options_en": [
+      "Methane",
+      "Chlorine",
+      "Ethyl mercaptan (C₂H₅SH)",
+      "Ammonia"
+    ],
+    "options_hi": [
+      "मीथेन",
+      "क्लोरीन",
+      "एथिल मर्कैप्टन (C₂H₅SH)",
+      "अमोनिया"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Pure LPG is odourless, so ethyl mercaptan is added in trace amounts to alert users immediately of leaks.",
+    "explanation_hi": "शुद्ध LPG गंधहीन होती है, इसलिए रिसाव की पहचान के लिए इसमें तीव्र गंध वाला एथिल मर्कैप्टन मिलाया जाता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the main constituent of Compressed Natural Gas (CNG)?",
+    "question_hi": "संपीडित प्राकृतिक गैस (CNG) का मुख्य घटक क्या है?",
+    "options_en": [
+      "Ethanol",
+      "Nitrogen",
+      "Butane (C₄H₁₀)",
+      "Methane (CH₄)"
+    ],
+    "options_hi": [
+      "एथेनॉल",
+      "नाइट्रोजन",
+      "ब्यूटेन (C₄H₁₀)",
+      "मीथेन (CH₄)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "CNG consists mainly of compressed methane (~90%+) and is a cleaner vehicular fuel than petrol or diesel.",
+    "explanation_hi": "CNG मुख्यतः संपीडित मीथेन (CH₄) से बनी होती है और पेट्रोल-डीजल की तुलना में एक स्वच्छ वाहन ईंधन है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What does 'renewable source of energy' mean?",
+    "question_hi": "'नवीकरणीय ऊर्जा स्रोत' का क्या अर्थ है?",
+    "options_en": [
+      "Energy obtained only from petrol and diesel",
+      "An energy source formed over millions of years that cannot be replaced quickly",
+      "Any energy source mined from deep underground",
+      "An energy source that can be continuously regenerated by nature in a short time and will not exhaust soon"
+    ],
+    "options_hi": [
+      "केवल पेट्रोल और डीजल से प्राप्त ऊर्जा",
+      "लाखों वर्षों में बना स्रोत जिसे शीघ्र पुनः प्राप्त नहीं किया जा सकता",
+      "ज़मीन के नीचे से खोदकर निकाला जाने वाला कोई भी स्रोत",
+      "ऐसा ऊर्जा स्रोत जो प्रकृति द्वारा कम समय में निरंतर पुनः उत्पन्न होता रहता है और शीघ्र समाप्त नहीं होगा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Renewable (inexhaustible) sources like solar, wind, hydro, and biomass replenish naturally on human timescales.",
+    "explanation_hi": "सौर, पवन, जलविद्युत और बायोमास जैसे नवीकरणीय स्रोत प्रकृति में लगातार बनते रहते हैं और समाप्त नहीं होते।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which of the following is a non-renewable source of energy?",
+    "question_hi": "निम्नलिखित में से कौन-सा ऊर्जा का अनवीकरणीय स्रोत है?",
+    "options_en": [
+      "Wind energy",
+      "Flowing water",
+      "Petroleum",
+      "Solar energy"
+    ],
+    "options_hi": [
+      "पवन ऊर्जा",
+      "बहता हुआ जल",
+      "पेट्रोलियम",
+      "सौर ऊर्जा"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Petroleum took millions of years to form and its reserves are finite; once exhausted, it cannot be replenished quickly.",
+    "explanation_hi": "पेट्रोलियम लाखों वर्षों में बना सीमित संसाधन है, जो समाप्त होने पर शीघ्र पुनः प्राप्त नहीं हो सकता।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why is wood considered a renewable source ONLY if managed carefully?",
+    "question_hi": "लकड़ी को केवल सावधानीपूर्वक प्रबंधन करने पर ही नवीकरणीय स्रोत क्यों माना जाता है?",
+    "options_en": [
+      "Because trees grow without sunlight or water",
+      "Because wood cannot burn twice",
+      "Because wood turns into coal overnight",
+      "Because trees take years to grow, so cutting faster than replanting depletes forests"
+    ],
+    "options_hi": [
+      "क्योंकि पेड़ बिना धूप और पानी के उगते हैं",
+      "क्योंकि लकड़ी दो बार नहीं जल सकती",
+      "क्योंकि लकड़ी रातोंरात कोयले में बदल जाती है",
+      "क्योंकि पेड़ों को बढ़ने में वर्षों लगते हैं, अतः रोपण से तेज कटाई करने पर वन समाप्त हो सकते हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Biomass like firewood is renewable only when afforestation matches harvesting rates.",
+    "explanation_hi": "लकड़ी तभी नवीकरणीय बनी रह सकती है जब कटाई के अनुपात में लगातार वृक्षारोपण किया जाए।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which property of a fuel determines how much heat energy is obtained per rupee or per kilogram?",
+    "question_hi": "ईंधन का कौन-सा गुण निर्धारित करता है कि प्रति किलोग्राम कितनी ऊष्मा ऊर्जा प्राप्त होगी?",
+    "options_en": [
+      "Colour of the fuel",
+      "Boiling point",
+      "Density of ash",
+      "Calorific value"
+    ],
+    "options_hi": [
+      "ईंधन का रंग",
+      "क्वथनांक",
+      "राख का घनत्व",
+      "ऊष्मीय मान"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Higher calorific value means more energy per kilogram of fuel consumed.",
+    "explanation_hi": "अधिक ऊष्मीय मान का अर्थ है प्रति किलोग्राम ईंधन के दहन से अधिक ऊष्मा ऊर्जा की प्राप्ति।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "In an electric iron, electrical energy is converted into:",
+    "question_hi": "विद्युत इस्त्री में विद्युत ऊर्जा किसमें रूपांतरित होती है?",
+    "options_en": [
+      "Thermal (heat) energy",
+      "Chemical energy",
+      "Light energy only",
+      "Mechanical energy"
+    ],
+    "options_hi": [
+      "ऊष्मीय ऊर्जा में",
+      "रासायनिक ऊर्जा में",
+      "केवल प्रकाश ऊर्जा में",
+      "यांत्रिक ऊर्जा में"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Heating appliances use high-resistance nichrome coils to convert electrical energy directly into thermal energy.",
+    "explanation_hi": "विद्युत इस्त्री में उच्च प्रतिरोध वाली नाइक्रोम कुंडली विद्युत ऊर्जा को ऊष्मीय ऊर्जा में बदलती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "How were fossil fuels (coal, petroleum, natural gas) formed?",
+    "question_hi": "जीवाश्म ईंधन (कोयला, पेट्रोलियम, प्राकृतिक गैस) कैसे बने थे?",
+    "options_en": [
+      "By freezing ocean water near the poles",
+      "From volcanic lava cooling in air",
+      "By burning wood in modern kilns",
+      "From remains of ancient plants and animals buried underground under high pressure and temperature over millions of years"
+    ],
+    "options_hi": [
+      "ध्रुवों के पास समुद्र का पानी जमने से",
+      "हवा में ज्वालामुखी लावा के ठंडा होने से",
+      "आधुनिक भट्टियों में लकड़ी जलाकर",
+      "लाखों वर्षों तक भूमि के नीचे उच्च दाब और ताप में दबे प्राचीन पौधों और जंतुओं के अवशेषों से"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Fossil fuels are non-renewable energy sources formed over geological ages from buried organic remains.",
+    "explanation_hi": "जीवाश्म ईंधन लाखों वर्षों में पृथ्वी के भीतर उच्च ताप व दाब में दबे मृत जीवों व वनस्पतियों के अवशेषों से बने हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which oxides released by burning fossil fuels are the main cause of acid rain?",
+    "question_hi": "जीवाश्म ईंधनों के जलने से निकलने वाले कौन-से ऑक्साइड अम्लीय वर्षा के मुख्य कारण हैं?",
+    "options_en": [
+      "Water vapour and helium",
+      "Oxides of calcium and magnesium",
+      "Oxides of iron and aluminium",
+      "Oxides of carbon, nitrogen, and sulphur"
+    ],
+    "options_hi": [
+      "जलवाष्प और हीलियम",
+      "कैल्शियम और मैग्नीशियम के ऑक्साइड",
+      "लोहे और एल्युमीनियम के ऑक्साइड",
+      "कार्बन, नाइट्रोजन और सल्फर के ऑक्साइड"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Sulphur dioxide (SO₂) and nitrogen oxides (NOₓ) dissolve in rainwater to form sulphuric and nitric acids, causing acid rain.",
+    "explanation_hi": "सल्फर डाइऑक्साइड और नाइट्रोजन के ऑक्साइड वर्षा जल में घुलकर अम्ल बनाते हैं, जिससे अम्लीय वर्षा होती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which gas produced by burning fossil fuels is the chief contributor to the enhanced greenhouse effect (global warming)?",
+    "question_hi": "जीवाश्म ईंधन जलाने से उत्पन्न कौन-सी गैस हरितगृह प्रभाव (ग्लोबल वार्मिंग) में प्रमुख योगदान देती है?",
+    "options_en": [
+      "Carbon dioxide (CO₂)",
+      "Argon (Ar)",
+      "Hydrogen (H₂)",
+      "Oxygen (O₂)"
+    ],
+    "options_hi": [
+      "कार्बन डाइऑक्साइड (CO₂)",
+      "आर्गन (Ar)",
+      "हाइड्रोजन (H₂)",
+      "ऑक्सीजन (O₂)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Excess CO₂ in the atmosphere traps outgoing infrared heat radiation, leading to global warming.",
+    "explanation_hi": "वायुमंडल में अत्यधिक CO₂ अवरक्त ऊष्मा विकिरण को रोकती है, जिससे पृथ्वी का औसत तापमान बढ़ता है (ग्लोबल वार्मिंग)।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What toxic gas is produced when fossil fuels burn in an insufficient supply of oxygen?",
+    "question_hi": "ऑक्सीजन की अपर्याप्त आपूर्ति में जीवाश्म ईंधनों के अपूर्ण दहन से कौन-सी विषैली गैस बनती है?",
+    "options_en": [
+      "Carbon dioxide (CO₂)",
+      "Nitrogen (N₂)",
+      "Ozone (O₃)",
+      "Carbon monoxide (CO)"
+    ],
+    "options_hi": [
+      "कार्बन डाइऑक्साइड (CO₂)",
+      "नाइट्रोजन (N₂)",
+      "ओज़ोन (O₃)",
+      "कार्बन मोनोऑक्साइड (CO)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Incomplete combustion produces carbon monoxide (CO), which binds strongly to haemoglobin and reduces oxygen transport in blood.",
+    "explanation_hi": "अपूर्ण दहन से विषैली कार्बन मोनोऑक्साइड (CO) बनती है, जो रक्त के हीमोग्लोबिन से जुड़कर ऑक्सीजन वहन क्षमता घटा देती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In a thermal power plant, what drives the steam turbine?",
+    "question_hi": "तापीय विद्युत संयंत्र (थर्मल पावर प्लांट) में भाप टरबाइन को कौन चलाता है?",
+    "options_en": [
+      "Tidal waves from the ocean",
+      "Directly burning coal inside the copper generator coil",
+      "Falling river water from a dam",
+      "High-pressure steam produced by boiling water using fossil fuel heat"
+    ],
+    "options_hi": [
+      "समुद्र की ज्वारीय लहरें",
+      "ताँबे की जनित्र कुंडली के अंदर सीधे कोयला जलाकर",
+      "बाँध से गिरता हुआ नदी का पानी",
+      "जीवाश्म ईंधन की ऊष्मा से पानी उबालकर बनाई गई उच्च दाब की भाप"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In thermal power plants, fuel heats water to make steam, which spins a turbine connected to an electric generator.",
+    "explanation_hi": "तापीय संयंत्रों में कोयले या गैस की ऊष्मा से पानी को भाप में बदलकर टरबाइन घुमाया जाता है, जिससे जनित्र बिजली बनाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why are large thermal power plants usually set up near coal or oil fields?",
+    "question_hi": "बड़े तापीय विद्युत संयंत्र प्रायः कोयला या तेल क्षेत्रों के निकट क्यों स्थापित किए जाते हैं?",
+    "options_en": [
+      "Because transmitting electricity over wires is much cheaper and easier than transporting huge amounts of coal",
+      "Because electric wires cannot pass through cities",
+      "Because generators work only underground",
+      "Because coal burns only near mines"
+    ],
+    "options_hi": [
+      "क्योंकि भारी मात्रा में कोयला ढोने की अपेक्षा तारों द्वारा विद्युत संचरण बहुत सस्ता और सरल होता है",
+      "क्योंकि बिजली के तार शहरों से नहीं गुजर सकते",
+      "क्योंकि जनित्र केवल भूमि के नीचे काम करते हैं",
+      "क्योंकि कोयला केवल खदानों के पास ही जलता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Electricity transmission over long-distance power lines is far more economical than hauling bulky coal or petroleum across the country.",
+    "explanation_hi": "कोयले व पेट्रोलियम के भारी परिवहन की तुलना में विद्युत का तारों द्वारा संचरण अधिक किफायती होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In a hydroelectric power plant, which energy conversion chain takes place?",
+    "question_hi": "जलविद्युत संयंत्र (हाइड्रोपावर प्लांट) में कौन-सा ऊर्जा रूपांतरण क्रम होता है?",
+    "options_en": [
+      "Chemical energy of water -> Nuclear energy -> Light energy",
+      "Solar energy -> Thermal energy -> Sound energy",
+      "Magnetic energy -> Potential energy -> Heat",
+      "Potential energy of stored water -> Kinetic energy of falling water -> Electrical energy"
+    ],
+    "options_hi": [
+      "जल की रासायनिक ऊर्जा -> नाभिकीय ऊर्जा -> प्रकाश ऊर्जा",
+      "सौर ऊर्जा -> ऊष्मीय ऊर्जा -> ध्वनि ऊर्जा",
+      "चुंबकीय ऊर्जा -> स्थितिज ऊर्जा -> ऊष्मा",
+      "संचित जल की स्थितिज ऊर्जा -> गिरते जल की गतिज ऊर्जा -> विद्युत ऊर्जा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Dams store river water at a height (potential energy); releasing it converts potential energy into kinetic energy that spins turbines.",
+    "explanation_hi": "बाँध में ऊँचाई पर संचित जल की स्थितिज ऊर्जा, जल के गिरने पर गतिज ऊर्जा में बदलती है, जो टरबाइन घुमाकर विद्युत उत्पन्न करती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Approximately what fraction of India's total electrical power demand was historically met by hydroelectric power plants (NCERT textbook figure)?",
+    "question_hi": "NCERT पाठ्यपुस्तक के अनुसार, भारत में हमारी ऊर्जा की आवश्यकता के लगभग कितने भाग की पूर्ति जलविद्युत संयंत्रों से होती है?",
+    "options_en": [
+      "Less than 1%",
+      "About 90%",
+      "About one-quarter (25%)",
+      "100%"
+    ],
+    "options_hi": [
+      "1% से कम",
+      "लगभग 90%",
+      "लगभग एक-चौथाई (25%)",
+      "100%"
+    ],
+    "correct_index": 2,
+    "explanation_en": "NCERT notes that about a quarter of India's energy requirement is met by hydro power plants.",
+    "explanation_hi": "NCERT के अनुसार भारत की ऊर्जा आवश्यकता का लगभग एक-चौथाई भाग जलविद्युत संयंत्रों से पूरा होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which of the following is a major environmental disadvantage of building large hydroelectric dams?",
+    "question_hi": "बड़े जलविद्युत बाँध बनाने का निम्नलिखित में से कौन-सा एक प्रमुख पर्यावरणीय नुकसान है?",
+    "options_en": [
+      "Large areas of agricultural land and human habitats get submerged, and rotting submerged vegetation produces methane",
+      "They release radioactive iodine",
+      "They permanently stop the sun from shining",
+      "They consume huge amounts of coal daily"
+    ],
+    "options_hi": [
+      "विशाल कृषि भूमि और मानव बस्तियाँ जलमग्न हो जाती हैं तथा डूबी वनस्पति के सड़ने से मीथेन गैस निकलती है",
+      "इनसे रेडियोधर्मी आयोडीन निकलती है",
+      "ये सूर्य की रोशनी को स्थायी रूप से रोक देते हैं",
+      "इनमें प्रतिदिन भारी मात्रा में कोयला खर्च होता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Submerged vegetation decomposes anaerobically in dam reservoirs, releasing methane (a potent greenhouse gas), alongside displacing communities.",
+    "explanation_hi": "बाँध के जलाशय में डूबी वनस्पति अवायवीय रूप से सड़कर मीथेन (एक प्रबल हरितगृह गैस) उत्पन्न करती है और विस्थापन की समस्या होती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why is hydropower still considered a renewable source of energy?",
+    "question_hi": "बाँधों की समस्याओं के बावजूद जलविद्युत को अभी भी नवीकरणीय ऊर्जा स्रोत क्यों माना जाता है?",
+    "options_en": [
+      "Because water molecules split into uranium",
+      "Because turbines generate water inside the dam",
+      "Because dams never age or silt up",
+      "Because rainfall refills the river reservoirs naturally every monsoon through the solar-driven water cycle"
+    ],
+    "options_hi": [
+      "क्योंकि जल के अणु यूरेनियम में टूट जाते हैं",
+      "क्योंकि टरबाइन बाँध के अंदर पानी बनाते हैं",
+      "क्योंकि बाँध कभी पुराने नहीं होते",
+      "क्योंकि सौर-चालित जल चक्र द्वारा वर्षा हर वर्ष जलाशयों को प्राकृतिक रूप से पुनः भर देती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Solar evaporation and rain continuously replenish flowing water in rivers, making hydropower renewable.",
+    "explanation_hi": "सौर ऊर्जा से संचालित जल चक्र और वर्षा नदियों के जल को लगातार पुनः भरते रहते हैं, इसलिए यह नवीकरणीय है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which device in a thermal, hydro, or wind power plant actually generates electricity by rotating a coil in a magnetic field?",
+    "question_hi": "तापीय, जल या पवन ऊर्जा संयंत्र में चुंबकीय क्षेत्र में कुंडली को घुमाकर वास्तव में बिजली कौन उत्पन्न करता है?",
+    "options_en": [
+      "Condenser",
+      "Boiler",
+      "Dynamo / Electric generator",
+      "Cooling tower"
+    ],
+    "options_hi": [
+      "संघनित्र (कंडेंसर)",
+      "बॉयलर",
+      "डायनेमो / विद्युत जनित्र",
+      "शीतलक मीनार"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Across thermal, hydro, wind, and nuclear plants, the turbine shaft rotates an electric generator (dynamo) to produce electricity.",
+    "explanation_hi": "सभी प्रकार के टरबाइन-आधारित संयंत्रों में टरबाइन की धुरी विद्युत जनित्र (डायनेमो) को घुमाकर विद्युत बनाती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the function of the dynamo in a hydroelectric power station?",
+    "question_hi": "जलविद्युत शक्ति केंद्र में डायनेमो का क्या कार्य है?",
+    "options_en": [
+      "To purify drinking water",
+      "To heat river water into steam",
+      "To pump water up to the top of the dam",
+      "To convert mechanical rotational energy of the water turbine into electrical energy"
+    ],
+    "options_hi": [
+      "पीने के पानी को शुद्ध करना",
+      "नदी के पानी को गर्म करके भाप बनाना",
+      "पानी को पंप करके बाँध के ऊपर पहुँचाना",
+      "जल टरबाइन की यांत्रिक घूर्णन ऊर्जा को विद्युत ऊर्जा में बदलना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The water turbine drives the dynamo/generator, converting mechanical energy into electricity.",
+    "explanation_hi": "जल टरबाइन डायनेमो को घुमाती है, जो यांत्रिक ऊर्जा को विद्युत ऊर्जा में परिवर्तित करता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why can hydroelectric power plants NOT be constructed everywhere?",
+    "question_hi": "जलविद्युत संयंत्रों का निर्माण हर स्थान पर क्यों नहीं किया जा सकता है?",
+    "options_en": [
+      "Water does not conduct magnetism on flat land",
+      "Turbines only work at temperatures below 0 °C",
+      "Generators fail near oceans",
+      "They require suitable hilly/sloping terrain and perennial rivers to impound water at height"
+    ],
+    "options_hi": [
+      "समतल भूमि पर जल चुंबकत्व का चालन नहीं करता",
+      "टरबाइन केवल 0 °C से नीचे ही काम करते हैं",
+      "समुद्र के पास जनित्र खराब हो जाते हैं",
+      "इनके लिए उपयुक्त पहाड़ी/ढालू भूभाग और ऊँचाई पर जल रोकने योग्य सदानीरा नदियों की आवश्यकता होती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Only specific geographical locations with sufficient river flow and elevation difference are viable for hydroelectric dams.",
+    "explanation_hi": "बाँध निर्माण केवल उन्हीं भौगोलिक स्थानों पर संभव है जहाँ पर्याप्त ऊँचाई व ढाल और लगातार बहने वाली नदियाँ उपलब्ध हों।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which famous dam in India faced prolonged opposition from people displaced by its reservoir (Sardar Sarovar / Tehri)?",
+    "question_hi": "भारत के किन बड़े बाँधों का विस्थापित लोगों और पर्यावरणविदों द्वारा लंबे समय तक विरोध किया गया (NCERT में वर्णित)?",
+    "options_en": [
+      "Mettur and Krishna Raja Sagara",
+      "Bhakra Nangal and Hirakud only",
+      "Tehri Dam on the Ganga and Sardar Sarovar Dam on the Narmada",
+      "Idukki and Koyna"
+    ],
+    "options_hi": [
+      "मेट्टूर और कृष्णराज सागर",
+      "केवल भाखड़ा नांगल और हीराकुंड",
+      "गंगा नदी पर टिहरी बाँध और नर्मदा नदी पर सरदार सरोवर बाँध",
+      "इडुक्की और कोयना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "NCERT highlights opposition to the Tehri Dam on the Ganga and the Sardar Sarovar project on the Narmada due to rehabilitation and ecological issues.",
+    "explanation_hi": "NCERT में विस्थापन व पर्यावरणीय समस्याओं के कारण गंगा पर टिहरी बाँध और नर्मदा पर सरदार सरोवर परियोजना के विरोध का उल्लेख है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "How can pollution from burning fossil fuels in thermal power plants be partially reduced?",
+    "question_hi": "तापीय विद्युत संयंत्रों में जीवाश्म ईंधन जलाने से होने वाले प्रदूषण को आंशिक रूप से कैसे कम किया जा सकता है?",
+    "options_en": [
+      "By mixing plastic waste with coal",
+      "By shortening the height of chimneys",
+      "By burning wet coal at low temperature",
+      "By increasing combustion efficiency and fitting electrostatic precipitators/scrubbers in chimneys"
+    ],
+    "options_hi": [
+      "कोयले में प्लास्टिक कचरा मिलाकर",
+      "चिमनियों की ऊँचाई कम करके",
+      "कम तापमान पर गीला कोयला जलाकर",
+      "दहन की दक्षता बढ़ाकर तथा चिमनियों में इलेक्ट्रोस्टैटिक प्रेसिपिटेटर/स्क्रबर लगाकर"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Efficient combustion and chimney scrubbers/precipitators trap fly ash and acidic gases before emission.",
+    "explanation_hi": "दहन दक्षता बढ़ाने और चिमनियों में अवक्षेपक व स्क्रबर लगाने से राख के कण व हानिकारक गैसें कम हो जाती हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In a thermal power plant, why is the turbine-generator setup called 'thermal'?",
+    "question_hi": "तापीय विद्युत संयंत्र को 'तापीय' (थर्मल) क्यों कहा जाता है?",
+    "options_en": [
+      "Because coal/oil is burnt to produce heat energy, which converts water into steam to run turbines",
+      "Because wires melt in the plant",
+      "Because it runs only during summer",
+      "Because it uses geothermal lava directly"
+    ],
+    "options_hi": [
+      "क्योंकि इसमें कोयला/तेल जलाकर ऊष्मा उत्पन्न की जाती है, जिससे पानी भाप बनकर टरबाइन चलाता है",
+      "क्योंकि संयंत्र में तार पिघलते हैं",
+      "क्योंकि यह केवल गर्मियों में चलता है",
+      "क्योंकि यह सीधे भूतापीय लावा का उपयोग करता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Fuel is burnt to generate heat ('thermal' energy) which is converted into electrical energy.",
+    "explanation_hi": "ईंधन जलाकर प्राप्त ऊष्मा ऊर्जा का उपयोग विद्युत उत्पादन में होने के कारण इसे तापीय विद्युत संयंत्र कहा जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which fossil fuel is known as 'liquid gold' due to its immense economic and transport utility?",
+    "question_hi": "अत्यधिक आर्थिक और परिवहन उपयोगिता के कारण किस जीवाश्म ईंधन को 'तरल सोना' कहा जाता है?",
+    "options_en": [
+      "Biogas",
+      "Anthracite coal",
+      "Petroleum (crude oil)",
+      "Charcoal"
+    ],
+    "options_hi": [
+      "बायोगैस",
+      "एन्थ्रासाइट कोयला",
+      "पेट्रोलियम (कच्चा तेल)",
+      "चारकोल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Petroleum yields petrol, diesel, kerosene, LPG, and petrochemicals, earning it the nickname liquid gold.",
+    "explanation_hi": "पेट्रोलियम से पेट्रोल, डीजल, केरोसीन, LPG आदि प्राप्त होने के कारण इसे 'तरल सोना' कहा जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which variety of coal has the highest carbon percentage and highest calorific value?",
+    "question_hi": "कोयले की किस किस्म में कार्बन का प्रतिशत और ऊष्मीय मान सबसे अधिक होता है?",
+    "options_en": [
+      "Bituminous",
+      "Lignite",
+      "Peat",
+      "Anthracite"
+    ],
+    "options_hi": [
+      "बिटुमिनस",
+      "लिग्नाइट",
+      "पीट",
+      "एन्थ्रासाइट"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Anthracite contains ~90%+ carbon and burns cleanly with the highest heat output among coal grades.",
+    "explanation_hi": "एन्थ्रासाइट में लगभग 90% से अधिक कार्बन होता है और यह कोयले की सर्वोत्तम किस्म है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which fuel does NOT leave any solid ash residue after burning?",
+    "question_hi": "निम्नलिखित में से कौन-सा ईंधन जलने के बाद कोई ठोस राख अवशेष नहीं छोड़ता?",
+    "options_en": [
+      "Natural gas (CNG/LPG)",
+      "Cow-dung cake",
+      "Bituminous coal",
+      "Firewood"
+    ],
+    "options_hi": [
+      "प्राकृतिक गैस (CNG/LPG)",
+      "गोबर का उपला",
+      "बिटुमिनस कोयला",
+      "जलावन लकड़ी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Gaseous hydrocarbon fuels like CNG and LPG burn completely into CO₂ and H₂O vapour without leaving ash.",
+    "explanation_hi": "CNG और LPG जैसे गैसीय ईंधन पूर्ण दहन के बाद CO₂ व जलवाष्प बनाते हैं और कोई राख नहीं छोड़ते।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the approximate percentage of India's electricity generated by thermal power plants (coal, gas, oil)?",
+    "question_hi": "भारत में कुल विद्युत उत्पादन का सबसे बड़ा हिस्सा (लगभग 65–75%) किस प्रकार के संयंत्रों से प्राप्त होता है?",
+    "options_en": [
+      "Tidal power plants",
+      "Thermal power plants (coal/gas)",
+      "Geothermal plants",
+      "Wave energy plants"
+    ],
+    "options_hi": [
+      "ज्वारीय शक्ति संयंत्र",
+      "तापीय विद्युत संयंत्र (कोयला/गैस)",
+      "भूतापीय संयंत्र",
+      "तरंग ऊर्जा संयंत्र"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Coal-based thermal power plants still supply the largest share of India's grid electricity.",
+    "explanation_hi": "भारत में विद्युत उत्पादन का सर्वाधिक हिस्सा कोयला आधारित तापीय विद्युत संयंत्रों से प्राप्त होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is 'biomass' as an energy source?",
+    "question_hi": "ऊर्जा स्रोत के रूप में 'जैव-मात्रा' (बायोमास) क्या है?",
+    "options_en": [
+      "Silicon wafers used in solar panels",
+      "Fossilised petroleum deep inside the Earth",
+      "Uranium ore mined from rocks",
+      "Plant and animal products used as fuel, such as wood, crop residue, and cow dung"
+    ],
+    "options_hi": [
+      "सौर पैनलों में प्रयुक्त सिलिकॉन वेफर",
+      "पृथ्वी के अंदर गहराई में दबा जीवाश्म पेट्रोलियम",
+      "चट्टानों से निकाला गया यूरेनियम अयस्क",
+      "ईंधन के रूप में प्रयुक्त पादप और जंतु उत्पाद, जैसे लकड़ी, फसल अवशेष और गोबर"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Biomass refers to biological organic matter—wood, agricultural waste, and animal dung—used as renewable fuel.",
+    "explanation_hi": "पादप और जंतु स्रोतों (जैसे लकड़ी, कृषि अपशिष्ट, गोबर) से प्राप्त होने वाले ईंधन को जैव-मात्रा (बायोमास) कहते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How is charcoal obtained from wood?",
+    "question_hi": "लकड़ी से चारकोल (काठ कोयला) कैसे प्राप्त किया जाता है?",
+    "options_en": [
+      "By heating wood strongly in a limited supply of oxygen (destructive distillation)",
+      "By freezing wood in liquid nitrogen",
+      "By burning wood completely in open air",
+      "By soaking wood in sea water for a year"
+    ],
+    "options_hi": [
+      "ऑक्सीजन की सीमित आपूर्ति में लकड़ी को तेज गर्म करके (भंजक आसवन द्वारा)",
+      "द्रव नाइट्रोजन में लकड़ी को जमाकर",
+      "खुली हवा में लकड़ी को पूरी तरह जलाकर",
+      "एक वर्ष तक समुद्री जल में लकड़ी डुबोकर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Heating wood in limited oxygen drives off water and volatile materials, leaving behind carbon-rich charcoal.",
+    "explanation_hi": "ऑक्सीजन की सीमित आपूर्ति में लकड़ी को गर्म करने पर जल और वाष्पशील पदार्थ निकल जाते हैं और शुद्ध कार्बनयुक्त चारकोल बचता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why is charcoal considered a much better fuel than wood?",
+    "question_hi": "लकड़ी की तुलना में चारकोल को एक बेहतर ईंधन क्यों माना जाता है?",
+    "options_en": [
+      "Charcoal is heavier and harder to ignite",
+      "Charcoal burns without flames, is comparatively smokeless, and has higher heat generation efficiency",
+      "Charcoal releases more smoke for cooking",
+      "Charcoal contains 80% water"
+    ],
+    "options_hi": [
+      "चारकोल भारी होता है और जलाने में कठिन होता है",
+      "चारकोल बिना ज्वाला के जलता है, अपेक्षाकृत धुआँरहित होता है और अधिक ऊष्मा उत्पन्न करता है",
+      "चारकोल खाना पकाने के लिए अधिक धुआँ छोड़ता है",
+      "चारकोल में 80% पानी होता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Charcoal has higher calorific value than raw wood, burns without smoke, and does not produce soot.",
+    "explanation_hi": "चारकोल का ऊष्मीय मान लकड़ी से अधिक होता है, यह बिना लौ और बिना धुएँ के जलता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the main combustible gas present in biogas (gobar gas), making up about 75% of it?",
+    "question_hi": "बायोगैस (गोबर गैस) में मुख्य दहनशील गैस कौन-सी है, जो इसका लगभग 75% भाग बनाती है?",
+    "options_en": [
+      "Hydrogen sulphide (H₂S)",
+      "Methane (CH₄)",
+      "Nitrogen (N₂)",
+      "Carbon dioxide (CO₂)"
+    ],
+    "options_hi": [
+      "हाइड्रोजन सल्फाइड (H₂S)",
+      "मीथेन (CH₄)",
+      "नाइट्रोजन (N₂)",
+      "कार्बन डाइऑक्साइड (CO₂)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Biogas contains up to 75% methane along with CO₂, hydrogen, and traces of H₂S, making it an excellent smokeless fuel.",
+    "explanation_hi": "बायोगैस में लगभग 75% मीथेन होती है, साथ ही CO₂, हाइड्रोजन और अल्प मात्रा में H₂S होती है; यह एक उत्कृष्ट धुआँरहित ईंधन है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which microorganisms decompose animal dung and plant waste inside a biogas plant?",
+    "question_hi": "बायोगैस संयंत्र के भीतर गोबर और पादप अपशिष्ट का अपघटन किन सूक्ष्मजीवों द्वारा होता है?",
+    "options_en": [
+      "Anaerobic bacteria",
+      "Viruses",
+      "Aerobic fungi",
+      "Photosynthetic algae"
+    ],
+    "options_hi": [
+      "अवायवीय (अनाक्सी) जीवाणु",
+      "विषाणु",
+      "वायवीय कवक",
+      "प्रकाश-संश्लेषी शैवाल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Anaerobic bacteria break down complex organic compounds in the absence of oxygen inside the sealed digester tank.",
+    "explanation_hi": "अवायवीय जीवाणु ऑक्सीजन की अनुपस्थिति में बंद पाचित्र टैंक के भीतर जटिल कार्बनिक पदार्थों का अपघटन करते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In which part of a fixed-dome biogas plant does anaerobic decomposition of slurry occur?",
+    "question_hi": "स्थिर गुंबद वाले बायोगैस संयंत्र के किस भाग में कर्दम (स्लरी) का अवायवीय अपघटन होता है?",
+    "options_en": [
+      "Mixing tank",
+      "Digester tank",
+      "Outlet chamber",
+      "Gas outlet pipe"
+    ],
+    "options_hi": [
+      "मिश्रण टैंक",
+      "पाचित्र (डाइजेस्टर) टैंक",
+      "निर्गम कक्ष",
+      "गैस निकास पाइप"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The slurry of dung and water flows from the mixing tank into the sealed underground digester chamber where bacteria produce biogas.",
+    "explanation_hi": "गोबर और पानी का मिश्रण (कर्दम) मिश्रण टैंक से भूमिगत बंद पाचित्र टैंक में जाता है जहाँ जीवाणु बायोगैस बनाते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why is the spent slurry left behind in a biogas plant valuable for farmers?",
+    "question_hi": "बायोगैस संयंत्र में शेष बचा हुआ कर्दम (स्लरी) किसानों के लिए मूल्यवान क्यों होता है?",
+    "options_en": [
+      "It kills all soil bacteria",
+      "It is an excellent manure rich in nitrogen and phosphorus",
+      "It converts clay into iron",
+      "It can be burned directly as petrol"
+    ],
+    "options_hi": [
+      "यह मिट्टी के सभी जीवाणुओं को नष्ट कर देती है",
+      "यह नाइट्रोजन और फॉस्फोरस से भरपूर एक उत्तम खाद होती है",
+      "यह मिट्टी को लोहे में बदल देती है",
+      "इसे सीधे पेट्रोल की तरह जलाया जा सकता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unlike burning dung cakes (which destroys nutrients), biogas generation preserves nitrogen and phosphorus in the leftover slurry as rich organic manure.",
+    "explanation_hi": "उपले जलाने से पोषक तत्व नष्ट हो जाते हैं, जबकि बायोगैस संयंत्र से बची स्लरी नाइट्रोजन व फॉस्फोरस युक्त उत्तम जैविक खाद होती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Besides cooking, what else is biogas commonly used for in rural areas?",
+    "question_hi": "खाना पकाने के अलावा ग्रामीण क्षेत्रों में बायोगैस का उपयोग सामान्यतः और किस कार्य के लिए किया जाता है?",
+    "options_en": [
+      "Powering jet aircraft",
+      "Lighting (biogas lamps) and running small engines/pumps",
+      "Enriching uranium",
+      "Making steel in blast furnaces"
+    ],
+    "options_hi": [
+      "जेट विमान उड़ाने में",
+      "प्रकाश व्यवस्था (बायोगैस लैंप) और छोटे इंजन/पंप चलाने में",
+      "यूरेनियम संवर्धन में",
+      "वात्या भट्टी में इस्पात बनाने में"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Biogas burns cleanly with high heating capacity and is also used for lighting and running dual-fuel agricultural engines.",
+    "explanation_hi": "बायोगैस का उपयोग खाना पकाने के अतिरिक्त प्रकाश के लिए और छोटे इंजन/पंप चलाने में भी किया जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How long does it typically take for anaerobic microorganisms to complete decomposition and start full gas production in a new biogas plant?",
+    "question_hi": "एक नए बायोगैस संयंत्र में अवायवीय सूक्ष्मजीवों द्वारा अपघटन पूरा होकर पूर्ण गैस उत्पादन शुरू होने में सामान्यतः कितना समय लगता है?",
+    "options_en": [
+      "5 seconds",
+      "A few weeks",
+      "10 years",
+      "1 millisecond"
+    ],
+    "options_hi": [
+      "5 सेकंड",
+      "कुछ सप्ताह",
+      "10 वर्ष",
+      "1 मिलीसेकंड"
+    ],
+    "correct_index": 1,
+    "explanation_en": "As stated in NCERT, anaerobic bacteria take a few weeks to decompose the slurry and build up gas pressure in the dome.",
+    "explanation_hi": "NCERT के अनुसार, अवायवीय जीवाणुओं को कर्दम का अपघटन कर बायोगैस उत्पन्न करने में कुछ सप्ताह का समय लगता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which ratio of cow dung and water is generally mixed to prepare the slurry in a biogas plant?",
+    "question_hi": "बायोगैस संयंत्र में कर्दम (स्लरी) तैयार करने के लिए गोबर और पानी को सामान्यतः किस अनुपात में मिलाया जाता है?",
+    "options_en": [
+      "Dry dung with zero water",
+      "Roughly equal parts (1:1)",
+      "10 parts kerosene to 1 part dung",
+      "100 parts water to 1 part dung"
+    ],
+    "options_hi": [
+      "बिना पानी के सूखा गोबर",
+      "लगभग बराबर मात्रा (1:1)",
+      "10 भाग केरोसीन और 1 भाग गोबर",
+      "100 भाग पानी और 1 भाग गोबर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Mixing equal parts of cow dung and water creates a pumpable slurry suitable for anaerobic digestion.",
+    "explanation_hi": "गोबर और पानी को लगभग बराबर मात्रा (1:1) में मिलाकर कर्दम तैयार किया जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which gas present in biogas does NOT burn and merely dilutes the fuel?",
+    "question_hi": "बायोगैस में उपस्थित कौन-सी गैस जलती नहीं है और केवल ईंधन में मिश्रित रहती है?",
+    "options_en": [
+      "Hydrogen sulphide (H₂S)",
+      "Carbon dioxide (CO₂)",
+      "Methane (CH₄)",
+      "Hydrogen (H₂)"
+    ],
+    "options_hi": [
+      "हाइड्रोजन सल्फाइड (H₂S)",
+      "कार्बन डाइऑक्साइड (CO₂)",
+      "मीथेन (CH₄)",
+      "हाइड्रोजन (H₂)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Biogas contains ~20–25% CO₂, which is non-combustible, while methane (~75%) and hydrogen provide the heat energy.",
+    "explanation_hi": "बायोगैस में लगभग 20–25% कार्बन डाइऑक्साइड (CO₂) होती है जो अदहनशील है, जबकि मीथेन (~75%) मुख्य ईंधन है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why is burning cow-dung cakes directly in chulhas discouraged compared to using a biogas plant?",
+    "question_hi": "चूल्हे में सीधे गोबर के उपले जलाने की तुलना में बायोगैस संयंत्र के उपयोग को क्यों प्रोत्साहित किया जाता है?",
+    "options_en": [
+      "Burning dung cakes produces thick smoke, low heat efficiency, and destroys valuable plant nutrients",
+      "Dung cakes explode violently",
+      "Dung cakes produce nuclear radiation",
+      "Biogas plants do not require cow dung"
+    ],
+    "options_hi": [
+      "उपले जलाने से घना धुआँ होता है, ऊष्मा दक्षता कम होती है और कीमती पोषक तत्व नष्ट हो जाते हैं",
+      "उपलों में भयंकर विस्फोट होता है",
+      "उपले नाभिकीय विकिरण छोड़ते हैं",
+      "बायोगैस संयंत्र में गोबर की जरूरत नहीं होती"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Biogas extracts clean fuel first while retaining all agricultural nutrients in the spent slurry.",
+    "explanation_hi": "बायोगैस संयंत्र स्वच्छ ईंधन देने के साथ-साथ स्लरी के रूप में खाद के पोषक तत्वों को भी बचाए रखता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is another common name for biogas in India?",
+    "question_hi": "भारत में बायोगैस का दूसरा प्रचलित नाम क्या है?",
+    "options_en": [
+      "Producer gas",
+      "Gobar gas",
+      "Laughing gas",
+      "Water gas"
+    ],
+    "options_hi": [
+      "प्रोड्यूसर गैस",
+      "गोबर गैस",
+      "लाफिंग गैस",
+      "वॉटर गैस"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Because cattle dung ('gobar') is the primary feedstock in Indian rural plants, biogas is popularly called gobar gas.",
+    "explanation_hi": "ग्रामीण संयंत्रों में मुख्य रूप से गोबर का उपयोग होने के कारण बायोगैस को लोकप्रिय रूप से 'गोबर गैस' कहा जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which statement about biomass energy is TRUE?",
+    "question_hi": "जैव-मात्रा (बायोमास) ऊर्जा के बारे में निम्नलिखित में से कौन-सा कथन सत्य है?",
+    "options_en": [
+      "Biomass cannot be converted into gaseous fuel",
+      "Traditional biomass burning has low efficiency and causes indoor air pollution unless improved stoves or biogas are used",
+      "Biomass is strictly non-renewable like uranium",
+      "Biomass releases zero CO₂ when burnt"
+    ],
+    "options_hi": [
+      "बायोमास को गैसीय ईंधन में नहीं बदला जा सकता",
+      "पारंपरिक बायोमास दहन की दक्षता कम होती है और बिना उन्नत चूल्हे या बायोगैस के यह घर के अंदर प्रदूषण फैलाता है",
+      "बायोमास यूरेनियम की तरह पूर्णतः अनवीकरणीय है",
+      "जलाने पर बायोमास शून्य CO₂ छोड़ता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Technological improvements like smokeless chulhas, charcoal kilns, and biogas plants make biomass energy clean and efficient.",
+    "explanation_hi": "उन्नत धुआँरहित चूल्हे, चारकोल और बायोगैस जैसी तकनीकों से जैव-मात्रा ऊर्जा को स्वच्छ और अधिक दक्ष बनाया जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why is the digester tank of a biogas plant built underground and sealed airtight?",
+    "question_hi": "बायोगैस संयंत्र का पाचित्र टैंक भूमिगत और वायुरोधी (एयरटाइट) क्यों बनाया जाता है?",
+    "options_en": [
+      "To maintain anaerobic (oxygen-free) conditions and keep temperature relatively stable",
+      "To allow sunlight to reach the dung directly",
+      "To let oxygen enter freely for fast burning",
+      "To freeze the slurry"
+    ],
+    "options_hi": [
+      "अवायवीय (ऑक्सीजन-रहित) स्थिति बनाए रखने और तापमान को अपेक्षाकृत स्थिर रखने के लिए",
+      "गोबर तक सीधी धूप पहुँचाने के लिए",
+      "तेज दहन हेतु ऑक्सीजन को अंदर आने देने के लिए",
+      "कर्दम को जमाने के लिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Methanogenic bacteria are strictly anaerobic and die or stop producing methane in the presence of oxygen.",
+    "explanation_hi": "मीथेन बनाने वाले जीवाणु अवायवीय होते हैं और ऑक्सीजन की उपस्थिति में बायोगैस उत्पादन नहीं कर पाते।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which modern liquid biofuel is produced by fermenting sugarcane juice/molasses and blended with petrol in India?",
+    "question_hi": "गन्ने के रस या शीरे के किण्वन से कौन-सा आधुनिक द्रव जैव-ईंधन बनाया जाता है जिसे भारत में पेट्रोल में मिलाया जाता है?",
+    "options_en": [
+      "Kerosene",
+      "Benzene",
+      "Ethanol (Bio-ethanol)",
+      "Diesel"
+    ],
+    "options_hi": [
+      "केरोसीन",
+      "बेंजीन",
+      "एथेनॉल (जैव-एथेनॉल)",
+      "डीजल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Ethanol obtained from biomass fermentation is blended with petrol to reduce fossil fuel import and emissions.",
+    "explanation_hi": "गन्ने व जैव-मात्रा के किण्वन से प्राप्त एथेनॉल को पेट्रोल में मिलाकर स्वच्छ ईंधन के रूप में उपयोग किया जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In a biogas plant, why does the gas collect in the dome above the slurry?",
+    "question_hi": "बायोगैस संयंत्र में गैस कर्दम (स्लरी) के ऊपर गुंबद में क्यों एकत्रित होती है?",
+    "options_en": [
+      "The outlet pipe sucks air into the dome",
+      "Biogas is lighter than the liquid slurry and rises upward, creating pressure inside the dome",
+      "Biogas is heavier than water",
+      "A magnet pulls methane upward"
+    ],
+    "options_hi": [
+      "निकास पाइप गुंबद में हवा खींचता है",
+      "बायोगैस द्रव कर्दम से हल्की होने के कारण ऊपर उठती है और गुंबद में दाब बनाती है",
+      "बायोगैस पानी से भारी होती है",
+      "एक चुंबक मीथेन को ऊपर खींचता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Generated gas bubbles rise out of the slurry and accumulate in the sealed dome, pushing excess spent slurry into the overflow tank.",
+    "explanation_hi": "उत्पन्न गैस कर्दम से हल्की होने के कारण ऊपर गुंबद में जमा होती है और उसके दाब से उपयोग हो चुकी स्लरी निर्गम टैंक में चली जाती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which of the following is NOT an advantage of biogas over firewood?",
+    "question_hi": "जलावन लकड़ी की तुलना में बायोगैस का निम्नलिखित में से कौन-सा लाभ नहीं है?",
+    "options_en": [
+      "Biogas leaves behind large amounts of solid black ash",
+      "Biogas leaves no residue/ash",
+      "Biogas burns without smoke",
+      "Biogas has higher heating capacity"
+    ],
+    "options_hi": [
+      "बायोगैस जलने के बाद भारी मात्रा में काली ठोस राख छोड़ती है",
+      "बायोगैस कोई अवशेष या राख नहीं छोड़ती",
+      "बायोगैस बिना धुएँ के जलती है",
+      "बायोगैस की तापन क्षमता अधिक होती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Biogas burns cleanly with zero ash residue, unlike firewood.",
+    "explanation_hi": "बायोगैस जलने के बाद कोई राख या अवशेष नहीं छोड़ती।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which bacteria group is primarily responsible for producing methane in a biogas digester?",
+    "question_hi": "बायोगैस पाचित्र में मीथेन उत्पन्न करने के लिए मुख्यतः कौन-सा जीवाणु समूह उत्तरदायी है?",
+    "options_en": [
+      "Rhizobium",
+      "Cyanobacteria",
+      "Methanogens",
+      "Lactobacillus"
+    ],
+    "options_hi": [
+      "राइजोबियम",
+      "सायनोबैक्टीरिया",
+      "मीथैनोजेन्स",
+      "लैक्टोबैसिलस"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Methanogenic archaebacteria convert organic acids and hydrogen into methane gas under anaerobic conditions.",
+    "explanation_hi": "मीथैनोजेन जीवाणु अवायवीय परिस्थितियों में कार्बनिक अम्लों से मीथेन गैस का निर्माण करते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why is biogas considered a 'carbon-neutral' renewable energy source?",
+    "question_hi": "बायोगैस को 'कार्बन-तटस्थ' नवीकरणीय ऊर्जा स्रोत क्यों माना जाता है?",
+    "options_en": [
+      "Biogas contains no carbon atoms",
+      "Methane absorbs CO₂ from the sky",
+      "Burning methane produces zero CO₂",
+      "The CO₂ released on burning was recently absorbed by plants during photosynthesis"
+    ],
+    "options_hi": [
+      "बायोगैस में कार्बन परमाणु नहीं होते",
+      "मीथेन आकाश से CO₂ सोख लेती है",
+      "मीथेन के जलने पर शून्य CO₂ निकलती है",
+      "जलने पर निकलने वाली CO₂ हाल ही में पौधों द्वारा प्रकाश-संश्लेषण में अवशोषित की गई थी"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Unlike ancient fossil carbon, biomass carbon is part of the short-term natural carbon cycle.",
+    "explanation_hi": "जीवाश्म ईंधनों के विपरीत, बायोगैस का कार्बन वर्तमान प्राकृतिक कार्बन चक्र का ही हिस्सा है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the root cause of winds blowing on Earth?",
+    "question_hi": "पृथ्वी पर पवन (हवा) चलने का मूल कारण क्या है?",
+    "options_en": [
+      "Unequal heating of the landmass and water bodies by solar radiation",
+      "Gravitational pull of Mars",
+      "Rotation of electric generators",
+      "Ocean salt concentration"
+    ],
+    "options_hi": [
+      "सौर विकिरण द्वारा भूखंडों और जलाशयों का असमान तप्त होना",
+      "मंगल ग्रह का गुरुत्वाकर्षण बल",
+      "विद्युत जनित्रों का घूमना",
+      "समुद्री जल में नमक की सांद्रता"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Differential solar heating creates pressure differences in the atmosphere, causing air to move as wind.",
+    "explanation_hi": "सूर्य की किरणों से स्थल और जल के असमान गर्म होने से वायुदाब में अंतर उत्पन्न होता है, जिससे पवन चलती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the minimum wind speed required to maintain the necessary speed of a windmill turbine to generate electricity?",
+    "question_hi": "पवन चक्की (विंड टरबाइन) से विद्युत उत्पादन के लिए पवन की न्यूनतम चाल कितनी होनी चाहिए?",
+    "options_en": [
+      "More than 1 km/h",
+      "More than 100 km/h",
+      "More than 15 km/h",
+      "More than 5 km/h"
+    ],
+    "options_hi": [
+      "1 km/h से अधिक",
+      "100 km/h से अधिक",
+      "15 km/h से अधिक",
+      "5 km/h से अधिक"
+    ],
+    "correct_index": 2,
+    "explanation_en": "According to NCERT, wind speed should be higher than 15 km/h to maintain the required speed of the turbine.",
+    "explanation_hi": "NCERT के अनुसार, टरबाइन की आवश्यक चाल बनाए रखने के लिए पवन की गति 15 km/h से अधिक होनी चाहिए।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which country is famously known as the 'Country of Winds' because more than 25% of its electricity needs were generated through wind farms?",
+    "question_hi": "कौन-सा देश 'पवनों का देश' के रूप में प्रसिद्ध है जहाँ 25% से अधिक विद्युत आवश्यकताओं की पूर्ति पवन चक्कियों के विशाल नेटवर्क से होती है?",
+    "options_en": [
+      "Switzerland",
+      "Nepal",
+      "India",
+      "Denmark"
+    ],
+    "options_hi": [
+      "स्विट्ज़रलैंड",
+      "नेपाल",
+      "भारत",
+      "डेनमार्क"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Denmark is called the 'Country of Winds' for generating a very large share of its electricity from wind energy.",
+    "explanation_hi": "पवन ऊर्जा के विशाल उपयोग के कारण डेनमार्क को 'पवनों का देश' कहा जाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Where is India's largest wind energy farm located according to Class 10 NCERT?",
+    "question_hi": "कक्षा 10 NCERT के अनुसार, भारत का विशालतम पवन ऊर्जा फार्म कहाँ स्थापित किया गया है?",
+    "options_en": [
+      "Near Nagpur in Maharashtra",
+      "Near Shimla in Himachal Pradesh",
+      "Near Patna in Bihar",
+      "Near Kanniyakumari in Tamil Nadu"
+    ],
+    "options_hi": [
+      "महाराष्ट्र में नागपुर के निकट",
+      "हिमाचल प्रदेश में शिमला के निकट",
+      "बिहार में पटना के निकट",
+      "तमिलनाडु में कन्याकुमारी के निकट"
+    ],
+    "correct_index": 3,
+    "explanation_en": "India's largest wind energy farm near Kanniyakumari (Muppandal) in Tamil Nadu generates around 380 MW of electricity.",
+    "explanation_hi": "तमिलनाडु में कन्याकुमारी के निकट भारत का विशालतम पवन ऊर्जा फार्म स्थापित है जो लगभग 380 MW विद्युत उत्पन्न करता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is a 'wind energy farm'?",
+    "question_hi": "'पवन ऊर्जा फार्म' क्या होता है?",
+    "options_en": [
+      "A factory that manufactures electric fans",
+      "An underground coal mine with air vents",
+      "A large area of land over which many windmills are erected and their energy outputs are coupled together",
+      "A single small toy windmill on a rooftop"
+    ],
+    "options_hi": [
+      "बिजली के पंखे बनाने वाला कारखाना",
+      "हवादार भूमिगत कोयला खदान",
+      "एक विशाल भूभाग जिस पर अनेक पवन चक्कियाँ लगाई जाती हैं और उनकी ऊर्जा को परस्पर संयोजित किया जाता है",
+      "छत पर लगा एक छोटा खिलौना पवनचक्की"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Since a single windmill produces very little electrical power, many windmills are grouped over a large windy area into a wind farm.",
+    "explanation_hi": "एक पवन चक्की से बहुत कम विद्युत मिलती है, इसलिए बड़े क्षेत्र में अनेक पवन चक्कियाँ लगाकर उनकी ऊर्जा को जोड़ा जाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Approximately how much land area is required to establish a 1 MW wind energy generator farm (NCERT figure)?",
+    "question_hi": "1 MW का पवन ऊर्जा जनित्र फार्म स्थापित करने के लिए लगभग कितने हेक्टेयर भूमि की आवश्यकता होती है (NCERT)?",
+    "options_en": [
+      "About 500 hectares",
+      "About 5000 hectares",
+      "About 0.01 hectare",
+      "About 2 hectares"
+    ],
+    "options_hi": [
+      "लगभग 500 हेक्टेयर",
+      "लगभग 5000 हेक्टेयर",
+      "लगभग 0.01 हेक्टेयर",
+      "लगभग 2 हेक्टेयर"
+    ],
+    "correct_index": 3,
+    "explanation_en": "NCERT notes that establishing a 1 MW wind generator farm requires about 2 hectares of land.",
+    "explanation_hi": "NCERT के अनुसार, 1 MW क्षमता वाले पवन ऊर्जा फार्म के लिए लगभग 2 हेक्टेयर भूमि की आवश्यकता होती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which energy conversion takes place in a wind electric generator?",
+    "question_hi": "पवन विद्युत जनित्र में कौन-सा ऊर्जा रूपांतरण होता है?",
+    "options_en": [
+      "Potential energy -> Sound energy -> Electrical energy",
+      "Thermal energy -> Nuclear energy -> Electrical energy",
+      "Chemical energy -> Solar energy -> Electrical energy",
+      "Kinetic energy of wind -> Mechanical energy of blades -> Electrical energy"
+    ],
+    "options_hi": [
+      "स्थितिज ऊर्जा -> ध्वनि ऊर्जा -> विद्युत ऊर्जा",
+      "ऊष्मीय ऊर्जा -> नाभिकीय ऊर्जा -> विद्युत ऊर्जा",
+      "रासायनिक ऊर्जा -> सौर ऊर्जा -> विद्युत ऊर्जा",
+      "पवन की गतिज ऊर्जा -> ब्लेड की यांत्रिक ऊर्जा -> विद्युत ऊर्जा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Moving air possesses kinetic energy, which rotates the windmill rotor connected to an electric generator.",
+    "explanation_hi": "बहती वायु की गतिज ऊर्जा पवन चक्की के ब्लेडों को घुमाती है और जनित्र इसे विद्युत ऊर्जा में बदलता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the main limitation of wind energy?",
+    "question_hi": "पवन ऊर्जा के उपयोग की प्रमुख सीमा (कमी) क्या है?",
+    "options_en": [
+      "Wind farms can be established only where wind blows steadily for the greater part of the year above 15 km/h",
+      "Windmills consume petroleum to spin",
+      "Wind energy is non-renewable",
+      "Wind energy emits large amounts of CO₂ and SO₂"
+    ],
+    "options_hi": [
+      "पवन ऊर्जा फार्म केवल उन्हीं स्थानों पर लगाए जा सकते हैं जहाँ वर्ष के अधिकांश समय 15 km/h से तेज हवा चले",
+      "पवन चक्कियों को घूमने के लिए पेट्रोल चाहिए",
+      "पवन ऊर्जा अनवीकरणीय है",
+      "पवन ऊर्जा से भारी मात्रा में CO₂ और SO₂ निकलती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Wind energy depends on favourable windy sites, needs large land area, high initial setup cost, and backup storage for calm days.",
+    "explanation_hi": "पवन ऊर्जा के लिए तेज व निरंतर हवा वाले स्थान, विशाल भूमि, उच्च प्रारंभिक लागत और शांत दिनों के लिए बैकअप व्यवस्था आवश्यक होती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why is a windmill often installed on a tall tower rather than close to the ground?",
+    "question_hi": "पवन चक्की को जमीन के पास रखने के बजाय एक ऊँचे स्तंभ (टावर) पर क्यों लगाया जाता है?",
+    "options_en": [
+      "To avoid sunlight hitting the blades",
+      "To connect directly to underground water pipes",
+      "Air is denser at 1000 m altitude",
+      "Wind speed is higher and less obstructed by trees and buildings at greater heights"
+    ],
+    "options_hi": [
+      "ब्लेडों पर धूप पड़ने से बचाने के लिए",
+      "भूमिगत पानी के पाइप से सीधे जुड़ने के लिए",
+      "अधिक ऊँचाई पर वायु अत्यधिक घनी होती है",
+      "अधिक ऊँचाई पर पेड़ों व भवनों की बाधा कम होती है और पवन की चाल अधिक होती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Friction with ground obstacles slows down surface wind; elevated rotors capture faster, smoother winds.",
+    "explanation_hi": "भूमि के निकट पेड़ों व इमारतों से हवा की गति घटती है, जबकि ऊँचाई पर हवा तेज और निर्बाध बहती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Historically, what mechanical work were traditional windmills used for before generating electricity?",
+    "question_hi": "विद्युत उत्पादन से पहले पारंपरिक पवन चक्कियों का उपयोग किस यांत्रिक कार्य के लिए किया जाता था?",
+    "options_en": [
+      "Charging lithium-ion batteries",
+      "Smelting iron ore in blast furnaces",
+      "Producing X-rays",
+      "Pumping water out of wells and grinding grain"
+    ],
+    "options_hi": [
+      "लिथियम-आयन बैटरी चार्ज करने के लिए",
+      "वात्या भट्टी में लोहा गलाने के लिए",
+      "एक्स-रे उत्पन्न करने के लिए",
+      "कुओं से पानी निकालने (पंप करने) और अनाज पीसने के लिए"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Traditional windmills converted wind energy into mechanical work for water-lifting pumps and flour mills.",
+    "explanation_hi": "पारंपरिक पवन चक्कियों का उपयोग कुओं से पानी खींचने और अनाज पीसने जैसे यांत्रिक कार्यों में होता था।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why is backup storage (such as batteries) needed with standalone wind power systems?",
+    "question_hi": "स्वतंत्र पवन ऊर्जा प्रणालियों के साथ बैकअप भंडारण (जैसे बैटरी) की आवश्यकता क्यों होती है?",
+    "options_en": [
+      "To supply electricity during periods when there is no wind",
+      "To create extra wind using fans",
+      "To convert DC into coal",
+      "To slow down the windmill blades"
+    ],
+    "options_hi": [
+      "जब हवा न चल रही हो तब भी विद्युत आपूर्ति बनाए रखने के लिए",
+      "पंखों से अतिरिक्त हवा बनाने के लिए",
+      "DC को कोयले में बदलने के लिए",
+      "पवन चक्की के ब्लेड धीमे करने के लिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Wind is intermittent, so storage facilities are required when wind speed drops below the cut-in threshold.",
+    "explanation_hi": "पवन सदैव समान गति से नहीं चलती, इसलिए हवा न चलने के समय ऊर्जा आपूर्ति हेतु संचायक सेलों की आवश्यकता होती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which country ranks as the leading wind-power producer in Europe alongside Germany (both highlighted in NCERT)?",
+    "question_hi": "NCERT में जर्मनी के साथ यूरोप के किस देश को पवन ऊर्जा द्वारा विद्युत उत्पादन में अग्रणी बताया गया है?",
+    "options_en": [
+      "Luxembourg",
+      "Vatican City",
+      "Iceland",
+      "Denmark"
+    ],
+    "options_hi": [
+      "लक्ज़मबर्ग",
+      "वेटिकन सिटी",
+      "आइसलैंड",
+      "डेनमार्क"
+    ],
+    "correct_index": 3,
+    "explanation_en": "NCERT specifically mentions Denmark as the 'country of winds' and Germany as a leading wind-electricity producer.",
+    "explanation_hi": "NCERT में डेनमार्क को 'पवनों का देश' और जर्मनी को पवन ऊर्जा उत्पादन में अग्रणी देश बताया गया है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which problem affects wind turbine towers exposed outdoors in coastal and windy regions?",
+    "question_hi": "तटीय और तेज हवा वाले क्षेत्रों में खुले में लगे पवन चक्की टावरों को किस रखरखाव समस्या का सामना करना पड़ता है?",
+    "options_en": [
+      "Gravity pulls blades underground",
+      "Solar panels inside the blades melt",
+      "Coal dust blocks the blades",
+      "Exposure to vagaries of nature like rain, sun, storm, and cyclone requires high maintenance"
+    ],
+    "options_hi": [
+      "गुरुत्वाकर्षण ब्लेडों को जमीन में खींच लेता है",
+      "ब्लेडों के अंदर सौर पैनल पिघल जाते हैं",
+      "कोयले की धूल ब्लेडों को जाम कर देती है",
+      "वर्षा, धूप, आँधी और चक्रवात जैसे प्राकृतिक प्रकोपों के कारण उच्च रखरखाव की आवश्यकता होती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Outdoor tower-mounted moving parts suffer weather wear and storm stress, demanding regular maintenance.",
+    "explanation_hi": "खुले वातावरण में धूप, वर्षा, आँधी और तूफान के संपर्क में रहने से ब्लेड व मीनार के रखरखाव पर अधिक खर्च आता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why is wind energy considered environment-friendly?",
+    "question_hi": "पवन ऊर्जा को पर्यावरण-अनुकूल क्यों माना जाता है?",
+    "options_en": [
+      "It requires no recurring fuel expense and causes no air pollution or greenhouse gas emission",
+      "It absorbs carbon monoxide directly",
+      "It cools down ocean water",
+      "It uses only small amounts of diesel daily"
+    ],
+    "options_hi": [
+      "इसमें ईंधन पर कोई आवर्ती खर्च नहीं होता और यह वायु प्रदूषण या हरितगृह गैस उत्सर्जन नहीं करती",
+      "यह सीधे कार्बन मोनोऑक्साइड सोख लेती है",
+      "यह समुद्र के पानी को ठंडा करती है",
+      "इसमें प्रतिदिन केवल थोड़ा-सा डीजल लगता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Wind power generates electricity cleanly without burning fuels or emitting pollutants.",
+    "explanation_hi": "पवन ऊर्जा में किसी ईंधन का दहन नहीं होता, अतः इससे कोई वायु प्रदूषण या धुआँ नहीं फैलता।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In a modern wind turbine, how does the slow rotation of large blades turn the generator fast enough?",
+    "question_hi": "आधुनिक पवन टरबाइन में बड़े ब्लेडों का धीमा घूर्णन जनित्र को पर्याप्त तेजी से कैसे घुमाता है?",
+    "options_en": [
+      "By pouring hot water on the coil",
+      "By using a solar cooker",
+      "By disconnecting the rotor shaft",
+      "Through a gearbox inside the nacelle that increases rotational speed"
+    ],
+    "options_hi": [
+      "कुंडली पर गर्म पानी डालकर",
+      "सोलर कुकर का उपयोग करके",
+      "रोटर शाफ्ट को अलग करके",
+      "नैसेल के अंदर लगे गियरबॉक्स की सहायता से जो घूर्णन चाल बढ़ाता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A step-up gearbox steps up the low RPM of the wind blades to the high RPM needed by the electric generator.",
+    "explanation_hi": "गियरबॉक्स पवन ब्लेडों की धीमी घूर्णन गति को बढ़ाकर जनित्र के लिए आवश्यक उच्च गति में बदल देता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which Indian states besides Tamil Nadu have strong potential for wind energy farms (coastal & plateau corridors)?",
+    "question_hi": "तमिलनाडु के अतिरिक्त भारत के किन राज्यों में पवन ऊर्जा की प्रबल संभावना और बड़े पवन फार्म हैं?",
+    "options_en": [
+      "Sikkim and Tripura",
+      "Bihar and Jharkhand only",
+      "Gujarat, Maharashtra, Karnataka, and Rajasthan",
+      "Delhi and Chandigarh"
+    ],
+    "options_hi": [
+      "सिक्किम और त्रिपुरा",
+      "केवल बिहार और झारखंड",
+      "गुजरात, महाराष्ट्र, कर्नाटक और राजस्थान",
+      "दिल्ली और चंडीगढ़"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Western and southern coastal/plateau states like Gujarat, Tamil Nadu, Maharashtra, Karnataka, and Rajasthan lead India's wind capacity.",
+    "explanation_hi": "गुजरात, तमिलनाडु, महाराष्ट्र, कर्नाटक और राजस्थान भारत में पवन ऊर्जा के प्रमुख उत्पादक राज्य हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why are coastal areas ideal for setting up wind farms?",
+    "question_hi": "पवन ऊर्जा फार्म स्थापित करने के लिए तटीय क्षेत्र आदर्श क्यों होते हैं?",
+    "options_en": [
+      "Land and sea breezes blow steadily at good speeds throughout most of the year",
+      "There is no sunlight on coasts",
+      "Coastal sand acts as a battery",
+      "Sea water lubricates the windmill blades"
+    ],
+    "options_hi": [
+      "वहाँ वर्ष के अधिकांश समय स्थलीय और समुद्री समीर अच्छी गति से लगातार चलती रहती हैं",
+      "तटों पर धूप नहीं होती",
+      "तटीय रेत बैटरी की तरह काम करती है",
+      "समुद्री जल ब्लेडों को चिकनाई देता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Differential heating of land and ocean maintains regular sea and land breezes along coastlines.",
+    "explanation_hi": "समुद्र और स्थल के असमान गर्म होने से तटीय क्षेत्रों में लगातार समुद्री व स्थलीय पवनें चलती हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If wind speed doubles, by what factor does the kinetic energy of the wind hitting a turbine increase (since KE = ½mv² and mass flow rate ∝ v)?",
+    "question_hi": "यदि पवन की चाल दोगुनी हो जाए, तो टरबाइन से टकराने वाली पवन की शक्ति (∝ v³) कितने गुना बढ़ जाएगी?",
+    "options_en": [
+      "2 times",
+      "4 times",
+      "16 times",
+      "8 times"
+    ],
+    "options_hi": [
+      "2 गुना",
+      "4 गुना",
+      "16 गुना",
+      "8 गुना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Wind power is proportional to the cube of wind speed (P ∝ v³); doubling v increases available power by 2³ = 8 times.",
+    "explanation_hi": "पवन ऊर्जा की शक्ति पवन की चाल के घन (v³) के समानुपाती होती है; अतः चाल दोगुनी होने पर शक्ति 8 गुना बढ़ जाती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which material is preferred for making modern wind turbine blades so they are strong yet light?",
+    "question_hi": "आधुनिक पवन टरबाइन के ब्लेड मजबूत और हल्के बनाने के लिए किस सामग्री का उपयोग किया जाता है?",
+    "options_en": [
+      "Solid lead",
+      "Cast iron",
+      "Fibreglass / carbon-fibre composites",
+      "Pure clay"
+    ],
+    "options_hi": [
+      "ठोस सीसा",
+      "ढलवाँ लोहा",
+      "फाइबरग्लास / कार्बन-फाइबर कंपोजिट",
+      "शुद्ध मिट्टी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Lightweight composite materials allow long blades to spin easily at 15+ km/h winds while withstanding storm loads.",
+    "explanation_hi": "हल्के और मजबूत फाइबरग्लास कंपोजिट से बने लंबे ब्लेड कम हवा में भी आसानी से घूमते हैं और तूफान सह सकते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Why is wind energy considered an indirect form of solar energy?",
+    "question_hi": "पवन ऊर्जा को सौर ऊर्जा का अप्रत्यक्ष रूप क्यों माना जाता है?",
+    "options_en": [
+      "Because winds blow only during solar eclipses",
+      "Because wind carries sunlight particles",
+      "Because solar panels run the windmills",
+      "Because solar heating of Earth's surface causes atmospheric pressure differences that generate winds"
+    ],
+    "options_hi": [
+      "क्योंकि पवन केवल सूर्य ग्रहण में चलती है",
+      "क्योंकि हवा सूर्य के प्रकाश कणों को ढोती है",
+      "क्योंकि सौर पैनल पवन चक्कियों को चलाते हैं",
+      "क्योंकि पृथ्वी की सतह के सौर तापन से वायुदाब में अंतर आता है, जिससे पवन चलती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Without solar radiation heating different latitudes and land/water unequally, large-scale winds would not exist.",
+    "explanation_hi": "सौर विकिरण द्वारा पृथ्वी के असमान गर्म होने से ही वायुदाब प्रवणता और पवनें उत्पन्न होती हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the approximate value of the Solar Constant (solar energy received per square metre per second at Earth's outer atmosphere)?",
+    "question_hi": "सौर स्थिरांक (पृथ्वी के वायुमंडल की ऊपरी सीमा पर प्रति वर्ग मीटर प्रति सेकंड प्राप्त सौर ऊर्जा) का लगभग मान कितना है?",
+    "options_en": [
+      "140 kW/m²",
+      "0.014 kW/m²",
+      "50 kW/m²",
+      "1.4 kW/m² (1.4 kJ/s·m²)"
+    ],
+    "options_hi": [
+      "140 kW/m²",
+      "0.014 kW/m²",
+      "50 kW/m²",
+      "1.4 kW/m² (1.4 kJ/s·m²)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Solar constant is ~1.4 kW/m² (1.4 kJ per second per square metre on an area perpendicular to sun rays outside the atmosphere).",
+    "explanation_hi": "सौर स्थिरांक का मान लगभग 1.4 kW/m² (अर्थात 1.4 kJ प्रति सेकंड प्रति वर्ग मीटर) होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why is the inner surface of a box-type solar cooker painted black?",
+    "question_hi": "बॉक्सनुमा सोलर कुकर की भीतरी सतह को काले रंग से क्यों रंगा जाता है?",
+    "options_en": [
+      "Because black paint reflects all infrared rays",
+      "Because black paint conducts electricity",
+      "Because a black surface absorbs maximum solar heat radiation and reflects minimum",
+      "To make the food look dark"
+    ],
+    "options_hi": [
+      "क्योंकि काला पेंट सभी अवरक्त किरणों को परावर्तित करता है",
+      "क्योंकि काला पेंट विद्युत का चालन करता है",
+      "क्योंकि काली सतह अधिकतम सौर ऊष्मा विकिरण को अवशोषित करती है और न्यूनतम परावर्तित करती है",
+      "भोजन को गहरा रंग देने के लिए"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Black surfaces are the best absorbers of heat radiation, trapping maximum solar energy inside the cooker.",
+    "explanation_hi": "काला रंग ऊष्मा विकिरण का सर्वोत्तम अवशोषक होता है, जिससे कुकर के भीतर अधिकतम सौर ऊर्जा अवशोषित होती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the role of the thick glass sheet lid covering a box-type solar cooker?",
+    "question_hi": "बॉक्सनुमा सोलर कुकर के ऊपर लगी मोटी काँच की शीट (ढक्कन) का क्या कार्य है?",
+    "options_en": [
+      "It converts sunlight into electricity",
+      "It reflects all sunlight away from the box",
+      "It cools the food inside",
+      "It allows short-wavelength sunlight in but traps long-wavelength infrared heat inside (greenhouse effect)"
+    ],
+    "options_hi": [
+      "यह सूर्य के प्रकाश को बिजली में बदलती है",
+      "यह सारे सूर्य प्रकाश को बाहर परावर्तित कर देती है",
+      "यह अंदर के भोजन को ठंडा रखती है",
+      "यह लघु-तरंगदैर्घ्य सूर्य के प्रकाश को अंदर आने देती है लेकिन दीर्घ-तरंगदैर्घ्य अवरक्त ऊष्मा को बाहर जाने से रोकती है (ग्रीनहाउस प्रभाव)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Glass is transparent to incoming visible sunlight but opaque to outgoing thermal infrared radiation, trapping heat inside.",
+    "explanation_hi": "काँच की शीट सूर्य के प्रकाश को अंदर आने देती है परंतु अंदर से निकलने वाली अवरक्त ऊष्मा को बाहर जाने से रोकती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which type of mirror is used in a solar cooker (or solar furnace) to concentrate sunlight to achieve very high temperatures?",
+    "question_hi": "अति उच्च तापमान प्राप्त करने के लिए सोलर कुकर या सौर भट्टी में सूर्य के प्रकाश को केंद्रित करने हेतु किस दर्पण का उपयोग होता है?",
+    "options_en": [
+      "Concave mirror",
+      "Biconcave lens",
+      "Convex mirror",
+      "Plane mirror only for 1000 °C"
+    ],
+    "options_hi": [
+      "अवतल दर्पण",
+      "उभयावतल लेंस",
+      "उत्तल दर्पण",
+      "केवल 1000 °C हेतु समतल दर्पण"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A concave mirror converges parallel sun rays to its focus, achieving much higher temperatures than a flat plane-mirror box cooker.",
+    "explanation_hi": "अवतल दर्पण समानांतर सूर्य किरणों को एक फोकस पर केंद्रित कर अत्यधिक उच्च तापमान उत्पन्न करता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the function of the plane mirror hinged to the lid of a box-type solar cooker?",
+    "question_hi": "बॉक्सनुमा सोलर कुकर के ढक्कन पर लगे समतल दर्पण का क्या कार्य है?",
+    "options_en": [
+      "To block ultraviolet rays completely",
+      "To act as a cooking vessel",
+      "As a reflector to direct additional sunlight into the box",
+      "To measure the temperature of rice"
+    ],
+    "options_hi": [
+      "पराबैंगनी किरणों को पूरी तरह रोकना",
+      "खाना पकाने के बर्तन के रूप में कार्य करना",
+      "अतिरिक्त सूर्य के प्रकाश को परावर्तित करके बॉक्स के अंदर भेजना",
+      "चावल का तापमान मापना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The plane mirror reflector boosts solar flux entering through the glass cover into the blackened box.",
+    "explanation_hi": "समतल दर्पण परावर्तक के रूप में कार्य करके अतिरिक्त सूर्य किरणों को काँच के आवरण के भीतर मोड़ता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the approximate temperature range achieved inside a simple box-type solar cooker in 2–3 hours of sunlight?",
+    "question_hi": "तेज धूप में 2–3 घंटे रखने पर एक सरल बॉक्सनुमा सोलर कुकर के अंदर लगभग कितना तापमान प्राप्त होता है?",
+    "options_en": [
+      "2000 °C",
+      "20 °C to 30 °C",
+      "500 °C to 800 °C",
+      "100 °C to 140 °C"
+    ],
+    "options_hi": [
+      "2000 °C",
+      "20 °C से 30 °C",
+      "500 °C से 800 °C",
+      "100 °C से 140 °C"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A standard box-type solar cooker reaches 100–140 °C, suitable for boiling rice, dal, and vegetables, though not for frying or chapatis.",
+    "explanation_hi": "साधारण बॉक्सनुमा सोलर कुकर में तापमान 100 °C से 140 °C तक पहुँचता है, जो दाल-चावल उबालने के लिए उपयुक्त है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which semiconductor element is primarily used to manufacture solar cells?",
+    "question_hi": "सौर सेल (सोलर सेल) बनाने के लिए मुख्यतः किस अर्धचालक तत्व का उपयोग किया जाता है?",
+    "options_en": [
+      "Silicon",
+      "Sodium",
+      "Lead",
+      "Mercury"
+    ],
+    "options_hi": [
+      "सिलिकॉन",
+      "सोडियम",
+      "सीसा",
+      "पारा"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Special grade silicon is the most widely used semiconductor for fabricating photovoltaic solar cells.",
+    "explanation_hi": "सौर सेल के निर्माण में मुख्यतः विशेष श्रेणी के सिलिकॉन अर्धचालक का उपयोग किया जाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which precious metal is used for interconnecting solar cells inside a solar panel due to its very high electrical conductivity?",
+    "question_hi": "सौर पैनल में सौर सेलों को आपस में जोड़ने के लिए अत्यंत उच्च चालकता के कारण किस बहुमूल्य धातु का उपयोग किया जाता है?",
+    "options_en": [
+      "Iron",
+      "Silver",
+      "Lead",
+      "Tin"
+    ],
+    "options_hi": [
+      "लोहा",
+      "चाँदी",
+      "सीसा",
+      "टिन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Silver has the highest electrical conductivity and is used for cell interconnects, though its high cost raises solar panel prices.",
+    "explanation_hi": "अत्यधिक उच्च विद्युत चालकता के कारण सौर सेलों को जोड़ने में चाँदी का उपयोग होता है, जिससे सौर पैनल महँगे हो जाते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How much voltage and power does a single typical solar cell develop when exposed to the Sun (NCERT)?",
+    "question_hi": "NCERT के अनुसार, धूप में रखने पर एक सामान्य सौर सेल लगभग कितना वोल्ट और कितनी विद्युत शक्ति उत्पन्न करता है?",
+    "options_en": [
+      "50 V and 50 W",
+      "12 V and 100 W",
+      "220 V and 1000 W",
+      "0.5–1 V and about 0.7 W"
+    ],
+    "options_hi": [
+      "50 V और 50 W",
+      "12 V और 100 W",
+      "220 V और 1000 W",
+      "0.5–1 V और लगभग 0.7 W"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A typical silicon solar cell produces a small voltage of 0.5–1 V and roughly 0.7 W of electricity.",
+    "explanation_hi": "एक सामान्य सौर सेल धूप में लगभग 0.5–1 V वोल्टता और करीब 0.7 W विद्युत शक्ति उत्पन्न करता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is a 'solar cell panel'?",
+    "question_hi": "'सौर सेल पैनल' क्या है?",
+    "options_en": [
+      "A large arrangement of many solar cells combined together to deliver practical electrical power",
+      "A glass prism that splits sunlight",
+      "A single mirror used in solar cookers",
+      "A solar water tank painted black"
+    ],
+    "options_hi": [
+      "व्यावहारिक मात्रा में विद्युत प्राप्त करने के लिए अनेक सौर सेलों का एक बड़ा संयोजन",
+      "सूर्य प्रकाश को विभाजित करने वाला काँच का प्रिज्म",
+      "सोलर कुकर में प्रयुक्त एक दर्पण",
+      "काले रंग से रंगा सौर पानी का टैंक"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Hundreds of individual solar cells are connected in series and parallel combinations into a solar panel to achieve usable voltage and current.",
+    "explanation_hi": "उपयोगी वोल्टता और धारा प्राप्त करने के लिए अनेक सौर सेलों को संयोजित करके सौर पैनल बनाया जाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What energy conversion occurs inside a solar cell?",
+    "question_hi": "सौर सेल के भीतर किस प्रकार का ऊर्जा रूपांतरण होता है?",
+    "options_en": [
+      "Solar energy into nuclear energy",
+      "Solar (light) energy directly into electrical energy",
+      "Electrical energy into solar light",
+      "Thermal energy into chemical energy"
+    ],
+    "options_hi": [
+      "सौर ऊर्जा का नाभिकीय ऊर्जा में",
+      "सौर (प्रकाश) ऊर्जा का सीधे विद्युत ऊर्जा में",
+      "विद्युत ऊर्जा का सौर प्रकाश में",
+      "ऊष्मीय ऊर्जा का रासायनिक ऊर्जा में"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Solar cells convert sunlight directly into direct current (DC) electricity via the photovoltaic effect without moving parts.",
+    "explanation_hi": "सौर सेल बिना किसी गतिशील पुर्जे के सौर प्रकाश ऊर्जा को सीधे विद्युत ऊर्जा (DC) में बदलते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why are solar cell panels heavily used in artificial satellites, space probes, and remote wireless stations?",
+    "question_hi": "कृत्रिम उपग्रहों, अंतरिक्ष अन्वेषण यानों और सुदूर बेतार केंद्रों में सौर सेल पैनलों का व्यापक उपयोग क्यों किया जाता है?",
+    "options_en": [
+      "They work best in total darkness",
+      "They have no moving parts, require little maintenance, and work reliably without fossil fuel",
+      "They are lighter than air",
+      "They produce AC at 50 Hz without inverters"
+    ],
+    "options_hi": [
+      "ये पूर्ण अंधकार में सर्वश्रेष्ठ काम करते हैं",
+      "इनमें कोई गतिशील पुर्जा नहीं होता, रखरखाव कम होता है और बिना ईंधन के विश्वसनीय रूप से काम करते हैं",
+      "ये हवा से हल्के होते हैं",
+      "ये बिना इन्वर्टर के 50 Hz AC देते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "High reliability, zero moving parts, and long service life make solar panels indispensable for satellites and off-grid stations.",
+    "explanation_hi": "कोई गतिशील पुर्जा न होने, कम रखरखाव और बिना ईंधन के दीर्घकालिक कार्यक्षमता के कारण उपग्रहों व सुदूर क्षेत्रों में इनका उपयोग होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What type of electric current is generated by a solar cell panel, and what device is needed to run household AC appliances from it?",
+    "question_hi": "सौर सेल पैनल किस प्रकार की विद्युत धारा उत्पन्न करता है, और इससे घरेलू AC उपकरण चलाने के लिए किस युक्ति की आवश्यकता होती है?",
+    "options_en": [
+      "Produces DC; needs an inverter to convert DC to AC",
+      "Produces static charge; needs an electroscope",
+      "Produces AC; needs a rectifier",
+      "Produces AC; needs a transformer only"
+    ],
+    "options_hi": [
+      "DC उत्पन्न करता है; घरेलू उपकरणों हेतु DC को AC में बदलने के लिए इन्वर्टर की आवश्यकता होती है",
+      "स्थिर आवेश उत्पन्न करता है; विद्युतदर्शी चाहिए",
+      "AC उत्पन्न करता है; दिष्टकारी की आवश्यकता होती है",
+      "AC उत्पन्न करता है; केवल ट्रांसफॉर्मर चाहिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Solar panels output DC electricity; an inverter converts DC into 220 V, 50 Hz AC for standard household appliances.",
+    "explanation_hi": "सौर पैनल दिष्ट धारा (DC) उत्पन्न करते हैं, जिसे घरेलू उपकरण चलाने के लिए इन्वर्टर द्वारा प्रत्यावर्ती धारा (AC) में बदला जाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the main limitation preventing the universal domestic adoption of solar cells so far?",
+    "question_hi": "घरेलू उपयोग के लिए सौर सेलों के सर्वव्यापी प्रचलन में मुख्य बाधा क्या रही है?",
+    "options_en": [
+      "Solar cells emit harmful CO₂ gas",
+      "High cost of manufacturing special-grade silicon and silver interconnections",
+      "Solar cells melt in normal summer sunlight",
+      "Solar cells require coal to start"
+    ],
+    "options_hi": [
+      "सौर सेलों से हानिकारक CO₂ गैस निकलना",
+      "विशेष श्रेणी के सिलिकॉन और चाँदी के संयोजन की उच्च निर्माण लागत",
+      "सामान्य गर्मी की धूप में सौर सेलों का पिघल जाना",
+      "सौर सेलों को शुरू करने के लिए कोयले की जरूरत होना"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Though silicon is abundant in nature, purifying solar-grade silicon and using silver make solar panels expensive, plus they don't work at night without batteries.",
+    "explanation_hi": "यद्यपि प्रकृति में सिलिकॉन प्रचुर है, सौर-श्रेणी सिलिकॉन के निर्माण और चाँदी के उपयोग से लागत बढ़ जाती है तथा रात के लिए बैटरी चाहिए।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why is the box of a solar cooker insulated on the sides and bottom with glass wool or thermocol?",
+    "question_hi": "सोलर कुकर के बॉक्स के किनारों और तली में ग्लास वूल या थर्मोकोल का विद्युतरोधन/ऊष्मारोधन क्यों किया जाता है?",
+    "options_en": [
+      "To let heat escape rapidly",
+      "To minimise heat loss by conduction to the surroundings",
+      "To make the box magnetic",
+      "To absorb extra ultraviolet rays"
+    ],
+    "options_hi": [
+      "ऊष्मा को तेजी से बाहर निकालने के लिए",
+      "चालन द्वारा बाहर की ओर होने वाली ऊष्मा हानि को कम करने के लिए",
+      "बॉक्स को चुंबकीय बनाने के लिए",
+      "अतिरिक्त पराबैंगनी किरणों को सोखने के लिए"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Insulating layers prevent accumulated heat from conducting out of the cooker walls.",
+    "explanation_hi": "ऊष्मारोधी परत अंदर संचित ऊष्मा को चालन द्वारा बाहर निकलने से रोकती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which cooking task CANNOT be performed using a simple box-type solar cooker?",
+    "question_hi": "साधारण बॉक्सनुमा सोलर कुकर का उपयोग करके कौन-सा खाना पकाने का कार्य नहीं किया जा सकता है?",
+    "options_en": [
+      "Steaming potatoes",
+      "Baking chapatis and deep frying puris",
+      "Boiling rice",
+      "Cooking lentils (dal)"
+    ],
+    "options_hi": [
+      "आलू भाप में पकाना",
+      "रोटी सेंकना और पूड़ी तलना",
+      "चावल उबालना",
+      "दाल पकाना"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Box solar cookers reach only 100–140 °C, insufficient for frying or baking rotis (which require >200 °C or concentrated heat).",
+    "explanation_hi": "बॉक्स सोलर कुकर का तापमान 100–140 °C तक ही रहता है, जो तलने या रोटी सेंकने के लिए पर्याप्त नहीं होता।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In a solar water heater, why are the water-carrying copper pipes painted black and coiled inside an insulated glass-covered box?",
+    "question_hi": "सौर जल तापक में पानी ले जाने वाले ताँबे के पाइपों को काला रंगकर काँच से ढँके ऊष्मारोधी बक्से में कुंडलित क्यों रखा जाता है?",
+    "options_en": [
+      "Coiling reduces water pressure to zero",
+      "Black pipes absorb maximum solar heat, coiling increases exposure length/time, and glass prevents heat escape",
+      "Copper turns sunlight directly into electricity",
+      "Glass cools the water at noon"
+    ],
+    "options_hi": [
+      "कुंडलन से पानी का दाब शून्य हो जाता है",
+      "काले पाइप अधिकतम ऊष्मा सोखते हैं, कुंडलन से संपर्क समय बढ़ता है और काँच ऊष्मा बाहर जाने से रोकता है",
+      "ताँबा सूर्य प्रकाश को सीधे बिजली में बदलता है",
+      "काँच दोपहर में पानी को ठंडा करता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Maximising surface area, black absorption, and greenhouse trapping heats flowing water efficiently.",
+    "explanation_hi": "काले रंग से अवशोषण बढ़ता है, कुंडलित आकार से पानी अधिक समय तक गर्म होता है और काँच ऊष्मा को भीतर रोके रखता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which limitation applies to ALL direct solar energy devices (solar cooker, solar water heater, solar panels)?",
+    "question_hi": "सभी प्रत्यक्ष सौर ऊर्जा उपकरणों (सोलर कुकर, सौर जल तापक, सौर पैनल) पर कौन-सी सीमा लागू होती है?",
+    "options_en": [
+      "They only function near the North Pole",
+      "They do not work at night or effectively on cloudy/rainy days",
+      "They emit sulphur dioxide gas",
+      "They pollute rivers with heavy metals daily"
+    ],
+    "options_hi": [
+      "वे केवल उत्तरी ध्रुव के पास ही काम करते हैं",
+      "वे रात में या बादल/बरसात के दिनों में प्रभावी ढंग से कार्य नहीं कर पाते",
+      "वे सल्फर डाइऑक्साइड गैस छोड़ते हैं",
+      "वे प्रतिदिन भारी धातुओं से नदियों को प्रदूषित करते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Direct solar devices depend on sunlight availability, requiring energy storage or auxiliary sources during nights and overcast weather.",
+    "explanation_hi": "प्रत्यक्ष सौर उपकरण सूर्य के प्रकाश की उपलब्धता पर निर्भर होते हैं, अतः रात या बादलों वाले दिनों में काम नहीं कर पाते।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why is a spherical/parabolic reflector solar cooker faster than a plane-mirror box solar cooker?",
+    "question_hi": "समतल दर्पण वाले बॉक्स सोलर कुकर की तुलना में गोलीय/परवलयिक परावर्तक वाला सोलर कुकर अधिक तेज क्यों होता है?",
+    "options_en": [
+      "It operates without any sunlight",
+      "It focuses all incident sunlight onto a small area (the cooking pot), creating much higher temperatures",
+      "It generates microwaves inside the pot",
+      "It blocks all visible light"
+    ],
+    "options_hi": [
+      "यह बिना सूर्य प्रकाश के काम करता है",
+      "यह संपूर्ण आपतित सूर्य प्रकाश को एक छोटे क्षेत्र (बर्तन) पर केंद्रित कर बहुत उच्च तापमान उत्पन्न करता है",
+      "यह बर्तन के अंदर माइक्रोवेव उत्पन्न करता है",
+      "यह सभी दृश्य प्रकाश को रोक देता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Concentrating rays onto a focal point dramatically increases heat intensity and can achieve temperatures above 180–200 °C.",
+    "explanation_hi": "किरणों को फोकस पर केंद्रित करने से ऊष्मा की तीव्रता बहुत बढ़ जाती है और उच्च तापमान शीघ्र प्राप्त होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Besides satellites and street lights, give another common everyday application of solar cells mentioned in NCERT.",
+    "question_hi": "उपग्रहों और स्ट्रीट लाइटों के अलावा NCERT में सौर सेलों के किस अन्य सामान्य उपयोग का उल्लेख है?",
+    "options_en": [
+      "Traffic signals, calculators, and toys",
+      "Propelling submarine nuclear reactors",
+      "Blast furnace iron smelting",
+      "Jet engines"
+    ],
+    "options_hi": [
+      "ट्रैफिक सिग्नल, कैलकुलेटर और खिलौने",
+      "पनडुब्बी के नाभिकीय रिएक्टर चलाना",
+      "वात्या भट्टी में लोहा गलाना",
+      "जेट इंजन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Traffic signals, solar calculators, toys, and remote TV/radio relay stations commonly run on solar cells.",
+    "explanation_hi": "ट्रैफिक सिग्नल, कैलकुलेटर, खिलौने तथा सुदूर रेडियो/टीवी रिले केंद्रों में सौर सेलों का सामान्य उपयोग होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What causes ocean tides used in generating tidal energy?",
+    "question_hi": "ज्वारीय ऊर्जा उत्पन्न करने वाले महासागरीय ज्वार-भाटा किस कारण उत्पन्न होते हैं?",
+    "options_en": [
+      "Submarine volcanoes erupting",
+      "Gravitational pull of mainly the Moon (and the Sun) on Earth's oceans",
+      "Magnetic field of the Earth",
+      "Blowing of winds over lakes"
+    ],
+    "options_hi": [
+      "समुद्र के भीतर ज्वालामुखी फटने से",
+      "पृथ्वी के महासागरों पर मुख्यतः चंद्रमा (और सूर्य) के गुरुत्वाकर्षण बल के कारण",
+      "पृथ्वी के चुंबकीय क्षेत्र से",
+      "झीलों के ऊपर हवा चलने से"
+    ],
+    "correct_index": 1,
+    "explanation_en": "As Earth spins, the gravitational pull of the Moon causes periodic rise (high tide) and fall (low tide) of sea levels.",
+    "explanation_hi": "पृथ्वी के घूर्णन के साथ चंद्रमा के गुरुत्वाकर्षण खिंचाव से समुद्र के जल स्तर में आवर्ती उतार-चढ़ाव (ज्वार-भाटा) होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "How is tidal energy harnessed to generate electricity?",
+    "question_hi": "विद्युत उत्पादन के लिए ज्वारीय ऊर्जा का दोहन कैसे किया जाता है?",
+    "options_en": [
+      "By pumping freshwater into the sea",
+      "By constructing a dam across a narrow opening to the sea and fitting a turbine at the opening",
+      "By burning dried seaweed in a boiler",
+      "By placing solar panels on the ocean floor"
+    ],
+    "options_hi": [
+      "मीठे पानी को समुद्र में पंप करके",
+      "समुद्र के संकीर्ण मुहाने पर बाँध बनाकर और उसके द्वार पर टरबाइन लगाकर",
+      "बॉयलर में सूखी समुद्री घास जलाकर",
+      "समुद्र तल पर सौर पैनल रखकर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "At high tide, seawater flows in through the dam opening spinning the turbine; at low tide, trapped water flows back out, spinning it again.",
+    "explanation_hi": "उच्च ज्वार पर पानी बाँध के द्वार से अंदर आते समय टरबाइन घुमाता है और भाटे के समय बाहर निकलते हुए पुनः टरबाइन घुमाता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the major limitation of tidal energy?",
+    "question_hi": "ज्वारीय ऊर्जा की मुख्य सीमा क्या है?",
+    "options_en": [
+      "Very few narrow coastal sites worldwide are suitable for building tidal dams, and power output varies with tides",
+      "Tides occur only once in a century",
+      "Seawater contains uranium that melts copper",
+      "Tidal energy emits thick black smoke"
+    ],
+    "options_hi": [
+      "विश्व में ज्वारीय बाँध बनाने योग्य संकीर्ण तटीय स्थान बहुत कम हैं और उत्पादन ज्वार पर निर्भर रहता है",
+      "ज्वार एक सदी में केवल एक बार आता है",
+      "समुद्री जल में यूरेनियम होता है जो ताँबे को पिघला देता है",
+      "ज्वारीय ऊर्जा से काला धुआँ निकलता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Locations with sufficiently high tidal range and narrow bays are scarce, making tidal energy only a minor contributor globally.",
+    "explanation_hi": "ऊँचे ज्वार और संकीर्ण खाड़ी वाले उपयुक्त तटीय स्थान बहुत सीमित हैं, इसलिए इससे बड़े पैमाने पर ऊर्जा उत्पादन कठिन है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What causes ocean waves used in wave energy generation?",
+    "question_hi": "तरंग ऊर्जा उत्पादन में प्रयुक्त महासागरीय तरंगें किस कारण उत्पन्न होती हैं?",
+    "options_en": [
+      "Melting of glaciers at the equator",
+      "Rotation of ships' propellers",
+      "Strong winds blowing across the surface of the sea",
+      "Earthquakes occurring every minute"
+    ],
+    "options_hi": [
+      "विषुवत वृत्त पर ग्लेशियर पिघलने से",
+      "जहाजों के प्रोपेलर घूमने से",
+      "समुद्र की सतह पर चलने वाली प्रबल पवनों के कारण",
+      "हर मिनट आने वाले भूकंपों से"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Wave energy harnesses the kinetic energy of huge ocean waves generated by strong winds blowing across the sea.",
+    "explanation_hi": "समुद्र की सतह पर तेज हवाओं के चलने से विशाल तरंगें उठती हैं, जिनकी गतिज ऊर्जा से टरबाइन चलाकर विद्युत बनाई जाती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Where are wave energy projects viable?",
+    "question_hi": "तरंग ऊर्जा परियोजनाएँ कहाँ व्यावहारिक होती हैं?",
+    "options_en": [
+      "At high mountain peaks",
+      "Only where sea waves are very strong throughout the year",
+      "In calm inland ponds and swimming pools",
+      "In desert sand dunes"
+    ],
+    "options_hi": [
+      "ऊँचे पर्वत शिखरों पर",
+      "केवल उन्हीं स्थानों पर जहाँ वर्ष भर समुद्री तरंगें अत्यंत प्रबल हों",
+      "शांत अंतर्देशीय तालाबों और स्विमिंग पूलों में",
+      "रेगिस्तान के रेत के टीलों पर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Various mechanical/pneumatic devices convert strong up-and-down wave motion into turbine rotation, requiring consistently strong waves.",
+    "explanation_hi": "तरंग ऊर्जा केवल उन्हीं तटीय स्थानों पर व्यावहारिक है जहाँ समुद्री तरंगें अत्यंत प्रबल और निरंतर हों।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What does OTEC stand for?",
+    "question_hi": "OTEC का पूरा नाम क्या है?",
+    "options_en": [
+      "Ocean Thermal Energy Conversion",
+      "Oil Transport and Energy Corporation",
+      "Orbital Tidal Electric Cell",
+      "Oxygen Thermal Exchange Chamber"
+    ],
+    "options_hi": [
+      "ओशन थर्मल एनर्जी कन्वर्जन (महासागरीय तापीय ऊर्जा रूपांतरण)",
+      "ऑयल ट्रांसपोर्ट एंड एनर्जी कॉर्पोरेशन",
+      "ऑर्बिटल टाइडल इलेक्ट्रिक सेल",
+      "ऑक्सीजन थर्मल एक्सचेंज चैंबर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "OTEC stands for Ocean Thermal Energy Conversion, which exploits the temperature difference between warm surface ocean water and cold deep water.",
+    "explanation_hi": "OTEC का पूरा नाम महासागरीय तापीय ऊर्जा रूपांतरण (Ocean Thermal Energy Conversion) है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What minimum temperature difference between surface ocean water and water at 2 km depth is required to operate an OTEC power plant (NCERT)?",
+    "question_hi": "NCERT के अनुसार, OTEC विद्युत संयंत्र संचालित करने के लिए समुद्र की सतह के जल और 2 km गहराई के जल के बीच न्यूनतम कितना तापांतर आवश्यक है?",
+    "options_en": [
+      "2 °C",
+      "0.5 °C",
+      "20 K (or 20 °C) or more",
+      "100 °C"
+    ],
+    "options_hi": [
+      "2 °C",
+      "0.5 °C",
+      "20 K (या 20 °C) या अधिक",
+      "100 °C"
+    ],
+    "correct_index": 2,
+    "explanation_en": "OTEC plants operate efficiently when the temperature difference between warm surface water and deep water (up to 2 km) is 20 K (20 °C) or more.",
+    "explanation_hi": "OTEC संयंत्र तभी कार्य कर सकता है जब सतह के गर्म जल और 2 km गहराई के ठंडे जल के बीच कम से कम 20 K (20 °C) का तापांतर हो।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which volatile liquid is commonly boiled using warm surface seawater in a closed-cycle OTEC power plant?",
+    "question_hi": "बंद-चक्र OTEC संयंत्र में समुद्र की सतह के गर्म जल से किस वाष्पशील द्रव को उबालकर वाष्प बनाई जाती है?",
+    "options_en": [
+      "Cooking oil",
+      "Liquid iron",
+      "Mercury",
+      "Ammonia (NH₃)"
+    ],
+    "options_hi": [
+      "खाना पकाने का तेल",
+      "द्रवित लोहा",
+      "पारा",
+      "अमोनिया (NH₃)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Warm surface water boils a low-boiling-point fluid like ammonia; its high-pressure vapour drives a turbine, and cold deep water condenses it back.",
+    "explanation_hi": "सतह के गर्म जल से अमोनिया जैसे कम क्वथनांक वाले द्रव को उबाला जाता है, जिसकी वाष्प टरबाइन चलाती है और गहरे ठंडे जल से पुनः द्रवित हो जाती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In an OTEC plant, what is the role of the cold water pumped up from deep ocean depths (~2 km)?",
+    "question_hi": "OTEC संयंत्र में समुद्र की गहराई (~2 km) से पंप किए गए ठंडे जल की क्या भूमिका होती है?",
+    "options_en": [
+      "To condense the ammonia vapour back into liquid after it leaves the turbine",
+      "To freeze the generator coil",
+      "To boil coal underwater",
+      "To dissolve ocean salt"
+    ],
+    "options_hi": [
+      "टरबाइन से निकलने के बाद अमोनिया वाष्प को ठंडा करके पुनः द्रव में संघनित करना",
+      "जनित्र की कुंडली को जमाना",
+      "पानी के भीतर कोयला उबालना",
+      "समुद्री नमक को घोलना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Deep cold water acts as the heat sink in the condenser, completing the thermodynamic cycle.",
+    "explanation_hi": "समुद्र की गहराई का ठंडा पानी संघनित्र (कंडेंसर) में अमोनिया वाष्प को ठंडा कर पुनः द्रव बनाने का कार्य करता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is 'geothermal energy'?",
+    "question_hi": "'भूतापीय ऊर्जा' (जियोथर्मल एनर्जी) क्या है?",
+    "options_en": [
+      "Energy obtained from burning coal in open fields",
+      "Kinetic energy of mountain rivers",
+      "Heat energy trapped in hot spots inside the Earth's crust",
+      "Energy obtained from moonlight"
+    ],
+    "options_hi": [
+      "खुले मैदानों में कोयला जलाने से प्राप्त ऊर्जा",
+      "पर्वतीय नदियों की गतिज ऊर्जा",
+      "पृथ्वी की भूपर्पटी के भीतर तप्त स्थलों (हॉट स्पॉट) में संचित ऊष्मीय ऊर्जा",
+      "चाँदनी से प्राप्त ऊर्जा"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Geological changes push molten rocks upward into regions called hot spots; underground water contacting these hot rocks turns into steam.",
+    "explanation_hi": "भौमिकीय परिवर्तनों से भूपर्पटी के भीतर बने तप्त स्थलों (हॉट स्पॉट) के संपर्क में आकर भूमिगत जल भाप बन जाता है, जिससे भूतापीय ऊर्जा मिलती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are 'hot spots' in the context of geothermal energy?",
+    "question_hi": "भूतापीय ऊर्जा के संदर्भ में 'तप्त स्थल' (हॉट स्पॉट) क्या हैं?",
+    "options_en": [
+      "Solar cooker focal points",
+      "Coal mine fire zones",
+      "Desert regions with hottest afternoon air temperatures",
+      "Regions in Earth's crust where molten rocks formed in deeper hot zones are pushed upward and trapped"
+    ],
+    "options_hi": [
+      "सोलर कुकर के फोकस बिंदु",
+      "कोयला खदान में आग लगने वाले क्षेत्र",
+      "दोपहर में सबसे गर्म हवा वाले रेगिस्तानी क्षेत्र",
+      "पृथ्वी की भूपर्पटी के वे क्षेत्र जहाँ गहरे तप्त क्षेत्रों की पिघली चट्टानें ऊपर धकेल दी जाती हैं और रुक जाती हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Molten magma pushed closer to the crust creates hot spots that heat underground water into high-pressure steam.",
+    "explanation_hi": "गहराई से ऊपर उठी पिघली चट्टानें भूपर्पटी में जिन क्षेत्रों में एकत्र हो जाती हैं, उन्हें तप्त स्थल (हॉट स्पॉट) कहते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What are 'hot springs'?",
+    "question_hi": "'गर्म जल के झरने' (हॉट स्प्रिंग्स) क्या होते हैं?",
+    "options_en": [
+      "Geysers powered by household 220 V supply",
+      "Artificial water heaters run by LPG",
+      "Waterfalls heated by sunlight",
+      "Outlets on Earth's surface where geothermally heated underground water emerges naturally"
+    ],
+    "options_hi": [
+      "घरेलू 220 V बिजली से चलने वाले गीज़र",
+      "LPG से चलने वाले कृत्रिम वॉटर हीटर",
+      "सूर्य के प्रकाश से गर्म हुए झरने",
+      "पृथ्वी की सतह पर वे निकास स्थान जहाँ भूतापीय ऊष्मा से गर्म भूमिगत जल प्राकृतिक रूप से बाहर आता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "When water heated by underground hot rocks finds an outlet to the surface, it forms hot springs.",
+    "explanation_hi": "जब भूमिगत तप्त चट्टानों से गर्म हुआ जल पृथ्वी की सतह पर निकलने का मार्ग पा लेता है, तो इसे गर्म जल का झरना (उष्ण स्रोत) कहते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "How is electricity generated from a geothermal hot spot?",
+    "question_hi": "भूतापीय तप्त स्थल से विद्युत ऊर्जा का उत्पादन कैसे किया जाता है?",
+    "options_en": [
+      "Hot rocks are mined and fed into a furnace",
+      "Hot spring water is mixed with petrol",
+      "Trapped underground steam is piped to the surface to drive a turbine connected to a generator",
+      "Molten lava is poured directly on copper coils"
+    ],
+    "options_hi": [
+      "गर्म चट्टानों को खोदकर भट्टी में डाला जाता है",
+      "गर्म झरने के पानी में पेट्रोल मिलाया जाता है",
+      "भूमि के भीतर फंसी भाप को पाइप द्वारा सतह पर लाकर जनित्र से जुड़े टरबाइन को घुमाया जाता है",
+      "पिघला लावा सीधे ताँबे की कुंडली पर डाला जाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Drilling a pipe into the trapped steam pocket brings high-pressure steam to spin power-plant turbines.",
+    "explanation_hi": "तप्त स्थलों में पाइप डालकर उच्च दाब की भाप को बाहर निकाला जाता है, जो टरबाइन व जनित्र को घुमाकर बिजली बनाती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which two countries are specifically cited in NCERT as having successfully installed many geothermal power plants?",
+    "question_hi": "NCERT में किन दो देशों का विशेष उल्लेख है जहाँ भूतापीय ऊर्जा पर आधारित अनेक विद्युत संयंत्र कार्य कर रहे हैं?",
+    "options_en": [
+      "Pakistan and Sri Lanka",
+      "Norway and Nepal",
+      "Brazil and Egypt",
+      "New Zealand and United States of America (USA)"
+    ],
+    "options_hi": [
+      "पाकिस्तान और श्रीलंका",
+      "नॉर्वे और नेपाल",
+      "ब्राजील और मिस्र",
+      "न्यूजीलैंड और संयुक्त राज्य अमेरिका (USA)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "NCERT states that operational geothermal power plants are running successfully in New Zealand and the United States of America.",
+    "explanation_hi": "NCERT के अनुसार न्यूजीलैंड तथा संयुक्त राज्य अमेरिका (USA) में भूतापीय ऊर्जा पर आधारित कई विद्युत संयंत्र सफलतापूर्वक कार्य कर रहे हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Where in India are notable geothermal sites (hot springs / potential fields) located?",
+    "question_hi": "भारत में प्रमुख भूतापीय स्थल (गर्म पानी के स्रोत) कहाँ स्थित हैं?",
+    "options_en": [
+      "Rann of Kutch (Gujarat) only",
+      "Thar Desert (Rajasthan) only",
+      "Sundarbans Delta (West Bengal)",
+      "Manikaran (Himachal Pradesh) and Puga Valley (Ladakh)"
+    ],
+    "options_hi": [
+      "केवल कच्छ का रण (गुजरात)",
+      "केवल थार मरुस्थल (राजस्थान)",
+      "सुंदरबन डेल्टा (पश्चिम बंगाल)",
+      "मणिकरण (हिमाचल प्रदेश) और पूगा घाटी (लद्दाख)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Manikaran in Himachal Pradesh and Puga Valley in Ladakh are India's best-known geothermal energy sites.",
+    "explanation_hi": "हिमाचल प्रदेश में मणिकरण तथा लद्दाख में पूगा घाटी भारत के प्रमुख भूतापीय ऊर्जा स्थल हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which non-solar energy sources do NOT derive their energy directly or indirectly from the Sun?",
+    "question_hi": "निम्नलिखित में से किन ऊर्जा स्रोतों की ऊर्जा प्रत्यक्ष या अप्रत्यक्ष रूप से सूर्य से प्राप्त नहीं होती है?",
+    "options_en": [
+      "Geothermal energy, Nuclear energy, and Tidal energy",
+      "Biomass and Fossil fuels",
+      "Wave energy and OTEC",
+      "Wind energy and Hydropower"
+    ],
+    "options_hi": [
+      "भूतापीय ऊर्जा, नाभिकीय ऊर्जा और ज्वारीय ऊर्जा",
+      "जैव-मात्रा और जीवाश्म ईंधन",
+      "तरंग ऊर्जा और OTEC",
+      "पवन ऊर्जा और जलविद्युत"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Geothermal (Earth's interior heat), Nuclear (atomic nuclei), and Tidal (Moon/Sun gravity) do not depend on solar radiation.",
+    "explanation_hi": "भूतापीय (पृथ्वी की आंतरिक ऊष्मा), नाभिकीय (परमाणु नाभिक) और ज्वारीय (चंद्रमा का गुरुत्व) ऊर्जा सूर्य के विकिरण से प्राप्त नहीं होतीं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the primary advantage of geothermal power over solar and wind power?",
+    "question_hi": "सौर और पवन ऊर्जा की तुलना में भूतापीय ऊर्जा का मुख्य लाभ क्या है?",
+    "options_en": [
+      "It produces coal as a byproduct",
+      "It works without turbines",
+      "It is available in every single backyard on Earth",
+      "It operates 24 hours a day regardless of weather or sunlight, with very low running cost"
+    ],
+    "options_hi": [
+      "इससे उपोत्पाद के रूप में कोयला बनता है",
+      "यह बिना टरबाइन के काम करती है",
+      "यह पृथ्वी के हर घर के आँगन में उपलब्ध है",
+      "यह मौसम या धूप की परवाह किए बिना 24 घंटे निरंतर काम करती है और इसकी संचालन लागत कम है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Geothermal steam is continuous day and night and emits negligible greenhouse gases compared to fossil-fuel plants.",
+    "explanation_hi": "भूतापीय ऊर्जा दिन-रात निरंतर उपलब्ध रहती है और मौसम पर निर्भर नहीं होती, साथ ही इसकी उत्पादन लागत कम है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why is commercial exploitation of geothermal energy limited despite its low operating cost?",
+    "question_hi": "कम संचालन लागत के बावजूद भूतापीय ऊर्जा का व्यावसायिक दोहन सीमित क्यों है?",
+    "options_en": [
+      "It depletes atmospheric oxygen rapidly",
+      "Geothermal steam cannot turn metal turbines",
+      "It requires nuclear uranium to ignite",
+      "Very few commercially viable hot-spot sites exist worldwide"
+    ],
+    "options_hi": [
+      "यह वायुमंडल की ऑक्सीजन को तेजी से खत्म करती है",
+      "भूतापीय भाप धातु के टरबाइन नहीं घुमा सकती",
+      "इसे शुरू करने के लिए यूरेनियम चाहिए",
+      "विश्व में व्यावसायिक रूप से उपयोगी तप्त स्थल (हॉट स्पॉट) बहुत कम हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Commercially viable shallow hot spots are geographically rare and drilling deep wells is expensive.",
+    "explanation_hi": "व्यावसायिक रूप से व्यवहार्य भूतापीय तप्त स्थल बहुत कम स्थानों पर उपलब्ध हैं और गहरी खुदाई महँगी होती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which ocean energy source is ultimately driven by solar heating of ocean surfaces?",
+    "question_hi": "कौन-सा महासागरीय ऊर्जा स्रोत अंततः महासागर की सतह के सौर तापन द्वारा संचालित होता है?",
+    "options_en": [
+      "Ocean Thermal Energy Conversion (OTEC) and Wave energy",
+      "Submarine geothermal vents",
+      "Offshore nuclear plants",
+      "Tidal energy alone"
+    ],
+    "options_hi": [
+      "महासागरीय तापीय ऊर्जा (OTEC) और तरंग ऊर्जा",
+      "समुद्र के भीतर भूतापीय छिद्र",
+      "अपतटीय नाभिकीय संयंत्र",
+      "केवल ज्वारीय ऊर्जा"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Sunlight warms the upper ocean layers (creating the OTEC temperature gradient) and drives winds (creating ocean waves).",
+    "explanation_hi": "सूर्य का प्रकाश समुद्र की ऊपरी सतह को गर्म करता है (OTEC के लिए तापांतर) और पवनें चलाता है (तरंग ऊर्जा के लिए)।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In a closed-cycle OTEC system, why is ammonia chosen instead of water as the working fluid?",
+    "question_hi": "बंद-चक्र OTEC प्रणाली में कार्यकारी द्रव के रूप में पानी के स्थान पर अमोनिया को क्यों चुना जाता है?",
+    "options_en": [
+      "Ammonia is heavier than rocks",
+      "Water cannot turn into steam at any temperature",
+      "Ammonia is a solid at room temperature",
+      "Ammonia boils at a much lower temperature (~ -33 °C at 1 atm), so 25–30 °C surface water easily vaporises it"
+    ],
+    "options_hi": [
+      "अमोनिया चट्टानों से भारी होती है",
+      "पानी किसी भी तापमान पर भाप नहीं बन सकता",
+      "अमोनिया कमरे के तापमान पर ठोस होती है",
+      "अमोनिया बहुत कम तापमान पर उबलती है, अतः 25–30 °C का सतही समुद्री जल भी इसे आसानी से वाष्पित कर देता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Surface seawater (~25–30 °C) cannot boil water at normal pressure, but easily boils volatile working fluids like ammonia.",
+    "explanation_hi": "सतह का 25–30 °C वाला समुद्री जल पानी को नहीं उबाल सकता, लेकिन कम क्वथनांक वाले अमोनिया को आसानी से वाष्प में बदल देता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is 'nuclear fission'?",
+    "question_hi": "'नाभिकीय विखंडन' (न्यूक्लियर फिशन) क्या है?",
+    "options_en": [
+      "Breaking of water molecules by electric current",
+      "Joining of two light hydrogen nuclei to form helium",
+      "Burning of uranium metal in oxygen gas",
+      "Splitting of the nucleus of a heavy atom (like U-235) into two lighter nuclei when bombarded with low-energy neutrons"
+    ],
+    "options_hi": [
+      "विद्युत धारा द्वारा जल के अणुओं का टूटना",
+      "दो हल्के हाइड्रोजन नाभिकों का जुड़कर हीलियम बनाना",
+      "ऑक्सीजन गैस में यूरेनियम धातु का जलना",
+      "कम ऊर्जा वाले न्यूट्रॉन की बमबारी से किसी भारी परमाणु (जैसे U-235) के नाभिक का दो हल्के नाभिकों में टूटना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In nuclear fission, a heavy nucleus splits into lighter nuclei, releasing tremendous energy due to mass defect (ΔE = Δmc²).",
+    "explanation_hi": "नाभिकीय विखंडन में यूरेनियम जैसे भारी नाभिक पर मंद न्यूट्रॉन की बमबारी से वह हल्के नाभिकों में टूटता है और अपार ऊर्जा मुक्त होती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which famous equation given by Albert Einstein explains the enormous energy released in nuclear reactions?",
+    "question_hi": "अल्बर्ट आइंस्टीन का कौन-सा प्रसिद्ध समीकरण नाभिकीय अभिक्रियाओं में मुक्त होने वाली अपार ऊर्जा की व्याख्या करता है?",
+    "options_en": [
+      "E = Δmc²",
+      "V = IR",
+      "P = VI",
+      "F = ma"
+    ],
+    "options_hi": [
+      "E = Δmc²",
+      "V = IR",
+      "P = VI",
+      "F = ma"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Einstein's mass-energy equivalence E = Δmc² (where c ≈ 3 × 10⁸ m/s) shows how a tiny loss of mass Δm yields colossal energy.",
+    "explanation_hi": "आइंस्टीन के द्रव्यमान-ऊर्जा समीकरण E = Δmc² के अनुसार, सूक्ष्म द्रव्यमान क्षति (Δm) से भी विशाल ऊर्जा उत्पन्न होती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which isotope of uranium is the primary fuel used in conventional nuclear fission reactors?",
+    "question_hi": "पारंपरिक नाभिकीय विखंडन रिएक्टरों में ईंधन के रूप में मुख्यतः यूरेनियम के किस समस्थानिक का उपयोग किया जाता है?",
+    "options_en": [
+      "Uranium-238 (²³⁸U) alone",
+      "Carbon-12",
+      "Hydrogen-1",
+      "Uranium-235 (²³⁵U)"
+    ],
+    "options_hi": [
+      "केवल यूरेनियम-238 (²³⁸U)",
+      "कार्बन-12",
+      "हाइड्रोजन-1",
+      "यूरेनियम-235 (²³⁵U)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "U-235 (along with Pu-239 and Th-232 bred to U-233) readily undergoes fission when struck by thermal (slow) neutrons.",
+    "explanation_hi": "मंद न्यूट्रॉनों से टकराने पर यूरेनियम-235 (²³⁵U) आसानी से विखंडित होता है, अतः यह प्रमुख नाभिकीय ईंधन है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "How much energy is released in the fission of one nucleus of Uranium compared to the combustion of one atom of carbon from coal (NCERT)?",
+    "question_hi": "NCERT के अनुसार, यूरेनियम के एक परमाणु के विखंडन से उत्पन्न ऊर्जा कोयले के एक कार्बन परमाणु के दहन की तुलना में कितनी अधिक होती है?",
+    "options_en": [
+      "About 100 times",
+      "About 10 times",
+      "About 10 million (1 crore) times",
+      "Same amount of energy"
+    ],
+    "options_hi": [
+      "लगभग 100 गुना",
+      "लगभग 10 गुना",
+      "लगभग 1 करोड़ (10 मिलियन) गुना",
+      "समान मात्रा में ऊर्जा"
+    ],
+    "correct_index": 2,
+    "explanation_en": "NCERT explicitly mentions that fission of 1 atom of U-235 releases ~10 million times the energy produced by burning 1 carbon atom.",
+    "explanation_hi": "NCERT के अनुसार, यूरेनियम के एक परमाणु के विखंडन में कोयले के एक कार्बन परमाणु के दहन से लगभग 1 करोड़ गुना अधिक ऊर्जा निकलती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the unit commonly used to express energy released at the nuclear level, where 1 eV = 1.602 × 10⁻¹⁹ J?",
+    "question_hi": "नाभिकीय स्तर पर मुक्त ऊर्जा को व्यक्त करने के लिए सामान्यतः किस मात्रक का उपयोग होता है (जहाँ 1 eV = 1.602 × 10⁻¹⁹ J)?",
+    "options_en": [
+      "Electron-volt (eV) / MeV",
+      "Calorie",
+      "Watt-second",
+      "Kilowatt-hour (kWh)"
+    ],
+    "options_hi": [
+      "इलेक्ट्रॉन-वोल्ट (eV) / MeV",
+      "कैलोरी",
+      "वॉट-सेकंड",
+      "किलोवॉट-घंटा (kWh)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Nuclear energies are measured in electron-volts (eV) or mega-electron-volts (MeV); one U-235 fission yields ~200 MeV.",
+    "explanation_hi": "नाभिकीय ऊर्जा को इलेक्ट्रॉन-वोल्ट (eV) या मेगा-इलेक्ट्रॉन-वोल्ट (MeV) में मापा जाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In a nuclear power plant, how does the heat produced by nuclear fission generate electricity?",
+    "question_hi": "नाभिकीय शक्ति संयंत्र में नाभिकीय विखंडन से उत्पन्न ऊष्मा द्वारा बिजली कैसे बनाई जाती है?",
+    "options_en": [
+      "Neutrons directly flow into household 220 V wires",
+      "Uranium plates act like solar cells",
+      "Radioactive rays spin the generator without steam",
+      "Heat turns water into high-pressure steam, which spins a steam turbine coupled to a generator"
+    ],
+    "options_hi": [
+      "न्यूट्रॉन सीधे घरेलू 220 V तारों में बहते हैं",
+      "यूरेनियम की प्लेटें सौर सेल की तरह काम करती हैं",
+      "रेडियोधर्मी किरणें बिना भाप के जनित्र घुमाती हैं",
+      "ऊष्मा से पानी को उच्च दाब वाली भाप में बदलकर जनित्र से जुड़े टरबाइन को घुमाया जाता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A nuclear reactor replaces the coal boiler of a thermal plant: fission heat produces steam to drive a turbine-generator.",
+    "explanation_hi": "नाभिकीय रिएक्टर में विखंडन से प्राप्त ऊष्मा द्वारा पानी से भाप बनाई जाती है, जो टरबाइन व जनित्र चलाकर विद्युत बनाती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the role of 'control rods' (made of boron or cadmium) in a nuclear reactor?",
+    "question_hi": "नाभिकीय रिएक्टर में 'नियंत्रक छड़ों' (बोरॉन या कैडमियम की छड़ों) का क्या कार्य है?",
+    "options_en": [
+      "To reflect sunlight into the reactor",
+      "To speed up neutrons so explosions occur",
+      "To absorb excess neutrons and control the rate of the fission chain reaction",
+      "To cool the outer building wall"
+    ],
+    "options_hi": [
+      "रिएक्टर में सूर्य प्रकाश परावर्तित करना",
+      "न्यूट्रॉनों की गति बढ़ाकर विस्फोट कराना",
+      "अतिरिक्त न्यूट्रॉनों को अवशोषित कर विखंडन शृंखला अभिक्रिया की दर को नियंत्रित करना",
+      "भवन की बाहरी दीवार को ठंडा करना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Boron or cadmium rods absorb neutrons cleanly, preventing an uncontrolled chain reaction and keeping power output steady.",
+    "explanation_hi": "बोरॉन या कैडमियम की छड़ें अतिरिक्त न्यूट्रॉनों को सोखकर शृंखला अभिक्रिया को नियंत्रित और सुरक्षित रखती हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the function of a 'moderator' (like heavy water D₂O or graphite) in a nuclear reactor?",
+    "question_hi": "नाभिकीय रिएक्टर में 'मंदक' (जैसे भारी जल D₂O या ग्रेफाइट) का क्या कार्य है?",
+    "options_en": [
+      "To insulate the electric generator",
+      "To turn nuclear waste into gold",
+      "To absorb all neutrons completely",
+      "To slow down fast-moving neutrons emitted during fission so they can effectively split U-235"
+    ],
+    "options_hi": [
+      "विद्युत जनित्र का विद्युतरोधन करना",
+      "नाभिकीय कचरे को सोने में बदलना",
+      "सभी न्यूट्रॉनों को पूरी तरह सोख लेना",
+      "विखंडन में निकले तीव्रगामी न्यूट्रॉनों को धीमा करना ताकि वे U-235 का प्रभावी विखंडन कर सकें"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Slow (thermal) neutrons have a much higher probability of causing U-235 fission than fast neutrons.",
+    "explanation_hi": "मंदक तीव्र न्यूट्रॉनों की गति को कम करता है क्योंकि मंद न्यूट्रॉन यूरेनियम-235 के विखंडन के लिए अधिक प्रभावी होते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the major hazard associated with nuclear power generation?",
+    "question_hi": "नाभिकीय विद्युत उत्पादन से जुड़ा सबसे बड़ा खतरा क्या है?",
+    "options_en": [
+      "Emission of huge amounts of carbon dioxide and smoke",
+      "Depletion of river water by evaporation",
+      "Requirement of millions of tonnes of coal daily",
+      "Safe storage and disposal of long-lived radioactive nuclear waste and risk of accidental radiation leakage"
+    ],
+    "options_hi": [
+      "अत्यधिक कार्बन डाइऑक्साइड और धुएँ का उत्सर्जन",
+      "वाष्पीकरण से नदी के पानी की समाप्ति",
+      "प्रतिदिन लाखों टन कोयले की आवश्यकता",
+      "दीर्घकालिक रेडियोधर्मी नाभिकीय कचरे का सुरक्षित भंडारण/निपटान तथा आकस्मिक विकिरण रिसाव का खतरा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Spent nuclear fuel remains dangerously radioactive for thousands of years, posing severe environmental contamination risks if leaked.",
+    "explanation_hi": "उपयोग के बाद बचा नाभिकीय अपशिष्ट हजारों वर्षों तक हानिकारक विकिरण छोड़ता है, जिसका सुरक्षित निपटान बड़ी चुनौती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is 'nuclear fusion'?",
+    "question_hi": "'नाभिकीय संलयन' (न्यूक्लियर फ्यूजन) क्या है?",
+    "options_en": [
+      "Chemical combination of hydrogen and oxygen to form water",
+      "Splitting of a heavy uranium nucleus into barium and krypton",
+      "Joining together of two lighter nuclei (like hydrogen/deuterium) to form a heavier nucleus (like helium) releasing huge energy",
+      "Melting of nuclear fuel rods"
+    ],
+    "options_hi": [
+      "हाइड्रोजन व ऑक्सीजन के रासायनिक संयोग से जल बनना",
+      "भारी यूरेनियम नाभिक का बेरियम और क्रिप्टॉन में टूटना",
+      "दो हल्के नाभिकों (जैसे हाइड्रोजन/ड्यूटीरियम) का जुड़कर एक भारी नाभिक (जैसे हीलियम) बनाना और अपार ऊर्जा मुक्त करना",
+      "नाभिकीय ईंधन छड़ों का पिघलना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Nuclear fusion fuses light nuclei (such as deuterium + tritium -> helium + neutron) at extreme temperatures (~10⁷ K), releasing even more energy per unit mass than fission.",
+    "explanation_hi": "नाभिकीय संलयन में अत्यधिक ताप व दाब पर दो हल्के नाभिक जुड़कर एक भारी नाभिक बनाते हैं और अपार ऊर्जा मुक्त करते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which nuclear process is the source of energy in the Sun and other stars?",
+    "question_hi": "सूर्य और अन्य तारों में ऊर्जा का मुख्य स्रोत कौन-सी नाभिकीय प्रक्रिया है?",
+    "options_en": [
+      "Geothermal steam expansion",
+      "Combustion of coal and methane",
+      "Nuclear fission of uranium-235",
+      "Nuclear fusion of hydrogen into helium"
+    ],
+    "options_hi": [
+      "भूतापीय भाप का प्रसार",
+      "कोयले और मीथेन का दहन",
+      "यूरेनियम-235 का नाभिकीय विखंडन",
+      "हाइड्रोजन का हीलियम में नाभिकीय संलयन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In the core of the Sun, hydrogen nuclei fuse continuously into helium at millions of degrees, radiating solar energy.",
+    "explanation_hi": "सूर्य के केंद्र में अत्यधिक ताप और दाब पर हाइड्रोजन नाभिकों के संलयन से हीलियम बनती है और अपार ऊर्जा निकलती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why does nuclear fusion require temperatures of the order of millions of Kelvin (~10⁷ K) and very high pressure?",
+    "question_hi": "नाभिकीय संलयन के लिए करोड़ों केल्विन (~10⁷ K) तापमान और अत्यधिक उच्च दाब की आवश्यकता क्यों होती है?",
+    "options_en": [
+      "To overcome the strong electrostatic repulsion between positively charged nuclei so they can come close enough to fuse",
+      "To slow down neutrons",
+      "Because hydrogen freezes below 10 million K",
+      "To burn oxygen gas inside the Sun"
+    ],
+    "options_hi": [
+      "धनावेशित नाभिकों के बीच लगने वाले प्रबल स्थिरवैद्युत प्रतिकर्षण को पार करने के लिए ताकि वे जुड़ सकें",
+      "न्यूट्रॉनों को धीमा करने के लिए",
+      "क्योंकि हाइड्रोजन 1 करोड़ K से नीचे जम जाती है",
+      "सूर्य के अंदर ऑक्सीजन जलाने के लिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Positively charged protons/deuterons strongly repel each other; extreme kinetic energy (temperature) is required to bring them within nuclear force range.",
+    "explanation_hi": "दोनों नाभिक धनावेशित होने के कारण एक-दूसरे को प्रतिकर्षित करते हैं; अतः उन्हें जोड़ने के लिए अति उच्च ताप व दाब आवश्यक है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "A hydrogen bomb (thermonuclear bomb) works on the principle of:",
+    "question_hi": "हाइड्रोजन बम (तापीय-नाभिकीय बम) किस सिद्धांत पर कार्य करता है?",
+    "options_en": [
+      "Chemical explosion of TNT",
+      "Controlled nuclear fission",
+      "Uncontrolled nuclear fusion (triggered by a fission bomb)",
+      "Solar photovoltaic effect"
+    ],
+    "options_hi": [
+      "TNT का रासायनिक विस्फोट",
+      "नियंत्रित नाभिकीय विखंडन",
+      "अनियंत्रित नाभिकीय संलयन (विखंडन बम द्वारा प्रारंभ)",
+      "सौर प्रकाश-वोल्टीय प्रभाव"
+    ],
+    "correct_index": 2,
+    "explanation_en": "An atom bomb (fission) creates the extreme temperature and pressure needed to ignite uncontrolled fusion of deuterium/tritium in a hydrogen bomb.",
+    "explanation_hi": "हाइड्रोजन बम में एक परमाणु बम (विखंडन) द्वारा उत्पन्न अति उच्च ताप व दाब से अनियंत्रित नाभिकीय संलयन कराया जाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Approximately what percentage of India's electricity was generated by nuclear power plants as noted in Class 10 NCERT?",
+    "question_hi": "कक्षा 10 NCERT के अनुसार, भारत में कुल विद्युत उत्पादन का लगभग कितना प्रतिशत नाभिकीय ऊर्जा से प्राप्त होता रहा है?",
+    "options_en": [
+      "More than 90%",
+      "About 75%",
+      "About 50%",
+      "Less than 3%"
+    ],
+    "options_hi": [
+      "90% से अधिक",
+      "लगभग 75%",
+      "लगभग 50%",
+      "3% से कम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "NCERT mentions that nuclear power contributes less than 3% of India's electricity (compared to >30% in several industrialised countries).",
+    "explanation_hi": "NCERT के अनुसार भारत की कुल विद्युत आपूर्ति का 3% से कम भाग नाभिकीय ऊर्जा से प्राप्त होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which of the following is a well-known nuclear power station in India?",
+    "question_hi": "निम्नलिखित में से कौन भारत का एक प्रसिद्ध नाभिकीय विद्युत संयंत्र (परमाणु बिजलीघर) है?",
+    "options_en": [
+      "Tarapur (Maharashtra) / Kalpakkam (Tamil Nadu)",
+      "Neyveli Thermal Plant",
+      "Tehri (Uttarakhand)",
+      "Muppandal (Tamil Nadu)"
+    ],
+    "options_hi": [
+      "तारापुर (महाराष्ट्र) / कलपक्कम (तमिलनाडु)",
+      "नेवेली तापीय संयंत्र",
+      "टिहरी (उत्तराखंड)",
+      "मुप्पंदल (तमिलनाडु)"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Tarapur, Rana Pratap Sagar (Kota), Kalpakkam, Narora, Kakrapar, Kaiga, and Kudankulam are India's nuclear power reactors.",
+    "explanation_hi": "तारापुर, राणा प्रताप सागर (कोटा), कलपक्कम, नरोरा, काकरापार, कैगा और कुडनकुलम भारत के प्रमुख परमाणु ऊर्जा संयंत्र हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Where is the Narora Nuclear Power Station located?",
+    "question_hi": "नरोरा नाभिकीय विद्युत संयंत्र किस राज्य में स्थित है?",
+    "options_en": [
+      "Gujarat",
+      "Uttar Pradesh",
+      "Karnataka",
+      "Bihar"
+    ],
+    "options_hi": [
+      "गुजरात",
+      "उत्तर प्रदेश",
+      "कर्नाटक",
+      "बिहार"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Narora Atomic Power Station (NAPS) is located in Bulandshahr district of Uttar Pradesh.",
+    "explanation_hi": "नरोरा परमाणु विद्युत केंद्र उत्तर प्रदेश में स्थित है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which element besides Uranium and Plutonium is abundant in India's coastal monazite sands (Kerala) as a potential nuclear fuel?",
+    "question_hi": "यूरेनियम और प्लूटोनियम के अतिरिक्त भारत की तटीय मोनाजाइट रेत (केरल) में संभावित नाभिकीय ईंधन के रूप में कौन-सा तत्व प्रचुर मात्रा में पाया जाता है?",
+    "options_en": [
+      "Silicon",
+      "Polonium",
+      "Radium",
+      "Thorium (Th-232)"
+    ],
+    "options_hi": [
+      "सिलिकॉन",
+      "पोलोनियम",
+      "रेडियम",
+      "थोरियम (Th-232)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "India possesses vast reserves of Thorium-232 in Kerala's monazite sands, usable in breeder reactors after conversion to U-233.",
+    "explanation_hi": "भारत में केरल की मोनाजाइट रेत में थोरियम-232 के विशाल भंडार हैं, जिनका उपयोग उन्नत नाभिकीय रिएक्टरों में किया जा सकता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why is nuclear fusion considered cleaner and safer in principle than nuclear fission?",
+    "question_hi": "नाभिकीय विखंडन की तुलना में नाभिकीय संलयन को सिद्धांततः अधिक स्वच्छ और सुरक्षित क्यों माना जाता है?",
+    "options_en": [
+      "Its fuel (deuterium from water) is abundant and its product (helium) is non-radioactive",
+      "It absorbs atmospheric CO₂",
+      "It works at 0 °C in plastic buckets",
+      "It uses coal as a catalyst"
+    ],
+    "options_hi": [
+      "इसका ईंधन (जल से ड्यूटीरियम) प्रचुर है और उत्पाद (हीलियम) रेडियोधर्मी नहीं होता",
+      "यह वायुमंडल की CO₂ सोखता है",
+      "यह प्लास्टिक की बाल्टी में 0 °C पर होता है",
+      "इसमें उत्प्रेरक के रूप में कोयला लगता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Fusion produces harmless helium without long-lived high-level radioactive fission waste, though sustaining controlled fusion remains technologically challenging.",
+    "explanation_hi": "संलयन में रेडियोधर्मी अपशिष्ट नहीं बनता (उत्पाद हीलियम होता है) और ईंधन प्रचुर है, यद्यपि नियंत्रित संलयन तकनीकी रूप से कठिन है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the atomic mass unit (1 u) equivalent energy in MeV?",
+    "question_hi": "1 परमाणु द्रव्यमान मात्रक (1 u) के समतुल्य ऊर्जा लगभग कितने MeV होती है?",
+    "options_en": [
+      "1.6 MeV",
+      "931.5 MeV",
+      "100 MeV",
+      "3.6 MeV"
+    ],
+    "options_hi": [
+      "1.6 MeV",
+      "931.5 MeV",
+      "100 MeV",
+      "3.6 MeV"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Using E = Δmc², 1 atomic mass unit (1.66 × 10⁻²⁷ kg) corresponds to approximately 931.5 MeV.",
+    "explanation_hi": "E = Δmc² के अनुसार 1 परमाणु द्रव्यमान मात्रक (1 u) लगभग 931.5 MeV ऊर्जा के तुल्य होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What are the major disadvantages preventing rapid expansion of nuclear fission power plants?",
+    "question_hi": "नाभिकीय विखंडन शक्ति संयंत्रों के तीव्र विस्तार में प्रमुख बाधाएँ क्या हैं?",
+    "options_en": [
+      "Dependence on daily sunshine",
+      "High installation cost, limited uranium availability, radioactive waste disposal, and risk of accidental radiation leakage",
+      "Low calorific value per kg of uranium",
+      "Emission of SO₂ acid rain"
+    ],
+    "options_hi": [
+      "दैनिक धूप पर निर्भरता",
+      "उच्च स्थापना लागत, यूरेनियम की सीमित उपलब्धता, रेडियोधर्मी कचरे का निपटान और विकिरण रिसाव का जोखिम",
+      "प्रति किलोग्राम यूरेनियम का कम ऊष्मीय मान",
+      "SO₂ अम्लीय वर्षा का उत्सर्जन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Despite high energy per kg and zero greenhouse emissions during operation, cost, uranium scarcity, safety, and waste limit nuclear expansion.",
+    "explanation_hi": "उच्च लागत, यूरेनियम की सीमित उपलब्धता, रेडियोधर्मी कचरे का निपटान और दुर्घटना का जोखिम नाभिकीय ऊर्जा की मुख्य सीमाएँ हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which of the following pairs consists ONLY of renewable (inexhaustible) energy sources?",
+    "question_hi": "निम्नलिखित में से किस युग्म में केवल नवीकरणीय (अक्षय) ऊर्जा स्रोत शामिल हैं?",
+    "options_en": [
+      "Solar energy and Wind energy",
+      "Diesel and Kerosene",
+      "Coal and Natural gas",
+      "Petroleum and Uranium"
+    ],
+    "options_hi": [
+      "सौर ऊर्जा और पवन ऊर्जा",
+      "डीजल और केरोसीन",
+      "कोयला और प्राकृतिक गैस",
+      "पेट्रोलियम और यूरेनियम"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Solar and wind energy are continuously replenished by nature and will last as long as the Sun shines.",
+    "explanation_hi": "सौर ऊर्जा और पवन ऊर्जा प्रकृति द्वारा निरंतर पुनः प्राप्त होने वाले नवीकरणीय ऊर्जा स्रोत हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which of the following is an exhaustible (non-renewable) energy source?",
+    "question_hi": "निम्नलिखित में से कौन-सा एक क्षयशील (अनवीकरणीय) ऊर्जा स्रोत है?",
+    "options_en": [
+      "Biogas",
+      "Natural gas",
+      "Tidal energy",
+      "Geothermal energy"
+    ],
+    "options_hi": [
+      "बायोगैस",
+      "प्राकृतिक गैस",
+      "ज्वारीय ऊर्जा",
+      "भूतापीय ऊर्जा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Natural gas is a fossil fuel with finite underground reserves that cannot be renewed on human timescales.",
+    "explanation_hi": "प्राकृतिक गैस एक जीवाश्म ईंधन है जिसके भंडार सीमित हैं और समाप्त होने पर शीघ्र पुनः नहीं बनते।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the environmental impact of setting up large solar panel arrays in open land?",
+    "question_hi": "खुली भूमि पर विशाल सौर पैनल संयंत्र लगाने का पर्यावरणीय प्रभाव क्या हो सकता है?",
+    "options_en": [
+      "It creates radioactive waste",
+      "It causes minimal pollution during operation, though manufacturing silicon panels consumes energy and occupies large land",
+      "It triggers ocean tides",
+      "It releases toxic SO₂ gas every hour"
+    ],
+    "options_hi": [
+      "यह रेडियोधर्मी कचरा बनाता है",
+      "संचालन के दौरान न्यूनतम प्रदूषण होता है, यद्यपि निर्माण में ऊर्जा खर्च होती है और बड़ा भूभाग घिरता है",
+      "यह महासागरीय ज्वार उत्पन्न करता है",
+      "यह हर घंटे विषैली SO₂ गैस छोड़ता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "No energy source is 100% impact-free; solar cells operate cleanly, yet panel manufacturing and land clearing have ecological footprints.",
+    "explanation_hi": "सौर पैनल संचालन के समय प्रदूषण नहीं करते, लेकिन इनके निर्माण में प्रयुक्त रसायनों व ऊर्जा तथा विशाल भूमि उपयोग का पर्यावरणीय प्रभाव होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why is CNG called a 'cleaner fuel' than petrol or diesel for automobiles?",
+    "question_hi": "वाहनों के लिए पेट्रोल या डीजल की तुलना में CNG को 'स्वच्छ ईंधन' क्यों कहा जाता है?",
+    "options_en": [
+      "It increases lead emissions",
+      "It burns more completely, producing far less carbon monoxide, soot, and sulphur oxides",
+      "It produces pure oxygen gas from the exhaust",
+      "It is a renewable biogas from Mars"
+    ],
+    "options_hi": [
+      "यह सीसे के उत्सर्जन को बढ़ाती है",
+      "यह अधिक पूर्णतः जलती है जिससे कार्बन मोनोऑक्साइड, कालिख और सल्फर ऑक्साइड बहुत कम निकलते हैं",
+      "इसके धुएँ से शुद्ध ऑक्सीजन निकलती है",
+      "यह मंगल ग्रह से प्राप्त नवीकरणीय बायोगैस है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "CNG (mostly methane) mixes thoroughly with air and combusts cleanly with negligible particulate matter and lower pollutants.",
+    "explanation_hi": "CNG (मुख्यतः मीथेन) वायु के साथ अच्छी तरह मिलकर पूर्ण दहन करती है, जिससे धुआँ, कालिख और विषैली गैसें बहुत कम निकलती हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How long are Earth's known fossil fuel reserves (especially petroleum and coal) projected to last at current rising consumption rates?",
+    "question_hi": "वर्तमान बढ़ती खपत दर पर पृथ्वी के ज्ञात जीवाश्म ईंधन भंडार (विशेषकर पेट्रोलियम और कोयला) लगभग कितने समय तक चलने की संभावना है?",
+    "options_en": [
+      "Forever without ever running out",
+      "Only a few hundred years (oil/gas even sooner, within decades to a century)",
+      "Only 24 hours",
+      "100 million years"
+    ],
+    "options_hi": [
+      "हमेशा के लिए, कभी समाप्त न होने वाले",
+      "केवल कुछ सौ वर्ष (तेल और गैस तो कुछ दशकों से एक सदी के भीतर ही)",
+      "केवल 24 घंटे",
+      "10 करोड़ वर्ष"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Fossil fuels took millions of years to form and at present consumption rates will be exhausted in a relatively short period (few decades for oil, couple centuries for coal).",
+    "explanation_hi": "लाखों वर्षों में बने जीवाश्म ईंधन वर्तमान दोहन दर से कुछ ही दशकों या सौ-दो सौ वर्षों में समाप्त हो सकते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which energy source has the LEAST environmental impact during electricity generation among the following?",
+    "question_hi": "निम्नलिखित में से किस ऊर्जा स्रोत का विद्युत उत्पादन के दौरान पर्यावरण पर सबसे कम प्रतिकूल प्रभाव पड़ता है?",
+    "options_en": [
+      "Diesel generator",
+      "Solar cells (photovoltaic)",
+      "Nuclear fission plant",
+      "Coal-fired thermal plant"
+    ],
+    "options_hi": [
+      "डीजल जनित्र",
+      "सौर सेल (फोटोवोल्टिक)",
+      "नाभिकीय विखंडन संयंत्र",
+      "कोयला आधारित तापीय संयंत्र"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Solar photovoltaic panels generate electricity silently without smoke, ash, greenhouse emissions, or radioactive waste.",
+    "explanation_hi": "सौर सेल बिना धुएँ, राख, हरितगृह गैस या रेडियोधर्मी कचरे के सीधे विद्युत उत्पन्न करते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why is NO energy source completely 'pollution-free' in its entire lifecycle?",
+    "question_hi": "कोई भी ऊर्जा स्रोत अपने संपूर्ण जीवन-चक्र में पूरी तरह 'प्रदूषण-रहित' क्यों नहीं होता?",
+    "options_en": [
+      "Because oxygen disappears near turbines",
+      "Assembling devices (like solar cells, wind turbines, or dam concrete) consumes energy and materials that affect the environment",
+      "Because every energy source burns coal internally",
+      "Because electricity itself is a toxic gas"
+    ],
+    "options_hi": [
+      "क्योंकि टरबाइन के पास ऑक्सीजन खत्म हो जाती है",
+      "उपकरणों (सौर सेल, पवन टरबाइन या बाँध) के निर्माण व स्थापना में प्रयुक्त ऊर्जा और पदार्थों से कुछ न कुछ पर्यावरणीय प्रभाव पड़ता ही है",
+      "क्योंकि हर ऊर्जा स्रोत के अंदर कोयला जलता है",
+      "क्योंकि बिजली स्वयं एक विषैली गैस है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "NCERT explicitly points out that although a device may be clean in operation, manufacturing and installing it always causes some environmental impact.",
+    "explanation_hi": "NCERT के अनुसार कोई उपकरण संचालन में स्वच्छ हो सकता है, किंतु उसके निर्माण और स्थापना से पर्यावरण पर कुछ प्रभाव अवश्य पड़ता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the major ecological problem caused by releasing warm cooling water from thermal or nuclear power plants into rivers?",
+    "question_hi": "तापीय या नाभिकीय शक्ति संयंत्रों से निकलने वाले गर्म जल को नदियों में छोड़ने से कौन-सी प्रमुख पारिस्थितिक समस्या होती है?",
+    "options_en": [
+      "Thermal pollution lowers dissolved oxygen in water and harms aquatic life",
+      "It freezes river fish",
+      "It turns river water into petroleum",
+      "It increases tidal height"
+    ],
+    "options_hi": [
+      "तापीय प्रदूषण से पानी में घुली ऑक्सीजन घटती है और जलीय जीवों को नुकसान पहुँचता है",
+      "इससे नदी की मछलियाँ जम जाती हैं",
+      "यह नदी के पानी को पेट्रोल में बदल देता है",
+      "इससे ज्वार की ऊँचाई बढ़ जाती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Warm discharge water raises river temperature, lowering dissolved oxygen levels and disrupting aquatic ecosystems.",
+    "explanation_hi": "गर्म पानी नदियों में छोड़ने से जल का तापमान बढ़ता है, घुलित ऑक्सीजन कम होती है और जलीय पारिस्थितिकी तंत्र प्रभावित होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which gas emitted from submerged vegetation in hydroelectric dam reservoirs is a strong greenhouse gas?",
+    "question_hi": "जलविद्युत बाँध के जलाशयों में डूबी वनस्पति से निकलने वाली कौन-सी गैस एक प्रबल हरितगृह गैस है?",
+    "options_en": [
+      "Argon (Ar)",
+      "Methane (CH₄)",
+      "Helium (He)",
+      "Oxygen (O₂)"
+    ],
+    "options_hi": [
+      "आर्गन (Ar)",
+      "मीथेन (CH₄)",
+      "हीलियम (He)",
+      "ऑक्सीजन (O₂)"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Anaerobic rotting of submerged forests beneath dam reservoirs releases large quantities of methane gas.",
+    "explanation_hi": "बाँध के जलाशय में डूबे पेड़ों व वनस्पतियों के अवायवीय सड़न से बड़ी मात्रा में मीथेन (CH₄) गैस निकलती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How does planting fast-growing trees along wastelands help the energy situation?",
+    "question_hi": "बंजर भूमि पर तेजी से बढ़ने वाले वृक्ष लगाने से ऊर्जा की स्थिति में कैसे मदद मिलती है?",
+    "options_en": [
+      "It creates fossil coal within 1 year",
+      "It provides sustainable firewood/biomass while absorbing CO₂ and preventing soil erosion",
+      "It turns soil into uranium",
+      "It stops winds from blowing"
+    ],
+    "options_hi": [
+      "यह 1 वर्ष में जीवाश्म कोयला बना देता है",
+      "यह CO₂ सोखते हुए व मृदा अपरदन रोकते हुए टिकाऊ जलावन लकड़ी/बायोमास प्रदान करता है",
+      "यह मिट्टी को यूरेनियम में बदल देता है",
+      "यह हवा को चलने से रोकता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Energy plantations supply renewable biomass fuel responsibly while maintaining ecological balance.",
+    "explanation_hi": "ऊर्जा वृक्षारोपण से CO₂ अवशोषण और मृदा संरक्षण के साथ-साथ नवीकरणीय बायोमास ईंधन भी मिलता रहता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which household practice directly helps conserve conventional energy sources?",
+    "question_hi": "निम्नलिखित में से कौन-सी घरेलू आदत पारंपरिक ऊर्जा स्रोतों के संरक्षण में सीधे मदद करती है?",
+    "options_en": [
+      "Using pressure cookers, LED bulbs, and switching off lights/fans when not in use",
+      "Leaving geysers and ACs running in empty rooms",
+      "Cooking with open lids on maximum flame",
+      "Driving alone in a large car for short walks"
+    ],
+    "options_hi": [
+      "प्रेशर कुकर व LED बल्ब का उपयोग करना तथा आवश्यकता न होने पर लाइट/पंखे बंद करना",
+      "खाली कमरों में गीज़र और एसी चालू छोड़ना",
+      "तेज आँच पर बिना ढक्कन के खाना पकाना",
+      "छोटी दूरी के लिए भी बड़ी कार से अकेले जाना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Efficient appliances (LEDs, pressure cookers, 5-star ratings) and avoiding wastage significantly lower energy demand.",
+    "explanation_hi": "प्रेशर कुकर, LED बल्ब और अनावश्यक उपकरणों को बंद रखने जैसी आदतें ऊर्जा की खपत कम कर संसाधनों को बचाती हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why is a pressure cooker considered an energy-saving device compared to an open vessel?",
+    "question_hi": "खुले बर्तन की तुलना में प्रेशर कुकर को ऊर्जा बचाने वाला उपकरण क्यों माना जाता है?",
+    "options_en": [
+      "Pressure cooker generates heat without a stove",
+      "It converts water into biogas",
+      "Increased pressure inside raises the boiling point of water, cooking food faster with much less fuel",
+      "It lowers the boiling point of water to 20 °C"
+    ],
+    "options_hi": [
+      "प्रेशर कुकर बिना चूल्हे के ऊष्मा बनाता है",
+      "यह पानी को बायोगैस में बदल देता है",
+      "भीतर बढ़ा हुआ दाब पानी का क्वथनांक बढ़ा देता है, जिससे भोजन कम ईंधन में बहुत जल्दी पक जाता है",
+      "यह पानी का क्वथनांक 20 °C कर देता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Higher steam pressure raises water's boiling point above 100 °C (around 120 °C), reducing cooking time and fuel consumption.",
+    "explanation_hi": "प्रेशर कुकर के भीतर उच्च दाब से पानी का क्वथनांक 100 °C से बढ़ जाता है, जिससे भोजन कम समय व कम ईंधन में पकता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which statement accurately compares conventional vs non-conventional sources of energy?",
+    "question_hi": "पारंपरिक और गैर-पारंपरिक ऊर्जा स्रोतों की सही तुलना कौन-सा कथन करता है?",
+    "options_en": [
+      "Fossil fuels are inexhaustible",
+      "Conventional sources (fossil fuels, hydro) have been in long use and fossil fuels are exhaustible; non-conventional sources (solar, wind, tidal, geothermal) are mostly renewable alternatives",
+      "Conventional sources are never polluting",
+      "Non-conventional sources include coal and diesel"
+    ],
+    "options_hi": [
+      "जीवाश्म ईंधन अक्षय हैं",
+      "पारंपरिक स्रोत (जीवाश्म ईंधन, जलविद्युत) लंबे समय से प्रयुक्त हैं जिनमें जीवाश्म ईंधन क्षयशील हैं; गैर-पारंपरिक स्रोत (सौर, पवन, ज्वारीय, भूतापीय) अधिकांशतः नवीकरणीय विकल्प हैं",
+      "पारंपरिक स्रोत कभी प्रदूषण नहीं करते",
+      "गैर-पारंपरिक स्रोतों में कोयला और डीजल आते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Rapid depletion and pollution from conventional fossil fuels drive the global shift toward non-conventional renewables.",
+    "explanation_hi": "जीवाश्म ईंधनों की समाप्ति और प्रदूषण के कारण सौर, पवन व भूतापीय जैसे गैर-पारंपरिक नवीकरणीय स्रोतों को बढ़ावा दिया जा रहा है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why is the efficiency of incandescent filament bulbs very low compared to LED bulbs?",
+    "question_hi": "LED बल्ब की तुलना में तंतु (फिलामेंट) वाले बल्ब की दक्षता बहुत कम क्यों होती है?",
+    "options_en": [
+      "Filament bulbs waste ~90% of electrical energy as unwanted heat rather than visible light",
+      "Filament bulbs work only on DC",
+      "LED bulbs consume 10 times more current for the same brightness",
+      "Filament bulbs contain uranium"
+    ],
+    "options_hi": [
+      "तंतु बल्ब लगभग 90% विद्युत ऊर्जा को प्रकाश के बजाय अनावश्यक ऊष्मा के रूप में नष्ट कर देते हैं",
+      "तंतु बल्ब केवल DC पर चलते हैं",
+      "LED बल्ब समान चमक के लिए 10 गुना अधिक धारा लेते हैं",
+      "तंतु बल्ब में यूरेनियम होता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "LEDs convert most electrical energy directly into light, saving 80–90% electricity compared to incandescent bulbs.",
+    "explanation_hi": "तंतु बल्ब अधिकांश विद्युत ऊर्जा को ऊष्मा में बर्बाद करते हैं, जबकि LED बल्ब कम बिजली में अधिक प्रकाश देते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is 'fly ash' produced by coal-based thermal power plants?",
+    "question_hi": "कोयला आधारित तापीय विद्युत संयंत्रों से निकलने वाली 'फ्लाई ऐश' (उड़न राख) क्या है?",
+    "options_en": [
+      "Pure carbon dioxide gas",
+      "Liquid petroleum waste",
+      "Fine particulate ash carried by flue gases that causes respiratory issues unless trapped and reused in bricks/cement",
+      "Condensed clean water vapour"
+    ],
+    "options_hi": [
+      "शुद्ध कार्बन डाइऑक्साइड गैस",
+      "द्रव पेट्रोलियम अपशिष्ट",
+      "चिमनी गैसों के साथ उड़ने वाले राख के सूक्ष्म कण, जिन्हें ईंट/सीमेंट में उपयोग न किया जाए तो वे श्वसन रोग फैलाते हैं",
+      "संघनित स्वच्छ जलवाष्प"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Electrostatic precipitators capture fly ash from power-plant exhaust; captured fly ash is safely used to manufacture bricks and cement.",
+    "explanation_hi": "कोयला संयंत्रों से निकलने वाली बारीक राख को अवक्षेपकों से रोककर ईंट व सीमेंट बनाने में उपयोग किया जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which non-renewable energy source is NOT a fossil fuel?",
+    "question_hi": "निम्नलिखित में से कौन-सा अनवीकरणीय ऊर्जा स्रोत एक जीवाश्म ईंधन नहीं है?",
+    "options_en": [
+      "Petroleum",
+      "Natural gas",
+      "Coal",
+      "Nuclear energy (Uranium)"
+    ],
+    "options_hi": [
+      "पेट्रोलियम",
+      "प्राकृतिक गैस",
+      "कोयला",
+      "नाभिकीय ऊर्जा (यूरेनियम)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Uranium is a mined mineral whose nuclear reserves are finite (non-renewable), but it did not form from ancient living organisms.",
+    "explanation_hi": "यूरेनियम सीमित होने के कारण अनवीकरणीय स्रोत है, किंतु यह प्राचीन जीवों से नहीं बना इसलिए जीवाश्म ईंधन नहीं है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which choice of fuel is ideal in rural villages having abundant cattle but scarce forests?",
+    "question_hi": "जहाँ मवेशी प्रचुर मात्रा में हों लेकिन वन कम हों, ऐसे ग्रामीण क्षेत्रों में कौन-सा ईंधन विकल्प सर्वोत्तम है?",
+    "options_en": [
+      "Community or household biogas plant",
+      "Cutting remaining young trees for firewood",
+      "Importing petrol for cooking",
+      "Nuclear reactor"
+    ],
+    "options_hi": [
+      "सामुदायिक या घरेलू बायोगैस संयंत्र",
+      "बचे हुए छोटे पेड़ों को लकड़ी के लिए काटना",
+      "खाना पकाने के लिए पेट्रोल मँगाना",
+      "नाभिकीय रिएक्टर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Biogas utilises cattle dung efficiently for clean cooking gas and rich organic fertiliser while saving trees.",
+    "explanation_hi": "मवेशियों के गोबर से बायोगैस संयंत्र चलाकर स्वच्छ ईंधन और उत्तम खाद प्राप्त की जा सकती है, जिससे वनों की कटाई रुकती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What does the term 'energy security' for a country like India mean?",
+    "question_hi": "भारत जैसे देश के लिए 'ऊर्जा सुरक्षा' शब्द का क्या अर्थ है?",
+    "options_en": [
+      "Locking all power stations with iron gates",
+      "Using only candles at night",
+      "Reliable, affordable, and uninterrupted availability of diverse energy sources reducing over-dependence on imported oil",
+      "Banning all renewable sources"
+    ],
+    "options_hi": [
+      "सभी बिजलीघरों में लोहे के ताले लगाना",
+      "रात में केवल मोमबत्ती जलाना",
+      "आयातित तेल पर अत्यधिक निर्भरता कम करते हुए विविध ऊर्जा स्रोतों की विश्वसनीय व सस्ती उपलब्धता",
+      "सभी नवीकरणीय स्रोतों पर प्रतिबंध लगाना"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Diversifying domestic solar, wind, hydro, nuclear, and bioenergy enhances national energy security and cuts import bills.",
+    "explanation_hi": "आयातित जीवाश्म ईंधनों पर निर्भरता घटाकर स्वदेशी नवीकरणीय व विविध ऊर्जा स्रोतों की निरंतर उपलब्धता सुनिश्चित करना ऊर्जा सुरक्षा है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which pair correctly matches a fuel with its main environmental drawback?",
+    "question_hi": "निम्नलिखित में से कौन-सा युग्म ईंधन और उसकी मुख्य पर्यावरणीय समस्या का सही मिलान करता है?",
+    "options_en": [
+      "Wind turbine -> Radioactive waste",
+      "Biogas -> High sulfur ash",
+      "Solar cell -> Massive CO₂ smoke",
+      "Coal -> Acid rain (SO₂/NOₓ) and CO₂ greenhouse emissions"
+    ],
+    "options_hi": [
+      "पवन टरबाइन -> रेडियोधर्मी कचरा",
+      "बायोगैस -> उच्च सल्फर राख",
+      "सौर सेल -> भारी CO₂ धुआँ",
+      "कोयला -> अम्लीय वर्षा (SO₂/NOₓ) और CO₂ हरितगृह उत्सर्जन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Burning coal releases acidic oxides (SO₂, NOₓ), particulate ash, and large amounts of CO₂.",
+    "explanation_hi": "कोयले के दहन से अम्लीय ऑक्साइड (SO₂, NOₓ), राख और बड़ी मात्रा में CO₂ का उत्सर्जन होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why is public transport (buses, metro trains) encouraged over individual private cars for daily commuting?",
+    "question_hi": "दैनिक आवागमन के लिए निजी कारों के स्थान पर सार्वजनिक परिवहन (बस, मेट्रो रेल) को बढ़ावा क्यों दिया जाता है?",
+    "options_en": [
+      "Cars do not use fossil fuels",
+      "Public buses run without any energy",
+      "Metro trains emit CO₂ faster",
+      "It reduces per-person fuel consumption, traffic congestion, and air pollution drastically"
+    ],
+    "options_hi": [
+      "कारों में जीवाश्म ईंधन नहीं लगता",
+      "सार्वजनिक बसें बिना किसी ऊर्जा के चलती हैं",
+      "मेट्रो रेल अधिक तेजी से CO₂ छोड़ती है",
+      "इससे प्रति व्यक्ति ईंधन की खपत, यातायात जाम और वायु प्रदूषण में भारी कमी आती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Sharing high-capacity transit saves huge amounts of petrol/diesel per passenger-kilometre.",
+    "explanation_hi": "सार्वजनिक परिवहन में प्रति यात्री ईंधन की खपत और प्रदूषण बहुत कम हो जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "A solar water heater CANNOT be used to get hot water on: (NCERT Exercise)",
+    "question_hi": "गरम जल प्राप्त करने के लिए हम सौर जल तापक का उपयोग किस दिन नहीं कर सकते? (NCERT)",
+    "options_en": [
+      "A sunny day",
+      "A windy day",
+      "A cloudy day",
+      "A hot day"
+    ],
+    "options_hi": [
+      "धूप वाले दिन",
+      "वायु (तेज हवा) वाले दिन",
+      "बादलों वाले दिन",
+      "गरम दिन"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A solar water heater requires direct solar radiation; thick clouds block sunlight and prevent effective heating.",
+    "explanation_hi": "सौर जल तापक को सीधे सूर्य के प्रकाश की आवश्यकता होती है, अतः बादलों वाले दिन इससे गर्म पानी नहीं मिल पाता।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following is NOT an example of a bio-mass energy source? (NCERT Exercise)",
+    "question_hi": "निम्नलिखित में से कौन जैव-मात्रा ऊर्जा स्रोत का उदाहरण नहीं है? (NCERT)",
+    "options_en": [
+      "Gobar-gas",
+      "Coal",
+      "Wood",
+      "Nuclear energy"
+    ],
+    "options_hi": [
+      "गोबर गैस",
+      "कोयला",
+      "लकड़ी",
+      "नाभिकीय ऊर्जा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Wood, gobar-gas (from dung), and even ancient plant-derived coal are linked to biological matter, whereas nuclear energy comes from atomic nuclei like uranium.",
+    "explanation_hi": "लकड़ी, गोबर गैस और कोयला जैविक पदार्थों से संबंधित हैं, जबकि नाभिकीय ऊर्जा यूरेनियम जैसे परमाणु नाभिकों से मिलती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Most of the sources of energy we use represent stored solar energy. Which of the following is NOT ultimately derived from the Sun's energy? (NCERT Exercise)",
+    "question_hi": "जितने ऊर्जा स्रोत हम उपयोग में लाते हैं, उनमें से अधिकांश सौर ऊर्जा को निरूपित करते हैं। निम्नलिखित में से कौन-सा ऊर्जा स्रोत अंततः सौर ऊर्जा से व्युत्पन्न नहीं है? (NCERT)",
+    "options_en": [
+      "Bio-mass",
+      "Ocean thermal energy (OTEC)",
+      "Wind energy",
+      "Nuclear energy"
+    ],
+    "options_hi": [
+      "जैव-मात्रा",
+      "महासागरीय तापीय ऊर्जा (OTEC)",
+      "पवन ऊर्जा",
+      "नाभिकीय ऊर्जा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Wind, biomass, and OTEC derive their energy ultimately from solar radiation, whereas nuclear energy originates from splitting atomic nuclei like uranium.",
+    "explanation_hi": "पवन ऊर्जा, जैव-मात्रा और महासागरीय तापीय ऊर्जा अंततः सूर्य से प्राप्त होती हैं, जबकि नाभिकीय ऊर्जा परमाणु नाभिकों से मिलती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following is the ultimate source of energy for fossil fuels? (NCERT Exemplar)",
+    "question_hi": "जीवाश्म ईंधनों के लिए ऊर्जा का मूल (अंतिम) स्रोत निम्नलिखित में से कौन है? (NCERT Exemplar)",
+    "options_en": [
+      "The Sun",
+      "Earth's molten core",
+      "Sea waves",
+      "The Moon"
+    ],
+    "options_hi": [
+      "सूर्य",
+      "पृथ्वी का पिघला क्रोड",
+      "समुद्री लहरें",
+      "चंद्रमा"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Ancient plants captured solar energy via photosynthesis millions of years ago and got buried to become coal, petroleum, and natural gas.",
+    "explanation_hi": "लाखों वर्ष पहले प्राचीन पौधों ने प्रकाश-संश्लेषण द्वारा सौर ऊर्जा संचित की थी, जो बाद में जीवाश्म ईंधन में बदल गई।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Fuel used in thermal power plants is: (NCERT Exemplar)",
+    "question_hi": "तापीय विद्युत संयंत्रों में प्रयुक्त ईंधन है: (NCERT Exemplar)",
+    "options_en": [
+      "Uranium",
+      "Biomass only",
+      "Water",
+      "Fossil fuels (coal, oil, natural gas)"
+    ],
+    "options_hi": [
+      "यूरेनियम",
+      "केवल जैव-मात्रा",
+      "जल",
+      "जीवाश्म ईंधन (कोयला, तेल, प्राकृतिक गैस)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Conventional thermal power plants burn fossil fuels (primarily coal or natural gas) to heat water into steam.",
+    "explanation_hi": "पारंपरिक तापीय विद्युत संयंत्रों में पानी उबालने के लिए मुख्यतः जीवाश्म ईंधन (कोयला, तेल या प्राकृतिक गैस) जलाए जाते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In a hydro power plant: (NCERT Exemplar)",
+    "question_hi": "जलविद्युत संयंत्र में: (NCERT Exemplar)",
+    "options_en": [
+      "Water is converted into steam to produce electricity",
+      "Kinetic energy possessed by stored water is converted into potential energy",
+      "Electricity is extracted directly from water chemically",
+      "Potential energy possessed by stored water is converted into electricity"
+    ],
+    "options_hi": [
+      "पानी को भाप बनाकर बिजली पैदा की जाती है",
+      "संचित जल की गतिज ऊर्जा को स्थितिज ऊर्जा में बदला जाता है",
+      "रासायनिक विधि से पानी से सीधे बिजली निकाली जाती है",
+      "संचित जल की स्थितिज ऊर्जा को विद्युत में रूपांतरित किया जाता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Water stored behind a high dam has gravitational potential energy, which turns turbines to generate electricity when released.",
+    "explanation_hi": "बाँध में ऊँचाई पर संचित जल की स्थितिज ऊर्जा को टरबाइन और जनित्र द्वारा विद्युत में बदला जाता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which part of the solar cooker is responsible for the greenhouse effect? (NCERT Exemplar)",
+    "question_hi": "सोलर कुकर का कौन-सा भाग ग्रीनहाउस प्रभाव के लिए उत्तरदायी है? (NCERT Exemplar)",
+    "options_en": [
+      "Glass sheet",
+      "Mirror reflector",
+      "Outer cover of the solar cooker",
+      "Coating with black colour inside the box"
+    ],
+    "options_hi": [
+      "काँच की शीट",
+      "दर्पण परावर्तक",
+      "सोलर कुकर का बाहरी आवरण",
+      "बॉक्स के अंदर काले रंग की कोटिंग"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The glass sheet transmits incoming short-wavelength sunlight but blocks outgoing long-wavelength infrared heat, producing the greenhouse effect.",
+    "explanation_hi": "काँच की शीट अंदर आने वाले सूर्य के प्रकाश को प्रवेश देती है लेकिन अंदर की ऊष्मा विकिरण को बाहर निकलने से रोकती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "The main constituent of biogas is: (NCERT Exemplar)",
+    "question_hi": "बायोगैस का मुख्य घटक है: (NCERT Exemplar)",
+    "options_en": [
+      "Carbon dioxide",
+      "Hydrogen",
+      "Hydrogen sulphide",
+      "Methane"
+    ],
+    "options_hi": [
+      "कार्बन डाइऑक्साइड",
+      "हाइड्रोजन",
+      "हाइड्रोजन सल्फाइड",
+      "मीथेन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Methane constitutes up to 75% of biogas and is responsible for its high calorific value.",
+    "explanation_hi": "बायोगैस में लगभग 75% तक मीथेन होती है, जो इसका मुख्य दहनशील घटक है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "The power generated in a windmill: (NCERT Exemplar)",
+    "question_hi": "पवन चक्की में उत्पन्न विद्युत शक्ति: (NCERT Exemplar)",
+    "options_en": [
+      "Can be increased by planting tall trees close to the tower",
+      "Is more in rainy season since damp air would mean more air mass hitting blades",
+      "Depends on the height of the tower only",
+      "Depends on wind velocity"
+    ],
+    "options_hi": [
+      "टावर के पास ऊँचे पेड़ लगाकर बढ़ाई जा सकती है",
+      "बरसात में अधिक होती है क्योंकि नम हवा भारी होती है",
+      "केवल टावर की ऊँचाई पर निर्भर करती है",
+      "पवन के वेग पर निर्भर करती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Wind power depends strongly on wind speed (P ∝ v³); tall trees near the tower obstruct wind and reduce output.",
+    "explanation_hi": "पवन चक्की से उत्पन्न शक्ति पवन के वेग पर निर्भर करती है; टावर के पास ऊँचे पेड़ लगाने से हवा रुकती है और शक्ति घटती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Choose the CORRECT statement: (NCERT Exemplar)",
+    "question_hi": "निम्नलिखित में से सही कथन चुनिए: (NCERT Exemplar)",
+    "options_en": [
+      "Sun can be taken as an inexhaustible source of energy",
+      "Hydro and wind energy plants are non-polluting sources in every stage including construction",
+      "Waste from a nuclear power plant can be easily disposed off",
+      "There is infinite storage of fossil fuel inside the Earth"
+    ],
+    "options_hi": [
+      "सूर्य को ऊर्जा के एक अक्षय स्रोत के रूप में लिया जा सकता है",
+      "जल और पवन ऊर्जा संयंत्र निर्माण सहित हर चरण में पूर्णतः प्रदूषण-रहित हैं",
+      "नाभिकीय संयंत्र के कचरे का निपटान आसानी से किया जा सकता है",
+      "पृथ्वी के अंदर जीवाश्म ईंधन का अनंत भंडार है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The Sun has been radiating for ~5 billion years and will continue for ~5 billion more years, making solar energy virtually inexhaustible.",
+    "explanation_hi": "सूर्य लगभग 5 अरब वर्षों से ऊर्जा दे रहा है और आगे भी अरबों वर्षों तक देता रहेगा, अतः यह ऊर्जा का अक्षय स्रोत है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In a hydroelectric power plant, more electrical power can be generated if water falls from a greater height because: (NCERT Exemplar)",
+    "question_hi": "जलविद्युत संयंत्र में यदि जल अधिक ऊँचाई से गिरे तो अधिक विद्युत शक्ति उत्पन्न की जा सकती है, क्योंकि: (NCERT Exemplar)",
+    "options_en": [
+      "Its temperature increases",
+      "Electricity content of water increases with height",
+      "More water molecules dissociate into ions",
+      "Larger amount of potential energy is converted into kinetic energy"
+    ],
+    "options_hi": [
+      "इसका तापमान बढ़ जाता है",
+      "ऊँचाई के साथ जल में विद्युत की मात्रा बढ़ती है",
+      "अधिक जल अणु आयनों में टूटते हैं",
+      "अधिक मात्रा में स्थितिज ऊर्जा गतिज ऊर्जा में परिवर्तित होती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Potential energy PE = mgh increases linearly with height h, giving faster water jet impact on turbine blades.",
+    "explanation_hi": "अधिक ऊँचाई h से गिरने पर जल की स्थितिज ऊर्जा (mgh) अधिक होती है, जो अधिक गतिज ऊर्जा में बदलकर टरबाइन को तेजी से घुमाती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Choose the INCORRECT statement regarding wind power: (NCERT Exemplar)",
+    "question_hi": "पवन ऊर्जा के संबंध में असत्य कथन चुनिए: (NCERT Exemplar)",
+    "options_en": [
+      "Wind blows continuously at >15 km/h only in specific locations",
+      "High level of maintenance is required",
+      "It is expected to compete with solar power in space satellites",
+      "Initial cost of establishing a wind farm is quite high"
+    ],
+    "options_hi": [
+      "15 km/h से तेज हवा केवल विशिष्ट स्थानों पर ही लगातार चलती है",
+      "इसके लिए उच्च स्तर के रखरखाव की आवश्यकता होती है",
+      "अंतरिक्ष उपग्रहों में इसके सौर ऊर्जा से प्रतिस्पर्धा करने की उम्मीद है",
+      "पवन फार्म स्थापित करने की प्रारंभिक लागत काफी अधिक होती है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "There is no air/wind in space vacuum, so wind power can never operate in space satellites!",
+    "explanation_hi": "अंतरिक्ष के निर्वात में वायु नहीं होती, इसलिए उपग्रहों में पवन ऊर्जा का उपयोग नहीं हो सकता।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Acid rain happens because: (NCERT Exemplar)",
+    "question_hi": "अम्लीय वर्षा इसलिए होती है क्योंकि: (NCERT Exemplar)",
+    "options_en": [
+      "Burning of fossil fuels releases oxides of carbon, nitrogen, and sulphur in the atmosphere",
+      "Electrical charges are produced due to friction amongst clouds",
+      "Earth atmosphere contains acids naturally everywhere",
+      "Sun leads to heating of upper layer of atmosphere"
+    ],
+    "options_hi": [
+      "जीवाश्म ईंधन के जलने से वायुमंडल में कार्बन, नाइट्रोजन और सल्फर के ऑक्साइड मुक्त होते हैं",
+      "बादलों के घर्षण से विद्युत आवेश बनते हैं",
+      "पृथ्वी के वायुमंडल में हर जगह प्राकृतिक रूप से अम्ल होते हैं",
+      "सूर्य वायुमंडल की ऊपरी परत को गर्म करता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Acidic gases SO₂ and NOₓ emitted from coal and oil combustion react with atmospheric moisture to form acid rain.",
+    "explanation_hi": "जीवाश्म ईंधनों के दहन से निकलने वाले सल्फर व नाइट्रोजन के ऑक्साइड वर्षा जल के साथ मिलकर अम्लीय वर्षा करते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "In a box-type solar cooker, which of the following retains maximum heat inside?",
+    "question_hi": "बॉक्सनुमा सोलर कुकर में निम्नलिखित में से कौन अंदर अधिकतम ऊष्मा को रोके रखता है?",
+    "options_en": [
+      "Wooden outer frame alone",
+      "Silver foil outside",
+      "Plastic handle",
+      "Glass cover lid"
+    ],
+    "options_hi": [
+      "केवल लकड़ी का बाहरी ढाँचा",
+      "बाहर लगी चाँदी की पन्नी",
+      "प्लास्टिक का हैंडल",
+      "काँच का ढक्कन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The transparent glass lid prevents convective heat escape and traps long-wave infrared radiation inside the cooker box.",
+    "explanation_hi": "काँच का ढक्कन संवहन द्वारा ऊष्मा हानि रोकता है और अवरक्त ऊष्मा को बॉक्स के अंदर रोके रखता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which energy source can be used at night WITHOUT requiring chemical storage batteries?",
+    "question_hi": "बिना रासायनिक संचायक बैटरी के, निम्नलिखित में से किस ऊर्जा स्रोत का उपयोग रात में भी सीधे किया जा सकता है?",
+    "options_en": [
+      "Box solar cooker",
+      "Solar panel directly",
+      "Geothermal energy",
+      "Solar water heater without insulated tank"
+    ],
+    "options_hi": [
+      "बॉक्स सोलर कुकर",
+      "सीधे सौर पैनल",
+      "भूतापीय ऊर्जा",
+      "बिना ऊष्मारोधी टैंक वाला सौर जल तापक"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Geothermal steam inside Earth's crust flows continuously day and night independent of sunlight.",
+    "explanation_hi": "पृथ्वी के भीतर भूतापीय भाप दिन और रात लगातार उपलब्ध रहती है, अतः इसे रात में भी सीधे उपयोग किया जा सकता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the source of nuclear energy released during fission of U-235?",
+    "question_hi": "U-235 के विखंडन के दौरान मुक्त होने वाली नाभिकीय ऊर्जा का स्रोत क्या है?",
+    "options_en": [
+      "Solar radiation absorbed by uranium",
+      "Gravitational collapse of the reactor",
+      "Chemical burning of uranium electrons",
+      "Small difference in mass (mass defect) between original nucleus + neutron and the fission products"
+    ],
+    "options_hi": [
+      "यूरेनियम द्वारा अवशोषित सौर विकिरण",
+      "रिएक्टर का गुरुत्वीय संकुचन",
+      "यूरेनियम के इलेक्ट्रॉनों का रासायनिक दहन",
+      "मूल नाभिक + न्यूट्रॉन और विखंडन उत्पादों के द्रव्यमान में सूक्ष्म अंतर (द्रव्यमान क्षति)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Total mass of products is slightly less than reactants; this missing mass Δm converts into energy E = Δmc².",
+    "explanation_hi": "उत्पादों का कुल द्रव्यमान अभिकारकों से थोड़ा कम होता है; यही द्रव्यमान क्षति (Δm) आइंस्टीन के सूत्र E = Δmc² से ऊर्जा में बदलती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following statements about OTEC is FALSE?",
+    "question_hi": "OTEC के बारे में निम्नलिखित में से कौन-सा कथन असत्य है?",
+    "options_en": [
+      "Surface ocean water is warmer than deep ocean water",
+      "OTEC exploits ocean thermal energy to boil a volatile liquid like ammonia",
+      "OTEC is a renewable energy source",
+      "OTEC requires a minimum temperature difference of 100 °C between surface and deep ocean water"
+    ],
+    "options_hi": [
+      "समुद्र की सतह का जल गहरे जल की तुलना में गर्म होता है",
+      "OTEC अमोनिया जैसे वाष्पशील द्रव को उबालने के लिए महासागरीय तापीय ऊर्जा का उपयोग करता है",
+      "OTEC एक नवीकरणीय ऊर्जा स्रोत है",
+      "OTEC के लिए सतही और गहरे समुद्री जल के बीच न्यूनतम 100 °C तापांतर आवश्यक है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "OTEC only needs a temperature difference of 20 K (20 °C) between surface water and water up to 2 km deep, not 100 °C.",
+    "explanation_hi": "OTEC के लिए सतही जल और 2 km गहरे जल के बीच केवल 20 K (20 °C) का तापांतर आवश्यक होता है, 100 °C नहीं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why is a solar cell painted dark blue/black with an anti-reflective coating on top?",
+    "question_hi": "सौर सेल की ऊपरी सतह गहरे नीले/काले रंग की परावर्तन-रोधी परत वाली क्यों होती है?",
+    "options_en": [
+      "To cool the silicon wafer",
+      "To reflect 99% of sunlight back into space",
+      "To minimise reflection and maximise absorption of incident sunlight",
+      "To store rainwater"
+    ],
+    "options_hi": [
+      "सिलिकॉन वेफर को ठंडा रखने के लिए",
+      "99% सूर्य प्रकाश को वापस अंतरिक्ष में परावर्तित करने के लिए",
+      "आपतित सूर्य प्रकाश के परावर्तन को न्यूनतम और अवशोषण को अधिकतम करने के लिए",
+      "वर्षा जल संग्रहीत करने के लिए"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Bare polished silicon reflects >30% of sunlight; anti-reflective coating traps more photons to generate more current.",
+    "explanation_hi": "परावर्तन-रोधी परत सूर्य प्रकाश के परावर्तन को कम करके अधिकतम फोटॉनों को अवशोषित करती है, जिससे अधिक विद्युत बनती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which type of energy is possessed by flowing river water before it hits a turbine?",
+    "question_hi": "टरबाइन से टकराने से पहले बहते हुए नदी के जल में किस प्रकार की ऊर्जा होती है?",
+    "options_en": [
+      "Elastic potential energy",
+      "Nuclear energy",
+      "Chemical energy",
+      "Kinetic energy"
+    ],
+    "options_hi": [
+      "प्रत्यास्थ स्थितिज ऊर्जा",
+      "नाभिकीय ऊर्जा",
+      "रासायनिक ऊर्जा",
+      "गतिज ऊर्जा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Any moving object—including flowing water or blowing wind—possesses kinetic energy (½mv²).",
+    "explanation_hi": "बहते जल या चलती हुई हवा जैसी किसी भी गतिमान वस्तु में गतिज ऊर्जा होती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why do rural biogas plants help improve village sanitation and public health?",
+    "question_hi": "ग्रामीण क्षेत्रों में बायोगैस संयंत्र स्वच्छता और जन-स्वास्थ्य सुधारने में कैसे मदद करते हैं?",
+    "options_en": [
+      "They safely process animal dung and organic waste in closed digesters and eliminate indoor chulha smoke",
+      "They increase mosquito breeding",
+      "They burn plastic waste in open pits",
+      "They turn sewage into drinking petrol"
+    ],
+    "options_hi": [
+      "वे बंद पाचित्रों में गोबर व जैविक कचरे का सुरक्षित निपटान करते हैं और घर के अंदर चूल्हे के धुएँ को समाप्त करते हैं",
+      "वे मच्छरों का प्रजनन बढ़ाते हैं",
+      "वे खुले गड्ढों में प्लास्टिक कचरा जलाते हैं",
+      "वे सीवेज को पीने योग्य पेट्रोल में बदलते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Biogas plants provide safe waste disposal and smokeless cooking fuel, drastically lowering respiratory illnesses caused by wood/dung smoke.",
+    "explanation_hi": "बायोगैस संयंत्र कचरे का सुरक्षित निपटान करने के साथ-साथ धुआँरहित रसोई ईंधन देते हैं, जिससे श्वसन रोग कम होते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which country is called the 'Country of Winds'? (BSEB PYQ)",
+    "question_hi": "किस देश को 'पवनों का देश' कहा जाता है? (BSEB)",
+    "options_en": [
+      "Japan",
+      "India",
+      "Denmark",
+      "Germany"
+    ],
+    "options_hi": [
+      "जापान",
+      "भारत",
+      "डेनमार्क",
+      "जर्मनी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Denmark generates a very high proportion of its electricity from wind turbines and is popularly termed the 'Country of Winds'.",
+    "explanation_hi": "पवन ऊर्जा के व्यापक उपयोग के कारण डेनमार्क को 'पवनों का देश' कहा जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which type of mirror is best suited for use in a solar cooker to get concentrated high heat? (BSEB PYQ)",
+    "question_hi": "सोलर कुकर में उच्च ऊष्मा केंद्रित करने के लिए किस दर्पण का उपयोग सबसे उपयुक्त होता है? (BSEB)",
+    "options_en": [
+      "Biconvex mirror",
+      "Cylindrical diverging mirror",
+      "Convex mirror",
+      "Concave mirror"
+    ],
+    "options_hi": [
+      "उभयोत्तल दर्पण",
+      "बेलनाकार अपसारी दर्पण",
+      "उत्तल दर्पण",
+      "अवतल दर्पण"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A concave mirror converges parallel solar rays to its focal point, producing intense heat quickly.",
+    "explanation_hi": "अवतल दर्पण समानांतर सूर्य किरणों को अपने फोकस पर अभिसारित कर तीव्र ऊष्मा उत्पन्न करता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which gas is the chief component of natural gas and biogas? (BSEB PYQ)",
+    "question_hi": "प्राकृतिक गैस और बायोगैस का मुख्य घटक कौन-सी गैस है? (BSEB)",
+    "options_en": [
+      "Methane",
+      "Propane",
+      "Ethane",
+      "Butane"
+    ],
+    "options_hi": [
+      "मीथेन",
+      "प्रोपेन",
+      "एथेन",
+      "ब्यूटेन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Methane (CH₄) makes up ~75% of biogas and ~90%+ of natural gas (CNG).",
+    "explanation_hi": "मीथेन (CH₄) बायोगैस और प्राकृतिक गैस (CNG) दोनों का प्रमुख घटक है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In which state is the Narora Nuclear Power Plant located? (BSEB PYQ)",
+    "question_hi": "नरोरा नाभिकीय विद्युत संयंत्र किस राज्य में स्थित है? (BSEB)",
+    "options_en": [
+      "Rajasthan",
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Tamil Nadu"
+    ],
+    "options_hi": [
+      "राजस्थान",
+      "उत्तर प्रदेश",
+      "महाराष्ट्र",
+      "तमिलनाडु"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Narora Atomic Power Station is situated in Uttar Pradesh on the banks of the Ganga.",
+    "explanation_hi": "नरोरा परमाणु ऊर्जा संयंत्र उत्तर प्रदेश राज्य में स्थित है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which element is used to fabricate solar cells? (BSEB PYQ)",
+    "question_hi": "सौर सेल बनाने के लिए किस तत्व का उपयोग किया जाता है? (BSEB)",
+    "options_en": [
+      "Sulphur",
+      "Copper",
+      "Carbon",
+      "Silicon"
+    ],
+    "options_hi": [
+      "सल्फर",
+      "ताँबा",
+      "कार्बन",
+      "सिलिकॉन"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Silicon is the standard semiconductor material used in photovoltaic solar cells.",
+    "explanation_hi": "सौर सेलों के निर्माण में सिलिकॉन (अर्धचालक) का उपयोग किया जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the approximate minimum wind speed required to run a wind electricity generator? (BSEB PYQ)",
+    "question_hi": "पवन विद्युत जनित्र को चलाने के लिए पवन की न्यूनतम चाल लगभग कितनी होनी चाहिए? (BSEB)",
+    "options_en": [
+      "15 km/h",
+      "5 km/h",
+      "1.5 km/h",
+      "150 km/h"
+    ],
+    "options_hi": [
+      "15 km/h",
+      "5 km/h",
+      "1.5 km/h",
+      "150 km/h"
+    ],
+    "correct_index": 0,
+    "explanation_en": "NCERT specifies a minimum wind speed of >15 km/h for practical wind electricity generation.",
+    "explanation_hi": "NCERT के अनुसार पवन जनित्र चलाने के लिए हवा की गति 15 km/h से अधिक होनी चाहिए।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which of the following is a renewable source of energy? (BSEB PYQ)",
+    "question_hi": "निम्नलिखित में से कौन नवीकरणीय ऊर्जा स्रोत है? (BSEB)",
+    "options_en": [
+      "Coal",
+      "Solar energy",
+      "Petroleum",
+      "Natural gas"
+    ],
+    "options_hi": [
+      "कोयला",
+      "सौर ऊर्जा",
+      "पेट्रोलियम",
+      "प्राकृतिक गैस"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Solar energy is inexhaustible and renewable; coal, petroleum, and natural gas are non-renewable fossil fuels.",
+    "explanation_hi": "सौर ऊर्जा नवीकरणीय स्रोत है, जबकि कोयला, पेट्रोलियम और प्राकृतिक गैस अनवीकरणीय जीवाश्म ईंधन हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which fuel produces the highest energy per gram on complete combustion?",
+    "question_hi": "पूर्ण दहन होने पर प्रति ग्राम सर्वाधिक ऊर्जा कौन-सा ईंधन उत्पन्न करता है?",
+    "options_en": [
+      "Methane",
+      "Hydrogen",
+      "Petrol",
+      "LPG"
+    ],
+    "options_hi": [
+      "मीथेन",
+      "हाइड्रोजन",
+      "पेट्रोल",
+      "एलपीजी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Hydrogen yields ~150 kJ/g, far more than LPG (~55 kJ/g), methane (~55 kJ/g), or petrol (~45 kJ/g).",
+    "explanation_hi": "हाइड्रोजन का ऊष्मीय मान (~150 kJ/g) एलपीजी, मीथेन और पेट्रोल से बहुत अधिक है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the main product of nuclear fusion of hydrogen isotopes in the Sun?",
+    "question_hi": "सूर्य में हाइड्रोजन समस्थानिकों के नाभिकीय संलयन का मुख्य उत्पाद क्या है?",
+    "options_en": [
+      "Helium",
+      "Oxygen",
+      "Uranium",
+      "Carbon"
+    ],
+    "options_hi": [
+      "हीलियम",
+      "ऑक्सीजन",
+      "यूरेनियम",
+      "कार्बन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Four hydrogen nuclei effectively fuse in stages to form a helium-4 nucleus, releasing immense solar radiation.",
+    "explanation_hi": "सूर्य में हाइड्रोजन नाभिक संलयित होकर हीलियम नाभिक बनाते हैं और अपार ऊर्जा निकलती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which type of energy is harnessed by the Sardar Sarovar Dam?",
+    "question_hi": "सरदार सरोवर बाँध द्वारा किस प्रकार की ऊर्जा का दोहन किया जाता है?",
+    "options_en": [
+      "Tidal energy",
+      "Hydroelectric energy",
+      "Geothermal energy",
+      "Nuclear energy"
+    ],
+    "options_hi": [
+      "ज्वारीय ऊर्जा",
+      "जलविद्युत ऊर्जा",
+      "भूतापीय ऊर्जा",
+      "नाभिकीय ऊर्जा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Sardar Sarovar Dam on the Narmada River generates hydroelectricity and supplies irrigation water.",
+    "explanation_hi": "नर्मदा नदी पर बना सरदार सरोवर बाँध जलविद्युत ऊर्जा उत्पन्न करता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "In a biogas plant, why are animal dung and water mixed before feeding into the digester?",
+    "question_hi": "बायोगैस संयंत्र में पाचित्र में डालने से पहले गोबर और पानी को क्यों मिलाया जाता है?",
+    "options_en": [
+      "To cool the slurry below 0 °C",
+      "To form a uniform liquid slurry that flows easily and lets anaerobic bacteria act efficiently",
+      "To separate sand from water for drinking",
+      "To dissolve methane gas into ash"
+    ],
+    "options_hi": [
+      "स्लरी को 0 °C से नीचे ठंडा करने के लिए",
+      "एकसमान द्रव कर्दम (स्लरी) बनाने के लिए जो आसानी से बह सके और अवायवीय जीवाणु प्रभावी ढंग से क्रिया कर सकें",
+      "पीने के लिए रेत और पानी अलग करने हेतु",
+      "राख में मीथेन गैस घोलने के लिए"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A homogeneous slurry ensures maximum contact between anaerobic bacteria and organic substrate.",
+    "explanation_hi": "समांगी स्लरी बनने से वह आसानी से पाचित्र में पहुँचती है और जीवाणु तेजी से अपघटन कर पाते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which of the following causes NO greenhouse gas emission during normal operation?",
+    "question_hi": "सामान्य संचालन के दौरान निम्नलिखित में से किससे कोई हरितगृह गैस उत्सर्जन नहीं होता है?",
+    "options_en": [
+      "Natural gas power plant",
+      "Wind power plant",
+      "Coal thermal power plant",
+      "Diesel power generator"
+    ],
+    "options_hi": [
+      "प्राकृतिक गैस संयंत्र",
+      "पवन ऊर्जा संयंत्र",
+      "कोयला तापीय विद्युत संयंत्र",
+      "डीजल विद्युत जनित्र"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Wind turbines generate electricity purely from air motion without combustion or CO₂ emission.",
+    "explanation_hi": "पवन ऊर्जा संयंत्र बिना किसी ईंधन दहन के बिजली बनाते हैं, अतः उनसे कोई हरितगृह गैस नहीं निकलती।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why is a box-type solar cooker painted black inside rather than white?",
+    "question_hi": "बॉक्सनुमा सोलर कुकर को अंदर से सफेद के बजाय काले रंग से क्यों रंगा जाता है?",
+    "options_en": [
+      "White paint melts at 50 °C",
+      "White surfaces reflect most sunlight, whereas black surfaces absorb maximum heat radiation",
+      "Black paint generates electricity",
+      "White paint blocks glass transparency"
+    ],
+    "options_hi": [
+      "सफेद पेंट 50 °C पर पिघल जाता है",
+      "सफेद सतह अधिकांश सूर्य प्रकाश परावर्तित कर देती है, जबकि काली सतह अधिकतम ऊष्मा विकिरण सोखती है",
+      "काला पेंट बिजली बनाता है",
+      "सफेद पेंट काँच की पारदर्शिता रोकता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Dark black coatings maximize radiative absorption inside the cooking chamber.",
+    "explanation_hi": "काली सतह अधिकतम सौर विकिरण को अवशोषित करती है, जबकि सफेद सतह प्रकाश को परावर्तित कर देती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which Indian nuclear power plant is located in Tamil Nadu?",
+    "question_hi": "निम्नलिखित में से कौन-सा भारतीय नाभिकीय विद्युत संयंत्र तमिलनाडु में स्थित है?",
+    "options_en": [
+      "Kakrapar",
+      "Kalpakkam (and Kudankulam)",
+      "Kaiga",
+      "Tarapur"
+    ],
+    "options_hi": [
+      "काकरापार",
+      "कलपक्कम (और कुडनकुलम)",
+      "कैगा",
+      "तारापुर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Kalpakkam (Madras Atomic Power Station) and Kudankulam are in Tamil Nadu; Tarapur is in Maharashtra, Kakrapar in Gujarat, Kaiga in Karnataka.",
+    "explanation_hi": "कलपक्कम और कुडनकुलम तमिलनाडु में स्थित हैं (तारापुर महाराष्ट्र, काकरापार गुजरात और कैगा कर्नाटक में हैं)।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What happens to the temperature inside a solar cooker if the glass sheet lid is removed?",
+    "question_hi": "यदि सोलर कुकर से काँच का ढक्कन हटा दिया जाए, तो उसके अंदर के तापमान पर क्या प्रभाव पड़ेगा?",
+    "options_en": [
+      "The black paint turns white",
+      "The temperature drops drastically because heat escapes via convection and infrared radiation",
+      "The temperature rises to 500 °C",
+      "Food cooks twice as fast"
+    ],
+    "options_hi": [
+      "काला पेंट सफेद हो जाएगा",
+      "संवहन और अवरक्त विकिरण द्वारा ऊष्मा बाहर निकलने से तापमान बहुत घट जाएगा",
+      "तापमान बढ़कर 500 °C हो जाएगा",
+      "भोजन दोगुनी तेजी से पकेगा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Without the glass lid, warm air escapes freely and infrared heat radiates away, destroying the greenhouse trapping effect.",
+    "explanation_hi": "काँच का ढक्कन हटाने पर गर्म हवा और ऊष्मा विकिरण बाहर निकल जाते हैं, जिससे अंदर तापमान पर्याप्त नहीं बढ़ पाता।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which type of energy is stored in the food we eat and in fossil fuels?",
+    "question_hi": "हमारे द्वारा खाए जाने वाले भोजन और जीवाश्म ईंधनों में किस प्रकार की ऊर्जा संचित होती है?",
+    "options_en": [
+      "Chemical energy",
+      "Nuclear energy",
+      "Magnetic energy",
+      "Sound energy"
+    ],
+    "options_hi": [
+      "रासायनिक ऊर्जा",
+      "नाभिकीय ऊर्जा",
+      "चुंबकीय ऊर्जा",
+      "ध्वनि ऊर्जा"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Both food carbohydrates/fats and fossil hydrocarbons store energy in chemical bonds formed ultimately using sunlight.",
+    "explanation_hi": "भोजन और जीवाश्म ईंधन दोनों में ऊर्जा रासायनिक बंधों के रूप में संचित रहती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which of the following is an example of harnessing energy from the sea?",
+    "question_hi": "निम्नलिखित में से कौन समुद्र से ऊर्जा प्राप्त करने का उदाहरण है?",
+    "options_en": [
+      "Geothermal geyser in mountains",
+      "Tidal energy, Wave energy, and OTEC",
+      "Coal mining",
+      "Biogas plant"
+    ],
+    "options_hi": [
+      "पहाड़ों में भूतापीय गीज़र",
+      "ज्वारीय ऊर्जा, तरंग ऊर्जा और OTEC",
+      "कोयला खनन",
+      "बायोगैस संयंत्र"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The oceans provide three distinct renewable energy forms: tidal energy, wave energy, and ocean thermal energy (OTEC).",
+    "explanation_hi": "समुद्र से ऊर्जा के तीन प्रमुख रूप प्राप्त होते हैं: ज्वारीय ऊर्जा, तरंग ऊर्जा और महासागरीय तापीय ऊर्जा (OTEC)।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "How is the waste from a nuclear fission power plant different from coal ash?",
+    "question_hi": "नाभिकीय विखंडन संयंत्र का कचरा कोयले की राख से किस प्रकार भिन्न होता है?",
+    "options_en": [
+      "Nuclear waste evaporates harmlessly in air",
+      "Nuclear waste emits dangerous ionising radiations for thousands of years and needs deep shielded burial",
+      "Nuclear waste can be used directly as garden manure",
+      "Coal ash is radioactive for 10,000 years"
+    ],
+    "options_hi": [
+      "नाभिकीय कचरा हवा में बिना नुकसान के उड़ जाता है",
+      "नाभिकीय कचरा हजारों वर्षों तक खतरनाक आयनकारी विकिरण छोड़ता है और इसे गहराई में सुरक्षित दबाना पड़ता है",
+      "नाभिकीय कचरा सीधे बगीचे की खाद के रूप में काम आता है",
+      "कोयले की राख 10,000 वर्षों तक रेडियोधर्मी रहती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Spent nuclear fuel contains radioactive fission isotopes that cannot be dumped openly like coal fly ash.",
+    "explanation_hi": "नाभिकीय अपशिष्ट में अत्यंत हानिकारक रेडियोधर्मी समस्थानिक होते हैं, जिन्हें कोयले की राख की तरह खुले में नहीं छोड़ा जा सकता।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What is the calorific value of biogas (approx.) when methane is ~75%?",
+    "question_hi": "लगभग 75% मीथेन होने पर बायोगैस का ऊष्मीय मान लगभग कितना होता है?",
+    "options_en": [
+      "35–40 kJ/g (35,000–40,000 kJ/kg)",
+      "5 kJ/g",
+      "150 kJ/g",
+      "2 kJ/g"
+    ],
+    "options_hi": [
+      "35–40 kJ/g (35,000–40,000 kJ/kg)",
+      "5 kJ/g",
+      "150 kJ/g",
+      "2 kJ/g"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Biogas has a calorific value of about 35–40 kJ/g, much higher than wood (~17 kJ/g) or dung cakes (~6–8 kJ/g).",
+    "explanation_hi": "बायोगैस का ऊष्मीय मान लगभग 35–40 kJ/g होता है, जो लकड़ी और उपलों से बहुत अधिक है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why should we promote a balanced mix of solar, wind, hydro, and bioenergy alongside energy efficiency?",
+    "question_hi": "ऊर्जा दक्षता के साथ-साथ सौर, पवन, जलविद्युत और जैव-ऊर्जा के संतुलित मिश्रण को बढ़ावा क्यों दिया जाना चाहिए?",
+    "options_en": [
+      "Because fossil fuels will never run out",
+      "Because wind blows identically everywhere on Earth",
+      "Because each renewable source has geographic/time limits, and a combined mix ensures clean, sustainable, uninterrupted supply",
+      "Because solar panels work underground"
+    ],
+    "options_hi": [
+      "क्योंकि जीवाश्म ईंधन कभी समाप्त नहीं होंगे",
+      "क्योंकि पृथ्वी पर हर जगह हवा एक जैसी चलती है",
+      "क्योंकि प्रत्येक नवीकरणीय स्रोत की भौगोलिक/समय संबंधी सीमाएँ हैं और मिला-जुला उपयोग स्वच्छ व निरंतर आपूर्ति सुनिश्चित करता है",
+      "क्योंकि सौर पैनल जमीन के अंदर काम करते हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "No single source is ideal everywhere at all hours; combining diverse renewable technologies with conservation builds a sustainable future.",
+    "explanation_hi": "हर ऊर्जा स्रोत की अपनी सीमाएँ हैं, अतः विविध नवीकरणीय स्रोतों और ऊर्जा संरक्षण का संतुलित संयोजन ही टिकाऊ भविष्य देता है।",
+    "batch_number": 10
+  }
+]

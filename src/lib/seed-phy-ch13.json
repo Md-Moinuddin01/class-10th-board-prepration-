@@ -1,0 +1,4002 @@
+[
+  {
+    "question_en": "What happens when a freely suspended bar magnet comes to rest?",
+    "question_hi": "जब एक स्वतंत्र रूप से लटकाया गया छड़ चुंबक विराम अवस्था में आता है, तो वह किस दिशा में ठहरता है?",
+    "options_en": [
+      "It aligns itself along the geographic north-south direction",
+      "It aligns itself along the geographic east-west direction",
+      "It stands vertically downward",
+      "It keeps rotating continuously"
+    ],
+    "options_hi": [
+      "यह भौगोलिक उत्तर-दक्षिण दिशा में ठहरता है",
+      "यह भौगोलिक पूर्व-पश्चिम दिशा में ठहरता है",
+      "यह ऊर्ध्वाधर नीचे की ओर खड़ा रहता है",
+      "यह लगातार घूमता रहता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A freely suspended bar magnet always aligns roughly along the geographic north-south direction due to Earth's magnetic field.",
+    "explanation_hi": "पृथ्वी के चुंबकीय क्षेत्र के कारण स्वतंत्र रूप से लटकाया गया छड़ चुंबक सदैव भौगोलिक उत्तर-दक्षिण दिशा में ठहरता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the nature of force between two like magnetic poles brought close to each other?",
+    "question_hi": "दो समान चुंबकीय ध्रुवों को पास लाने पर उनके बीच किस प्रकार का बल कार्य करता है?",
+    "options_en": [
+      "No magnetic force",
+      "Attractive force",
+      "Gravitational force only",
+      "Repulsive force"
+    ],
+    "options_hi": [
+      "कोई चुंबकीय बल नहीं",
+      "आकर्षण बल",
+      "केवल गुरुत्वाकर्षण बल",
+      "प्रतिकर्षण बल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Like magnetic poles (N-N or S-S) repel each other, whereas unlike poles (N-S) attract each other.",
+    "explanation_hi": "समान चुंबकीय ध्रुव (N-N या S-S) एक-दूसरे को प्रतिकर्षित करते हैं, जबकि असमान ध्रुव (N-S) आकर्षित करते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the SI unit of magnetic field strength (magnetic flux density)?",
+    "question_hi": "चुंबकीय क्षेत्र की तीव्रता (चुंबकीय फ्लक्स घनत्व) का SI मात्रक क्या है?",
+    "options_en": [
+      "Ampere (A)",
+      "Weber (Wb)",
+      "Tesla (T)",
+      "Volt (V)"
+    ],
+    "options_hi": [
+      "एम्पियर (A)",
+      "वेबर (Wb)",
+      "टेस्ला (T)",
+      "वोल्ट (V)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The SI unit of magnetic field (B) is Tesla (T), named after Nikola Tesla; 1 T = 1 Wb/m².",
+    "explanation_hi": "चुंबकीय क्षेत्र (B) का SI मात्रक टेस्ला (T) है, जिसका नाम निकोला टेस्ला के सम्मान में रखा गया है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Outside a bar magnet, what is the direction of magnetic field lines?",
+    "question_hi": "छड़ चुंबक के बाहर चुंबकीय क्षेत्र रेखाओं की दिशा क्या होती है?",
+    "options_en": [
+      "From South pole to North pole",
+      "From North pole to South pole",
+      "Perpendicular to the magnet axis",
+      "Radially outward from the centre"
+    ],
+    "options_hi": [
+      "दक्षिणी ध्रुव से उत्तरी ध्रुव की ओर",
+      "उत्तरी ध्रुव से दक्षिणी ध्रुव की ओर",
+      "चुंबक के अक्ष के लंबवत",
+      "केंद्र से त्रिज्यीय बाहर की ओर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By convention, magnetic field lines emerge from the North pole and merge at the South pole outside the magnet.",
+    "explanation_hi": "परिपाटी के अनुसार, चुंबक के बाहर चुंबकीय क्षेत्र रेखाएँ उत्तरी ध्रुव से निकलती हैं और दक्षिणी ध्रुव में विलीन होती हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Inside a bar magnet, what is the direction of magnetic field lines?",
+    "question_hi": "छड़ चुंबक के भीतर चुंबकीय क्षेत्र रेखाओं की दिशा क्या होती है?",
+    "options_en": [
+      "From North pole to South pole",
+      "From South pole to North pole",
+      "Zero inside the magnet",
+      "Circular around the middle"
+    ],
+    "options_hi": [
+      "उत्तरी ध्रुव से दक्षिणी ध्रुव की ओर",
+      "दक्षिणी ध्रुव से उत्तरी ध्रुव की ओर",
+      "चुंबक के भीतर शून्य",
+      "मध्य भाग के चारों ओर वृत्ताकार"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Magnetic field lines form closed continuous curves, running from South pole to North pole inside the magnet.",
+    "explanation_hi": "चुंबकीय क्षेत्र रेखाएँ बंद वक्र बनाती हैं, अतः चुंबक के भीतर इनकी दिशा दक्षिणी ध्रुव से उत्तरी ध्रुव की ओर होती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Why do two magnetic field lines never intersect each other?",
+    "question_hi": "दो चुंबकीय क्षेत्र रेखाएँ एक-दूसरे को कभी प्रतिच्छेद (काटती) क्यों नहीं हैं?",
+    "options_en": [
+      "At the point of intersection, a compass needle would have to point in two directions simultaneously, which is impossible",
+      "Magnetic field lines carry opposite electric charges",
+      "Magnetic field becomes infinite at the intersection point",
+      "Magnetic poles cancel out at the intersection"
+    ],
+    "options_hi": [
+      "प्रतिच्छेद बिंदु पर दिक्-सूचक सुई को एक साथ दो दिशाओं की ओर संकेत करना होगा, जो असंभव है",
+      "चुंबकीय क्षेत्र रेखाओं पर विपरीत विद्युत आवेश होता है",
+      "प्रतिच्छेद बिंदु पर चुंबकीय क्षेत्र अनंत हो जाता है",
+      "प्रतिच्छेद बिंदु पर चुंबकीय ध्रुव नष्ट हो जाते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The tangent to a field line gives the unique direction of the magnetic field at that point; two directions at one point are impossible.",
+    "explanation_hi": "किसी बिंदु पर क्षेत्र रेखा की स्पर्शरेखा चुंबकीय क्षेत्र की दिशा बताती है; एक बिंदु पर दो दिशाएँ संभव नहीं हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What does the closeness (crowding) of magnetic field lines in a region indicate?",
+    "question_hi": "किसी क्षेत्र में चुंबकीय क्षेत्र रेखाओं की सघनता (निकटता) क्या दर्शाती है?",
+    "options_en": [
+      "Reversed magnetic polarity",
+      "Weaker magnetic field",
+      "Zero magnetic field",
+      "Stronger magnetic field"
+    ],
+    "options_hi": [
+      "उलटी चुंबकीय ध्रुवता",
+      "दुर्बल चुंबकीय क्षेत्र",
+      "शून्य चुंबकीय क्षेत्र",
+      "अधिक प्रबल चुंबकीय क्षेत्र"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The relative strength of a magnetic field is shown by the degree of closeness of the field lines; closer lines mean a stronger field.",
+    "explanation_hi": "चुंबकीय क्षेत्र रेखाओं की निकटता क्षेत्र की प्रबलता दर्शाती है; रेखाएँ जितनी पास होंगी, क्षेत्र उतना ही प्रबल होगा।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Where is the magnetic field strongest in a bar magnet?",
+    "question_hi": "एक छड़ चुंबक में चुंबकीय क्षेत्र सबसे अधिक प्रबल कहाँ होता है?",
+    "options_en": [
+      "Far away from the magnet",
+      "At the exact geometric centre",
+      "Near the poles",
+      "Equally strong everywhere around it"
+    ],
+    "options_hi": [
+      "चुंबक से बहुत दूर",
+      "ठीक ज्यामितीय केंद्र पर",
+      "ध्रुवों के निकट",
+      "चारों ओर हर जगह समान रूप से प्रबल"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Magnetic field lines are most crowded near the North and South poles, indicating maximum field strength there.",
+    "explanation_hi": "चुंबकीय क्षेत्र रेखाएँ उत्तरी और दक्षिणी ध्रुवों के पास सबसे अधिक सघन होती हैं, इसलिए वहाँ क्षेत्र सबसे प्रबल होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What type of curves are magnetic field lines?",
+    "question_hi": "चुंबकीय क्षेत्र रेखाएँ किस प्रकार के वक्र होती हैं?",
+    "options_en": [
+      "Broken discontinuous arcs",
+      "Open straight lines only",
+      "Closed continuous curves",
+      "Parabolic curves ending at infinity"
+    ],
+    "options_hi": [
+      "टूटे हुए असतत चाप",
+      "केवल खुली सरल रेखाएँ",
+      "बंद सतत वक्र",
+      "अनंत पर समाप्त होने वाले परवलयिक वक्र"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Unlike electric field lines, magnetic field lines always form closed continuous loops with no isolated magnetic monopoles.",
+    "explanation_hi": "चुंबकीय क्षेत्र रेखाएँ सदैव बंद सतत वक्र बनाती हैं क्योंकि एकल चुंबकीय ध्रुव का अस्तित्व नहीं होता।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "A compass needle is actually a small:",
+    "question_hi": "दिक्-सूचक (कम्पास) की सुई वास्तव में एक छोटा सा क्या होता है?",
+    "options_en": [
+      "Insulated copper coil",
+      "Bar magnet pivoted at its centre",
+      "Soft iron cylinder without magnetism",
+      "Electrostatic charge detector"
+    ],
+    "options_hi": [
+      "विद्युतरोधी ताँबे की कुंडली",
+      "अपने केंद्र पर कीलकित छड़ चुंबक",
+      "बिना चुंबकत्व वाला नर्म लोहे का बेलन",
+      "स्थिरवैद्युत आवेश संसूचक"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A magnetic compass needle is a tiny bar magnet pivoted so that it can rotate freely in a horizontal plane.",
+    "explanation_hi": "दिक्-सूचक सुई एक छोटा छड़ चुंबक होती है जो क्षैतिज तल में स्वतंत्र रूप से घूमने के लिए कीलकित रहती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "If a bar magnet is cut transversely into two equal pieces, how many poles will each piece have?",
+    "question_hi": "यदि किसी छड़ चुंबक को बीच से दो बराबर भागों में काट दिया जाए, तो प्रत्येक भाग में कितने ध्रुव होंगे?",
+    "options_en": [
+      "Two poles (one North and one South)",
+      "One isolated pole only",
+      "Four poles",
+      "Zero poles"
+    ],
+    "options_hi": [
+      "दो ध्रुव (एक उत्तरी और एक दक्षिणी)",
+      "केवल एक एकल ध्रुव",
+      "चार ध्रुव",
+      "शून्य ध्रुव"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Magnetic poles always exist in pairs; cutting a magnet produces smaller complete magnets each having North and South poles.",
+    "explanation_hi": "चुंबकीय ध्रुव सदैव युग्म में पाए जाते हैं; चुंबक को काटने पर प्रत्येक टुकड़ा एक पूर्ण द्विध्रुव बन जाता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which material among the following is attracted by a magnet?",
+    "question_hi": "निम्नलिखित में से कौन-सा पदार्थ चुंबक द्वारा आकर्षित होता है?",
+    "options_en": [
+      "Brass",
+      "Copper",
+      "Aluminium",
+      "Cobalt"
+    ],
+    "options_hi": [
+      "पीतल",
+      "ताँबा",
+      "एल्युमीनियम",
+      "कोबाल्ट"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Iron, nickel, and cobalt are ferromagnetic materials strongly attracted by a magnet; copper, aluminium, and brass are not.",
+    "explanation_hi": "लोहा, निकल और कोबाल्ट लौहचुंबकीय पदार्थ हैं जो चुंबक द्वारा आकर्षित होते हैं, जबकि ताँबा, एल्युमीनियम और पीतल नहीं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What do parallel, equidistant straight magnetic field lines represent?",
+    "question_hi": "समानांतर और समदूरस्थ सीधी चुंबकीय क्षेत्र रेखाएँ क्या दर्शाती हैं?",
+    "options_en": [
+      "Alternating magnetic field",
+      "Non-uniform magnetic field",
+      "Zero magnetic field",
+      "Uniform magnetic field"
+    ],
+    "options_hi": [
+      "प्रत्यावर्ती चुंबकीय क्षेत्र",
+      "असमान चुंबकीय क्षेत्र",
+      "शून्य चुंबकीय क्षेत्र",
+      "एकसमान चुंबकीय क्षेत्र"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Equally spaced parallel straight field lines indicate that the magnetic field has the same magnitude and direction everywhere (uniform).",
+    "explanation_hi": "समान दूरी पर स्थित समानांतर सीधी रेखाएँ दर्शाती हैं कि क्षेत्र का परिमाण और दिशा हर बिंदु पर समान (एकसमान) है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "When iron filings are sprinkled around a bar magnet on a cardboard and tapped gently, why do they arrange in a pattern?",
+    "question_hi": "गत्ते पर छड़ चुंबक के चारों ओर लोहे का बुरादा छिड़ककर थपथपाने पर वह एक निश्चित पैटर्न में क्यों व्यवस्थित हो जाता है?",
+    "options_en": [
+      "Gravity pulls filings toward the magnet ends",
+      "Cardboard exerts electrostatic force on iron filings",
+      "Each iron filing gets magnetised and experiences magnetic force along field lines",
+      "Air currents blow the filings into loops"
+    ],
+    "options_hi": [
+      "गुरुत्वाकर्षण बुरादे को चुंबक के सिरों की ओर खींचता है",
+      "गत्ता लोहे के बुरादे पर स्थिरवैद्युत बल लगाता है",
+      "लोहे का प्रत्येक कण चुंबकित होकर क्षेत्र रेखाओं के अनुदिश बल का अनुभव करता है",
+      "वायु की धाराएँ बुरादे को छल्लों में उड़ाती हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The magnet exerts force in its surrounding magnetic field, magnetising the iron filings so they align along the field lines.",
+    "explanation_hi": "चुंबक के चारों ओर का चुंबकीय क्षेत्र लोहे के बुरादे पर बल लगाता है, जिससे कण क्षेत्र रेखाओं के अनुदिश संरेखित हो जाते हैं।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which pole of a compass needle points toward the North pole of a bar magnet when placed near it?",
+    "question_hi": "दिक्-सूचक सुई को छड़ चुंबक के उत्तरी ध्रुव के पास रखने पर सुई का कौन-सा सिरा चुंबक के उत्तरी ध्रुव की ओर संकेत करता है?",
+    "options_en": [
+      "North pole of the compass needle",
+      "South pole of the compass needle",
+      "Side edge of the needle",
+      "Neither pole; it stays perpendicular"
+    ],
+    "options_hi": [
+      "दिक्-सूचक सुई का उत्तरी ध्रुव",
+      "दिक्-सूचक सुई का दक्षिणी ध्रुव",
+      "सुई का पार्श्व किनारा",
+      "कोई भी ध्रुव नहीं; यह लंबवत रहता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Unlike poles attract, so the South pole of the compass needle is attracted toward the North pole of the bar magnet.",
+    "explanation_hi": "असमान ध्रुव आकर्षित होते हैं, इसलिए दिक्-सूचक सुई का दक्षिणी ध्रुव छड़ चुंबक के उत्तरी ध्रुव की ओर खिंचता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the direction of magnetic field at any point on a magnetic field line?",
+    "question_hi": "किसी चुंबकीय क्षेत्र रेखा के किसी बिंदु पर चुंबकीय क्षेत्र की दिशा कैसे ज्ञात की जाती है?",
+    "options_en": [
+      "Along the tangent drawn at that point in the direction of the arrow",
+      "Perpendicular to the field line at that point",
+      "Opposite to the north pole of a test compass",
+      "Always pointing vertically upward"
+    ],
+    "options_hi": [
+      "उस बिंदु पर तीर की दिशा में खींची गई स्पर्शरेखा के अनुदिश",
+      "उस बिंदु पर क्षेत्र रेखा के लंबवत",
+      "परीक्षण कम्पास के उत्तरी ध्रुव के विपरीत",
+      "सदैव ऊर्ध्वाधर ऊपर की ओर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The direction of a magnetic field at a point is defined as the direction in which the north pole of a compass needle points, i.e., along the tangent.",
+    "explanation_hi": "किसी बिंदु पर चुंबकीय क्षेत्र की दिशा वहाँ रखे कम्पास के उत्तरी ध्रुव की दिशा, अर्थात क्षेत्र रेखा पर खींची गई स्पर्शरेखा के अनुदिश होती है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What is the CGS unit of magnetic field?",
+    "question_hi": "चुंबकीय क्षेत्र का CGS मात्रक क्या है?",
+    "options_en": [
+      "Gauss (G)",
+      "Oersted (Oe)",
+      "Dyne",
+      "Erg"
+    ],
+    "options_hi": [
+      "गॉस (G)",
+      "ओर्स्टेड (Oe)",
+      "डाइन",
+      "अर्ग"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The CGS unit of magnetic flux density is Gauss (G), where 1 Tesla = 10⁴ Gauss.",
+    "explanation_hi": "चुंबकीय क्षेत्र की तीव्रता का CGS मात्रक गॉस (G) है, जहाँ 1 टेस्ला = 10⁴ गॉस होता है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "What does the North pole of Earth's geographic axis roughly correspond to magnetically?",
+    "question_hi": "पृथ्वी के भौगोलिक उत्तरी ध्रुव के निकट चुंबकीय रूप से कौन-सा ध्रुव माना जाता है?",
+    "options_en": [
+      "Magnetic equator",
+      "Magnetic North pole of Earth's imaginary magnet",
+      "Neutral magnetic point with zero field",
+      "Magnetic South pole of Earth's imaginary magnet"
+    ],
+    "options_hi": [
+      "चुंबकीय विषुवत वृत्त",
+      "पृथ्वी के काल्पनिक चुंबक का चुंबकीय उत्तरी ध्रुव",
+      "शून्य क्षेत्र वाला उदासीन बिंदु",
+      "पृथ्वी के काल्पनिक चुंबक का चुंबकीय दक्षिणी ध्रुव"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Since the North pole of a compass needle points geographically north, Earth's geographic north acts like a magnetic South pole.",
+    "explanation_hi": "चूँकि कम्पास का उत्तरी ध्रुव भौगोलिक उत्तर की ओर संकेत करता है, अतः भौगोलिक उत्तर के पास पृथ्वी का चुंबकीय दक्षिणी ध्रुव स्थित है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Which physical quantity is represented by a magnetic field (has both magnitude and direction)?",
+    "question_hi": "चुंबकीय क्षेत्र किस प्रकार की भौतिक राशि है जिसमें परिमाण और दिशा दोनों होते हैं?",
+    "options_en": [
+      "Dimensionless ratio",
+      "Scalar quantity",
+      "Vector quantity",
+      "Tensor of zero rank"
+    ],
+    "options_hi": [
+      "विमाहीन अनुपात",
+      "अदिश राशि",
+      "सदिश राशि",
+      "शून्य कोटि का टेन्सर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Magnetic field has both magnitude and direction, making it a vector quantity.",
+    "explanation_hi": "चुंबकीय क्षेत्र में परिमाण और दिशा दोनों होते हैं, इसलिए यह एक सदिश राशि है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "How can we test whether a given iron rod is a magnet or an unmagnetised iron piece using another magnet?",
+    "question_hi": "दूसरे चुंबक की सहायता से यह कैसे जाँच करेंगे कि दी गई लोहे की छड़ एक चुंबक है या अचुंबकित लोहा?",
+    "options_en": [
+      "By checking if it attracts the magnet at both ends",
+      "By checking for repulsion at one of its ends",
+      "By measuring its weight",
+      "By heating the rod gently"
+    ],
+    "options_hi": [
+      "यह देखकर कि क्या दोनों सिरे चुंबक को आकर्षित करते हैं",
+      "उसके किसी एक सिरे पर प्रतिकर्षण की जाँच करके",
+      "उसका भार मापकर",
+      "छड़ को हल्का गर्म करके"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Both magnetised and unmagnetised iron are attracted by a magnet, so repulsion is the sure test of magnetism.",
+    "explanation_hi": "चुंबक और अचुंबकित लोहा दोनों आकर्षित होते हैं, अतः प्रतिकर्षण ही चुंबकत्व की निश्चित पहचान है।",
+    "batch_number": 1
+  },
+  {
+    "question_en": "Who discovered in 1820 that an electric current produces a magnetic field around it?",
+    "question_hi": "1820 में किस वैज्ञानिक ने खोज की कि विद्युत धारा अपने चारों ओर चुंबकीय क्षेत्र उत्पन्न करती है?",
+    "options_en": [
+      "Michael Faraday",
+      "Hans Christian Oersted",
+      "Georg Simon Ohm",
+      "André-Marie Ampère"
+    ],
+    "options_hi": [
+      "माइकल फैराडे",
+      "हैंस क्रिश्चियन ओर्स्टेड",
+      "जॉर्ज साइमन ओम",
+      "आंद्रे-मैरी एम्पियर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "In 1820, Hans Christian Oersted observed that a compass needle deflects when placed near a current-carrying wire.",
+    "explanation_hi": "1820 में हैंस क्रिश्चियन ओर्स्टेड ने देखा कि धारावाही तार के पास रखने पर दिक्-सूचक सुई विक्षेपित हो जाती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the shape of magnetic field lines around a straight current-carrying conductor?",
+    "question_hi": "एक सीधे धारावाही चालक के चारों ओर चुंबकीय क्षेत्र रेखाओं का आकार कैसा होता है?",
+    "options_en": [
+      "Concentric circles centred on the wire",
+      "Straight lines parallel to the wire",
+      "Ellipses intersecting the wire",
+      "Helical spirals along the wire"
+    ],
+    "options_hi": [
+      "तार पर केंद्रित संकेंद्री वृत्त",
+      "तार के समानांतर सीधी रेखाएँ",
+      "तार को काटते हुए दीर्घवृत्त",
+      "तार के अनुदिश सर्पिलाकार कुंडली"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Magnetic field lines around a straight current-carrying wire form concentric circles lying in a plane perpendicular to the wire.",
+    "explanation_hi": "सीधे धारावाही चालक के चारों ओर चुंबकीय क्षेत्र रेखाएँ तार के लंबवत तल में संकेंद्री वृत्तों के रूप में होती हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which rule gives the direction of magnetic field around a straight current-carrying conductor?",
+    "question_hi": "सीधे धारावाही चालक के चारों ओर चुंबकीय क्षेत्र की दिशा किस नियम से ज्ञात की जाती है?",
+    "options_en": [
+      "Faraday's Law of Electrolysis",
+      "Fleming's Left-Hand Rule",
+      "Fleming's Right-Hand Rule",
+      "Maxwell's Right-Hand Thumb Rule"
+    ],
+    "options_hi": [
+      "फैराडे का विद्युत अपघटन नियम",
+      "फ्लेमिंग का वामहस्त नियम",
+      "फ्लेमिंग का दक्षिण-हस्त नियम",
+      "मैक्सवेल का दक्षिण-हस्त अंगुष्ठ नियम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "According to Right-Hand Thumb Rule, if the thumb points in the direction of current, the curled fingers show the direction of magnetic field lines.",
+    "explanation_hi": "दक्षिण-हस्त अंगुष्ठ नियम के अनुसार, यदि दाएँ हाथ का अंगूठा धारा की दिशा में हो, तो मुड़ी हुई उँगलियाँ चुंबकीय क्षेत्र की दिशा दर्शाती हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In the Right-Hand Thumb Rule, what does the thumb represent?",
+    "question_hi": "दक्षिण-हस्त अंगुष्ठ नियम में अंगूठा क्या दर्शाता है?",
+    "options_en": [
+      "Direction of force on the conductor",
+      "Direction of magnetic field",
+      "Direction of electric current",
+      "Direction of electron drift"
+    ],
+    "options_hi": [
+      "चालक पर लगने वाले बल की दिशा",
+      "चुंबकीय क्षेत्र की दिशा",
+      "विद्युत धारा की दिशा",
+      "इलेक्ट्रॉनों के अपवाह की दिशा"
+    ],
+    "correct_index": 2,
+    "explanation_en": "While holding a straight conductor in the right hand, the stretched thumb points along the direction of conventional current.",
+    "explanation_hi": "दाएँ हाथ में सीधे चालक को पकड़ने पर फैला हुआ अंगूठा विद्युत धारा की दिशा को दर्शाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "If current flows vertically downward through a straight wire, what is the direction of magnetic field lines when viewed from above?",
+    "question_hi": "यदि किसी सीधे तार में विद्युत धारा ऊर्ध्वाधर नीचे की ओर प्रवाहित हो रही है, तो ऊपर से देखने पर चुंबकीय क्षेत्र रेखाओं की दिशा कैसी होगी?",
+    "options_en": [
+      "Vertically upward",
+      "Anticlockwise",
+      "Clockwise",
+      "Radially inward"
+    ],
+    "options_hi": [
+      "ऊर्ध्वाधर ऊपर की ओर",
+      "वामावर्त (घड़ी की सुई के विपरीत)",
+      "दक्षिणावर्त (घड़ी की सुई की दिशा में)",
+      "त्रिज्यीय अंदर की ओर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "By the Right-Hand Thumb Rule, pointing the right thumb downward curls the fingers clockwise when viewed from above.",
+    "explanation_hi": "दक्षिण-हस्त अंगुष्ठ नियम से, दायाँ अंगूठा नीचे की ओर रखने पर उँगलियाँ ऊपर से देखने पर दक्षिणावर्त घूमती हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "How does the magnetic field strength B due to a straight current-carrying wire depend on the current I?",
+    "question_hi": "सीधे धारावाही तार के कारण उत्पन्न चुंबकीय क्षेत्र की प्रबलता B, विद्युत धारा I पर किस प्रकार निर्भर करती है?",
+    "options_en": [
+      "Inversely proportional to I",
+      "Directly proportional to I",
+      "Proportional to I²",
+      "Independent of I"
+    ],
+    "options_hi": [
+      "I के व्युत्क्रमानुपाती होती है",
+      "I के अनुक्रमानुपाती होती है",
+      "I² के समानुपाती होती है",
+      "I से स्वतंत्र होती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Increasing the electric current in a straight conductor proportionally increases the magnitude of the magnetic field produced.",
+    "explanation_hi": "सीधे चालक में विद्युत धारा बढ़ाने पर उसके चारों ओर उत्पन्न चुंबकीय क्षेत्र का परिमाण समानुपाती रूप से बढ़ता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "How does the magnetic field strength due to a straight current-carrying wire change as distance r from the wire increases?",
+    "question_hi": "सीधे धारावाही तार से दूरी r बढ़ने पर चुंबकीय क्षेत्र की प्रबलता किस प्रकार बदलती है?",
+    "options_en": [
+      "Decreases inversely with distance (1/r)",
+      "Increases linearly with distance",
+      "Remains constant at all distances",
+      "Decreases as 1/r³"
+    ],
+    "options_hi": [
+      "दूरी के व्युत्क्रमानुपाती (1/r) रूप से घटती है",
+      "दूरी के साथ रैखिक रूप से बढ़ती है",
+      "सभी दूरियों पर स्थिर रहती है",
+      "1/r³ के रूप में घटती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "As we move away from a straight current-carrying conductor, the concentric field circles become wider and the field weakens (B ∝ 1/r).",
+    "explanation_hi": "सीधे धारावाही चालक से दूर जाने पर क्षेत्र रेखाओं के वृत्त बड़े होते जाते हैं और चुंबकीय क्षेत्र कमजोर पड़ता है (B ∝ 1/r)।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What happens to the deflection of a compass needle placed near a wire if the direction of current in the wire is reversed?",
+    "question_hi": "यदि किसी तार में प्रवाहित विद्युत धारा की दिशा उलट दी जाए, तो पास रखी दिक्-सूचक सुई के विक्षेप पर क्या प्रभाव पड़ेगा?",
+    "options_en": [
+      "The needle spins continuously",
+      "The deflection becomes zero",
+      "The deflection doubles in the same direction",
+      "The direction of deflection reverses"
+    ],
+    "options_hi": [
+      "सुई लगातार घूमने लगती है",
+      "विक्षेप शून्य हो जाता है",
+      "उसी दिशा में विक्षेप दोगुना हो जाता है",
+      "विक्षेप की दिशा उलट जाती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Reversing the current reverses the direction of the magnetic field, causing the compass needle to deflect in the opposite direction.",
+    "explanation_hi": "धारा की दिशा उलटने पर चुंबकीय क्षेत्र की दिशा भी उलट जाती है, जिससे कम्पास सुई विपरीत दिशा में विक्षेपित होती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "A horizontal power line carries current from East to West. Using the Right-Hand Thumb Rule, what is the direction of magnetic field at a point directly below the wire?",
+    "question_hi": "एक क्षैतिज बिजली की लाइन में पूर्व से पश्चिम की ओर धारा प्रवाहित हो रही है। तार के ठीक नीचे स्थित बिंदु पर चुंबकीय क्षेत्र की दिशा क्या होगी?",
+    "options_en": [
+      "Upward",
+      "North",
+      "East",
+      "South"
+    ],
+    "options_hi": [
+      "ऊपर की ओर",
+      "उत्तर दिशा में",
+      "पूर्व दिशा में",
+      "दक्षिण दिशा में"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Pointing the right thumb West (along current), the fingers curl downward on the north side and toward South directly below the wire.",
+    "explanation_hi": "दायाँ अंगूठा पश्चिम की ओर (धारा की दिशा में) रखने पर तार के ठीक नीचे उँगलियाँ दक्षिण दिशा की ओर संकेत करती हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In a straight wire carrying current upward, what is the direction of magnetic field lines viewed from above?",
+    "question_hi": "ऊपर की ओर धारा ले जाने वाले सीधे तार के चारों ओर ऊपर से देखने पर चुंबकीय क्षेत्र रेखाओं की दिशा क्या होती है?",
+    "options_en": [
+      "Straight upward",
+      "Clockwise",
+      "Anticlockwise",
+      "Straight downward"
+    ],
+    "options_hi": [
+      "सीधे ऊपर की ओर",
+      "दक्षिणावर्त",
+      "वामावर्त (घड़ी की विपरीत दिशा में)",
+      "सीधे नीचे की ओर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Pointing the right thumb upward makes the fingers curl anticlockwise when viewed from above.",
+    "explanation_hi": "दायाँ अंगूठा ऊपर की ओर रखने पर उँगलियाँ ऊपर से देखने पर वामावर्त दिशा में मुड़ती हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is another name for the Right-Hand Thumb Rule?",
+    "question_hi": "दक्षिण-हस्त अंगुष्ठ नियम का दूसरा नाम क्या है?",
+    "options_en": [
+      "Ampère's Swimming Rule only",
+      "Maxwell's Corkscrew Rule",
+      "Lenz's Law",
+      "Ohm's Magnetic Rule"
+    ],
+    "options_hi": [
+      "केवल एम्पियर का तैराकी नियम",
+      "मैक्सवेल का कॉर्कस्क्रू नियम",
+      "लेंज़ का नियम",
+      "ओम का चुंबकीय नियम"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Right-Hand Thumb Rule is also called Maxwell's Corkscrew Rule: advancing a right-handed screw with current rotates in the field direction.",
+    "explanation_hi": "दक्षिण-हस्त अंगुष्ठ नियम को मैक्सवेल का कॉर्कस्क्रू नियम भी कहा जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "A student places a magnetic compass directly above a straight horizontal wire carrying current from South to North. Toward which direction does the north pole of the needle deflect?",
+    "question_hi": "एक छात्र दक्षिण से उत्तर की ओर धारा ले जाने वाले क्षैतिज तार के ठीक ऊपर कम्पास रखता है। कम्पास का उत्तरी ध्रुव किस दिशा में विक्षेपित होगा?",
+    "options_en": [
+      "East",
+      "West",
+      "South",
+      "North without deflection"
+    ],
+    "options_hi": [
+      "पूर्व दिशा में",
+      "पश्चिम दिशा में",
+      "दक्षिण दिशा में",
+      "बिना विक्षेप के उत्तर में"
+    ],
+    "correct_index": 0,
+    "explanation_en": "By the Right-Hand Thumb Rule, pointing the right thumb North curls the fingers over the top of the wire toward East (whereas under the wire they point West).",
+    "explanation_hi": "दक्षिण-हस्त अंगुष्ठ नियम के अनुसार अंगूठा उत्तर की ओर रखने पर तार के ठीक ऊपर उँगलियाँ पूर्व दिशा की ओर जाती हैं।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Using the SNOW rule (or Right-Hand Thumb Rule), if current flows from South to North in a wire kept above a compass needle, which way does the needle's north pole deflect?",
+    "question_hi": "यदि किसी तार में धारा दक्षिण से उत्तर की ओर बह रही है और कम्पास सुई तार के नीचे रखी है, तो सुई का उत्तरी ध्रुव किस ओर विक्षेपित होगा?",
+    "options_en": [
+      "West",
+      "East",
+      "North",
+      "Downward"
+    ],
+    "options_hi": [
+      "पश्चिम दिशा में",
+      "पूर्व दिशा में",
+      "उत्तर दिशा में",
+      "नीचे की ओर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "When current flows from South to North Over the compass needle, the north pole deflects toward West (SNOW rule).",
+    "explanation_hi": "जब धारा दक्षिण से उत्तर (S to N) कम्पास के ऊपर (Over) प्रवाहित होती है, तो उत्तरी ध्रुव पश्चिम (West) की ओर विक्षेपित होता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Why does the spacing between concentric magnetic field circles around a straight wire increase as we move away from the wire?",
+    "question_hi": "सीधे तार से दूर जाने पर संकेंद्री चुंबकीय क्षेत्र वृत्तों के बीच की दूरी क्यों बढ़ती जाती है?",
+    "options_en": [
+      "Because Earth's gravity pulls the outer lines",
+      "Because current decreases along the length of the wire",
+      "Because air resistance bends the field lines",
+      "Because the magnetic field strength decreases with distance from the wire"
+    ],
+    "options_hi": [
+      "क्योंकि पृथ्वी का गुरुत्वाकर्षण बाहरी रेखाओं को खींचता है",
+      "क्योंकि तार की लंबाई के साथ धारा घटती है",
+      "क्योंकि वायु प्रतिरोध क्षेत्र रेखाओं को मोड़ता है",
+      "क्योंकि तार से दूरी बढ़ने के साथ चुंबकीय क्षेत्र की प्रबलता घटती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Wider spacing between field lines represents a weaker magnetic field as distance from the current-carrying conductor increases.",
+    "explanation_hi": "क्षेत्र रेखाओं के बीच बढ़ती दूरी दर्शाती है कि चालक से दूर जाने पर चुंबकीय क्षेत्र दुर्बल होता जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What happens when the electric current in a straight conductor is switched off?",
+    "question_hi": "सीधे चालक में विद्युत धारा बंद कर देने पर क्या होता है?",
+    "options_en": [
+      "The magnetic field reverses polarity",
+      "The magnetic field remains permanently",
+      "The magnetic field around the conductor disappears",
+      "The conductor becomes a permanent magnet"
+    ],
+    "options_hi": [
+      "चुंबकीय क्षेत्र की ध्रुवता उलट जाती है",
+      "चुंबकीय क्षेत्र स्थायी रूप से बना रहता है",
+      "चालक के चारों ओर का चुंबकीय क्षेत्र समाप्त हो जाता है",
+      "चालक एक स्थायी चुंबक बन जाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A current-carrying copper wire only exhibits magnetism while electric current flows through it.",
+    "explanation_hi": "ताँबे जैसे चालक में चुंबकीय क्षेत्र केवल तभी तक रहता है जब तक उसमें विद्युत धारा प्रवाहित होती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Which device in a circuit is used to vary the current in Oersted's experiment to observe changes in compass deflection?",
+    "question_hi": "ओर्स्टेड के प्रयोग में कम्पास के विक्षेप में परिवर्तन देखने के लिए धारा का मान बदलने हेतु परिपथ में किस उपकरण का उपयोग किया जाता है?",
+    "options_en": [
+      "Voltmeter",
+      "Rheostat (variable resistor)",
+      "Transformer",
+      "Electric fuse"
+    ],
+    "options_hi": [
+      "वोल्टमीटर",
+      "धारा नियंत्रक (परिवर्ती प्रतिरोधक)",
+      "ट्रांसफॉर्मर",
+      "विद्युत फ्यूज"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A rheostat adjusts the resistance and thus changes the current in the wire, demonstrating that stronger current produces greater deflection.",
+    "explanation_hi": "धारा नियंत्रक (रियोस्टेट) परिपथ में धारा का मान बदलने के लिए उपयोग किया जाता है ताकि अधिक धारा पर अधिक विक्षेप देखा जा सके।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What is the angle between the magnetic field vector and the straight current-carrying wire at any point near it?",
+    "question_hi": "सीधे धारावाही तार के निकट किसी बिंदु पर चुंबकीय क्षेत्र और तार के बीच का कोण कितना होता है?",
+    "options_en": [
+      "0° (parallel)",
+      "90° (perpendicular)",
+      "45°",
+      "180°"
+    ],
+    "options_hi": [
+      "0° (समानांतर)",
+      "90° (लंबवत)",
+      "45°",
+      "180°"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Magnetic field lines lie in planes perpendicular to the straight conductor, so the field direction is at 90° to the wire.",
+    "explanation_hi": "चुंबकीय क्षेत्र रेखाएँ सीधे चालक के लंबवत तल में होती हैं, अतः चुंबकीय क्षेत्र की दिशा तार से 90° पर होती है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "What phenomenon is demonstrated when a moving charge produces a magnetic field?",
+    "question_hi": "जब कोई गतिमान आवेश चुंबकीय क्षेत्र उत्पन्न करता है, तो यह किस घटना को दर्शाता है?",
+    "options_en": [
+      "Magnetic effect of electric current (Electromagnetism)",
+      "Electrostatic induction",
+      "Photoelectric effect",
+      "Thermionic emission"
+    ],
+    "options_hi": [
+      "विद्युत धारा का चुंबकीय प्रभाव (विद्युत चुंबकत्व)",
+      "स्थिरवैद्युत प्रेरण",
+      "प्रकाश-विद्युत प्रभाव",
+      "तापायनिक उत्सर्जन"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Electric current is the flow of charge; moving charges generate a magnetic field, known as the magnetic effect of electric current.",
+    "explanation_hi": "आवेश का प्रवाह ही विद्युत धारा है; गतिमान आवेश द्वारा चुंबकीय क्षेत्र उत्पन्न करना विद्युत धारा का चुंबकीय प्रभाव कहलाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "Does a stationary electric charge produce a magnetic field?",
+    "question_hi": "क्या एक स्थिर विद्युत आवेश चुंबकीय क्षेत्र उत्पन्न करता है?",
+    "options_en": [
+      "Yes, only when placed in vacuum",
+      "Yes, it produces a strong steady magnetic field",
+      "Yes, it produces concentric circular magnetic lines",
+      "No, it produces only an electric field"
+    ],
+    "options_hi": [
+      "हाँ, केवल निर्वात में रखने पर",
+      "हाँ, यह एक प्रबल स्थिर चुंबकीय क्षेत्र उत्पन्न करता है",
+      "हाँ, यह संकेंद्री वृत्ताकार चुंबकीय रेखाएँ उत्पन्न करता है",
+      "नहीं, यह केवल विद्युत क्षेत्र उत्पन्न करता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A stationary charge produces only an electric field, whereas a moving charge produces both electric and magnetic fields.",
+    "explanation_hi": "स्थिर आवेश केवल विद्युत क्षेत्र उत्पन्न करता है, जबकि गतिमान आवेश विद्युत और चुंबकीय दोनों क्षेत्र उत्पन्न करता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "In an experiment with a vertical wire passing through horizontal cardboard, if current is doubled, what happens to the compass needle deflection at a fixed distance?",
+    "question_hi": "क्षैतिज गत्ते से गुजरने वाले ऊर्ध्वाधर तार में धारा दोगुनी कर देने पर, निश्चित दूरी पर रखी कम्पास सुई के विक्षेप पर क्या प्रभाव पड़ेगा?",
+    "options_en": [
+      "The deflection vanishes",
+      "The deflection becomes half",
+      "The deflection increases significantly",
+      "The deflection reverses direction"
+    ],
+    "options_hi": [
+      "विक्षेप समाप्त हो जाता है",
+      "विक्षेप आधा हो जाता है",
+      "विक्षेप काफी बढ़ जाता है",
+      "विक्षेप की दिशा उलट जाती है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Because magnetic field strength is directly proportional to current, doubling the current increases the compass deflection.",
+    "explanation_hi": "चूँकि चुंबकीय क्षेत्र धारा के समानुपाती होता है, इसलिए धारा दोगुनी करने पर कम्पास सुई का विक्षेप बढ़ जाता है।",
+    "batch_number": 2
+  },
+  {
+    "question_en": "How do the magnetic field lines appear at the exact centre of a current-carrying circular loop?",
+    "question_hi": "धारावाही वृत्ताकार पाश (लूप) के ठीक केंद्र पर चुंबकीय क्षेत्र रेखाएँ कैसी दिखाई देती हैं?",
+    "options_en": [
+      "Parallel to the plane of the loop",
+      "Small closed circles at the centre",
+      "Straight lines perpendicular to the plane of the loop",
+      "Spiral waves"
+    ],
+    "options_hi": [
+      "पाश के तल के समानांतर",
+      "केंद्र पर छोटे बंद वृत्त",
+      "पाश के तल के लंबवत सीधी रेखाएँ",
+      "सर्पिल तरंगें"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Near the wire the field lines are circular, but the arcs become larger toward the centre and appear as straight lines perpendicular to the loop's plane.",
+    "explanation_hi": "तार के पास रेखाएँ वृत्ताकार होती हैं, परंतु केंद्र पर पहुँचते-पहुँचते चाप इतने बड़े हो जाते हैं कि वे पाश के तल के लंबवत सीधी रेखाओं जैसी दिखती हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "If a circular coil has n turns instead of 1 turn carrying the same current, how many times larger is the magnetic field at its centre?",
+    "question_hi": "यदि समान धारा वाले वृत्ताकार कुंडली में 1 फेरे के स्थान पर n फेरे हों, तो उसके केंद्र पर चुंबकीय क्षेत्र कितना गुना हो जाएगा?",
+    "options_en": [
+      "1/n times",
+      "n times as large",
+      "n² times",
+      "Unchanged"
+    ],
+    "options_hi": [
+      "1/n गुना",
+      "n गुना अधिक",
+      "n² गुना",
+      "अपरिवर्तित"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The magnetic field produced by each turn adds up in the same direction, so a coil with n turns produces a field n times as large as a single turn.",
+    "explanation_hi": "प्रत्येक फेरे का चुंबकीय क्षेत्र एक ही दिशा में जुड़ता है, इसलिए n फेरों वाली कुंडली से उत्पन्न चुंबकीय क्षेत्र एक फेरे की तुलना में n गुना होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Using the Clock Face Rule, if current in a circular loop appears to flow clockwise when viewed from one face, which magnetic pole does that face behave as?",
+    "question_hi": "क्लॉक फेस नियम के अनुसार, यदि किसी वृत्ताकार पाश के एक सिरे से देखने पर धारा दक्षिणावर्त बहती दिखे, तो वह सिरा किस चुंबकीय ध्रुव की भाँति व्यवहार करेगा?",
+    "options_en": [
+      "South pole",
+      "North pole",
+      "Neutral point",
+      "East pole"
+    ],
+    "options_hi": [
+      "दक्षिणी ध्रुव",
+      "उत्तरी ध्रुव",
+      "उदासीन बिंदु",
+      "पूर्वी ध्रुव"
+    ],
+    "correct_index": 0,
+    "explanation_en": "By the Clock Face Rule, clockwise current corresponds to a South (S) pole, and anticlockwise current corresponds to a North (N) pole.",
+    "explanation_hi": "क्लॉक फेस नियम के अनुसार, दक्षिणावर्त धारा वाला सिरा दक्षिणी (S) ध्रुव और वामावर्त धारा वाला सिरा उत्तरी (N) ध्रुव की तरह कार्य करता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "If current in one end of a solenoid appears anticlockwise when viewed directly, which pole is formed at that end?",
+    "question_hi": "यदि परिनालिका के किसी एक सिरे को सामने से देखने पर धारा वामावर्त प्रतीत होती है, तो उस सिरे पर कौन-सा ध्रुव बनता है?",
+    "options_en": [
+      "No pole is formed",
+      "South pole",
+      "Both North and South poles",
+      "North pole"
+    ],
+    "options_hi": [
+      "कोई ध्रुव नहीं बनता",
+      "दक्षिणी ध्रुव",
+      "उत्तरी और दक्षिणी दोनों ध्रुव",
+      "उत्तरी ध्रुव"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Anticlockwise current flow when facing the coil end indicates a North magnetic pole.",
+    "explanation_hi": "सामने से देखने पर वामावर्त धारा का प्रवाह उत्तरी चुंबकीय ध्रुव (N) को दर्शाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is a solenoid?",
+    "question_hi": "परिनालिका (सोलेनॉइड) क्या है?",
+    "options_en": [
+      "A permanent horseshoe magnet",
+      "A single straight thick iron rod",
+      "A flat rectangular plate of aluminium",
+      "A coil of many circular turns of insulated copper wire wrapped closely in the shape of a cylinder"
+    ],
+    "options_hi": [
+      "एक स्थायी नाल चुंबक",
+      "लोहे की एक सीधी मोटी छड़",
+      "एल्युमीनियम की चपटी आयताकार प्लेट",
+      "बेलन की आकृति में लिपटे विद्युतरोधी ताँबे के तार के अनेक वृत्ताकार फेरों की कुंडली"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A solenoid is a cylindrical coil of many closely wound circular turns of insulated copper wire.",
+    "explanation_hi": "पास-पास लिपटे विद्युतरोधी ताँबे के तार के अनेक फेरों की बेलनाकार कुंडली को परिनालिका कहते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "The magnetic field pattern of a current-carrying solenoid closely resembles that of a:",
+    "question_hi": "धारावाही परिनालिका के चुंबकीय क्षेत्र का पैटर्न किसके चुंबकीय क्षेत्र से मिलता-जुलता है?",
+    "options_en": [
+      "Straight wire",
+      "Point electric charge",
+      "Bar magnet",
+      "Horseshoe capacitor"
+    ],
+    "options_hi": [
+      "सीधा तार",
+      "बिंदु विद्युत आवेश",
+      "छड़ चुंबक",
+      "नाल संधारित्र"
+    ],
+    "correct_index": 2,
+    "explanation_en": "One end of a current-carrying solenoid acts as a North pole and the other as a South pole, matching the field pattern of a bar magnet.",
+    "explanation_hi": "धारावाही परिनालिका का एक सिरा उत्तरी ध्रुव और दूसरा दक्षिणी ध्रुव की भाँति कार्य करता है, जिसका पैटर्न छड़ चुंबक जैसा होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the nature of the magnetic field inside a long straight current-carrying solenoid?",
+    "question_hi": "एक लंबी सीधी धारावाही परिनालिका के भीतर चुंबकीय क्षेत्र की प्रकृति कैसी होती है?",
+    "options_en": [
+      "Zero everywhere inside",
+      "Uniform (same at all points inside)",
+      "Strongest at the middle and zero near ends",
+      "Purely radial"
+    ],
+    "options_hi": [
+      "भीतर हर जगह शून्य",
+      "एकसमान (भीतर सभी बिंदुओं पर समान)",
+      "मध्य में सबसे प्रबल और सिरों पर शून्य",
+      "पूर्णतः त्रिज्यीय"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Inside a long solenoid, the magnetic field lines are parallel straight lines, showing that the magnetic field is uniform at all interior points.",
+    "explanation_hi": "लंबी परिनालिका के भीतर चुंबकीय क्षेत्र रेखाएँ समानांतर सीधी रेखाएँ होती हैं, जो अंदर एकसमान चुंबकीय क्षेत्र को दर्शाती हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which core material is best suited for making an electromagnet inside a solenoid?",
+    "question_hi": "परिनालिका के भीतर विद्युत चुंबक बनाने के लिए कौन-सा क्रोड पदार्थ सबसे उपयुक्त है?",
+    "options_en": [
+      "Soft iron",
+      "Hardened steel",
+      "Copper",
+      "Brass"
+    ],
+    "options_hi": [
+      "नर्म लोहा",
+      "कठोर इस्पात (स्टील)",
+      "ताँबा",
+      "पीतल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Soft iron gets strongly magnetised when current is switched on and loses its magnetism immediately when current is turned off.",
+    "explanation_hi": "नर्म लोहा धारा चालू करने पर प्रबलता से चुंबकित हो जाता है और धारा बंद करते ही अपना चुंबकत्व तुरंत खो देता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why is steel NOT used as the core of a temporary electromagnet?",
+    "question_hi": "अस्थायी विद्युत चुंबक के क्रोड के रूप में इस्पात (स्टील) का उपयोग क्यों नहीं किया जाता है?",
+    "options_en": [
+      "Steel retains magnetism even after the current is switched off",
+      "Steel does not conduct electricity",
+      "Steel melts at room temperature",
+      "Steel repels magnetic field lines"
+    ],
+    "options_hi": [
+      "धारा बंद करने के बाद भी इस्पात में चुंबकत्व बना रहता है",
+      "इस्पात विद्युत का चालन नहीं करता",
+      "इस्पात कमरे के तापमान पर पिघल जाता है",
+      "इस्पात चुंबकीय क्षेत्र रेखाओं को प्रतिकर्षित करता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Hard steel has high retentivity and becomes a permanent magnet instead of losing magnetism when the current stops.",
+    "explanation_hi": "कठोर इस्पात की धारणशीलता अधिक होती है, जिससे धारा बंद करने पर भी वह स्थायी चुंबक बना रहता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which of the following does NOT increase the strength of an electromagnet?",
+    "question_hi": "निम्नलिखित में से किससे विद्युत चुंबक की प्रबलता नहीं बढ़ती है?",
+    "options_en": [
+      "Reducing the air gap between its poles",
+      "Increasing the number of turns in the coil",
+      "Increasing the current flowing through the coil",
+      "Replacing the soft iron core with a wooden rod"
+    ],
+    "options_hi": [
+      "इसके ध्रुवों के बीच वायु अंतराल कम करना",
+      "कुंडली में फेरों की संख्या बढ़ाना",
+      "कुंडली में प्रवाहित धारा बढ़ाना",
+      "नर्म लोहे के क्रोड को लकड़ी की छड़ से बदलना"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Wood is non-magnetic and cannot concentrate magnetic flux like soft iron, so replacing soft iron with wood weakens the electromagnet.",
+    "explanation_hi": "लकड़ी अचुंबकीय पदार्थ है, अतः नर्म लोहे के स्थान पर लकड़ी का उपयोग करने से विद्युत चुंबक की प्रबलता घट जाती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How does an electromagnet differ from a permanent bar magnet?",
+    "question_hi": "विद्युत चुंबक एक स्थायी छड़ चुंबक से किस प्रकार भिन्न होता है?",
+    "options_en": [
+      "A permanent magnet uses electric current continuously",
+      "An electromagnet has only one pole",
+      "An electromagnet's polarity can be reversed and its strength varied by changing current",
+      "An electromagnet cannot attract iron"
+    ],
+    "options_hi": [
+      "स्थायी चुंबक लगातार विद्युत धारा का उपयोग करता है",
+      "विद्युत चुंबक में केवल एक ध्रुव होता है",
+      "विद्युत चुंबक की ध्रुवता बदली जा सकती है और धारा बदलकर इसकी प्रबलता नियंत्रित की जा सकती है",
+      "विद्युत चुंबक लोहे को आकर्षित नहीं कर सकता"
+    ],
+    "correct_index": 2,
+    "explanation_en": "An electromagnet is a temporary magnet whose strength and polarity can be controlled by varying the magnitude and direction of current.",
+    "explanation_hi": "विद्युत चुंबक एक अस्थायी चुंबक है जिसकी प्रबलता और ध्रुवता को धारा के मान और दिशा को बदलकर नियंत्रित किया जा सकता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "If the current in a circular coil is doubled and the radius of the coil is halved, what happens to the magnetic field at the centre?",
+    "question_hi": "यदि एक वृत्ताकार कुंडली में धारा दोगुनी और त्रिज्या आधी कर दी जाए, तो केंद्र पर चुंबकीय क्षेत्र कितना हो जाएगा?",
+    "options_en": [
+      "Becomes 2 times",
+      "Becomes 4 times",
+      "Remains the same",
+      "Becomes half"
+    ],
+    "options_hi": [
+      "2 गुना हो जाएगा",
+      "4 गुना हो जाएगा",
+      "समान रहेगा",
+      "आधा हो जाएगा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "At the centre of a circular loop, B ∝ I / r. Doubling I and halving r increases B by a factor of 2 / (1/2) = 4.",
+    "explanation_hi": "वृत्ताकार पाश के केंद्र पर B ∝ I / r होता है। धारा दोगुनी और त्रिज्या आधी करने पर चुंबकीय क्षेत्र 4 गुना हो जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which device uses an electromagnet to lift heavy scrap iron in factories?",
+    "question_hi": "कारखानों में भारी लोहे के कबाड़ को उठाने के लिए किस उपकरण में विद्युत चुंबक का उपयोग किया जाता है?",
+    "options_en": [
+      "Galvanometer",
+      "Magnetic crane",
+      "Electric heater",
+      "Dry cell"
+    ],
+    "options_hi": [
+      "गैल्वेनोमीटर",
+      "चुंबकीय क्रेन",
+      "विद्युत हीटर",
+      "शुष्क सेल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Heavy-duty electromagnets fitted to cranes lift large iron loads when switched on and drop them when switched off.",
+    "explanation_hi": "क्रेन में लगे शक्तिशाली विद्युत चुंबक धारा चालू करने पर भारी लोहा उठाते हैं और धारा बंद करने पर उसे छोड़ देते हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "In an electric bell, what causes the hammer to strike the gong repeatedly?",
+    "question_hi": "विद्युत घंटी में हथौड़ा बार-बार घंटी (गोंग) पर क्यों टकराता है?",
+    "options_en": [
+      "Alternate magnetisation and demagnetisation of the electromagnet via a make-and-break contact",
+      "Permanent attraction of a bar magnet",
+      "Heating of a bimetallic strip",
+      "Rotation of a turbine"
+    ],
+    "options_hi": [
+      "मेक-एंड-ब्रेक संपर्क द्वारा विद्युत चुंबक का बार-बार चुंबकित और विचुंबकित होना",
+      "छड़ चुंबक का स्थायी आकर्षण",
+      "द्विधात्विक पट्टी का गर्म होना",
+      "टरबाइन का घूमना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The electromagnet pulls the soft iron armature, breaking the contact; the spring pulls it back, completing the circuit repeatedly.",
+    "explanation_hi": "विद्युत चुंबक आर्मेचर को खींचकर परिपथ तोड़ देता है, फिर स्प्रिंग उसे वापस लाती है जिससे परिपथ बार-बार बनता और टूटता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "A freely suspended current-carrying solenoid always aligns itself in which direction?",
+    "question_hi": "एक स्वतंत्र रूप से लटकाई गई धारावाही परिनालिका किस दिशा में ठहरती है?",
+    "options_en": [
+      "Random direction",
+      "East-West direction",
+      "Vertical direction",
+      "North-South direction"
+    ],
+    "options_hi": [
+      "किसी भी अनियमित दिशा में",
+      "पूर्व-पश्चिम दिशा में",
+      "ऊर्ध्वाधर दिशा में",
+      "उत्तर-दक्षिण दिशा में"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Because a current-carrying solenoid behaves like a bar magnet with N and S poles, it aligns along the North-South direction.",
+    "explanation_hi": "धारावाही परिनालिका छड़ चुंबक की भाँति व्यवहार करती है, इसलिए स्वतंत्र लटकाने पर यह उत्तर-दक्षिण दिशा में ठहरती है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "How does the magnetic field inside a solenoid change if a soft iron rod is inserted inside it?",
+    "question_hi": "परिनालिका के भीतर नर्म लोहे की छड़ रखने पर अंदर के चुंबकीय क्षेत्र पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "It reverses direction",
+      "It decreases to zero",
+      "It increases tremendously",
+      "It remains completely unchanged"
+    ],
+    "options_hi": [
+      "इसकी दिशा उलट जाती है",
+      "यह घटकर शून्य हो जाता है",
+      "यह अत्यधिक बढ़ जाता है",
+      "यह बिल्कुल अपरिवर्तित रहता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Soft iron concentrates magnetic field lines due to its high magnetic permeability, greatly amplifying the field strength.",
+    "explanation_hi": "उच्च चुंबकीय पारगम्यता के कारण नर्म लोहा क्षेत्र रेखाओं को केंद्रित कर देता है, जिससे चुंबकीय क्षेत्र अत्यधिक प्रबल हो जाता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What happens to the magnetic field of a solenoid if the number of turns per unit length is doubled while keeping current constant?",
+    "question_hi": "यदि धारा को स्थिर रखते हुए परिनालिका की प्रति एकांक लंबाई में फेरों की संख्या दोगुनी कर दी जाए, तो अंदर चुंबकीय क्षेत्र पर क्या प्रभाव पड़ेगा?",
+    "options_en": [
+      "It becomes four times",
+      "It becomes half",
+      "It becomes double",
+      "It becomes zero"
+    ],
+    "options_hi": [
+      "यह चार गुना हो जाता है",
+      "यह आधा हो जाता है",
+      "यह दोगुना हो जाता है",
+      "यह शून्य हो जाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "The magnetic field inside a long solenoid is directly proportional to the turn density (n) and current (I).",
+    "explanation_hi": "लंबी परिनालिका के भीतर चुंबकीय क्षेत्र प्रति एकांक लंबाई फेरों की संख्या (n) और धारा (I) के अनुक्रमानुपाती होता है।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Which alloys are commonly used to make strong permanent magnets?",
+    "question_hi": "प्रबल स्थायी चुंबक बनाने के लिए सामान्यतः किन मिश्रधातुओं का उपयोग किया जाता है?",
+    "options_en": [
+      "Brass and Bronze",
+      "Alnico and Nipermag",
+      "Solder and German silver",
+      "Nichrome and Manganin"
+    ],
+    "options_hi": [
+      "पीतल और काँसा",
+      "अल्निको और निपरमैग",
+      "टाँका और जर्मन सिल्वर",
+      "नाइक्रोम और मैंगनिन"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Alloys of carbon steel, Alnico (Al, Ni, Co, Fe), and Nipermag retain magnetism strongly and are used for permanent magnets.",
+    "explanation_hi": "कार्बन स्टील, अल्निको और निपरमैग जैसी मिश्रधातुएँ स्थायी चुंबक बनाने के लिए उपयोग की जाती हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "What is the direction of magnetic field lines inside a solenoid carrying steady DC current?",
+    "question_hi": "स्थिर दिष्ट धारा (DC) ले जाने वाली परिनालिका के भीतर चुंबकीय क्षेत्र रेखाओं की दिशा क्या होती है?",
+    "options_en": [
+      "From South pole end to North pole end along the axis",
+      "From North pole end to South pole end along the axis",
+      "Circular around the axis",
+      "Outward through the curved walls"
+    ],
+    "options_hi": [
+      "अक्ष के अनुदिश दक्षिणी ध्रुव सिरे से उत्तरी ध्रुव सिरे की ओर",
+      "अक्ष के अनुदिश उत्तरी ध्रुव सिरे से दक्षिणी ध्रुव सिरे की ओर",
+      "अक्ष के चारों ओर वृत्ताकार",
+      "वक्र दीवारों से बाहर की ओर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Like inside a bar magnet, magnetic field lines inside a solenoid run along its axis from its South pole to its North pole.",
+    "explanation_hi": "छड़ चुंबक के भीतर की तरह, परिनालिका के भीतर भी क्षेत्र रेखाएँ अक्ष के अनुदिश दक्षिणी ध्रुव से उत्तरी ध्रुव की ओर जाती हैं।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Why should the copper wire used to wind a solenoid be insulated?",
+    "question_hi": "परिनालिका बनाने के लिए उपयोग किए जाने वाले ताँबे के तार पर विद्युतरोधन (इंसुलेशन) क्यों होना चाहिए?",
+    "options_en": [
+      "To reduce the melting point of copper",
+      "To make the wire heavier",
+      "To stop magnetic field lines from escaping",
+      "To prevent short-circuiting between adjacent turns so current flows through every turn"
+    ],
+    "options_hi": [
+      "ताँबे का गलनांक कम करने के लिए",
+      "तार को भारी बनाने के लिए",
+      "चुंबकीय क्षेत्र रेखाओं को बाहर जाने से रोकने के लिए",
+      "पास-पास के फेरों के बीच लघुपथन रोकने के लिए ताकि धारा प्रत्येक फेरे से प्रवाहित हो"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Without insulation, touching turns would short-circuit, bypassing the helical path and failing to build a cumulative magnetic field.",
+    "explanation_hi": "विद्युतरोधन न होने पर सटे हुए फेरे लघुपथित हो जाएँगे और धारा प्रत्येक फेरे में घूमने के बजाय सीधे निकल जाएगी।",
+    "batch_number": 3
+  },
+  {
+    "question_en": "Who suggested that a magnet must exert an equal and opposite force on a current-carrying conductor?",
+    "question_hi": "किस वैज्ञानिक ने सुझाव दिया कि चुंबक को भी धारावाही चालक पर बराबर और विपरीत बल लगाना चाहिए?",
+    "options_en": [
+      "Alessandro Volta",
+      "Michael Faraday",
+      "James Clerk Maxwell",
+      "André-Marie Ampère"
+    ],
+    "options_hi": [
+      "अलेसांद्रो वोल्टा",
+      "माइकल फैराडे",
+      "जेम्स क्लर्क मैक्सवेल",
+      "आंद्रे-मैरी एम्पियर"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Following Oersted's discovery, French scientist André-Marie Ampère proposed that a magnet exerts a mechanical force on a current-carrying wire.",
+    "explanation_hi": "ओर्स्टेड की खोज के बाद फ्रांसीसी वैज्ञानिक आंद्रे-मैरी एम्पियर ने बताया कि चुंबक भी धारावाही चालक पर बल लगाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which rule is used to find the direction of force acting on a current-carrying conductor placed in a magnetic field?",
+    "question_hi": "चुंबकीय क्षेत्र में रखे धारावाही चालक पर लगने वाले बल की दिशा किस नियम से ज्ञात की जाती है?",
+    "options_en": [
+      "Right-Hand Thumb Rule",
+      "Fleming's Right-Hand Rule",
+      "Fleming's Left-Hand Rule",
+      "Faraday's First Law"
+    ],
+    "options_hi": [
+      "दक्षिण-हस्त अंगुष्ठ नियम",
+      "फ्लेमिंग का दक्षिण-हस्त नियम",
+      "फ्लेमिंग का वामहस्त नियम",
+      "फैराडे का प्रथम नियम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Fleming's Left-Hand Rule gives the direction of mechanical force (motion) on a current-carrying conductor in a magnetic field.",
+    "explanation_hi": "फ्लेमिंग के वामहस्त नियम द्वारा चुंबकीय क्षेत्र में रखे धारावाही चालक पर लगने वाले बल की दिशा ज्ञात की जाती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In Fleming's Left-Hand Rule, what do the thumb, forefinger, and middle finger represent respectively?",
+    "question_hi": "फ्लेमिंग के वामहस्त नियम में अंगूठा, तर्जनी और मध्यमा क्रमशः क्या दर्शाते हैं?",
+    "options_en": [
+      "Current, Magnetic field, Force",
+      "Force (motion), Magnetic field, Current",
+      "Magnetic field, Current, Force",
+      "Force, Current, Magnetic field"
+    ],
+    "options_hi": [
+      "विद्युत धारा, चुंबकीय क्षेत्र, बल",
+      "बल (गति), चुंबकीय क्षेत्र, विद्युत धारा",
+      "चुंबकीय क्षेत्र, विद्युत धारा, बल",
+      "बल, विद्युत धारा, चुंबकीय क्षेत्र"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Stretch the thumb, forefinger, and middle finger of the left hand mutually perpendicular: Forefinger = Field, Middle finger = Current, Thumb = Force/Motion.",
+    "explanation_hi": "बाएँ हाथ की तर्जनी चुंबकीय क्षेत्र, मध्यमा विद्युत धारा तथा अंगूठा चालक पर लगने वाले बल (गति) की दिशा को दर्शाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "When is the magnitude of the force experienced by a current-carrying straight conductor in a uniform magnetic field maximum?",
+    "question_hi": "एकसमान चुंबकीय क्षेत्र में रखे सीधे धारावाही चालक पर लगने वाला बल कब अधिकतम होता है?",
+    "options_en": [
+      "When the conductor is placed perpendicular (90°) to the magnetic field",
+      "When the conductor is parallel (0°) to the magnetic field",
+      "When the conductor is antiparallel (180°) to the magnetic field",
+      "When the angle is 30°"
+    ],
+    "options_hi": [
+      "जब चालक चुंबकीय क्षेत्र के लंबवत (90°) रखा हो",
+      "जब चालक चुंबकीय क्षेत्र के समानांतर (0°) हो",
+      "जब चालक चुंबकीय क्षेत्र के विपरीत (180°) हो",
+      "जब कोण 30° हो"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Force F = BIl sinθ is maximum when sinθ = 1, i.e., θ = 90° (current direction is perpendicular to magnetic field).",
+    "explanation_hi": "बल F = BIl sinθ तब अधिकतम होता है जब धारा की दिशा और चुंबकीय क्षेत्र की दिशा के बीच का कोण 90° (लंबवत) हो।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What is the force acting on a straight current-carrying wire placed parallel to a uniform magnetic field?",
+    "question_hi": "एकसमान चुंबकीय क्षेत्र के समानांतर रखे सीधे धारावाही तार पर कितना बल लगता है?",
+    "options_en": [
+      "Zero",
+      "Maximum force",
+      "Half of the maximum force",
+      "Infinite force"
+    ],
+    "options_hi": [
+      "शून्य",
+      "अधिकतम बल",
+      "अधिकतम बल का आधा",
+      "अनंत बल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "When the conductor is parallel (θ = 0° or 180°) to the magnetic field, sinθ = 0, so no magnetic force acts on it.",
+    "explanation_hi": "जब चालक चुंबकीय क्षेत्र के समानांतर (0° या 180°) होता है, तो उस पर लगने वाला चुंबकीय बल शून्य होता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "An electron enters a magnetic field at right angles to it from left to right, while the magnetic field acts vertically downward into the page. In which direction is the force on the electron?",
+    "question_hi": "एक इलेक्ट्रॉन चुंबकीय क्षेत्र के लंबवत बाएँ से दाएँ प्रवेश करता है और चुंबकीय क्षेत्र कागज के तल में अंदर की ओर है। इलेक्ट्रॉन पर बल किस दिशा में लगेगा?",
+    "options_en": [
+      "Along the direction of motion",
+      "Upward (toward the top of the page)",
+      "Out of the page",
+      "Downward (toward the bottom of the page)"
+    ],
+    "options_hi": [
+      "गति की दिशा में",
+      "ऊपर की ओर (कागज के ऊपरी भाग की ओर)",
+      "कागज से बाहर की ओर",
+      "नीचे की ओर (कागज के निचले भाग की ओर)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Conventional current is opposite to electron motion (right to left). With Forefinger into the page and Middle finger left, Left-Hand thumb points downward.",
+    "explanation_hi": "इलेक्ट्रॉन की गति बाएँ से दाएँ होने पर पारंपरिक धारा दाएँ से बाएँ होगी। फ्लेमिंग के वामहस्त नियम से बल नीचे की ओर लगेगा।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "A positively charged particle (alpha-particle) projected toward West is deflected toward North by a magnetic field. What is the direction of the magnetic field?",
+    "question_hi": "पश्चिम की ओर प्रक्षेपित कोई धनावेशित कण (अल्फा कण) किसी चुंबकीय क्षेत्र द्वारा उत्तर की ओर विक्षेपित हो जाता है। चुंबकीय क्षेत्र की दिशा क्या है?",
+    "options_en": [
+      "Toward South",
+      "Downward",
+      "Upward",
+      "Toward East"
+    ],
+    "options_hi": [
+      "दक्षिण की ओर",
+      "अधोमुखी (नीचे की ओर)",
+      "उपरिमुखी (ऊपर की ओर)",
+      "पूर्व की ओर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Positive charge moving West means current is West (middle finger), deflection/force is North (thumb). By Fleming's Left-Hand Rule, forefinger points upward.",
+    "explanation_hi": "धनावेश की गति पश्चिम की ओर अर्थात धारा पश्चिम में और बल उत्तर की ओर है। फ्लेमिंग के वामहस्त नियम से चुंबकीय क्षेत्र ऊपर की ओर होगा।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which of the following properties of a proton CANNOT change when it moves freely in a uniform magnetic field?",
+    "question_hi": "एकसमान चुंबकीय क्षेत्र में स्वतंत्र रूप से गति करते समय किसी प्रोटॉन का निम्नलिखित में से कौन-सा गुण नहीं बदल सकता?",
+    "options_en": [
+      "Velocity",
+      "Speed (and kinetic energy)",
+      "Momentum",
+      "Direction of motion"
+    ],
+    "options_hi": [
+      "वेग",
+      "चाल (और गतिज ऊर्जा)",
+      "संवेग",
+      "गति की दिशा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Magnetic force acts perpendicular to velocity, so it changes the direction (hence velocity and momentum) without doing work, keeping speed constant.",
+    "explanation_hi": "चुंबकीय बल सदैव वेग के लंबवत लगता है, अतः यह गति की दिशा (वेग व संवेग) बदलता है परंतु चाल और गतिज ऊर्जा स्थिर रहती हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If the current in a conductor placed perpendicular to a magnetic field is reversed, what happens to the force on the conductor?",
+    "question_hi": "यदि चुंबकीय क्षेत्र के लंबवत रखे चालक में विद्युत धारा की दिशा उलट दी जाए, तो चालक पर लगने वाले बल पर क्या प्रभाव पड़ेगा?",
+    "options_en": [
+      "The magnitude of force doubles",
+      "The direction of force reverses",
+      "The force becomes zero",
+      "The force stays in the same direction"
+    ],
+    "options_hi": [
+      "बल का परिमाण दोगुना हो जाता है",
+      "बल की दिशा उलट जाती है",
+      "बल शून्य हो जाता है",
+      "बल उसी दिशा में रहता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Reversing either the current or the magnetic field reverses the direction of force on the conductor.",
+    "explanation_hi": "धारा या चुंबकीय क्षेत्र में से किसी एक की दिशा उलटने पर चालक पर लगने वाले बल की दिशा उलट जाती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If BOTH the direction of current and the direction of magnetic field are reversed simultaneously, what happens to the force on the conductor?",
+    "question_hi": "यदि विद्युत धारा और चुंबकीय क्षेत्र दोनों की दिशाएँ एक साथ उलट दी जाएँ, तो चालक पर लगने वाले बल की दिशा पर क्या प्रभाव पड़ेगा?",
+    "options_en": [
+      "The direction of force remains unchanged",
+      "The direction of force reverses",
+      "The force becomes zero",
+      "The conductor rotates 90°"
+    ],
+    "options_hi": [
+      "बल की दिशा अपरिवर्तित रहती है",
+      "बल की दिशा उलट जाती है",
+      "बल शून्य हो जाता है",
+      "चालक 90° घूम जाता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Two simultaneous sign reversals cancel out, keeping the direction of force the same.",
+    "explanation_hi": "धारा और क्षेत्र दोनों को एक साथ उलटने पर दोनों परिवर्तन एक-दूसरे को निरस्त कर देते हैं और बल की दिशा वही रहती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In the kicking wire (rod AB suspended between horseshoe magnet poles) experiment, what happens when current is increased?",
+    "question_hi": "नाल चुंबक के ध्रुवों के बीच लटकी छड़ AB वाले प्रयोग में, विद्युत धारा बढ़ाने पर क्या होता है?",
+    "options_en": [
+      "No movement occurs",
+      "The displacement decreases",
+      "The rod moves upward only",
+      "The displacement (kick) of the rod increases"
+    ],
+    "options_hi": [
+      "कोई गति नहीं होती",
+      "विस्थापन घट जाता है",
+      "छड़ केवल ऊपर की ओर उठती है",
+      "छड़ का विस्थापन बढ़ जाता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Force F = BIl increases proportionally with current I, causing a larger displacement of the aluminium rod.",
+    "explanation_hi": "धारा I बढ़ाने से बल F = BIl बढ़ता है, जिसके कारण एल्युमीनियम की छड़ का विस्थापन बढ़ जाता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "In the human body, which two main organs produce significant weak magnetic fields used in medical diagnostics?",
+    "question_hi": "मानव शरीर के कौन-से दो मुख्य अंग महत्वपूर्ण दुर्बल चुंबकीय क्षेत्र उत्पन्न करते हैं जिनका उपयोग चिकित्सा निदान में होता है?",
+    "options_en": [
+      "Lungs and Stomach",
+      "Liver and Kidneys",
+      "Heart and Brain",
+      "Skin and Bones"
+    ],
+    "options_hi": [
+      "फेफड़े और आमाशय",
+      "यकृत और वृक्क",
+      "हृदय और मस्तिष्क",
+      "त्वचा और अस्थियाँ"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Weak ionic currents travelling along nerve cells produce magnetic fields; the heart and brain produce significant fields used in MRI.",
+    "explanation_hi": "तंत्रिका कोशिकाओं में प्रवाहित क्षीण आयनिक धाराओं के कारण हृदय और मस्तिष्क महत्वपूर्ण चुंबकीय क्षेत्र उत्पन्न करते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What does MRI stand for in medical science?",
+    "question_hi": "चिकित्सा विज्ञान में MRI का पूरा नाम क्या है?",
+    "options_en": [
+      "Molecular Radiation Index",
+      "Magneto-Radiographic Inspection",
+      "Magnetic Resonance Imaging",
+      "Magnetic Resistance Instrument"
+    ],
+    "options_hi": [
+      "मॉलिक्यूलर रेडिएशन इंडेक्स",
+      "मैग्नेटो-रेडियोग्राफिक इंस्पेक्शन",
+      "मैग्नेटिक रेजोनेंस इमेजिंग (चुंबकीय अनुनाद प्रतिबिंबन)",
+      "मैग्नेटिक रेजिस्टेंस इंस्ट्रूमेंट"
+    ],
+    "correct_index": 2,
+    "explanation_en": "MRI stands for Magnetic Resonance Imaging, which uses magnetic fields generated inside the body and external strong fields to create tissue images.",
+    "explanation_hi": "MRI का पूरा नाम मैग्नेटिक रेजोनेंस इमेजिंग है, जो शरीर के अंदर के ऊतकों के चित्र प्राप्त करने के लिए चुंबकीय क्षेत्र का उपयोग करता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which metal is commonly chosen for the suspended rod in the classroom demonstration of force on a current-carrying conductor?",
+    "question_hi": "धारावाही चालक पर बल के प्रदर्शन वाले प्रयोग में लटकाई गई छड़ के लिए सामान्यतः कौन-सी धातु चुनी जाती है?",
+    "options_en": [
+      "Iron",
+      "Aluminium",
+      "Cobalt",
+      "Nickel"
+    ],
+    "options_hi": [
+      "लोहा",
+      "एल्युमीनियम",
+      "कोबाल्ट",
+      "निकल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Aluminium is non-magnetic and lightweight, proving that the rod moves solely due to the current-magnetic field interaction, not magnetic attraction.",
+    "explanation_hi": "एल्युमीनियम हल्की और अचुंबकीय धातु है, जिससे सिद्ध होता है कि छड़ चुंबक के आकर्षण से नहीं बल्कि धारा-चुंबकीय बल से हिलती है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Two parallel wires carry electric current in the SAME direction. What force do they exert on each other?",
+    "question_hi": "दो समानांतर तारों में एक ही दिशा में विद्युत धारा प्रवाहित हो रही है। वे एक-दूसरे पर कैसा बल लगाते हैं?",
+    "options_en": [
+      "Attractive force",
+      "Repulsive force",
+      "Zero force",
+      "Rotational torque only"
+    ],
+    "options_hi": [
+      "आकर्षण बल",
+      "प्रतिकर्षण बल",
+      "शून्य बल",
+      "केवल घूर्णन बल आघूर्ण"
+    ],
+    "correct_index": 0,
+    "explanation_en": "By Right-Hand Thumb Rule and Fleming's Left-Hand Rule, parallel currents in the same direction attract each other.",
+    "explanation_hi": "समान दिशा में धारा प्रवाहित होने पर दो समानांतर तार एक-दूसरे को आकर्षित करते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Two parallel wires carry electric current in OPPOSITE directions. What force exists between them?",
+    "question_hi": "दो समानांतर तारों में विपरीत दिशाओं में विद्युत धारा प्रवाहित हो रही है। उनके बीच कैसा बल कार्य करता है?",
+    "options_en": [
+      "Gravitational repulsion",
+      "Attractive force",
+      "No force",
+      "Repulsive force"
+    ],
+    "options_hi": [
+      "गुरुत्वीय प्रतिकर्षण",
+      "आकर्षण बल",
+      "कोई बल नहीं",
+      "प्रतिकर्षण बल"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Parallel conductors carrying currents in opposite directions repel each other.",
+    "explanation_hi": "विपरीत दिशाओं में धारा ले जाने वाले दो समानांतर चालक एक-दूसरे को प्रतिकर्षित करते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which three quantities are mutually perpendicular in Fleming's Left-Hand Rule?",
+    "question_hi": "फ्लेमिंग के वामहस्त नियम में कौन-सी तीन राशियाँ परस्पर लंबवत होती हैं?",
+    "options_en": [
+      "Charge, Capacitance, and Time",
+      "Voltage, Resistance, and Power",
+      "Mass, Velocity, and Acceleration",
+      "Force, Magnetic field, and Current"
+    ],
+    "options_hi": [
+      "आवेश, धारिता और समय",
+      "विभवांतर, प्रतिरोध और शक्ति",
+      "द्रव्यमान, वेग और त्वरण",
+      "बल, चुंबकीय क्षेत्र और विद्युत धारा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Fleming's Left-Hand Rule relates three mutually perpendicular vectors: magnetic field, electric current, and force.",
+    "explanation_hi": "फ्लेमिंग का वामहस्त नियम तीन परस्पर लंबवत राशियों—चुंबकीय क्षेत्र, विद्युत धारा और बल—को संबंधित करता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "If a conductor of length 0.5 m carrying 2 A current is placed perpendicular to a magnetic field of 0.4 T, what is the force on it?",
+    "question_hi": "यदि 0.5 m लंबाई का चालक जिसमें 2 A धारा बह रही है, 0.4 T के चुंबकीय क्षेत्र के लंबवत रखा है, तो उस पर कितना बल लगेगा?",
+    "options_en": [
+      "0.2 N",
+      "4.0 N",
+      "0.4 N",
+      "1.6 N"
+    ],
+    "options_hi": [
+      "0.2 N",
+      "4.0 N",
+      "0.4 N",
+      "1.6 N"
+    ],
+    "correct_index": 2,
+    "explanation_en": "F = B × I × l = 0.4 × 2 × 0.5 = 0.4 N.",
+    "explanation_hi": "F = B × I × l = 0.4 × 2 × 0.5 = 0.4 N।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What happens when a beam of neutrons enters a strong uniform magnetic field perpendicularly?",
+    "question_hi": "जब न्यूट्रॉनों का एक पुंज प्रबल एकसमान चुंबकीय क्षेत्र में लंबवत प्रवेश करता है, तो क्या होता है?",
+    "options_en": [
+      "It bends into a circular path",
+      "It passes straight through undeflected",
+      "It accelerates faster",
+      "It reverses direction"
+    ],
+    "options_hi": [
+      "यह वृत्ताकार पथ पर मुड़ जाता है",
+      "यह बिना विक्षेपित हुए सीधे निकल जाता है",
+      "यह अधिक तेजी से त्वरित होता है",
+      "यह दिशा उलट देता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Neutrons are electrically neutral (zero charge), so they constitute no current and experience no magnetic force.",
+    "explanation_hi": "न्यूट्रॉन विद्युत रूप से उदासीन (आवेशहीन) होते हैं, इसलिए उन पर कोई चुंबकीय बल नहीं लगता और वे सीधे निकल जाते हैं।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "Which device measures very small electric currents by using the force on a current-carrying coil in a magnetic field?",
+    "question_hi": "चुंबकीय क्षेत्र में धारावाही कुंडली पर लगने वाले बल का उपयोग करके बहुत कम विद्युत धारा मापने वाला उपकरण कौन-सा है?",
+    "options_en": [
+      "Galvanometer",
+      "Thermometer",
+      "Barometer",
+      "Lactometer"
+    ],
+    "options_hi": [
+      "गैल्वेनोमीटर",
+      "थर्मामीटर",
+      "बैरोमीटर",
+      "लैक्टोमीटर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A moving-coil galvanometer detects and measures small electric currents based on the torque experienced by a coil in a magnetic field.",
+    "explanation_hi": "गैल्वेनोमीटर चुंबकीय क्षेत्र में रखी धारावाही कुंडली पर लगने वाले बल आघूर्ण के सिद्धांत पर अत्यंत अल्प धारा मापता है।",
+    "batch_number": 4
+  },
+  {
+    "question_en": "What energy conversion takes place in an electric motor?",
+    "question_hi": "विद्युत मोटर में किस प्रकार का ऊर्जा रूपांतरण होता है?",
+    "options_en": [
+      "Electrical energy into mechanical energy",
+      "Mechanical energy into electrical energy",
+      "Chemical energy into electrical energy",
+      "Thermal energy into magnetic energy"
+    ],
+    "options_hi": [
+      "विद्युत ऊर्जा का यांत्रिक ऊर्जा में",
+      "यांत्रिक ऊर्जा का विद्युत ऊर्जा में",
+      "रासायनिक ऊर्जा का विद्युत ऊर्जा में",
+      "ऊष्मीय ऊर्जा का चुंबकीय ऊर्जा में"
+    ],
+    "correct_index": 0,
+    "explanation_en": "An electric motor is a rotating device that converts electrical energy into mechanical energy.",
+    "explanation_hi": "विद्युत मोटर एक घूर्णन युक्ति है जो विद्युत ऊर्जा को यांत्रिक ऊर्जा में रूपांतरित करती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "On what principle does an electric motor work?",
+    "question_hi": "विद्युत मोटर किस सिद्धांत पर कार्य करती है?",
+    "options_en": [
+      "Electrostatic repulsion between plates",
+      "Electromagnetic induction by changing flux",
+      "Joule heating effect of current",
+      "A current-carrying conductor placed in a magnetic field experiences a mechanical force"
+    ],
+    "options_hi": [
+      "प्लेटों के बीच स्थिरवैद्युत प्रतिकर्षण",
+      "परिवर्ती फ्लक्स द्वारा विद्युत चुंबकीय प्रेरण",
+      "धारा का जूल तापन प्रभाव",
+      "चुंबकीय क्षेत्र में रखा धारावाही चालक एक यांत्रिक बल का अनुभव करता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "When a rectangular coil carrying current is placed in a magnetic field, forces act on its arms forming a couple that rotates it.",
+    "explanation_hi": "जब चुंबकीय क्षेत्र में धारावाही कुंडली रखी जाती है, तो उसकी भुजाओं पर बल युग्म लगता है जिससे वह घूमने लगती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the role of the split-ring commutator in a DC electric motor?",
+    "question_hi": "दिष्ट धारा (DC) विद्युत मोटर में विभक्त वलय (स्प्लिट रिंग) दिक-परिवर्तक की क्या भूमिका होती है?",
+    "options_en": [
+      "It acts as a fuse against short circuit",
+      "It converts AC supply into high voltage",
+      "It reverses the direction of current in the coil after every half rotation",
+      "It increases the resistance of the armature"
+    ],
+    "options_hi": [
+      "यह लघुपथन से बचाने वाले फ्यूज की तरह कार्य करता है",
+      "यह AC को उच्च वोल्टता में बदलता है",
+      "यह प्रत्येक आधे घूर्णन के बाद कुंडली में धारा की दिशा को उत्क्रमित (उलट) करता है",
+      "यह आर्मेचर का प्रतिरोध बढ़ाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Reversing the current in the coil every half rotation keeps the torque in the same rotational sense so the motor spins continuously.",
+    "explanation_hi": "प्रत्येक आधे चक्कर के बाद धारा की दिशा उलटने से कुंडली पर लगने वाला बल आघूर्ण एक ही दिशा में बना रहता है और मोटर लगातार घूमती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In a simple electric motor, what is a commutator?",
+    "question_hi": "एक सरल विद्युत मोटर में दिक-परिवर्तक (कम्यूटेटर) क्या होता है?",
+    "options_en": [
+      "A permanent magnet placed outside the coil",
+      "A device that reverses the direction of flow of current through a circuit",
+      "A step-down transformer",
+      "A device that measures shaft speed"
+    ],
+    "options_hi": [
+      "कुंडली के बाहर रखा स्थायी चुंबक",
+      "एक युक्ति जो परिपथ में विद्युत धारा के प्रवाह की दिशा को उत्क्रमित करती है",
+      "एक अपचायी ट्रांसफॉर्मर",
+      "शाफ्ट की चाल मापने वाला उपकरण"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A commutator (formed by split rings P and Q in a DC motor) reverses the direction of current through the rotating coil.",
+    "explanation_hi": "दिक-परिवर्तक वह युक्ति है जो किसी परिपथ (जैसे मोटर की कुंडली) में धारा की दिशा को उलट देती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why are carbon brushes used in an electric motor instead of rigid metal contacts?",
+    "question_hi": "विद्युत मोटर में कठोर धातु संपर्कों के स्थान पर कार्बन ब्रुश का उपयोग क्यों किया जाता है?",
+    "options_en": [
+      "Carbon is an insulator that stops current flow",
+      "Carbon is conducting, self-lubricating, and reduces wear on the rotating split rings",
+      "Carbon generates its own magnetic field",
+      "Carbon melts easily to break the circuit"
+    ],
+    "options_hi": [
+      "कार्बन एक कुचालक है जो धारा रोकता है",
+      "कार्बन चालक, स्वतः स्नेहक होता है और घूमते विभक्त वलय की घिसावट कम करता है",
+      "कार्बन अपना स्वयं का चुंबकीय क्षेत्र बनाता है",
+      "कार्बन आसानी से पिघलकर परिपथ तोड़ देता है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Stationary carbon brushes press gently against the rotating split rings to maintain continuous electrical contact with minimal friction and sparking.",
+    "explanation_hi": "स्थिर कार्बन ब्रुश घूमते हुए विभक्त वलय से हल्का संपर्क बनाए रखते हैं जिससे कम घर्षण के साथ धारा लगातार प्रवाहित होती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In a commercial electric motor, what replaces the permanent magnet to produce a stronger magnetic field?",
+    "question_hi": "व्यावसायिक विद्युत मोटर में अधिक प्रबल चुंबकीय क्षेत्र उत्पन्न करने के लिए स्थायी चुंबक के स्थान पर किसका उपयोग किया जाता है?",
+    "options_en": [
+      "An electromagnet",
+      "A plastic cylinder",
+      "A glass prism",
+      "A dry cell"
+    ],
+    "options_hi": [
+      "एक विद्युत चुंबक",
+      "एक प्लास्टिक का बेलन",
+      "एक काँच का प्रिज्म",
+      "एक शुष्क सेल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Commercial motors use electromagnets instead of permanent magnets, more turns of wire, and a soft iron core to boost power.",
+    "explanation_hi": "व्यावसायिक मोटरों में स्थायी चुंबक के स्थान पर विद्युत चुंबक, अधिक फेरों वाली कुंडली तथा नर्म लोहे का क्रोड उपयोग होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the armature in a commercial electric motor?",
+    "question_hi": "व्यावसायिक विद्युत मोटर में 'आर्मेचर' क्या होता है?",
+    "options_en": [
+      "The carbon brushes",
+      "Only the outer plastic casing",
+      "The battery supplying current",
+      "The soft iron core on which the coil is wound, plus the coil itself"
+    ],
+    "options_hi": [
+      "कार्बन ब्रुश",
+      "केवल बाहरी प्लास्टिक आवरण",
+      "धारा प्रदान करने वाली बैटरी",
+      "नर्म लोहे का क्रोड जिस पर कुंडली लिपटी होती है, तथा स्वयं कुंडली"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The soft iron core carrying the insulated copper coil together constitute the armature, which enhances the power of the motor.",
+    "explanation_hi": "नर्म लोहे का क्रोड और उस पर लिपटी कुंडली दोनों मिलकर आर्मेचर कहलाते हैं, जो मोटर की शक्ति बढ़ाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In an electric motor coil ABCD in a horizontal magnetic field from N to S, if current flows from A to B on the left arm, which direction does arm AB move?",
+    "question_hi": "N से S की ओर क्षैतिज चुंबकीय क्षेत्र में रखी मोटर कुंडली ABCD की बाईं भुजा में धारा A से B (अंदर की ओर) जा रही है। भुजा AB किस ओर गति करेगी?",
+    "options_en": [
+      "Toward North pole",
+      "Upward",
+      "Downward",
+      "Toward South pole"
+    ],
+    "options_hi": [
+      "उत्तरी ध्रुव की ओर",
+      "ऊपर की ओर",
+      "नीचे की ओर",
+      "दक्षिणी ध्रुव की ओर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "With field left-to-right (N to S) and current into the page (A to B), Fleming's Left-Hand Rule gives a downward force on arm AB.",
+    "explanation_hi": "चुंबकीय क्षेत्र बाएँ से दाएँ और धारा अंदर की ओर होने पर फ्लेमिंग के वामहस्त नियम से भुजा AB पर नीचे की ओर बल लगेगा।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which of the following appliances does NOT contain an electric motor?",
+    "question_hi": "निम्नलिखित में से किस उपकरण में विद्युत मोटर नहीं होती है?",
+    "options_en": [
+      "Washing machine",
+      "Electric fan",
+      "Electric iron",
+      "Mixer-grinder"
+    ],
+    "options_hi": [
+      "वॉशिंग मशीन",
+      "विद्युत पंखा",
+      "विद्युत इस्त्री (प्रेस)",
+      "मिक्सर-ग्राइंडर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "An electric iron works purely on the Joule heating effect of current and has no rotating motor.",
+    "explanation_hi": "विद्युत इस्त्री केवल धारा के ऊष्मीय प्रभाव पर कार्य करती है; इसमें कोई विद्युत मोटर नहीं होती।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What happens to the speed of a DC electric motor if the current through its armature is increased?",
+    "question_hi": "DC विद्युत मोटर के आर्मेचर में प्रवाहित धारा बढ़ाने पर मोटर की घूर्णन चाल पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "The speed decreases to zero",
+      "The speed increases",
+      "The motor rotates backward",
+      "The speed remains unchanged"
+    ],
+    "options_hi": [
+      "चाल घटकर शून्य हो जाती है",
+      "चाल बढ़ जाती है",
+      "मोटर उल्टी दिशा में घूमने लगती है",
+      "चाल अपरिवर्तित रहती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Greater current increases the magnetic force (F = BIl) and torque on the armature coil, causing faster rotation.",
+    "explanation_hi": "धारा बढ़ाने से आर्मेचर कुंडली पर लगने वाला चुंबकीय बल और आघूर्ण बढ़ता है, जिससे मोटर की चाल बढ़ जाती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What happens if the battery connections of a simple DC motor (with permanent magnets) are reversed?",
+    "question_hi": "यदि स्थायी चुंबक वाली सरल DC मोटर के बैटरी संयोजन को उलट दिया जाए, तो क्या होगा?",
+    "options_en": [
+      "The motor rotates in the opposite direction",
+      "The motor stops permanently",
+      "The motor rotates faster in the same direction",
+      "The split rings melt"
+    ],
+    "options_hi": [
+      "मोटर विपरीत दिशा में घूमने लगती है",
+      "मोटर स्थायी रूप से रुक जाती है",
+      "मोटर उसी दिशा में तेज घूमती है",
+      "विभक्त वलय पिघल जाते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Reversing battery terminals reverses the current in the coil while the magnet field stays fixed, reversing the torque and rotation direction.",
+    "explanation_hi": "बैटरी के सिरे उलटने से कुंडली में धारा की दिशा उलट जाती है, जिससे मोटर के घूमने की दिशा भी उलट जाती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Why are no forces exerted on the arms BC and DA of a rectangular motor coil when its plane is parallel to the magnetic field?",
+    "question_hi": "जब आयताकार मोटर कुंडली का तल चुंबकीय क्षेत्र के समानांतर होता है, तो उसकी भुजाओं BC और DA पर कोई बल क्यों नहीं लगता?",
+    "options_en": [
+      "Because the carbon brushes disconnect them",
+      "Because no current flows through BC and DA",
+      "Because BC and DA are made of plastic",
+      "Because current in arms BC and DA is parallel/antiparallel to the magnetic field"
+    ],
+    "options_hi": [
+      "क्योंकि कार्बन ब्रुश उन्हें अलग कर देते हैं",
+      "क्योंकि BC और DA में कोई धारा नहीं बहती",
+      "क्योंकि BC और DA प्लास्टिक की बनी होती हैं",
+      "क्योंकि भुजाओं BC और DA में धारा चुंबकीय क्षेत्र के समानांतर/प्रतिसमानांतर होती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "When current flows parallel or antiparallel to the magnetic field (θ = 0° or 180°), the magnetic force is zero.",
+    "explanation_hi": "जब धारा चुंबकीय क्षेत्र के समानांतर या विपरीत दिशा में बहती है, तो उस पर लगने वाला चुंबकीय बल शून्य होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "At what position of the rotating motor coil does the split-ring commutator switch the current connection?",
+    "question_hi": "घूमती हुई मोटर कुंडली की किस स्थिति में विभक्त वलय दिक-परिवर्तक धारा का संपर्क बदलता है?",
+    "options_en": [
+      "Only once every ten rotations",
+      "When the coil is horizontal (parallel to the magnetic field)",
+      "At every quarter rotation (90°)",
+      "When the coil is vertical (perpendicular to the magnetic field)"
+    ],
+    "options_hi": [
+      "प्रत्येक दस घूर्णन में केवल एक बार",
+      "जब कुंडली क्षैतिज (चुंबकीय क्षेत्र के समानांतर) होती है",
+      "प्रत्येक चौथाई घूर्णन (90°) पर",
+      "जब कुंडली ऊर्ध्वाधर (चुंबकीय क्षेत्र के लंबवत) होती है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "At the vertical position, the split-ring gaps briefly cross the brushes and reverse current so the coil continues rotating past inertia.",
+    "explanation_hi": "ऊर्ध्वाधर स्थिति में विभक्त वलय के अंतराल ब्रुशों से गुजरते हैं और जड़त्व के कारण कुंडली आगे बढ़ते हुए धारा की दिशा बदल लेती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "How many half-rings form the commutator of a simple single-coil DC motor?",
+    "question_hi": "एक सरल एक-कुंडली DC मोटर के दिक-परिवर्तक में कितने अर्ध-वलय होते हैं?",
+    "options_en": [
+      "One continuous unbroken ring",
+      "Four full rings",
+      "Two half-rings (split ring)",
+      "Three half-rings"
+    ],
+    "options_hi": [
+      "एक अखंड बिना कटा वलय",
+      "चार पूर्ण वलय",
+      "दो अर्ध-वलय (विभक्त वलय)",
+      "तीन अर्ध-वलय"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A single split ring consists of two semicircular metallic halves separated by small insulating gaps.",
+    "explanation_hi": "एक विभक्त वलय में छोटे विद्युतरोधी अंतरालों से अलग किए गए दो धातु के अर्ध-वलय होते हैं।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In an electric motor, the two forces acting on opposite vertical arms of the coil are:",
+    "question_hi": "विद्युत मोटर में कुंडली की दो विपरीत भुजाओं पर लगने वाले दोनों बल कैसे होते हैं?",
+    "options_en": [
+      "Equal in magnitude and in the same direction",
+      "Equal in magnitude and opposite in direction, forming a couple",
+      "Unequal and perpendicular to each other",
+      "Zero at all angles"
+    ],
+    "options_hi": [
+      "परिमाण में बराबर और एक ही दिशा में",
+      "परिमाण में बराबर और दिशा में विपरीत, जो एक बल-युग्म बनाते हैं",
+      "असमान और परस्पर लंबवत",
+      "सभी कोणों पर शून्य"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Equal and opposite forces acting along different lines of action create a torque (couple) that rotates the axle.",
+    "explanation_hi": "परिमाण में बराबर और विपरीत दिशा वाले ये दोनों बल एक बल-युग्म बनाते हैं जो कुंडली को घुमाता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "What is the function of the axle in an electric motor?",
+    "question_hi": "विद्युत मोटर में धुरी (एक्सल) का क्या कार्य है?",
+    "options_en": [
+      "It supports the coil and split rings and transfers rotational mechanical power outward",
+      "It supplies DC voltage to the brushes",
+      "It creates the external magnetic field",
+      "It converts DC into AC"
+    ],
+    "options_hi": [
+      "यह कुंडली और विभक्त वलय को सहारा देती है और घूर्णन यांत्रिक ऊर्जा को बाहर पहुँचाती है",
+      "यह ब्रुशों को DC वोल्टता देती है",
+      "यह बाहरी चुंबकीय क्षेत्र उत्पन्न करती है",
+      "यह DC को AC में बदलती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The coil and split rings are mounted on the axle, which rotates and drives external loads like fan blades or mixer blades.",
+    "explanation_hi": "कुंडली और विभक्त वलय धुरी पर लगे होते हैं, जो घूमकर पंखे के ब्लेड आदि बाहरी यंत्रों को चलाती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which factor does NOT increase the torque (turning effect) of an electric motor?",
+    "question_hi": "निम्नलिखित में से किस कारक से विद्युत मोटर का बल आघूर्ण (घूर्णन प्रभाव) नहीं बढ़ता है?",
+    "options_en": [
+      "Decreasing the area of the armature coil",
+      "Increasing the strength of the magnetic field",
+      "Increasing the number of turns in the coil",
+      "Increasing the electric current"
+    ],
+    "options_hi": [
+      "आर्मेचर कुंडली का क्षेत्रफल कम करना",
+      "चुंबकीय क्षेत्र की प्रबलता बढ़ाना",
+      "कुंडली में फेरों की संख्या बढ़ाना",
+      "विद्युत धारा बढ़ाना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Torque on a coil is proportional to N, I, A, and B; decreasing the coil area A reduces the turning effect.",
+    "explanation_hi": "कुंडली पर लगने वाला बल आघूर्ण N, I, A और B के समानुपाती होता है; अतः क्षेत्रफल कम करने से बल आघूर्ण घटता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "If the brushes of a DC motor are worn out and fail to touch the split rings, what happens?",
+    "question_hi": "यदि DC मोटर के कार्बन ब्रुश घिस जाएँ और विभक्त वलय को न छुएँ, तो क्या होगा?",
+    "options_en": [
+      "The permanent magnets lose magnetism",
+      "The motor runs twice as fast",
+      "The motor converts into a generator automatically",
+      "Current stops flowing into the coil and the motor stops"
+    ],
+    "options_hi": [
+      "स्थायी चुंबक अपना चुंबकत्व खो देंगे",
+      "मोटर दोगुनी गति से चलेगी",
+      "मोटर स्वतः जनित्र में बदल जाएगी",
+      "कुंडली में धारा का प्रवाह रुक जाएगा और मोटर बंद हो जाएगी"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Without brush contact, the electrical circuit to the rotating coil breaks, halting current and torque.",
+    "explanation_hi": "ब्रुशों का संपर्क टूटने से कुंडली का विद्युत परिपथ भंग हो जाता है और मोटर रुक जाती है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Which device uses an electric motor to store data by spinning magnetic platters or optical discs?",
+    "question_hi": "चुंबकीय या प्रकाशीय डिस्क को घुमाकर डेटा संग्रहीत करने वाले किस उपकरण में विद्युत मोटर का उपयोग होता है?",
+    "options_en": [
+      "Solar calculator",
+      "Digital thermometer",
+      "Computer hard drive / DVD player",
+      "Mercury barometer"
+    ],
+    "options_hi": [
+      "सौर कैलकुलेटर",
+      "डिजिटल थर्मामीटर",
+      "कंप्यूटर हार्ड ड्राइव / डीवीडी प्लेयर",
+      "पारा बैरोमीटर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Computer hard drives, CD/DVD players, fans, refrigerators, and washing machines all use electric motors.",
+    "explanation_hi": "कंप्यूटर हार्ड ड्राइव, सीडी/डीवीडी प्लेयर, पंखे और वॉशिंग मशीन में विद्युत मोटर का उपयोग होता है।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "In an electric motor, why must the split-ring halves be insulated from the metallic axle?",
+    "question_hi": "विद्युत मोटर में विभक्त वलय के दोनों अर्ध-भागों को धातु की धुरी से विद्युतरोधित क्यों रखा जाता है?",
+    "options_en": [
+      "To increase friction on the axle",
+      "To avoid short-circuiting the two halves of the commutator through the axle",
+      "To make the axle magnetic",
+      "To reduce the weight of the copper wire"
+    ],
+    "options_hi": [
+      "धुरी पर घर्षण बढ़ाने के लिए",
+      "धुरी के माध्यम से दिक-परिवर्तक के दोनों अर्ध-भागों को लघुपथित होने से बचाने के लिए",
+      "धुरी को चुंबकीय बनाने के लिए",
+      "ताँबे के तार का भार कम करने के लिए"
+    ],
+    "correct_index": 1,
+    "explanation_en": "If both split rings touched a conducting axle directly, current would bypass the coil and short-circuit the power source.",
+    "explanation_hi": "यदि दोनों अर्ध-वलय सीधे चालक धुरी को छू लें, तो धारा कुंडली से गुजरने के बजाय धुरी से होकर लघुपथित हो जाएगी।",
+    "batch_number": 5
+  },
+  {
+    "question_en": "Who discovered electromagnetic induction in 1831?",
+    "question_hi": "1831 में विद्युत चुंबकीय प्रेरण की खोज किसने की थी?",
+    "options_en": [
+      "Hans Christian Oersted",
+      "Michael Faraday",
+      "Thomas Edison",
+      "James Watt"
+    ],
+    "options_hi": [
+      "हैंस क्रिश्चियन ओर्स्टेड",
+      "माइकल फैराडे",
+      "थॉमस एडिसन",
+      "जेम्स वॉट"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Michael Faraday discovered in 1831 that a changing magnetic field induces an electric current in a conductor.",
+    "explanation_hi": "माइकल फैराडे ने 1831 में खोज की कि परिवर्ती चुंबकीय क्षेत्र किसी चालक में विद्युत धारा प्रेरित करता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is electromagnetic induction?",
+    "question_hi": "विद्युत चुंबकीय प्रेरण क्या है?",
+    "options_en": [
+      "Production of induced electric current in a coil due to relative motion or change in magnetic field",
+      "Heating of a wire when steady current passes through it",
+      "Magnetisation of iron by rubbing with a magnet",
+      "Flow of ions through an electrolyte"
+    ],
+    "options_hi": [
+      "चुंबकीय क्षेत्र में परिवर्तन या सापेक्ष गति के कारण कुंडली में प्रेरित विद्युत धारा उत्पन्न होना",
+      "स्थिर धारा प्रवाहित होने पर तार का गर्म होना",
+      "चुंबक से रगड़कर लोहे को चुंबकित करना",
+      "विद्युत अपघट्य में आयनों का प्रवाह"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Electromagnetic induction is the process of generating induced EMF/current in a conductor whenever the magnetic field linked with it changes.",
+    "explanation_hi": "किसी चालक से संबद्ध चुंबकीय क्षेत्र में परिवर्तन होने पर उसमें प्रेरित विद्युत धारा उत्पन्न होने की घटना को विद्युत चुंबकीय प्रेरण कहते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What happens when a bar magnet is held completely stationary inside a closed coil connected to a galvanometer?",
+    "question_hi": "जब गैल्वेनोमीटर से जुड़ी बंद कुंडली के भीतर एक छड़ चुंबक को पूरी तरह स्थिर रखा जाता है, तो क्या होता है?",
+    "options_en": [
+      "The coil melts immediately",
+      "Galvanometer shows a steady large deflection",
+      "Galvanometer needle oscillates continuously",
+      "Galvanometer shows zero deflection"
+    ],
+    "options_hi": [
+      "कुंडली तुरंत पिघल जाती है",
+      "गैल्वेनोमीटर एक स्थिर बड़ा विक्षेप दर्शाता है",
+      "गैल्वेनोमीटर की सुई लगातार दोलन करती है",
+      "गैल्वेनोमीटर शून्य विक्षेप दर्शाता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Induced current is produced only when there is a change in magnetic flux (relative motion between magnet and coil); stationary magnet induces no current.",
+    "explanation_hi": "प्रेरित धारा केवल तभी उत्पन्न होती है जब चुंबक और कुंडली के बीच सापेक्ष गति हो; स्थिर चुंबक से कोई धारा प्रेरित नहीं होती।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is observed when the North pole of a bar magnet is pushed quickly into a coil connected to a galvanometer?",
+    "question_hi": "गैल्वेनोमीटर से जुड़ी कुंडली में छड़ चुंबक का उत्तरी ध्रुव तेजी से अंदर धकेलने पर क्या प्रेक्षित होता है?",
+    "options_en": [
+      "Zero deflection at all times",
+      "Permanent deflection as long as the magnet stays inside",
+      "A momentary deflection in the galvanometer needle",
+      "Sparks fly out of the galvanometer"
+    ],
+    "options_hi": [
+      "हर समय शून्य विक्षेप रहता है",
+      "जब तक चुंबक अंदर रहता है तब तक स्थायी विक्षेप रहता है",
+      "गैल्वेनोमीटर की सुई में क्षणिक विक्षेप होता है",
+      "गैल्वेनोमीटर से चिंगारियाँ निकलती हैं"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Pushing the magnet changes the magnetic field linked with the coil, inducing a momentary current while the magnet is moving.",
+    "explanation_hi": "चुंबक को अंदर धकेलते समय कुंडली से संबद्ध चुंबकीय क्षेत्र बदलता है, जिससे गति के दौरान क्षणिक प्रेरित धारा उत्पन्न होती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If pushing the North pole of a magnet into a coil deflects the galvanometer to the right, what happens when the North pole is pulled out?",
+    "question_hi": "यदि चुंबक के उत्तरी ध्रुव को कुंडली में डालने पर गैल्वेनोमीटर दाईं ओर विक्षेपित होता है, तो उत्तरी ध्रुव को बाहर निकालने पर क्या होगा?",
+    "options_en": [
+      "The galvanometer shows zero deflection",
+      "The galvanometer deflects further to the right",
+      "The galvanometer deflects to the left",
+      "The coil catches fire"
+    ],
+    "options_hi": [
+      "गैल्वेनोमीटर शून्य विक्षेप दिखाएगा",
+      "गैल्वेनोमीटर और अधिक दाईं ओर विक्षेपित होगा",
+      "गैल्वेनोमीटर बाईं ओर विक्षेपित होगा",
+      "कुंडली में आग लग जाएगी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Reversing the direction of relative motion reverses the direction of the induced current, deflecting the needle to the opposite side.",
+    "explanation_hi": "सापेक्ष गति की दिशा उलटने पर प्रेरित धारा की दिशा भी उलट जाती है, जिससे सुई विपरीत (बाईं) ओर विक्षेपित होती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In Faraday's two-coil experiment (Coil-1 connected to battery and key, Coil-2 connected to galvanometer on a paper cylinder), when is current induced in Coil-2?",
+    "question_hi": "फैराडे के दो-कुंडली प्रयोग में (कुंडली-1 बैटरी व कुंजी से और कुंडली-2 गैल्वेनोमीटर से जुड़ी है), कुंडली-2 में धारा कब प्रेरित होती है?",
+    "options_en": [
+      "Continuously as long as steady DC flows in Coil-1",
+      "At the moments when the key in Coil-1 is plugged in (switched on) or unplugged (switched off)",
+      "Only when the battery is completely removed from the room",
+      "Only when Coil-2 is disconnected from the galvanometer"
+    ],
+    "options_hi": [
+      "जब तक कुंडली-1 में स्थिर DC बहती रहती है तब तक लगातार",
+      "उस क्षण जब कुंडली-1 की कुंजी चालू (ऑन) या बंद (ऑफ) की जाती है",
+      "केवल जब बैटरी को कमरे से बाहर हटा दिया जाए",
+      "केवल जब कुंडली-2 को गैल्वेनोमीटर से अलग कर दिया जाए"
+    ],
+    "correct_index": 1,
+    "explanation_en": "At switch-on and switch-off, current in Coil-1 changes rapidly from 0 to maximum or maximum to 0, changing the magnetic field through Coil-2.",
+    "explanation_hi": "कुंजी चालू या बंद करने के क्षण कुंडली-1 की धारा में तेजी से परिवर्तन होता है, जिससे कुंडली-2 का चुंबकीय क्षेत्र बदलता है और धारा प्रेरित होती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In the two-coil induction experiment, what are Coil-1 and Coil-2 called?",
+    "question_hi": "दो-कुंडली प्रेरण प्रयोग में कुंडली-1 और कुंडली-2 को क्रमशः क्या कहा जाता है?",
+    "options_en": [
+      "Primary coil and Secondary coil",
+      "Live coil and Earth coil",
+      "Anode coil and Cathode coil",
+      "Stator and Rotor"
+    ],
+    "options_hi": [
+      "प्राथमिक कुंडली और द्वितीयक कुंडली",
+      "जीवित कुंडली और भू-कुंडली",
+      "एनोड कुंडली और कैथोड कुंडली",
+      "स्टेटर और रोटर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The coil connected to the source whose current changes is the primary coil, and the coil in which current is induced is the secondary coil.",
+    "explanation_hi": "स्रोत से जुड़ी कुंडली को प्राथमिक कुंडली और जिसमें धारा प्रेरित होती है उसे द्वितीयक कुंडली कहते हैं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+    "question_hi": "चुंबकीय क्षेत्र में गतिमान सीधे चालक में प्रेरित विद्युत धारा की दिशा किस नियम से ज्ञात की जाती है?",
+    "options_en": [
+      "Joule's Heating Law",
+      "Fleming's Left-Hand Rule",
+      "Right-Hand Thumb Rule",
+      "Fleming's Right-Hand Rule"
+    ],
+    "options_hi": [
+      "जूल का तापन नियम",
+      "फ्लेमिंग का वामहस्त नियम",
+      "दक्षिण-हस्त अंगुष्ठ नियम",
+      "फ्लेमिंग का दक्षिण-हस्त नियम"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Fleming's Right-Hand Rule determines the direction of induced current in a conductor moving across magnetic field lines.",
+    "explanation_hi": "फ्लेमिंग के दक्षिण-हस्त नियम द्वारा चुंबकीय क्षेत्र में गतिमान चालक में प्रेरित धारा की दिशा ज्ञात की जाती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In Fleming's Right-Hand Rule, what do the forefinger, thumb, and middle finger represent?",
+    "question_hi": "फ्लेमिंग के दक्षिण-हस्त नियम में तर्जनी, अंगूठा और मध्यमा क्या दर्शाते हैं?",
+    "options_en": [
+      "All three point in the same direction",
+      "Forefinger: Induced current, Thumb: Magnetic field, Middle finger: Motion",
+      "Forefinger: Motion, Thumb: Current, Middle finger: Field",
+      "Forefinger: Magnetic field, Thumb: Motion of conductor, Middle finger: Induced current"
+    ],
+    "options_hi": [
+      "तीनों एक ही दिशा में संकेत करती हैं",
+      "तर्जनी: प्रेरित धारा, अंगूठा: चुंबकीय क्षेत्र, मध्यमा: गति",
+      "तर्जनी: गति, अंगूठा: धारा, मध्यमा: क्षेत्र",
+      "तर्जनी: चुंबकीय क्षेत्र, अंगूठा: चालक की गति, मध्यमा: प्रेरित धारा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In Fleming's Right-Hand Rule (Generator Rule), Thumb = Motion, Forefinger = Magnetic Field, and Middle finger = Induced Current.",
+    "explanation_hi": "फ्लेमिंग के दक्षिण-हस्त नियम में अंगूठा चालक की गति, तर्जनी चुंबकीय क्षेत्र तथा मध्यमा प्रेरित विद्युत धारा की दिशा बताती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What happens to the magnitude of induced current if the magnet is moved faster toward the coil?",
+    "question_hi": "यदि चुंबक को कुंडली की ओर अधिक तेजी से ले जाया जाए, तो प्रेरित धारा के परिमाण पर क्या प्रभाव पड़ेगा?",
+    "options_en": [
+      "Induced current becomes zero",
+      "Induced current decreases",
+      "Induced current increases",
+      "Induced current reverses polarity"
+    ],
+    "options_hi": [
+      "प्रेरित धारा शून्य हो जाती है",
+      "प्रेरित धारा घट जाती है",
+      "प्रेरित धारा बढ़ जाती है",
+      "प्रेरित धारा की ध्रुवता उलट जाती है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Faster relative motion increases the rate of change of magnetic flux through the coil, thereby inducing a larger current.",
+    "explanation_hi": "तेज गति से चुंबकीय फ्लक्स में परिवर्तन की दर बढ़ जाती है, जिससे अधिक प्रबल प्रेरित धारा उत्पन्न होती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "If both the magnet and the coil move at the same speed in the same direction, what is the induced current?",
+    "question_hi": "यदि चुंबक और कुंडली दोनों एक ही दिशा में समान चाल से गति करें, तो प्रेरित धारा कितनी होगी?",
+    "options_en": [
+      "Maximum",
+      "Zero",
+      "Double",
+      "Alternating"
+    ],
+    "options_hi": [
+      "अधिकतम",
+      "शून्य",
+      "दोगुनी",
+      "प्रत्यावर्ती"
+    ],
+    "correct_index": 1,
+    "explanation_en": "When both move together at the same velocity, their relative velocity is zero, so magnetic flux through the coil does not change.",
+    "explanation_hi": "दोनों के समान वेग से एक ही दिशा में चलने पर सापेक्ष गति शून्य होती है, अतः फ्लक्स नहीं बदलता और प्रेरित धारा शून्य होती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which of the following will NOT induce current in a closed wire loop?",
+    "question_hi": "निम्नलिखित में से किस स्थिति में बंद तार के लूप में धारा प्रेरित नहीं होगी?",
+    "options_en": [
+      "Keeping both loop and magnet stationary side by side",
+      "Moving the magnet toward the stationary loop",
+      "Rotating the loop inside a uniform magnetic field",
+      "Increasing the area of the loop inside a magnetic field"
+    ],
+    "options_hi": [
+      "लूप और चुंबक दोनों को पास-पास स्थिर रखना",
+      "स्थिर लूप की ओर चुंबक को ले जाना",
+      "एकसमान चुंबकीय क्षेत्र में लूप को घुमाना",
+      "चुंबकीय क्षेत्र में लूप का क्षेत्रफल बढ़ाना"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Without a change in magnetic field, orientation, or loop area, no change in magnetic flux occurs and no current is induced.",
+    "explanation_hi": "चुंबक और लूप दोनों स्थिर रहने पर चुंबकीय फ्लक्स में कोई परिवर्तन नहीं होता, इसलिए कोई धारा प्रेरित नहीं होती।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "How can you increase the induced current in a coil without changing the speed of the magnet?",
+    "question_hi": "चुंबक की चाल बदले बिना किसी कुंडली में प्रेरित धारा को कैसे बढ़ाया जा सकता है?",
+    "options_en": [
+      "By increasing the number of turns in the coil or using a stronger magnet",
+      "By using a weaker magnet",
+      "By opening the circuit switch",
+      "By making the wire thinner with higher resistance"
+    ],
+    "options_hi": [
+      "कुंडली में फेरों की संख्या बढ़ाकर या अधिक प्रबल चुंबक का उपयोग करके",
+      "अधिक दुर्बल चुंबक का उपयोग करके",
+      "परिपथ का स्विच खोलकर",
+      "अधिक प्रतिरोध वाला पतला तार उपयोग करके"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Induced EMF is proportional to the number of turns N and magnetic field strength B.",
+    "explanation_hi": "प्रेरित विद्युत वाहक बल कुंडली में फेरों की संख्या और चुंबक की प्रबलता के समानुपाती होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What does a zero-centre galvanometer needle show when no current passes through it?",
+    "question_hi": "जब शून्य-मध्य गैल्वेनोमीटर से कोई धारा नहीं गुजरती, तो उसकी सुई कहाँ होती है?",
+    "options_en": [
+      "Spinning continuously",
+      "At the extreme right end",
+      "At the extreme left end",
+      "At the zero mark in the middle of the scale"
+    ],
+    "options_hi": [
+      "लगातार घूमती हुई",
+      "अत्यंत दाएँ सिरे पर",
+      "अत्यंत बाएँ सिरे पर",
+      "पैमाने के मध्य में शून्य चिह्न पर"
+    ],
+    "correct_index": 3,
+    "explanation_en": "A centre-zero galvanometer rests at zero in the middle and deflects left or right depending on current direction.",
+    "explanation_hi": "केंद्र-शून्य गैल्वेनोमीटर में कोई धारा न होने पर सुई बीच में शून्य पर रहती है और धारा की दिशा के अनुसार बाएँ या दाएँ मुड़ती है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "In an experiment, a straight wire moves parallel to the magnetic field lines. What is the induced current in it?",
+    "question_hi": "एक प्रयोग में एक सीधा तार चुंबकीय क्षेत्र रेखाओं के समानांतर गति करता है। उसमें प्रेरित धारा कितनी होगी?",
+    "options_en": [
+      "Constant non-zero",
+      "Maximum",
+      "Zero",
+      "Infinite"
+    ],
+    "options_hi": [
+      "स्थिर अशून्य",
+      "अधिकतम",
+      "शून्य",
+      "अनंत"
+    ],
+    "correct_index": 2,
+    "explanation_en": "To induce current, the conductor must cut across magnetic field lines; moving parallel to field lines cuts zero lines.",
+    "explanation_hi": "धारा प्रेरित होने के लिए चालक को क्षेत्र रेखाओं को काटना आवश्यक है; समानांतर गति करने पर कोई रेखा नहीं कटती अतः धारा शून्य होगी।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which law states that the direction of induced current always opposes the cause that produces it?",
+    "question_hi": "कौन-सा नियम कहता है कि प्रेरित धारा की दिशा सदैव उस कारण का विरोध करती है जिससे वह उत्पन्न होती है?",
+    "options_en": [
+      "Ohm's Law",
+      "Lenz's Law",
+      "Coulomb's Law",
+      "Snell's Law"
+    ],
+    "options_hi": [
+      "ओम का नियम",
+      "लेंज़ का नियम",
+      "कूलॉम का नियम",
+      "स्नेल का नियम"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Lenz's law is a direct consequence of the law of conservation of energy in electromagnetic induction.",
+    "explanation_hi": "लेंज़ का नियम विद्युत चुंबकीय प्रेरण में ऊर्जा संरक्षण के नियम का प्रत्यक्ष परिणाम है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Who first demonstrated the production of electric current from magnetism using a moving magnet and coil?",
+    "question_hi": "गतिशील चुंबक और कुंडली का उपयोग करके चुंबकत्व से विद्युत धारा उत्पन्न करने का प्रदर्शन सर्वप्रथम किसने किया?",
+    "options_en": [
+      "Georg Ohm",
+      "Michael Faraday",
+      "Isaac Newton",
+      "Heinrich Hertz"
+    ],
+    "options_hi": [
+      "जॉर्ज ओम",
+      "माइकल फैराडे",
+      "आइजैक न्यूटन",
+      "हेनरिक हर्ट्ज़"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Michael Faraday's 1831 discovery of electromagnetic induction laid the foundation for electric generators and transformers.",
+    "explanation_hi": "माइकल फैराडे की 1831 की विद्युत चुंबकीय प्रेरण की खोज ने विद्युत जनित्र और ट्रांसफॉर्मर की नींव रखी।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Which instrument is used in a transformer to step up or step down AC voltage using two coils on a soft iron core?",
+    "question_hi": "नर्म लोहे के क्रोड पर दो कुंडलियों की सहायता से AC वोल्टता को बढ़ाने या घटाने के लिए किस युक्ति का उपयोग होता है?",
+    "options_en": [
+      "Transformer (based on mutual induction)",
+      "DC motor",
+      "Rheostat",
+      "Dry cell"
+    ],
+    "options_hi": [
+      "ट्रांसफॉर्मर (अन्योन्य प्रेरण पर आधारित)",
+      "DC मोटर",
+      "धारा नियंत्रक",
+      "शुष्क सेल"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A transformer uses electromagnetic (mutual) induction between primary and secondary coils to change AC voltage.",
+    "explanation_hi": "ट्रांसफॉर्मर प्राथमिक और द्वितीयक कुंडलियों के बीच अन्योन्य प्रेरण द्वारा AC वोल्टता को परिवर्तित करता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "Why does a transformer NOT work with a steady DC supply?",
+    "question_hi": "ट्रांसफॉर्मर स्थिर दिष्ट धारा (DC) सप्लाई पर कार्य क्यों नहीं करता?",
+    "options_en": [
+      "Transformers only work at zero resistance",
+      "DC burns out the iron core immediately",
+      "DC cannot flow through copper wire",
+      "Steady DC produces a constant magnetic field, so no flux change occurs to induce current"
+    ],
+    "options_hi": [
+      "ट्रांसफॉर्मर केवल शून्य प्रतिरोध पर काम करते हैं",
+      "DC तुरंत लोहे के क्रोड को जला देती है",
+      "DC ताँबे के तार में नहीं बह सकती",
+      "स्थिर DC से नियत चुंबकीय क्षेत्र बनता है, अतः फ्लक्स परिवर्तन न होने से धारा प्रेरित नहीं होती"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Electromagnetic induction requires a changing magnetic field, which AC continuously provides and steady DC does not.",
+    "explanation_hi": "विद्युत चुंबकीय प्रेरण के लिए परिवर्ती चुंबकीय क्षेत्र आवश्यक है, जो AC में होता है परंतु स्थिर DC में नहीं।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What is the unit of magnetic flux?",
+    "question_hi": "चुंबकीय फ्लक्स का SI मात्रक क्या है?",
+    "options_en": [
+      "Henry (H)",
+      "Tesla (T)",
+      "Weber (Wb)",
+      "Joule (J)"
+    ],
+    "options_hi": [
+      "हेनरी (H)",
+      "टेस्ला (T)",
+      "वेबर (Wb)",
+      "जूल (J)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Magnetic flux is measured in Weber (Wb) in the SI system.",
+    "explanation_hi": "SI प्रणाली में चुंबकीय फ्लक्स का मात्रक वेबर (Wb) होता है।",
+    "batch_number": 6
+  },
+  {
+    "question_en": "What energy conversion occurs in an electric generator (dynamo)?",
+    "question_hi": "विद्युत जनित्र (डायनेमो) में किस प्रकार का ऊर्जा रूपांतरण होता है?",
+    "options_en": [
+      "Chemical energy into mechanical energy",
+      "Electrical energy into mechanical energy",
+      "Mechanical energy into electrical energy",
+      "Light energy into thermal energy"
+    ],
+    "options_hi": [
+      "रासायनिक ऊर्जा का यांत्रिक ऊर्जा में",
+      "विद्युत ऊर्जा का यांत्रिक ऊर्जा में",
+      "यांत्रिक ऊर्जा का विद्युत ऊर्जा में",
+      "प्रकाश ऊर्जा का ऊष्मीय ऊर्जा में"
+    ],
+    "correct_index": 2,
+    "explanation_en": "An electric generator rotates a coil in a magnetic field using mechanical energy to induce electrical energy.",
+    "explanation_hi": "विद्युत जनित्र चुंबकीय क्षेत्र में कुंडली को घुमाकर यांत्रिक ऊर्जा को विद्युत ऊर्जा में परिवर्तित करता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "On what principle does an electric generator work?",
+    "question_hi": "विद्युत जनित्र किस सिद्धांत पर कार्य करता है?",
+    "options_en": [
+      "Heating effect of electric current",
+      "Electromagnetic induction",
+      "Magnetic effect of electric current",
+      "Chemical effect of current"
+    ],
+    "options_hi": [
+      "विद्युत धारा का ऊष्मीय प्रभाव",
+      "विद्युत चुंबकीय प्रेरण",
+      "विद्युत धारा का चुंबकीय प्रभाव",
+      "धारा का रासायनिक प्रभाव"
+    ],
+    "correct_index": 1,
+    "explanation_en": "When a coil rotates in a magnetic field, the changing magnetic flux induces electric current by electromagnetic induction.",
+    "explanation_hi": "चुंबकीय क्षेत्र में कुंडली के घूमने से चुंबकीय फ्लक्स में परिवर्तन होता है और विद्युत चुंबकीय प्रेरण से धारा उत्पन्न होती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which rings are used in an AC generator to take output current without reversing connections?",
+    "question_hi": "प्रत्यावर्ती धारा (AC) जनित्र में बिना संपर्क उलटे धारा प्राप्त करने के लिए किस प्रकार के वलय प्रयुक्त होते हैं?",
+    "options_en": [
+      "Two full slip rings",
+      "One split-ring commutator",
+      "Insulated plastic rings",
+      "Mercury cups"
+    ],
+    "options_hi": [
+      "दो पूर्ण सर्पी वलय (स्लिप रिंग)",
+      "एक विभक्त वलय दिक-परिवर्तक",
+      "विद्युतरोधी प्लास्टिक के वलय",
+      "पारे के प्याले"
+    ],
+    "correct_index": 0,
+    "explanation_en": "An AC generator uses two separate full circular slip rings (R1 and R2), each permanently connected to one end of the rotating coil.",
+    "explanation_hi": "AC जनित्र में दो अलग-अलग पूर्ण सर्पी वलय (R1 और R2) उपयोग किए जाते हैं, जो कुंडली के दोनों सिरों से जुड़े रहते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the essential structural difference between an AC generator and a DC generator?",
+    "question_hi": "एक AC जनित्र और एक DC जनित्र की संरचना में मुख्य अंतर क्या है?",
+    "options_en": [
+      "DC generator has no carbon brushes",
+      "AC generator uses a battery, whereas DC generator uses a magnet",
+      "AC generator has no armature coil",
+      "AC generator has two full slip rings, whereas DC generator has a split-ring commutator"
+    ],
+    "options_hi": [
+      "DC जनित्र में कार्बन ब्रुश नहीं होते",
+      "AC जनित्र में बैटरी होती है जबकि DC जनित्र में चुंबक होता है",
+      "AC जनित्र में आर्मेचर कुंडली नहीं होती",
+      "AC जनित्र में दो पूर्ण सर्पी वलय होते हैं, जबकि DC जनित्र में विभक्त वलय दिक-परिवर्तक होता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Replacing the two full slip rings of an AC generator with a split-ring commutator converts it into a DC (unidirectional) generator.",
+    "explanation_hi": "AC जनित्र के दो पूर्ण सर्पी वलयों के स्थान पर विभक्त वलय दिक-परिवर्तक लगाने पर वह DC जनित्र बन जाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In an AC generator, after how much rotation of the coil does the induced current reverse its direction?",
+    "question_hi": "एक AC जनित्र में कुंडली के कितने घूर्णन के बाद प्रेरित धारा अपनी दिशा बदलती है?",
+    "options_en": [
+      "It never reverses direction",
+      "After every full rotation (360°)",
+      "After every two rotations",
+      "After every half rotation (180°)"
+    ],
+    "options_hi": [
+      "यह कभी दिशा नहीं बदलती",
+      "प्रत्येक पूर्ण घूर्णन (360°) के बाद",
+      "प्रत्येक दो घूर्णन के बाद",
+      "प्रत्येक आधे घूर्णन (180°) के बाद"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Every half rotation, the two arms of the coil exchange sides across the magnetic poles, reversing the direction of induced current.",
+    "explanation_hi": "प्रत्येक आधे घूर्णन के बाद कुंडली की दोनों भुजाएँ विपरीत दिशा में गति करती हैं, जिससे प्रेरित धारा की दिशा बदल जाती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the frequency of Alternating Current (AC) supplied to homes in India?",
+    "question_hi": "भारत में घरों में आपूर्ति की जाने वाली प्रत्यावर्ती धारा (AC) की आवृत्ति कितनी होती है?",
+    "options_en": [
+      "100 Hz",
+      "60 Hz",
+      "50 Hz",
+      "220 Hz"
+    ],
+    "options_hi": [
+      "100 Hz",
+      "60 Hz",
+      "50 Hz",
+      "220 Hz"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In India, AC mains power has a frequency of 50 Hz, meaning it completes 50 cycles per second.",
+    "explanation_hi": "भारत में घरेलू प्रत्यावर्ती धारा (AC) की आवृत्ति 50 Hz होती है, अर्थात यह एक सेकंड में 50 चक्र पूरे करती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "How many times does a 50 Hz AC current reverse its direction in 1 second?",
+    "question_hi": "50 Hz की प्रत्यावर्ती धारा 1 सेकंड में कितनी बार अपनी दिशा बदलती है?",
+    "options_en": [
+      "50 times",
+      "100 times",
+      "25 times",
+      "200 times"
+    ],
+    "options_hi": [
+      "50 बार",
+      "100 बार",
+      "25 बार",
+      "200 बार"
+    ],
+    "correct_index": 1,
+    "explanation_en": "AC reverses direction twice in every complete cycle (every 1/100 s). At 50 Hz, it changes direction 2 × 50 = 100 times per second.",
+    "explanation_hi": "AC प्रत्येक पूर्ण चक्र में 2 बार दिशा बदलती है। अतः 50 Hz आवृत्ति पर यह 1 सेकंड में 2 × 50 = 100 बार दिशा बदलती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "After what time interval does Indian AC mains (50 Hz) reverse its direction?",
+    "question_hi": "भारत में 50 Hz की AC धारा कितने समय अंतराल के बाद अपनी दिशा उलटती है?",
+    "options_en": [
+      "1/100 second (0.01 s)",
+      "1/50 second (0.02 s)",
+      "1/200 second",
+      "1 second"
+    ],
+    "options_hi": [
+      "1/100 सेकंड (0.01 s)",
+      "1/50 सेकंड (0.02 s)",
+      "1/200 सेकंड",
+      "1 सेकंड"
+    ],
+    "correct_index": 0,
+    "explanation_en": "One cycle takes 1/50 s = 0.02 s; direction reverses every half cycle, which is 1/100 s = 0.01 s.",
+    "explanation_hi": "एक पूर्ण चक्र का समय 1/50 सेकंड है; दिशा प्रत्येक आधे चक्र अर्थात 1/100 सेकंड (0.01 s) के बाद बदलती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the major advantage of Alternating Current (AC) over Direct Current (DC) for power transmission?",
+    "question_hi": "विद्युत शक्ति के संचरण के लिए दिष्ट धारा (DC) की तुलना में प्रत्यावर्ती धारा (AC) का मुख्य लाभ क्या है?",
+    "options_en": [
+      "AC can be transmitted over long distances without much loss of energy",
+      "AC can be stored directly in dry cells",
+      "AC does not cause electric shock",
+      "AC has zero heating effect in wires"
+    ],
+    "options_hi": [
+      "AC को बिना अधिक ऊर्जा हानि के लंबी दूरियों तक प्रेषित किया जा सकता है",
+      "AC को सीधे शुष्क सेलों में संग्रहीत किया जा सकता है",
+      "AC से बिजली का झटका नहीं लगता",
+      "AC से तारों में कोई ऊष्मा उत्पन्न नहीं होती"
+    ],
+    "correct_index": 0,
+    "explanation_en": "AC voltage can be easily stepped up using transformers to transmit power at high voltage and low current, minimising I²R line losses.",
+    "explanation_hi": "ट्रांसफॉर्मर द्वारा AC वोल्टता को बढ़ाकर कम धारा पर दूर तक भेजा जा सकता है, जिससे ऊर्जा हानि बहुत कम होती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which of the following is a source of Direct Current (DC)?",
+    "question_hi": "निम्नलिखित में से कौन दिष्ट धारा (DC) का स्रोत है?",
+    "options_en": [
+      "Thermal power station alternator",
+      "Hydroelectric AC power plant",
+      "Household wall socket in India",
+      "Dry cell / Lead-acid battery"
+    ],
+    "options_hi": [
+      "तापीय विद्युत गृह का अल्टरनेटर",
+      "जलविद्युत AC शक्ति संयंत्र",
+      "भारत में घरेलू दीवार सॉकेट",
+      "शुष्क सेल / सीसा-संचायक बैटरी"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Batteries, dry cells, solar cells, and DC generators supply unidirectional Direct Current (DC).",
+    "explanation_hi": "बैटरी, शुष्क सेल, सौर सेल तथा DC डायनेमो एकदिशीय दिष्ट धारा (DC) प्रदान करते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "How is the graph of Direct Current (DC) against time represented for an ideal battery?",
+    "question_hi": "एक आदर्श बैटरी की दिष्ट धारा (DC) और समय के बीच का ग्राफ कैसा होता है?",
+    "options_en": [
+      "A saw-tooth wave going negative",
+      "A sine wave crossing zero repeatedly",
+      "A straight line parallel to the time axis",
+      "A vertical line"
+    ],
+    "options_hi": [
+      "ऋणात्मक दिशा में जाने वाली आरी-दाँत तरंग",
+      "शून्य को बार-बार काटती हुई ज्या तरंग",
+      "समय अक्ष के समानांतर एक सीधी रेखा",
+      "एक ऊर्ध्वाधर रेखा"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Ideal DC flows in one constant direction with constant magnitude, forming a horizontal straight line above the time axis.",
+    "explanation_hi": "आदर्श DC एक ही दिशा में नियत परिमाण के साथ बहती है, अतः इसका ग्राफ समय अक्ष के समानांतर सीधी रेखा होता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In an electric power station, what rotates the turbine connected to the generator shaft?",
+    "question_hi": "विद्युत शक्ति संयंत्र में जनित्र की धुरी से जुड़े टरबाइन को कौन घुमाता है?",
+    "options_en": [
+      "A small dry cell inside the generator",
+      "High-pressure steam, falling water, or wind",
+      "Domestic 220 V mains",
+      "A permanent horseshoe magnet alone"
+    ],
+    "options_hi": [
+      "जनित्र के भीतर लगा छोटा शुष्क सेल",
+      "उच्च दाब वाली भाप, गिरता हुआ जल या पवन",
+      "घरेलू 220 V मुख्य सप्लाई",
+      "केवल एक स्थायी नाल चुंबक"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Power plants convert kinetic/thermal energy of steam, flowing water, or wind into mechanical rotation of turbines to drive generators.",
+    "explanation_hi": "विद्युत संयंत्रों में भाप, बहते जल या पवन की ऊर्जा से टरबाइन घुमाया जाता है, जो जनित्र को चलाता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why is a split-ring commutator needed in a DC generator?",
+    "question_hi": "DC जनित्र में विभक्त वलय दिक-परिवर्तक की आवश्यकता क्यों होती है?",
+    "options_en": [
+      "To double the frequency of AC",
+      "To keep the current flowing in only one direction in the external circuit",
+      "To stop the coil from rotating",
+      "To eliminate the magnetic field"
+    ],
+    "options_hi": [
+      "AC की आवृत्ति दोगुनी करने के लिए",
+      "बाहरी परिपथ में धारा को केवल एक ही दिशा में प्रवाहित रखने के लिए",
+      "कुंडली को घूमने से रोकने के लिए",
+      "चुंबकीय क्षेत्र समाप्त करने के लिए"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Even though induced current inside the coil reverses every half turn, the split ring reverses external connections simultaneously so output current stays unidirectional.",
+    "explanation_hi": "यद्यपि कुंडली के भीतर प्रेरित धारा हर आधे चक्कर में बदलती है, विभक्त वलय बाहरी सिरों का संपर्क बदलकर बाहर एकदिशीय धारा बनाए रखता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which finger in Fleming's Right-Hand Rule gives the direction of induced current in a generator coil?",
+    "question_hi": "जनित्र की कुंडली में प्रेरित धारा की दिशा ज्ञात करने के लिए फ्लेमिंग के दक्षिण-हस्त नियम की कौन-सी उँगली उपयोग होती है?",
+    "options_en": [
+      "Middle finger",
+      "Thumb",
+      "Forefinger",
+      "Little finger"
+    ],
+    "options_hi": [
+      "मध्यमा (बीच की उँगली)",
+      "अंगूठा",
+      "तर्जनी",
+      "कनिष्ठा"
+    ],
+    "correct_index": 0,
+    "explanation_en": "With right thumb along motion and forefinger along magnetic field, the middle finger points along the induced current.",
+    "explanation_hi": "दाएँ हाथ का अंगूठा गति और तर्जनी चुंबकीय क्षेत्र की दिशा में रखने पर मध्यमा प्रेरित धारा की दिशा दर्शाती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the frequency of steady Direct Current (DC)?",
+    "question_hi": "स्थिर दिष्ट धारा (DC) की आवृत्ति कितनी होती है?",
+    "options_en": [
+      "100 Hz",
+      "50 Hz",
+      "60 Hz",
+      "0 Hz"
+    ],
+    "options_hi": [
+      "100 Hz",
+      "50 Hz",
+      "60 Hz",
+      "0 Hz"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Direct current does not oscillate or reverse direction periodically, so its frequency is 0 Hz.",
+    "explanation_hi": "दिष्ट धारा आवर्ती रूप से अपनी दिशा नहीं बदलती, इसलिए इसकी आवृत्ति 0 Hz (शून्य) होती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "In an AC generator, the two brushes B1 and B2 are kept pressed separately on:",
+    "question_hi": "AC जनित्र में दोनों ब्रुश B1 और B2 अलग-अलग किस पर दबाकर रखे जाते हैं?",
+    "options_en": [
+      "The North and South poles of the magnet",
+      "The same single split ring",
+      "Slip rings R1 and R2 respectively",
+      "The axle directly"
+    ],
+    "options_hi": [
+      "चुंबक के उत्तरी और दक्षिणी ध्रुवों पर",
+      "एक ही विभक्त वलय पर",
+      "क्रमशः सर्पी वलय R1 और R2 पर",
+      "सीधे धुरी (एक्सल) पर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Each brush presses against its dedicated full slip ring to collect alternating current continuously without twisting the external wires.",
+    "explanation_hi": "प्रत्येक ब्रुश अपने-अपने पूर्ण सर्पी वलय पर टिका रहता है ताकि बाहरी तारों के मुड़े बिना प्रत्यावर्ती धारा प्राप्त हो सके।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Why is a bicycle dynamo able to light the bicycle headlamp while pedalling?",
+    "question_hi": "साइकिल चलाते समय साइकिल का डायनेमो हेडलाइट को कैसे जला पाता है?",
+    "options_en": [
+      "The dynamo stores solar energy during the day",
+      "The tyre friction generates static sparks directly into the bulb",
+      "The rotating wheel spins the dynamo magnet/coil, inducing electric current",
+      "Pedalling compresses air to light the bulb"
+    ],
+    "options_hi": [
+      "डायनेमो दिन में सौर ऊर्जा संग्रहीत करता है",
+      "टायर के घर्षण से सीधे बल्ब में चिंगारी जाती है",
+      "घूमता हुआ पहिया डायनेमो के चुंबक/कुंडली को घुमाता है जिससे विद्युत धारा प्रेरित होती है",
+      "पैडल चलाने से हवा दबती है और बल्ब जलता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "A bicycle dynamo is a small electric generator driven by the rotation of the bicycle wheel.",
+    "explanation_hi": "साइकिल डायनेमो एक छोटा विद्युत जनित्र है जो पहिये की यांत्रिक गति से विद्युत धारा प्रेरित करता है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What happens to the peak voltage induced in an AC generator if the coil is rotated twice as fast?",
+    "question_hi": "यदि AC जनित्र की कुंडली को दोगुनी तेजी से घुमाया जाए, तो प्रेरित शिखर वोल्टता पर क्या प्रभाव पड़ेगा?",
+    "options_en": [
+      "It becomes half",
+      "It doubles (and frequency also doubles)",
+      "It remains unchanged",
+      "It becomes zero"
+    ],
+    "options_hi": [
+      "यह आधी हो जाती है",
+      "यह दोगुनी हो जाती है (और आवृत्ति भी दोगुनी हो जाती है)",
+      "यह अपरिवर्तित रहती है",
+      "यह शून्य हो जाती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Faster rotation increases the rate of flux cutting proportionally, doubling both induced peak EMF and output frequency.",
+    "explanation_hi": "दोगुनी चाल से घुमाने पर फ्लक्स परिवर्तन की दर दोगुनी हो जाती है, जिससे शिखर वोल्टता और आवृत्ति दोनों दोगुने हो जाते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which device can be used to distinguish between AC and DC using a compass needle?",
+    "question_hi": "दिक्-सूचक सुई की सहायता से AC और DC में अंतर करने के लिए किस प्रेक्षण का उपयोग किया जा सकता है?",
+    "options_en": [
+      "DC deflects the needle steadily to one side, whereas 50 Hz AC produces no net steady deflection",
+      "AC rotates the needle at 5000 rpm",
+      "DC makes the needle spin continuously",
+      "Neither AC nor DC affects a wire near a compass"
+    ],
+    "options_hi": [
+      "DC सुई को एक ओर स्थिर विक्षेपित करती है, जबकि 50 Hz AC कोई शुद्ध स्थिर विक्षेप नहीं देती",
+      "AC सुई को 5000 rpm पर घुमाती है",
+      "DC सुई को लगातार घुमाती है",
+      "न तो AC और न ही DC कम्पास को प्रभावित करती है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "50 Hz AC reverses 100 times per second, too fast for the compass needle's inertia to follow, whereas DC gives a steady deflection.",
+    "explanation_hi": "50 Hz AC एक सेकंड में 100 बार दिशा बदलती है जिससे जड़त्व के कारण सुई स्थिर रहती है, जबकि DC एक ओर विक्षेप देती है।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "Which statement correctly compares electric motor and electric generator?",
+    "question_hi": "निम्नलिखित में से कौन-सा कथन विद्युत मोटर और विद्युत जनित्र की सही तुलना करता है?",
+    "options_en": [
+      "Neither uses a magnetic field",
+      "Motor uses Right-Hand Rule; Generator uses Left-Hand Rule",
+      "Both convert mechanical energy into heat",
+      "Motor converts electrical to mechanical energy using Left-Hand Rule; Generator converts mechanical to electrical energy using Right-Hand Rule"
+    ],
+    "options_hi": [
+      "दोनों में चुंबकीय क्षेत्र का उपयोग नहीं होता",
+      "मोटर दक्षिण-हस्त नियम और जनित्र वामहस्त नियम का उपयोग करता है",
+      "दोनों यांत्रिक ऊर्जा को ऊष्मा में बदलते हैं",
+      "मोटर वामहस्त नियम से विद्युत को यांत्रिक ऊर्जा में बदलती है; जनित्र दक्षिण-हस्त नियम से यांत्रिक को विद्युत ऊर्जा में बदलता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Electric motors use Fleming's Left-Hand Rule (electrical -> mechanical), while generators use Fleming's Right-Hand Rule (mechanical -> electrical).",
+    "explanation_hi": "विद्युत मोटर वामहस्त नियम (विद्युत से यांत्रिक) और विद्युत जनित्र दक्षिण-हस्त नियम (यांत्रिक से विद्युत) पर कार्य करते हैं।",
+    "batch_number": 7
+  },
+  {
+    "question_en": "What is the standard potential difference (voltage) between the live wire and neutral wire in domestic electric supply in India?",
+    "question_hi": "भारत में घरेलू विद्युत आपूर्ति में विद्युन्मय (लाइव) तार और उदासीन (न्यूट्रल) तार के बीच मानक विभवांतर कितना होता है?",
+    "options_en": [
+      "12 V",
+      "110 V",
+      "440 V",
+      "220 V"
+    ],
+    "options_hi": [
+      "12 V",
+      "110 V",
+      "440 V",
+      "220 V"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In India, domestic electricity is supplied at an RMS potential difference of 220 V and frequency 50 Hz.",
+    "explanation_hi": "भारत में घरेलू विद्युत आपूर्ति 220 V के विभवांतर और 50 Hz आवृत्ति पर की जाती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the traditional colour of the insulation on the LIVE (positive) wire in domestic wiring?",
+    "question_hi": "घरेलू वायरिंग में विद्युन्मय (लाइव) तार के विद्युतरोधन का पारंपरिक रंग क्या होता है?",
+    "options_en": [
+      "Green",
+      "Black",
+      "Red (or Brown in new IEC code)",
+      "Yellow"
+    ],
+    "options_hi": [
+      "हरा",
+      "काला",
+      "लाल (या नई IEC प्रणाली में भूरा)",
+      "पीला"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In India's NCERT convention, the live wire has red insulation (brown in the new international colour code).",
+    "explanation_hi": "NCERT के अनुसार विद्युन्मय तार का आवरण लाल रंग का होता है (नए अंतरराष्ट्रीय कोड में भूरा)।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the traditional colour of the insulation on the NEUTRAL wire in domestic circuits?",
+    "question_hi": "घरेलू परिपथों में उदासीन (न्यूट्रल) तार के विद्युतरोधन का पारंपरिक रंग क्या होता है?",
+    "options_en": [
+      "Red",
+      "Black (or Light Blue in new IEC code)",
+      "Green",
+      "Orange"
+    ],
+    "options_hi": [
+      "लाल",
+      "काला (या नई IEC प्रणाली में हल्का नीला)",
+      "हरा",
+      "नारंगी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "By NCERT convention, the neutral wire has black insulation (light blue in the new IEC code) and is kept near 0 V.",
+    "explanation_hi": "NCERT के अनुसार उदासीन तार का आवरण काले रंग का होता है (नए कोड में हल्का नीला)।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the colour of the insulation on the EARTH wire in domestic wiring?",
+    "question_hi": "घरेलू वायरिंग में भूसंपर्क (अर्थ) तार के विद्युतरोधन का रंग क्या होता है?",
+    "options_en": [
+      "Green (or Green-Yellow)",
+      "Red",
+      "Black",
+      "Blue"
+    ],
+    "options_hi": [
+      "हरा (या हरा-पीला)",
+      "लाल",
+      "काला",
+      "नीला"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The earth wire has green insulation and is connected to a metal plate buried deep in the earth near the house.",
+    "explanation_hi": "भूसंपर्क तार पर हरे रंग का विद्युतरोधी आवरण होता है, जो घर के पास भूमि में गड़ी धातु की प्लेट से जुड़ा होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why are all domestic electrical appliances connected in parallel across the live and neutral wires?",
+    "question_hi": "सभी घरेलू विद्युत उपकरणों को विद्युन्मय और उदासीन तारों के बीच समानांतर क्रम (पार्श्वक्रम) में क्यों जोड़ा जाता है?",
+    "options_en": [
+      "So each appliance gets the full 220 V supply and can be switched on/off independently",
+      "To divide the 220 V equally among all appliances",
+      "So switching off one bulb turns off the entire house",
+      "To increase total circuit resistance"
+    ],
+    "options_hi": [
+      "ताकि प्रत्येक उपकरण को पूरा 220 V मिले और उसे स्वतंत्र रूप से चालू/बंद किया जा सके",
+      "ताकि 220 V सभी उपकरणों में बराबर बँट जाए",
+      "ताकि एक बल्ब बंद करने पर पूरे घर की बिजली बंद हो जाए",
+      "परिपथ का कुल प्रतिरोध बढ़ाने के लिए"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Parallel connection ensures equal potential difference (220 V) across every appliance, independent switching, and lower total resistance.",
+    "explanation_hi": "समानांतर क्रम में प्रत्येक उपकरण को समान 220 V विभवांतर मिलता है और एक के बंद होने या खराब होने से अन्य उपकरण प्रभावित नहीं होते।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What are the two common current ratings of domestic circuit lines in an Indian household?",
+    "question_hi": "भारतीय घरों के घरेलू परिपथों में सामान्यतः कौन-सी दो विद्युत धारा अनुमतांक (रेटिंग) की लाइनें होती हैं?",
+    "options_en": [
+      "30 A and 60 A",
+      "100 A and 50 A",
+      "1 A and 2 A",
+      "15 A for heavy appliances and 5 A for light appliances"
+    ],
+    "options_hi": [
+      "30 A और 60 A",
+      "100 A और 50 A",
+      "1 A और 2 A",
+      "भारी उपकरणों के लिए 15 A और हल्के उपकरणों के लिए 5 A"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Houses typically have a 15 A power circuit (geysers, ACs, heaters) and a 5 A lighting circuit (bulbs, fans, TV).",
+    "explanation_hi": "घरों में प्रायः गीज़र/कूलर जैसे भारी उपकरणों के लिए 15 A तथा बल्ब/पंखे जैसे उपकरणों के लिए 5 A के दो पृथक परिपथ होते हैं।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which appliances should be connected to a 15 A domestic power circuit?",
+    "question_hi": "15 A वाले घरेलू शक्ति परिपथ से किन उपकरणों को जोड़ा जाना चाहिए?",
+    "options_en": [
+      "Mobile charger and table lamp",
+      "LED bulb and ceiling fan",
+      "Geyser, air cooler, electric iron, and room heater",
+      "Electric bell and wrist watch charger"
+    ],
+    "options_hi": [
+      "मोबाइल चार्जर और टेबल लैंप",
+      "एलईडी बल्ब और छत का पंखा",
+      "गीज़र, एयर कूलर, विद्युत इस्त्री और रूम हीटर",
+      "विद्युत घंटी और घड़ी चार्जर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "High-power heating and cooling appliances draw large currents (5 A to 15 A) and require thicker 15 A wiring.",
+    "explanation_hi": "उच्च शक्ति वाले तापन और शीतलन उपकरण अधिक धारा लेते हैं, इसलिए उन्हें मोटे तार वाले 15 A परिपथ से जोड़ा जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Where is the on/off switch always connected in a domestic circuit?",
+    "question_hi": "घरेलू परिपथ में ऑन/ऑफ स्विच सदैव किस तार में जोड़ा जाता है?",
+    "options_en": [
+      "In the neutral wire",
+      "In the live wire",
+      "In the earth wire",
+      "Between neutral and earth wires"
+    ],
+    "options_hi": [
+      "उदासीन (न्यूट्रल) तार में",
+      "विद्युन्मय (लाइव) तार में",
+      "भूसंपर्क (अर्थ) तार में",
+      "उदासीन और भूसंपर्क तार के बीच"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Connecting the switch in the live wire ensures that when switched off, the appliance is completely disconnected from the high 220 V potential.",
+    "explanation_hi": "स्विच को विद्युन्मय तार में लगाने से स्विच बंद करने पर उपकरण उच्च विभव (220 V) से पूरी तरह अलग हो जाता है और सुरक्षित रहता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the primary purpose of the earth wire connected to metallic bodies of appliances like an electric iron or toaster?",
+    "question_hi": "विद्युत इस्त्री या टोस्टर जैसे उपकरणों के धात्विक आवरण को भूसंपर्क तार से जोड़ने का मुख्य उद्देश्य क्या है?",
+    "options_en": [
+      "To supply extra electrical energy to the heater",
+      "To provide a low-resistance conducting path to the earth for leakage current, preventing severe electric shock",
+      "To reduce the monthly electricity bill",
+      "To convert AC into DC"
+    ],
+    "options_hi": [
+      "हीटर को अतिरिक्त विद्युत ऊर्जा देना",
+      "धारा क्षरण होने पर पृथ्वी तक कम प्रतिरोध वाला पथ प्रदान करना ताकि गंभीर बिजली के झटके से बचाव हो सके",
+      "मासिक बिजली बिल कम करना",
+      "AC को DC में बदलना"
+    ],
+    "correct_index": 1,
+    "explanation_en": "If the live wire accidentally touches the metallic body, earthing keeps the body at earth potential (0 V) and triggers the fuse/MCB.",
+    "explanation_hi": "यदि विद्युन्मय तार धातु के आवरण को छू ले, तो भूसंपर्कन द्वारा आवरण शून्य विभव पर रहता है और फ्यूज उड़कर व्यक्ति को झटके से बचाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In a three-pin domestic plug, which pin is longer and thicker, and what is it connected to?",
+    "question_hi": "तीन-पिन वाले घरेलू प्लग में कौन-सा पिन लंबा और मोटा होता है और यह किस तार से जुड़ा होता है?",
+    "options_en": [
+      "The top pin, connected to the earth wire",
+      "The right pin, connected to the live wire",
+      "The left pin, connected to the neutral wire",
+      "All three pins are identical in size"
+    ],
+    "options_hi": [
+      "सबसे ऊपर वाला पिन, जो भूसंपर्क तार से जुड़ा होता है",
+      "दायाँ पिन, जो विद्युन्मय तार से जुड़ा होता है",
+      "बायाँ पिन, जो उदासीन तार से जुड़ा होता है",
+      "तीनों पिन आकार में बिल्कुल समान होते हैं"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The earth pin is longer so earthing connects first before live/neutral make contact, and thicker so it cannot fit into live/neutral holes.",
+    "explanation_hi": "भूसंपर्क पिन लंबा होता है ताकि प्लग लगाते समय पहले भूसंपर्कन हो, और मोटा होता है ताकि यह लाइव या न्यूट्रल छेद में न जा सके।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What is the potential of the neutral wire and earth wire under normal working conditions?",
+    "question_hi": "सामान्य कार्यशील स्थिति में उदासीन तार और भूसंपर्क तार का विभव कितना होता है?",
+    "options_en": [
+      "110 V",
+      "220 V",
+      "440 V",
+      "Near 0 V (earth potential)"
+    ],
+    "options_hi": [
+      "110 V",
+      "220 V",
+      "440 V",
+      "लगभग 0 V (पृथ्वी का विभव)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "The neutral wire at the substation and the earth wire at the house are both earthed, keeping them at approximately 0 V.",
+    "explanation_hi": "उदासीन तार और भूसंपर्क तार दोनों भूसंपर्कित होते हैं, जिससे सामान्य स्थिति में इनका विभव लगभग 0 V रहता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In what sequence do electricity pole mains enter a house before reaching internal appliances?",
+    "question_hi": "खंभे से आने वाली मुख्य बिजली घर के आंतरिक उपकरणों तक किस क्रम में पहुँचती है?",
+    "options_en": [
+      "Electricity Meter -> Appliances -> Main Switch -> Mains",
+      "Mains -> Appliances -> Electricity Meter -> Main Fuse",
+      "Mains -> Main Fuse -> Electricity Meter -> Distribution Box (Main Switch & Fuses) -> Appliances",
+      "Earth Wire -> Appliances -> Meter -> Fuse"
+    ],
+    "options_hi": [
+      "विद्युत मीटर -> उपकरण -> मुख्य स्विच -> मेन्स",
+      "मेन्स -> उपकरण -> विद्युत मीटर -> मुख्य फ्यूज",
+      "मेन्स -> मुख्य फ्यूज -> विद्युत मीटर -> वितरण बॉक्स (मुख्य स्विच व फ्यूज) -> उपकरण",
+      "भूसंपर्क तार -> उपकरण -> मीटर -> फ्यूज"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Power enters through the company main fuse and kWh meter into the household distribution box containing the main switch and branch fuses.",
+    "explanation_hi": "मुख्य सप्लाई पहले मुख्य फ्यूज और विद्युत मीटर से होकर वितरण बॉक्स में जाती है, जहाँ से अलग-अलग परिपथों को बिजली मिलती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which unit does the domestic electricity meter record for billing electrical energy consumed?",
+    "question_hi": "घरेलू विद्युत मीटर बिजली का बिल निकालने के लिए खपत हुई विद्युत ऊर्जा को किस मात्रक में मापता है?",
+    "options_en": [
+      "Ampere (A)",
+      "Watt (W)",
+      "Kilowatt-hour (kWh)",
+      "Volt (V)"
+    ],
+    "options_hi": [
+      "एम्पियर (A)",
+      "वॉट (W)",
+      "किलोवॉट-घंटा (kWh)",
+      "वोल्ट (V)"
+    ],
+    "correct_index": 2,
+    "explanation_en": "1 unit of commercial electrical energy equals 1 kilowatt-hour (kWh) = 3.6 × 10⁶ J.",
+    "explanation_hi": "व्यावसायिक विद्युत ऊर्जा का 1 यूनिट 1 किलोवॉट-घंटा (kWh) = 3.6 × 10⁶ J के बराबर होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What happens if you accidentally touch the live wire while standing barefoot on wet ground?",
+    "question_hi": "यदि कोई व्यक्ति गीली जमीन पर नंगे पैर खड़े होकर गलती से विद्युन्मय (लाइव) तार को छू ले, तो क्या होगा?",
+    "options_en": [
+      "Nothing happens because the earth wire is absent",
+      "A heavy current flows through the body to earth, causing a severe electric shock",
+      "Only 0 V flows because skin is a superconductor",
+      "The live wire turns into an earth wire"
+    ],
+    "options_hi": [
+      "कुछ नहीं होगा क्योंकि भूसंपर्क तार नहीं है",
+      "शरीर से होकर पृथ्वी में भारी धारा प्रवाहित होगी जिससे गंभीर बिजली का झटका लगेगा",
+      "केवल 0 V बहेगा क्योंकि त्वचा अतिचालक है",
+      "लाइव तार अर्थ तार में बदल जाएगा"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Wet skin and wet ground lower resistance, allowing 220 V to drive a dangerous current through the human body to earth.",
+    "explanation_hi": "गीली त्वचा और जमीन से प्रतिरोध कम हो जाता है, जिससे 220 V विभवांतर शरीर से होकर पृथ्वी में घातक धारा प्रवाहित कर देता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Why is a tree system (parallel distribution) preferred over a ring-free series string for house wiring?",
+    "question_hi": "घरों की वायरिंग में श्रेणीक्रम की अपेक्षा समानांतर वितरण प्रणाली को प्राथमिकता क्यों दी जाती है?",
+    "options_en": [
+      "Each circuit works independently at 220 V and can have its own fuse",
+      "Series wiring uses thicker copper",
+      "Series wiring increases voltage to 440 V",
+      "Parallel wiring requires no neutral wire"
+    ],
+    "options_hi": [
+      "प्रत्येक परिपथ 220 V पर स्वतंत्र रूप से काम करता है और उसका अलग फ्यूज हो सकता है",
+      "श्रेणीक्रम वायरिंग में मोटा ताँबा लगता है",
+      "श्रेणीक्रम वायरिंग वोल्टता को 440 V कर देती है",
+      "समानांतर वायरिंग में न्यूट्रल तार की जरूरत नहीं होती"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Parallel wiring allows independent control of rooms/appliances and isolates faults to a single branch.",
+    "explanation_hi": "समानांतर वायरिंग से प्रत्येक कमरे व उपकरण को स्वतंत्र रूप से नियंत्रित किया जा सकता है और खराबी केवल एक शाखा तक सीमित रहती है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "If two bulbs of 60 W and 100 W are connected in parallel to a 220 V domestic line, which bulb glows brighter?",
+    "question_hi": "यदि 60 W और 100 W के दो बल्ब 220 V की घरेलू लाइन में समानांतर क्रम में जोड़े जाएँ, तो कौन-सा बल्ब अधिक चमकेगा?",
+    "options_en": [
+      "Neither bulb glows",
+      "The 60 W bulb",
+      "Both glow with identical brightness",
+      "The 100 W bulb"
+    ],
+    "options_hi": [
+      "कोई भी बल्ब नहीं जलेगा",
+      "60 W वाला बल्ब",
+      "दोनों समान चमक से जलेंगे",
+      "100 W वाला बल्ब"
+    ],
+    "correct_index": 3,
+    "explanation_en": "In parallel, both get their rated 220 V, so the 100 W bulb draws more current and dissipates 100 W > 60 W.",
+    "explanation_hi": "समानांतर क्रम में दोनों को पूरा 220 V मिलता है, अतः 100 W वाला बल्ब अधिक शक्ति व्यय कर अधिक चमकेगा।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "Which wire is connected to the metal casing of a refrigerator for user safety?",
+    "question_hi": "उपयोगकर्ता की सुरक्षा के लिए रेफ्रिजरेटर के धातु के आवरण से कौन-सा तार जोड़ा जाता है?",
+    "options_en": [
+      "Fuse wire directly without earthing",
+      "Live wire",
+      "Neutral wire",
+      "Earth wire"
+    ],
+    "options_hi": [
+      "बिना भूसंपर्क के सीधे फ्यूज तार",
+      "विद्युन्मय (लाइव) तार",
+      "उदासीन (न्यूट्रल) तार",
+      "भूसंपर्क (अर्थ) तार"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Metallic appliances like refrigerators, toasters, and irons have their outer casing connected to the green earth wire.",
+    "explanation_hi": "रेफ्रिजरेटर, टोस्टर और इस्त्री जैसे धात्विक आवरण वाले उपकरणों की बाहरी बॉडी को हरे भूसंपर्क तार से जोड़ा जाता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "In a two-pin plug (used for low-power double-insulated chargers or bulbs), which wire is omitted?",
+    "question_hi": "कम शक्ति वाले उपकरणों के दो-पिन प्लग में कौन-सा तार नहीं होता है?",
+    "options_en": [
+      "Neutral wire",
+      "Live wire",
+      "Earth wire",
+      "Both live and neutral wires"
+    ],
+    "options_hi": [
+      "उदासीन (न्यूट्रल) तार",
+      "विद्युन्मय (लाइव) तार",
+      "भूसंपर्क (अर्थ) तार",
+      "लाइव और न्यूट्रल दोनों तार"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Plastic-bodied or double-insulated low-power devices have no exposed metal body and use only live and neutral wires.",
+    "explanation_hi": "प्लास्टिक बॉडी या दोहरे विद्युतरोधन वाले कम शक्ति के उपकरणों में धातु का आवरण न होने से भूसंपर्क तार नहीं होता।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What does the new international colour convention specify for Live, Neutral, and Earth wires?",
+    "question_hi": "नए अंतरराष्ट्रीय रंग कोड के अनुसार लाइव, न्यूट्रल और अर्थ तारों के रंग क्रमशः क्या होते हैं?",
+    "options_en": [
+      "Red, Green, Black",
+      "Brown, Light Blue, Green-Yellow",
+      "Yellow, White, Red",
+      "Blue, Brown, Red"
+    ],
+    "options_hi": [
+      "लाल, हरा, काला",
+      "भूरा, हल्का नीला, हरा-पीला",
+      "पीला, सफेद, लाल",
+      "नीला, भूरा, लाल"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Under modern IEC standards, Live = Brown, Neutral = Light Blue, Earth = Green or Green-Yellow stripes.",
+    "explanation_hi": "नए अंतरराष्ट्रीय (IEC) मानक में लाइव = भूरा, न्यूट्रल = हल्का नीला और अर्थ = हरा या हरा-पीला होता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "How is the main switch connected to the incoming domestic supply?",
+    "question_hi": "मुख्य स्विच (मेन स्विच) को आने वाली घरेलू विद्युत सप्लाई से कैसे जोड़ा जाता है?",
+    "options_en": [
+      "It is a double-pole switch capable of disconnecting both live and neutral wires simultaneously",
+      "It disconnects only the earth wire",
+      "It is placed in parallel across live and neutral",
+      "It connects live directly to earth"
+    ],
+    "options_hi": [
+      "यह एक द्वि-ध्रुवीय स्विच होता है जो लाइव और न्यूट्रल दोनों तारों को एक साथ काट सकता है",
+      "यह केवल अर्थ तार को काटता है",
+      "यह लाइव और न्यूट्रल के बीच समानांतर जुड़ा होता है",
+      "यह लाइव को सीधे अर्थ से जोड़ता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "The main switch isolates both live and neutral conductors from the house wiring for complete safety during repairs.",
+    "explanation_hi": "मुख्य स्विच मरम्मत के समय पूर्ण सुरक्षा के लिए घर की वायरिंग से लाइव और न्यूट्रल दोनों तारों को एक साथ विच्छेदित कर देता है।",
+    "batch_number": 8
+  },
+  {
+    "question_en": "What happens during a short circuit in a domestic electric circuit?",
+    "question_hi": "घरेलू विद्युत परिपथ में लघुपथन (शॉर्ट सर्किट) होने पर क्या होता है?",
+    "options_en": [
+      "The current in the circuit increases abruptly to a very high value",
+      "The current drops suddenly to zero",
+      "The voltage increases to 1000 V",
+      "The resistance of the circuit becomes infinite"
+    ],
+    "options_hi": [
+      "परिपथ में विद्युत धारा का मान अचानक बहुत अधिक बढ़ जाता है",
+      "धारा अचानक घटकर शून्य हो जाती है",
+      "वोल्टता बढ़कर 1000 V हो जाती है",
+      "परिपथ का प्रतिरोध अनंत हो जाता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "When live and neutral wires come into direct contact due to damaged insulation, circuit resistance drops near zero and current surges dangerously.",
+    "explanation_hi": "क्षतिग्रस्त विद्युतरोधन के कारण लाइव और न्यूट्रल तारों के सीधे संपर्क में आने से प्रतिरोध लगभग शून्य हो जाता है और धारा अत्यधिक बढ़ जाती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What causes 'overloading' in a domestic electric circuit?",
+    "question_hi": "घरेलू विद्युत परिपथ में 'अतिभारण' (ओवरलोडिंग) किस कारण से होता है?",
+    "options_en": [
+      "Switching off all appliances at night",
+      "Using a 15 A fuse in a 5 A lamp holder",
+      "Disconnecting the earth wire while keeping switches off",
+      "Connecting too many high-power appliances to a single socket or an accidental hike in supply voltage"
+    ],
+    "options_hi": [
+      "रात में सभी उपकरण बंद कर देना",
+      "5 A लैंप होल्डर में 15 A फ्यूज लगाना",
+      "स्विच बंद रखते हुए अर्थ तार हटा देना",
+      "एक ही सॉकेट में बहुत अधिक शक्ति वाले उपकरण जोड़ना या सप्लाई वोल्टता में अचानक वृद्धि"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Drawing total current exceeding the safe current carrying capacity of the wires causes overheating, known as overloading.",
+    "explanation_hi": "तारों की सुरक्षित वहन क्षमता से अधिक धारा प्रवाहित होने (जैसे एक ही सॉकेट से कई भारी उपकरण चलाना) से अतिभारण होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "On what principle does an electric fuse work?",
+    "question_hi": "विद्युत फ्यूज किस सिद्धांत पर कार्य करता है?",
+    "options_en": [
+      "Electromagnetic induction",
+      "Magnetic effect of electric current",
+      "Heating effect of electric current (Joule heating)",
+      "Chemical effect of current"
+    ],
+    "options_hi": [
+      "विद्युत चुंबकीय प्रेरण",
+      "विद्युत धारा का चुंबकीय प्रभाव",
+      "विद्युत धारा का ऊष्मीय प्रभाव (जूल तापन)",
+      "धारा का रासायनिक प्रभाव"
+    ],
+    "correct_index": 2,
+    "explanation_en": "When current exceeds the safe limit, Joule heat (I²Rt) melts the low-melting-point fuse wire and breaks the circuit.",
+    "explanation_hi": "सुरक्षित सीमा से अधिक धारा बहने पर जूल तापन (I²Rt) के कारण कम गलनांक वाला फ्यूज तार पिघलकर परिपथ तोड़ देता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What characteristics should a good electric fuse wire possess?",
+    "question_hi": "एक अच्छे विद्युत फ्यूज तार में कौन-से गुण होने चाहिए?",
+    "options_en": [
+      "Very high melting point and zero resistance",
+      "Low melting point and appropriate high resistivity",
+      "High thermal conductivity and high melting point",
+      "Made of thick pure tungsten"
+    ],
+    "options_hi": [
+      "अति उच्च गलनांक और शून्य प्रतिरोध",
+      "कम गलनांक और उपयुक्त उच्च प्रतिरोधकता",
+      "उच्च ऊष्मीय चालकता और उच्च गलनांक",
+      "मोटे शुद्ध टंगस्टन का बना होना"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A fuse wire (commonly an alloy of tin and lead, or tinned copper) must melt quickly at excessive current due to its low melting point.",
+    "explanation_hi": "फ्यूज तार (प्रायः टिन और सीसे की मिश्रधातु) का गलनांक कम और प्रतिरोधकता उपयुक्त उच्च होनी चाहिए ताकि अधिक धारा पर वह तुरंत पिघल जाए।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How is an electric fuse connected in a domestic circuit?",
+    "question_hi": "घरेलू परिपथ में विद्युत फ्यूज को किस प्रकार जोड़ा जाता है?",
+    "options_en": [
+      "In parallel across live and neutral wires",
+      "In series with the live wire",
+      "In series with the earth wire",
+      "In parallel with the appliance"
+    ],
+    "options_hi": [
+      "लाइव और न्यूट्रल तारों के बीच समानांतर क्रम में",
+      "विद्युन्मय (लाइव) तार के साथ श्रेणीक्रम में",
+      "भूसंपर्क तार के साथ श्रेणीक्रम में",
+      "उपकरण के साथ समानांतर क्रम में"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A fuse is always placed in series with the live wire so that melting it cuts off the high-voltage supply completely.",
+    "explanation_hi": "फ्यूज को सदैव विद्युन्मय तार के श्रेणीक्रम में जोड़ा जाता है ताकि फ्यूज उड़ने पर उच्च विभव सप्लाई पूरी तरह कट जाए।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the full form of MCB used in modern household distribution boards?",
+    "question_hi": "आधुनिक घरेलू वितरण बोर्ड में प्रयुक्त MCB का पूरा नाम क्या है?",
+    "options_en": [
+      "Miniature Circuit Breaker",
+      "Main Current Battery",
+      "Magnetic Control Box",
+      "Medium Capacity Bridge"
+    ],
+    "options_hi": [
+      "मिनिएचर सर्किट ब्रेकर (लघु परिपथ विच्छेदक)",
+      "मेन करंट बैटरी",
+      "मैग्नेटिक कंट्रोल बॉक्स",
+      "मीडियम कैपेसिटी ब्रिज"
+    ],
+    "correct_index": 0,
+    "explanation_en": "MCB stands for Miniature Circuit Breaker, an automatic resettable safety switch that trips on overloading or short circuit.",
+    "explanation_hi": "MCB का पूरा नाम मिनिएचर सर्किट ब्रेकर है, जो अतिभारण या लघुपथन होने पर स्वतः परिपथ को बंद कर देता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What advantage does an MCB have over a traditional fuse wire?",
+    "question_hi": "पारंपरिक फ्यूज तार की तुलना में MCB का क्या लाभ है?",
+    "options_en": [
+      "It allows unlimited current to pass",
+      "It increases the supply voltage",
+      "It works even when disconnected from the live wire",
+      "It trips faster automatically and can simply be switched back on without replacing wire"
+    ],
+    "options_hi": [
+      "यह असीमित धारा को बहने देता है",
+      "यह सप्लाई वोल्टता को बढ़ाता है",
+      "यह लाइव तार से अलग होने पर भी काम करता है",
+      "यह तेजी से स्वतः ट्रिप हो जाता है और तार बदले बिना इसे पुनः चालू किया जा सकता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Unlike a fuse wire that must be physically replaced after melting, an MCB can simply be reset by flipping its lever after fixing the fault.",
+    "explanation_hi": "फ्यूज तार पिघलने पर उसे बदलना पड़ता है, जबकि दोष दूर करने के बाद MCB को केवल स्विच ऊपर करके पुनः चालू किया जा सकता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "An electric oven of 2 kW power rating is operated in a domestic circuit (220 V) that has a current rating of 5 A. What result do you expect?",
+    "question_hi": "2 kW शक्ति अनुमतांक वाला एक विद्युत तंदूर किसी घरेलू विद्युत परिपथ (220 V) में प्रचालित किया जाता है, जिसका विद्युत धारा अनुमतांक 5 A है। इसका क्या परिणाम होगा?",
+    "options_en": [
+      "The oven draws only 2 A and heats slowly",
+      "The oven operates normally without any issue",
+      "The oven draws about 9.09 A, causing overloading and blowing the 5 A fuse",
+      "The voltage drops to 5 V"
+    ],
+    "options_hi": [
+      "तंदूर केवल 2 A धारा लेगा और धीरे गर्म होगा",
+      "तंदूर बिना किसी समस्या के सामान्य रूप से चलेगा",
+      "तंदूर लगभग 9.09 A धारा लेगा, जिससे अतिभारण होगा और 5 A का फ्यूज उड़ जाएगा",
+      "वोल्टता घटकर 5 V हो जाएगी"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Current drawn I = P / V = 2000 W / 220 V ≈ 9.09 A, which exceeds the 5 A circuit limit and blows the fuse (NCERT exercise problem).",
+    "explanation_hi": "तंदूर द्वारा ली गई धारा I = P / V = 2000 W / 220 V ≈ 9.09 A है, जो 5 A सीमा से अधिक है; अतः अतिभारण से फ्यूज उड़ जाएगा।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which fuse rating should be chosen for a 1.1 kW electric iron operating at 220 V?",
+    "question_hi": "220 V पर कार्य करने वाली 1.1 kW की विद्युत इस्त्री के लिए किस अनुमतांक का फ्यूज चुनना चाहिए?",
+    "options_en": [
+      "2 A",
+      "1 A",
+      "6 A (just above 5 A)",
+      "30 A"
+    ],
+    "options_hi": [
+      "2 A",
+      "1 A",
+      "6 A (5 A से ठीक अधिक)",
+      "30 A"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Operating current I = P / V = 1100 / 220 = 5 A. A fuse slightly higher than normal operating current (e.g., 6 A) prevents false blowing while protecting the device.",
+    "explanation_hi": "सामान्य धारा I = 1100 / 220 = 5 A है। सामान्य धारा से थोड़ा अधिक (6 A) का फ्यूज इस्त्री को सुरक्षित रखते हुए अनावश्यक रूप से नहीं उड़ेगा।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "A 2.2 kW geyser is connected to a 220 V supply. Calculate the current flowing through it.",
+    "question_hi": "एक 2.2 kW के गीज़र को 220 V की सप्लाई से जोड़ा गया है। इसमें प्रवाहित होने वाली धारा की गणना कीजिए।",
+    "options_en": [
+      "5 A",
+      "10 A",
+      "15 A",
+      "2 A"
+    ],
+    "options_hi": [
+      "5 A",
+      "10 A",
+      "15 A",
+      "2 A"
+    ],
+    "correct_index": 1,
+    "explanation_en": "I = P / V = 2200 W / 220 V = 10 A.",
+    "explanation_hi": "I = P / V = 2200 W / 220 V = 10 A।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why is a copper wire NOT suitable to be used as an ordinary fuse wire?",
+    "question_hi": "ताँबे के तार को सामान्य फ्यूज तार के रूप में उपयोग करना उपयुक्त क्यों नहीं है?",
+    "options_en": [
+      "Copper has a high melting point and very low resistivity",
+      "Copper is a bad conductor of electricity",
+      "Copper melts at room temperature",
+      "Copper is non-metallic"
+    ],
+    "options_hi": [
+      "ताँबे का गलनांक उच्च और प्रतिरोधकता बहुत कम होती है",
+      "ताँबा विद्युत का कुचालक है",
+      "ताँबा कमरे के तापमान पर पिघल जाता है",
+      "ताँबा एक अधातु है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Pure copper has a high melting point (~1085 °C) and low resistance, so it may not melt in time during a fault.",
+    "explanation_hi": "शुद्ध ताँबे का गलनांक उच्च और प्रतिरोध बहुत कम होता है, जिससे दोष के समय वह समय पर नहीं पिघल पाता।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What happens if a 15 A fuse is wrongly fitted into a 5 A lighting circuit?",
+    "question_hi": "यदि 5 A के प्रकाश परिपथ में गलती से 15 A का फ्यूज लगा दिया जाए, तो क्या होगा?",
+    "options_en": [
+      "Electricity consumption will triple",
+      "The bulbs will glow three times brighter",
+      "The 15 A fuse will melt at 2 A",
+      "During overloading between 5 A and 15 A, the fuse won't melt and the thin wires may overheat and catch fire"
+    ],
+    "options_hi": [
+      "बिजली की खपत तिगुनी हो जाएगी",
+      "बल्ब तीन गुना अधिक चमकेंगे",
+      "15 A का फ्यूज 2 A पर पिघल जाएगा",
+      "5 A से 15 A के बीच अतिभारण होने पर फ्यूज नहीं पिघलेगा और पतले तार गर्म होकर आग पकड़ सकते हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "An oversized fuse fails to blow before the 5 A wiring overheats, creating a fire hazard.",
+    "explanation_hi": "अधिक क्षमता का फ्यूज लगाने पर 5 A के पतले तार अधिक गर्म हो जाएँगे लेकिन फ्यूज नहीं पिघलेगा, जिससे आग लगने का खतरा रहता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "An air conditioner of 2200 W and a room heater of 1100 W are switched on simultaneously on a 220 V circuit. What total current do they draw?",
+    "question_hi": "220 V के परिपथ पर 2200 W का एयर कंडीशनर और 1100 W का रूम हीटर एक साथ चालू किए जाते हैं। वे कुल कितनी धारा लेंगे?",
+    "options_en": [
+      "20 A",
+      "10 A",
+      "5 A",
+      "15 A"
+    ],
+    "options_hi": [
+      "20 A",
+      "10 A",
+      "5 A",
+      "15 A"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Total power P = 2200 + 1100 = 3300 W. Current I = P / V = 3300 / 220 = 15 A.",
+    "explanation_hi": "कुल शक्ति P = 2200 + 1100 = 3300 W। धारा I = 3300 / 220 = 15 A।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How many 110 W bulbs can be safely operated in parallel on a 220 V line protected by a 5 A fuse?",
+    "question_hi": "5 A फ्यूज द्वारा सुरक्षित 220 V की लाइन पर समानांतर क्रम में अधिकतम कितने 110 W के बल्ब सुरक्षित रूप से चलाए जा सकते हैं?",
+    "options_en": [
+      "20 bulbs",
+      "5 bulbs",
+      "10 bulbs",
+      "2 bulbs"
+    ],
+    "options_hi": [
+      "20 बल्ब",
+      "5 बल्ब",
+      "10 बल्ब",
+      "2 बल्ब"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Maximum power allowed = V × I = 220 × 5 = 1100 W. Number of 110 W bulbs = 1100 / 110 = 10.",
+    "explanation_hi": "अधिकतम सुरक्षित शक्ति = 220 × 5 = 1100 W। अतः 110 W के बल्बों की संख्या = 1100 / 110 = 10।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What is the immediate cause of sparking and fire during a short circuit?",
+    "question_hi": "लघुपथन के दौरान चिंगारी निकलने और आग लगने का तात्कालिक कारण क्या है?",
+    "options_en": [
+      "Sudden drop in temperature of the wire",
+      "Sudden generation of huge heat (I²Rt) due to enormous surge in current",
+      "Magnetic attraction between plastic covers",
+      "Neutral wire becoming an insulator"
+    ],
+    "options_hi": [
+      "तार के तापमान में अचानक गिरावट",
+      "धारा में अत्यधिक वृद्धि के कारण अचानक उत्पन्न भारी ऊष्मा (I²Rt)",
+      "प्लास्टिक आवरणों के बीच चुंबकीय आकर्षण",
+      "न्यूट्रल तार का कुचालक बन जाना"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A sudden surge of hundreds of amperes generates intense Joule heat at the contact point, causing sparks and fire.",
+    "explanation_hi": "अत्यधिक धारा प्रवाह से संपर्क बिंदु पर जूल तापन (I²Rt) द्वारा भारी ऊष्मा उत्पन्न होती है, जिससे चिंगारी और आग लगती है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which safety device works on the magnetic effect of electric current (using an electromagnet trip coil) as well as thermal bimetal?",
+    "question_hi": "कौन-सा सुरक्षा उपकरण विद्युत धारा के चुंबकीय प्रभाव (ट्रिप कुंडली) के साथ-साथ ऊष्मीय द्विधात्विक पट्टी पर कार्य करता है?",
+    "options_en": [
+      "MCB (Miniature Circuit Breaker)",
+      "Porcelain fuse wire",
+      "Two-pin plug",
+      "Carbon brush"
+    ],
+    "options_hi": [
+      "MCB (मिनिएचर सर्किट ब्रेकर)",
+      "चीनी मिट्टी का फ्यूज तार",
+      "दो-पिन प्लग",
+      "कार्बन ब्रुश"
+    ],
+    "correct_index": 0,
+    "explanation_en": "An MCB uses a bimetallic strip for slow overloading and an electromagnet solenoid for instantaneous tripping during short circuits.",
+    "explanation_hi": "MCB में अतिभारण के लिए द्विधात्विक पट्टी तथा लघुपथन के समय तुरंत ट्रिप होने के लिए विद्युत चुंबक का उपयोग होता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "If the fuse wire is accidentally installed in the neutral wire instead of the live wire, what danger remains when the fuse blows?",
+    "question_hi": "यदि फ्यूज तार को लाइव तार के बजाय गलती से न्यूट्रल तार में लगा दिया जाए, तो फ्यूज उड़ने पर भी क्या खतरा बना रहता है?",
+    "options_en": [
+      "The appliance remains live at 220 V potential, risking shock if touched",
+      "The appliance still runs at double speed",
+      "The earth wire becomes 220 V",
+      "The electricity meter runs backward"
+    ],
+    "options_hi": [
+      "उपकरण फिर भी 220 V के उच्च विभव पर बना रहता है, जिससे छूने पर झटके का खतरा रहता है",
+      "उपकरण दोगुनी चाल से चलता रहता है",
+      "अर्थ तार 220 V का हो जाता है",
+      "विद्युत मीटर उल्टा चलने लगता है"
+    ],
+    "correct_index": 0,
+    "explanation_en": "If a fuse breaks only the neutral path, the live wire still keeps the internal circuitry at 220 V with respect to earth.",
+    "explanation_hi": "न्यूट्रल तार में फ्यूज उड़ने पर धारा रुक जाती है, किंतु लाइव तार जुड़े रहने से उपकरण 220 V विभव पर ही रहता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Why is a fuse wire always enclosed inside a non-conducting porcelain or glass cartridge?",
+    "question_hi": "फ्यूज तार को सदैव चीनी मिट्टी (पॉर्सिलेन) या काँच के विद्युतरोधी खोल में क्यों बंद रखा जाता है?",
+    "options_en": [
+      "To boost the circuit voltage",
+      "To increase the magnetic field around the fuse",
+      "To prevent oxygen from cooling the wire",
+      "To contain sparks/molten metal safely and prevent fire or accidental touching"
+    ],
+    "options_hi": [
+      "परिपथ की वोल्टता बढ़ाने के लिए",
+      "फ्यूज के चारों ओर चुंबकीय क्षेत्र बढ़ाने के लिए",
+      "ऑक्सीजन को तार ठंडा करने से रोकने के लिए",
+      "चिंगारी और पिघली धातु को सुरक्षित रूप से रोकने तथा आग या आकस्मिक स्पर्श से बचाव के लिए"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Porcelain or glass casings are fireproof insulators that safely contain arcs when the fuse blows and shield users from live metal.",
+    "explanation_hi": "पॉर्सिलेन या काँच के खोल अग्निरोधी विद्युतरोधक होते हैं जो फ्यूज उड़ते समय चिंगारी को बाहर फैलने से रोकते हैं।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "How does an earth leakage circuit breaker (ELCB/RCCB) protect a person from electric shock?",
+    "question_hi": "अर्थ लीकेज सर्किट ब्रेकर (ELCB/RCCB) किसी व्यक्ति को बिजली के झटके से कैसे बचाता है?",
+    "options_en": [
+      "By switching the supply from 220 V to 1000 V",
+      "By doubling the resistance of human skin",
+      "By detecting any imbalance between live and neutral currents and tripping within milliseconds",
+      "By removing the neutral wire completely"
+    ],
+    "options_hi": [
+      "सप्लाई को 220 V से 1000 V करके",
+      "मानव त्वचा का प्रतिरोध दोगुना करके",
+      "लाइव और न्यूट्रल धाराओं के बीच किसी भी असंतुलन का पता लगाकर मिलीसेकंड में परिपथ काटकर",
+      "न्यूट्रल तार को पूरी तरह हटाकर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "When leakage current flows through a person to ground, live and neutral currents become unequal, causing an RCCB to trip instantly.",
+    "explanation_hi": "शरीर से पृथ्वी में धारा लीक होने पर लाइव और न्यूट्रल धाराओं में अंतर आ जाता है, जिसे भांपकर RCCB तुरंत परिपथ काट देता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "What happens when you plug a 15 A geyser into a standard 5 A wall socket using an adapter?",
+    "question_hi": "एडाप्टर का उपयोग करके 15 A के गीज़र को सामान्य 5 A के दीवार सॉकेट में लगाने पर क्या हो सकता है?",
+    "options_en": [
+      "The geyser cools the water instead of heating",
+      "The 5 A wiring and socket overheat, melt insulation, or blow the branch fuse",
+      "The 5 A socket automatically upgrades to 15 A",
+      "The frequency drops from 50 Hz to 10 Hz"
+    ],
+    "options_hi": [
+      "गीज़र पानी गर्म करने के बजाय ठंडा करेगा",
+      "5 A की वायरिंग और सॉकेट अत्यधिक गर्म होकर पिघल सकते हैं या शाखा फ्यूज उड़ सकता है",
+      "5 A सॉकेट स्वतः 15 A में बदल जाएगा",
+      "आवृत्ति 50 Hz से घटकर 10 Hz हो जाएगी"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Thin 5 A branch wires cannot safely carry 10–15 A current and undergo severe resistive heating.",
+    "explanation_hi": "5 A परिपथ के पतले तार 10–15 A धारा नहीं झेल सकते, जिससे अतिभारण के कारण तार गर्म होकर पिघल सकते हैं या फ्यूज उड़ सकता है।",
+    "batch_number": 9
+  },
+  {
+    "question_en": "Which of the following correctly describes the magnetic field near a long straight wire? (NCERT Exercise)",
+    "question_hi": "निम्नलिखित में से कौन किसी लंबे विद्युत-धारावाही तार के निकट चुंबकीय क्षेत्र का सही वर्णन करता है? (NCERT)",
+    "options_en": [
+      "The field consists of straight lines perpendicular to the wire",
+      "The field consists of concentric circles centred on the wire",
+      "The field consists of straight lines parallel to the wire",
+      "The field consists of radial lines originating from the wire"
+    ],
+    "options_hi": [
+      "चुंबकीय क्षेत्र की रेखाएँ तार के लंबवत होती हैं",
+      "चुंबकीय क्षेत्र की संकेंद्री क्षेत्र रेखाओं का केंद्र तार होता है",
+      "चुंबकीय क्षेत्र की रेखाएँ तार के समानांतर होती हैं",
+      "चुंबकीय क्षेत्र की अरीय रेखाएँ तार से उद्भूत होती हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The magnetic field lines around a straight current-carrying conductor are concentric circles centered on the wire in a perpendicular plane.",
+    "explanation_hi": "सीधे धारावाही तार के चारों ओर चुंबकीय क्षेत्र रेखाएँ तार को केंद्र मानकर लंबवत तल में संकेंद्री वृत्त बनाती हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The phenomenon of electromagnetic induction is: (NCERT Exercise)",
+    "question_hi": "विद्युत चुंबकीय प्रेरण की परिघटना है: (NCERT)",
+    "options_en": [
+      "Producing induced current in a coil due to relative motion between a magnet and the coil",
+      "The process of charging a body",
+      "The process of generating magnetic field due to current passing through a coil",
+      "The process of rotating a coil of an electric motor"
+    ],
+    "options_hi": [
+      "कुंडली तथा चुंबक के बीच आपेक्षिक गति के कारण कुंडली में प्रेरित विद्युत धारा उत्पन्न करना",
+      "किसी वस्तु को आवेशित करने की प्रक्रिया",
+      "किसी कुंडली में धारा प्रवाहित होने के कारण चुंबकीय क्षेत्र उत्पन्न करने की प्रक्रिया",
+      "किसी विद्युत मोटर की कुंडली को घूर्णन कराने की प्रक्रिया"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Electromagnetic induction is the generation of induced current in a conductor/coil due to relative motion with a magnetic field.",
+    "explanation_hi": "कुंडली और चुंबक के बीच आपेक्षिक गति से कुंडली में प्रेरित विद्युत धारा उत्पन्न होना विद्युत चुंबकीय प्रेरण कहलाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The device used for producing electric current is called a: (NCERT Exercise)",
+    "question_hi": "विद्युत धारा उत्पन्न करने की युक्ति को कहते हैं: (NCERT)",
+    "options_en": [
+      "Motor",
+      "Galvanometer",
+      "Ammeter",
+      "Generator"
+    ],
+    "options_hi": [
+      "मोटर",
+      "गैल्वेनोमीटर",
+      "ऐमीटर",
+      "जनित्र (जेनरेटर)"
+    ],
+    "correct_index": 3,
+    "explanation_en": "An electric generator converts mechanical energy into electrical energy to produce electric current.",
+    "explanation_hi": "विद्युत जनित्र (जेनरेटर) यांत्रिक ऊर्जा को विद्युत ऊर्जा में बदलकर विद्युत धारा उत्पन्न करता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "At the time of short circuit, the current in the circuit: (NCERT Exercise)",
+    "question_hi": "लघुपथन के समय परिपथ में विद्युत धारा का मान: (NCERT)",
+    "options_en": [
+      "Does not change",
+      "Varies continuously",
+      "Increases heavily",
+      "Reduces substantially"
+    ],
+    "options_hi": [
+      "परिवर्तित नहीं होता",
+      "निरंतर परिवर्तित होता है",
+      "बहुत अधिक बढ़ जाता है",
+      "बहुत कम हो जाता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "During a short circuit, direct contact between live and neutral wires drops resistance almost to zero, causing current to shoot up heavily.",
+    "explanation_hi": "लघुपथन के समय प्रतिरोध लगभग शून्य हो जाने से परिपथ में विद्युत धारा का मान बहुत अधिक बढ़ जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "A rectangular coil of copper wires is rotated in a magnetic field. The direction of the induced current changes once in each: (NCERT Exemplar)",
+    "question_hi": "ताँबे के तार की एक आयताकार कुंडली किसी चुंबकीय क्षेत्र में घूर्णी गति कर रही है। इस कुंडली में प्रेरित विद्युत धारा की दिशा में कितने परिभ्रमण के पश्चात परिवर्तन होता है? (NCERT)",
+    "options_en": [
+      "One revolution",
+      "Two revolutions",
+      "Half revolution",
+      "One-fourth revolution"
+    ],
+    "options_hi": [
+      "एक परिभ्रमण के पश्चात",
+      "दो परिभ्रमण के पश्चात",
+      "आधे परिभ्रमण के पश्चात",
+      "चौथाई परिभ्रमण के पश्चात"
+    ],
+    "correct_index": 2,
+    "explanation_en": "In each half revolution (180°), the arms of the coil reverse their direction of motion relative to the magnetic field, reversing induced current.",
+    "explanation_hi": "प्रत्येक आधे परिभ्रमण (180°) के पश्चात कुंडली की भुजाओं की गति की दिशा बदलती है, जिससे प्रेरित धारा की दिशा बदल जाती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "For a current in a long straight solenoid N- and S-poles are created at the two ends. Among the following statements, the INCORRECT statement is: (NCERT Exemplar)",
+    "question_hi": "किसी लंबी सीधी परिनालिका में धारा प्रवाहित करने पर दोनों सिरों पर N तथा S ध्रुव बन जाते हैं। इनमें से असत्य कथन कौन-सा है? (NCERT Exemplar)",
+    "options_en": [
+      "The field lines inside the solenoid are in the form of straight lines indicating uniform field",
+      "The pattern of the magnetic field associated with the solenoid is different from the pattern of the magnetic field around a bar magnet",
+      "The strong magnetic field inside can be used to magnetise soft iron placed inside",
+      "The N- and S-poles exchange position when the direction of current is reversed"
+    ],
+    "options_hi": [
+      "परिनालिका के भीतर क्षेत्र रेखाएँ सरल रेखाओं में होती हैं जो एकसमान क्षेत्र दर्शाती हैं",
+      "परिनालिका से संबद्ध चुंबकीय क्षेत्र का पैटर्न छड़ चुंबक के चुंबकीय क्षेत्र के पैटर्न से भिन्न होता है",
+      "भीतर उत्पन्न प्रबल चुंबकीय क्षेत्र से नर्म लोहे को चुंबकित किया जा सकता है",
+      "धारा की दिशा उत्क्रमित करने पर N और S ध्रुव आपस में बदल जाते हैं"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A current-carrying solenoid has the SAME magnetic field pattern as a bar magnet, so claiming it is different is incorrect.",
+    "explanation_hi": "धारावाही परिनालिका के चुंबकीय क्षेत्र का पैटर्न छड़ चुंबक के समान ही होता है, अतः भिन्न होने वाला कथन असत्य है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "If the key in the arrangement of Faraday's two-coil experiment is taken out (circuit made open) and magnetic field lines are drawn over horizontal plane ABCD, the lines are: (NCERT Exemplar)",
+    "question_hi": "यदि किसी क्षैतिज तार में धारा प्रवाहित नहीं हो रही हो (परिपथ खुला हो) और उसके चारों ओर क्षैतिज तल पर चुंबकीय क्षेत्र रेखाएँ खींची जाएँ, तो वे कैसी होंगी? (NCERT Exemplar)",
+    "options_en": [
+      "Straight lines parallel to each other (due to Earth's magnetic field only)",
+      "Concentric circles",
+      "Elliptical in shape",
+      "Concentric circles near wire becoming parallel far away"
+    ],
+    "options_hi": [
+      "परस्पर समानांतर सीधी रेखाएँ (केवल पृथ्वी के चुंबकीय क्षेत्र के कारण)",
+      "संकेंद्री वृत्त",
+      "दीर्घवृत्ताकार",
+      "तार के पास संकेंद्री वृत्त तथा दूर जाने पर समानांतर"
+    ],
+    "correct_index": 0,
+    "explanation_en": "With current switched off (open circuit), the wire produces no magnetic field; only Earth's uniform magnetic field exists, giving parallel straight lines.",
+    "explanation_hi": "परिपथ खुला होने पर तार में कोई धारा नहीं बहती, अतः केवल पृथ्वी का एकसमान चुंबकीय क्षेत्र रहता है जिसकी रेखाएँ समानांतर सीधी होती हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Choose the INCORRECT statement from the following regarding magnetic lines of field: (NCERT Exemplar)",
+    "question_hi": "चुंबकीय क्षेत्र रेखाओं के संबंध में निम्नलिखित में से असत्य कथन चुनिए: (NCERT Exemplar)",
+    "options_en": [
+      "Relative strength of magnetic field is shown by closeness of field lines",
+      "Direction of magnetic field at a point is the direction of north pole of compass needle",
+      "Magnetic field lines are closed curves",
+      "If magnetic field lines are parallel and equidistant, they represent zero field strength"
+    ],
+    "options_hi": [
+      "क्षेत्र की आपेक्षिक प्रबलता रेखाओं की निकटता से दर्शाई जाती है",
+      "किसी बिंदु पर क्षेत्र की दिशा कम्पास के उत्तरी ध्रुव की दिशा होती है",
+      "चुंबकीय क्षेत्र रेखाएँ बंद वक्र होती हैं",
+      "यदि चुंबकीय क्षेत्र रेखाएँ समानांतर और समदूरस्थ हैं, तो वे शून्य क्षेत्र प्रबलता दर्शाती हैं"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Parallel, equidistant magnetic field lines represent a UNIFORM non-zero magnetic field, not zero field strength.",
+    "explanation_hi": "समानांतर और समदूरस्थ चुंबकीय क्षेत्र रेखाएँ शून्य नहीं बल्कि एकसमान चुंबकीय क्षेत्र को दर्शाती हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Commercial electric motors do NOT use: (NCERT Exemplar)",
+    "question_hi": "व्यावसायिक विद्युत मोटरों में किसका उपयोग नहीं किया जाता है? (NCERT Exemplar)",
+    "options_en": [
+      "A soft iron core on which the coil is wound",
+      "An electromagnet to rotate the armature",
+      "Effectively large number of turns of conducting wire in the coil",
+      "A permanent magnet to rotate the armature"
+    ],
+    "options_hi": [
+      "नर्म लोहे का क्रोड जिस पर कुंडली लिपटी हो",
+      "आर्मेचर को घुमाने के लिए एक विद्युत चुंबक",
+      "कुंडली में चालक तार के बहुत अधिक फेरे",
+      "आर्मेचर को घुमाने के लिए एक स्थायी चुंबक"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Commercial electric motors use powerful electromagnets instead of weak permanent magnets.",
+    "explanation_hi": "व्यावसायिक मोटरों में दुर्बल स्थायी चुंबकों के स्थान पर प्रबल विद्युत चुंबकों का उपयोग किया जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "A constant current flows in a horizontal wire in the plane of the paper from East to West. The direction of magnetic field at a point will be North to South: (NCERT Exemplar)",
+    "question_hi": "कागज के तल में पूर्व से पश्चिम की ओर क्षैतिज तार में नियत धारा बह रही है। किस बिंदु पर चुंबकीय क्षेत्र की दिशा उत्तर से दक्षिण की ओर होगी? (NCERT Exemplar)",
+    "options_en": [
+      "At a point located in the plane of the paper on the north side",
+      "Directly above the wire",
+      "Directly below the wire",
+      "At a point located in the plane of the paper on the south side"
+    ],
+    "options_hi": [
+      "कागज के तल में तार के उत्तर की ओर",
+      "तार के ठीक ऊपर",
+      "तार के ठीक नीचे",
+      "कागज के तल में तार के दक्षिण की ओर"
+    ],
+    "correct_index": 2,
+    "explanation_en": "With right thumb pointing West (E -> W), the curled fingers point toward South (N -> S) directly below the wire.",
+    "explanation_hi": "दायाँ अंगूठा पश्चिम की ओर रखने पर तार के ठीक नीचे उँगलियाँ उत्तर से दक्षिण की ओर संकेत करती हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The strength of magnetic field inside a long current-carrying straight solenoid is: (NCERT Exemplar)",
+    "question_hi": "किसी लंबी सीधी धारावाही परिनालिका के भीतर चुंबकीय क्षेत्र की प्रबलता कैसी होती है? (NCERT Exemplar)",
+    "options_en": [
+      "More at the ends than at the centre",
+      "Same at all points",
+      "Minimum in the middle",
+      "Found to increase from one end to the other"
+    ],
+    "options_hi": [
+      "केंद्र की अपेक्षा सिरों पर अधिक होती है",
+      "सभी बिंदुओं पर समान होती है",
+      "मध्य में न्यूनतम होती है",
+      "एक सिरे से दूसरे सिरे की ओर बढ़ती है"
+    ],
+    "correct_index": 1,
+    "explanation_en": "Inside a long solenoid, field lines are parallel and equally spaced, meaning the magnetic field is uniform (same at all interior points).",
+    "explanation_hi": "लंबी परिनालिका के भीतर क्षेत्र रेखाएँ समानांतर होती हैं, अर्थात अंदर सभी बिंदुओं पर चुंबकीय क्षेत्र समान होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "To convert an AC generator into a DC generator: (NCERT Exemplar)",
+    "question_hi": "AC जनित्र को DC जनित्र में बदलने के लिए: (NCERT Exemplar)",
+    "options_en": [
+      "Split-ring type commutator must be used",
+      "Slip rings and brushes must be used",
+      "A stronger magnetic field has to be used",
+      "A rectangular wire loop has to be used"
+    ],
+    "options_hi": [
+      "विभक्त वलय प्रकार के दिक-परिवर्तक का उपयोग करना होगा",
+      "सर्पी वलय और ब्रुशों का उपयोग करना होगा",
+      "अधिक प्रबल चुंबकीय क्षेत्र का उपयोग करना होगा",
+      "आयताकार तार के लूप का उपयोग करना होगा"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Using a split-ring commutator reverses the external connections every half cycle so output current always flows in one direction.",
+    "explanation_hi": "विभक्त वलय दिक-परिवर्तक बाहरी परिपथ में धारा को एक ही दिशा में बनाए रखता है, जिससे AC जनित्र DC जनित्र बन जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "The most important safety method used for protecting home appliances from short-circuiting or overloading is: (NCERT Exemplar)",
+    "question_hi": "घरेलू उपकरणों को लघुपथन या अतिभारण से बचाने के लिए उपयोग की जाने वाली सबसे महत्वपूर्ण सुरक्षा विधि क्या है? (NCERT Exemplar)",
+    "options_en": [
+      "Use of fuse",
+      "Earthing",
+      "Use of stabilisers",
+      "Use of electric meter"
+    ],
+    "options_hi": [
+      "फ्यूज का उपयोग",
+      "भूसंपर्कन",
+      "स्टेबलाइजर का उपयोग",
+      "विद्युत मीटर का उपयोग"
+    ],
+    "correct_index": 0,
+    "explanation_en": "A fuse melts and breaks the circuit immediately when excessive current flows due to overloading or short-circuiting.",
+    "explanation_hi": "अतिभारण या लघुपथन की स्थिति में फ्यूज पिघलकर परिपथ को तुरंत तोड़ देता है, जिससे उपकरण सुरक्षित रहते हैं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "A soft iron bar is introduced inside a current-carrying solenoid. The magnetic field inside the solenoid: (BSEB PYQ)",
+    "question_hi": "धारावाही परिनालिका के भीतर नर्म लोहे की छड़ रखने पर परिनालिका के अंदर चुंबकीय क्षेत्र: (BSEB)",
+    "options_en": [
+      "Will stay unchanged",
+      "Will decrease",
+      "Will remain zero",
+      "Will increase"
+    ],
+    "options_hi": [
+      "अपरिवर्तित रहेगा",
+      "घट जाएगा",
+      "शून्य हो जाएगा",
+      "बढ़ जाएगा"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Soft iron becomes magnetised by induction and strongly concentrates magnetic field lines inside the solenoid.",
+    "explanation_hi": "नर्म लोहे की छड़ रखने से परिनालिका के भीतर चुंबकीय क्षेत्र का मान काफी बढ़ जाता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which metal is used to make the filament of an electric bulb, NOT a fuse wire? (BSEB Comparison)",
+    "question_hi": "विद्युत बल्ब का तंतु बनाने के लिए किस धातु का उपयोग होता है (फ्यूज तार के लिए नहीं)?",
+    "options_en": [
+      "Aluminium",
+      "Lead-tin alloy",
+      "Tungsten (very high melting point)",
+      "Nichrome"
+    ],
+    "options_hi": [
+      "एल्युमीनियम",
+      "सीसा-टिन मिश्रधातु",
+      "टंगस्टन (अति उच्च गलनांक)",
+      "नाइक्रोम"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Tungsten has an extremely high melting point (3380 °C) suitable for glowing filaments, unlike low-melting fuse wires.",
+    "explanation_hi": "टंगस्टन का गलनांक अत्यंत उच्च (3380 °C) होने के कारण बल्ब के तंतु में होता है, जबकि फ्यूज का गलनांक कम होता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "When a current-carrying conductor is placed in a magnetic field, the force experienced does NOT depend on:",
+    "question_hi": "चुंबकीय क्षेत्र में रखे धारावाही चालक पर लगने वाला बल किस पर निर्भर नहीं करता है?",
+    "options_en": [
+      "The strength of the magnetic field",
+      "The resistance of the conductor directly (for a fixed current I)",
+      "The magnitude of current in the conductor",
+      "The length of the conductor inside the field"
+    ],
+    "options_hi": [
+      "चुंबकीय क्षेत्र की प्रबलता पर",
+      "निश्चित धारा I के लिए चालक के प्रतिरोध पर",
+      "चालक में प्रवाहित धारा के परिमाण पर",
+      "क्षेत्र के भीतर चालक की लंबाई पर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "The magnetic force F = BIl sinθ depends on B, I, l, and angle θ, not directly on the resistance once current I is fixed.",
+    "explanation_hi": "चुंबकीय बल F = BIl sinθ केवल B, I, l और कोण θ पर निर्भर करता है, निश्चित धारा होने पर प्रतिरोध पर नहीं।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Which device converts electrical energy into sound energy using an electromagnet and a vibrating diaphragm?",
+    "question_hi": "कौन-सा उपकरण विद्युत चुंबक और कंपन करने वाले डायाफ्राम का उपयोग करके विद्युत ऊर्जा को ध्वनि ऊर्जा में बदलता है?",
+    "options_en": [
+      "Electric generator",
+      "Loudspeaker",
+      "Solar panel",
+      "Ammeter"
+    ],
+    "options_hi": [
+      "विद्युत जनित्र",
+      "लाउडस्पीकर",
+      "सौर पैनल",
+      "ऐमीटर"
+    ],
+    "correct_index": 1,
+    "explanation_en": "A loudspeaker uses a varying current in a coil placed near a magnet to vibrate a cone diaphragm and produce sound.",
+    "explanation_hi": "लाउडस्पीकर चुंबक के पास रखी कुंडली में परिवर्ती धारा से डायाफ्राम में कंपन उत्पन्न कर विद्युत ऊर्जा को ध्वनि ऊर्जा में बदलता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "What happens to the magnetic field lines inside a circular current loop if the direction of current is reversed?",
+    "question_hi": "यदि वृत्ताकार धारावाही लूप में धारा की दिशा उलट दी जाए, तो अंदर की चुंबकीय क्षेत्र रेखाओं पर क्या प्रभाव पड़ेगा?",
+    "options_en": [
+      "Their direction reverses (North and South faces interchange)",
+      "They disappear permanently",
+      "They become circular around the centre",
+      "Their strength becomes zero"
+    ],
+    "options_hi": [
+      "उनकी दिशा उलट जाएगी (उत्तरी और दक्षिणी फलक आपस में बदल जाएँगे)",
+      "वे स्थायी रूप से गायब हो जाएँगी",
+      "वे केंद्र के चारों ओर वृत्ताकार हो जाएँगी",
+      "उनकी प्रबलता शून्य हो जाएगी"
+    ],
+    "correct_index": 0,
+    "explanation_en": "Reversing the current turns the clockwise face anticlockwise and vice versa, reversing the magnetic field direction.",
+    "explanation_hi": "धारा की दिशा उलटने पर दक्षिणावर्त वाला सिरा वामावर्त हो जाता है, जिससे चुंबकीय क्षेत्र की दिशा उलट जाती है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "Why are the magnetic field lines of two unlike poles facing each other crowded in the middle region between them?",
+    "question_hi": "आमने-सामने रखे दो असमान चुंबकीय ध्रुवों के बीच के क्षेत्र में चुंबकीय क्षेत्र रेखाएँ सघन क्यों होती हैं?",
+    "options_en": [
+      "Because field lines intersect in the middle",
+      "Because the poles repel each other",
+      "Because air increases magnetism",
+      "Because field lines emerge from the North pole and enter the nearby South pole, creating a strong field"
+    ],
+    "options_hi": [
+      "क्योंकि रेखाएँ मध्य में प्रतिच्छेद करती हैं",
+      "क्योंकि ध्रुव एक-दूसरे को प्रतिकर्षित करते हैं",
+      "क्योंकि हवा चुंबकत्व बढ़ाती है",
+      "क्योंकि उत्तरी ध्रुव से निकलकर क्षेत्र रेखाएँ पास के दक्षिणी ध्रुव में प्रवेश करती हैं, जिससे प्रबल क्षेत्र बनता है"
+    ],
+    "correct_index": 3,
+    "explanation_en": "Unlike poles attract, and field lines go directly from N to S across the gap, producing a strong, nearly uniform magnetic field in between.",
+    "explanation_hi": "उत्तरी ध्रुव से निकली रेखाएँ सीधे सामने के दक्षिणी ध्रुव में प्रवेश करती हैं, जिससे बीच में प्रबल और लगभग एकसमान क्षेत्र बनता है।",
+    "batch_number": 10
+  },
+  {
+    "question_en": "A student notices that bringing a permanent magnet near a CRT (cathode-ray) television screen distorts the picture. Why?",
+    "question_hi": "एक छात्र देखता है कि कैथोड-रे टीवी स्क्रीन के पास स्थायी चुंबक लाने पर चित्र विकृत हो जाता है। इसका क्या कारण है?",
+    "options_en": [
+      "The glass screen becomes a superconductor",
+      "The magnet absorbs light rays coming from the screen",
+      "The magnetic field exerts a force on the moving electron beam inside the screen",
+      "The magnet changes the AC mains frequency"
+    ],
+    "options_hi": [
+      "काँच की स्क्रीन अतिचालक बन जाती है",
+      "चुंबक स्क्रीन से आने वाली प्रकाश किरणों को सोख लेता है",
+      "चुंबकीय क्षेत्र स्क्रीन के अंदर गतिमान इलेक्ट्रॉन पुंज पर बल लगाता है",
+      "चुंबक मुख्य AC की आवृत्ति बदल देता है"
+    ],
+    "correct_index": 2,
+    "explanation_en": "Moving electrons constitute an electric current and experience a magnetic force (Fleming's Left-Hand Rule), deflecting the beam.",
+    "explanation_hi": "गतिमान इलेक्ट्रॉन पुंज पर चुंबकीय क्षेत्र बल लगाता है, जिससे इलेक्ट्रॉन विक्षेपित हो जाते हैं और चित्र विकृत दिखता है।",
+    "batch_number": 10
+  }
+]
