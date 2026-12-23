@@ -110,18 +110,21 @@ export function InstallAppButton({ lang }: { lang: Lang }) {
         type="button"
         onClick={handleClick}
         className="btn-secondary"
+        aria-label={t.installApp}
         style={{
-          minHeight: 40,
-          padding: "6px 12px",
+          minHeight: 38,
+          padding: "6px 10px",
           fontSize: 12,
           borderRadius: 999,
           borderColor: "rgba(255, 90, 31, 0.55)",
           background: "rgba(255, 90, 31, 0.16)",
           color: "#fed7aa",
+          flexShrink: 0,
         }}
       >
         <Download size={14} aria-hidden="true" />
-        <span>{t.installApp}</span>
+        <span className="install-text-full">{t.installApp}</span>
+        <span className="install-text-short">{lang === "hi" ? "ऐप" : "App"}</span>
       </button>
 
       <dialog ref={dialogRef} className="app-dialog" aria-labelledby="install-help-title">

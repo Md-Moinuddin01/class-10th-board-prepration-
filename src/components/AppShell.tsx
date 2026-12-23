@@ -460,17 +460,18 @@ export function AppShell({
             </div>
           </div>
 
-          <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 5, flexShrink: 0 }}>
             {user.role === "admin" ? (
               <Link
                 href="/admin"
                 className="icon-circle-btn"
                 style={{
                   width: "auto",
-                  padding: "0 11px",
+                  padding: "0 9px",
+                  height: 38,
                   fontSize: 11,
                   fontWeight: 800,
-                  gap: 5,
+                  gap: 4,
                   textDecoration: "none",
                   borderColor: "rgba(255, 90, 31, 0.5)",
                   color: "#fcd34d",
@@ -486,7 +487,7 @@ export function AppShell({
               type="button"
               onClick={toggleLanguage}
               className="icon-circle-btn"
-              style={{ width: "auto", padding: "0 11px", fontSize: 11, fontWeight: 800 }}
+              style={{ width: "auto", height: 38, padding: "0 10px", fontSize: 11, fontWeight: 800 }}
               aria-label="Toggle Hindi or English"
             >
               {lang === "en" ? "हिं" : "EN"}
@@ -500,17 +501,19 @@ export function AppShell({
                 })
               }
               className="icon-circle-btn"
+              style={{ width: 38, height: 38 }}
               aria-label="Reminders and Schedule"
             >
-              <Bell size={17} />
+              <Bell size={16} />
             </button>
             <button
               type="button"
               onClick={() => settingsDialogRef.current?.showModal()}
               className="icon-circle-btn"
+              style={{ width: 38, height: 38 }}
               aria-label="Account Settings"
             >
-              <Settings size={17} />
+              <Settings size={16} />
             </button>
           </div>
         </header>
@@ -521,14 +524,30 @@ export function AppShell({
               chapterId={activeChapterId}
               lang={lang}
               onBack={() => navigateWithTransition(() => setActiveChapterId(null))}
+              onSelectChapter={(nextChId) =>
+                navigateWithTransition(() => setActiveChapterId(nextChId))
+              }
               onProgressUpdated={() => {
-                fetch("/api/dashboard")
+                fetch("/api/dashboard", { cache: "no-store" })
                   .then((r) => (r.ok ? r.json() : null))
                   .then((d) => {
-                    if (d) setDashboard(d);
+                    if (d) {
+                      setDashboard(d);
+                      try {
+                        window.localStorage.setItem(`jauhar_dash_v1_${user.id}`, JSON.stringify(d));
+                      } catch {
+                        // ignore quota
+                      }
+                    }
                   });
               }}
             />
+          ) : activeTab !== "home" && activeTab !== "calendar" && !dashboard ? (
+            <div className="glass-card animate-enter" style={{ textAlign: "center", padding: 32 }}>
+              <p style={{ margin: 0, color: "var(--text-secondary)", fontSize: 14 }}>
+                {lang === "hi" ? "डेटा लोड हो रहा है..." : "Loading your study workspace..."}
+              </p>
+            </div>
           ) : activeTab === "subjects" && dashboard ? (
             <SubjectsView
               lang={lang}

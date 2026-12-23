@@ -248,17 +248,46 @@ export function PapersView({
           </div>
         </div>
         {viewerPaper ? (
-          <iframe
-            title={viewerPaper.title}
-            src={`/api/papers/${viewerPaper.id}/file`}
-            style={{
-              width: "100%",
-              height: "70dvh",
-              border: "1px solid var(--border-subtle)",
-              borderRadius: 10,
-              background: "#1e293b",
-            }}
-          />
+          <>
+            <iframe
+              title={viewerPaper.title}
+              src={`/api/papers/${viewerPaper.id}/file#view=FitH`}
+              style={{
+                width: "100%",
+                height: "64dvh",
+                border: "1px solid var(--border-subtle)",
+                borderRadius: 10,
+                background: "#1e293b",
+              }}
+            />
+            <div
+              style={{
+                marginTop: 8,
+                display: "grid",
+                gridTemplateColumns: "1fr 1fr",
+                gap: 8,
+              }}
+            >
+              <a
+                href={`/api/papers/${viewerPaper.id}/file`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary"
+                style={{ minHeight: 40, fontSize: 13, textDecoration: "none" }}
+              >
+                <ExternalLink size={15} />
+                <span>{lang === "hi" ? "पूरी स्क्रीन में खोलें" : "Open Fullscreen"}</span>
+              </a>
+              <a
+                href={`/api/papers/${viewerPaper.id}/file?download=1`}
+                className="btn-secondary"
+                style={{ minHeight: 40, fontSize: 13, textDecoration: "none" }}
+              >
+                <Download size={15} />
+                <span>{lang === "hi" ? "PDF डाउनलोड करें" : "Download PDF"}</span>
+              </a>
+            </div>
+          </>
         ) : null}
       </dialog>
     </div>

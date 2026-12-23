@@ -1,7 +1,7 @@
 import { AuthUser } from "./auth";
 import { getDb, getIstDateString } from "./db";
 import { ensureCoreSeeded, ensureQuestionsSeeded } from "./seed";
-import { hydrateAllUserPracticeFromBlob } from "./practice-store";
+import { hydrateAllUserPracticeFromBlob, hydrateStudyDaysFromBlob } from "./practice-store";
 
 function computeStreak(dates: string[]): number {
   if (dates.length === 0) return 0;
@@ -24,7 +24,10 @@ function computeStreak(dates: string[]): number {
 export async function getDashboardDataForUser(user: AuthUser) {
   ensureCoreSeeded();
   ensureQuestionsSeeded();
-  await hydrateAllUserPracticeFromBlob(user.id).catch(() => {});
+  await Promise.all([
+    hydrateAllUserPracticeFromBlob(user.id).catch(() => {}),
+    hydrateStudyDaysFromBlob(user.id).catch(() => {}),
+  ]);
 
   const db = getDb();
 

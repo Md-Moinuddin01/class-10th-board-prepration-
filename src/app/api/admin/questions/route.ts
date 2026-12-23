@@ -65,7 +65,7 @@ export async function GET(req: Request) {
     .all(chapterId);
 
   const questions = db
-    .prepare("SELECT * FROM questions WHERE chapter_id = ? ORDER BY created_at DESC LIMIT 250")
+    .prepare("SELECT * FROM questions WHERE chapter_id = ? ORDER BY created_at DESC, id ASC LIMIT 250")
     .all(chapterId)
     .map((r: Record<string, unknown>) => ({
       ...r,

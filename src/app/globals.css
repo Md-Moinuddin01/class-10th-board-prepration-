@@ -91,7 +91,8 @@ body {
   position: relative;
   z-index: 1;
   min-height: 100dvh;
-  max-width: 480px;
+  width: 100%;
+  max-width: 540px;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
@@ -104,20 +105,32 @@ body {
   z-index: 20;
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  background: rgba(8, 10, 16, 0.72);
-  padding: 12px 16px 10px;
+  background: rgba(8, 10, 16, 0.78);
+  padding: 10px 12px 9px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 8px;
 }
 
 .main-content {
   flex: 1;
-  padding: 8px 16px 16px;
+  padding: 8px 14px 16px;
   display: flex;
   flex-direction: column;
   gap: 14px;
+}
+
+@media (max-width: 390px) {
+  .install-text-full {
+    display: none;
+  }
+}
+
+@media (min-width: 391px) {
+  .install-text-short {
+    display: none;
+  }
 }
 
 /* Reference-inspired obsidian glass card */
@@ -269,8 +282,8 @@ body {
   bottom: calc(10px + env(safe-area-inset-bottom, 0px));
   left: 50%;
   transform: translateX(-50%);
-  width: calc(100% - 24px);
-  max-width: 456px;
+  width: calc(100% - 16px);
+  max-width: 516px;
   z-index: 30;
   pointer-events: none;
 }
@@ -282,18 +295,18 @@ body {
   -webkit-backdrop-filter: blur(18px);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 999px;
-  padding: 6px;
+  padding: 5px;
   box-shadow: 0 18px 42px rgba(0, 0, 0, 0.58);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 4px;
+  gap: 2px;
 }
 
 .dock-item {
-  min-height: 46px;
-  min-width: 42px;
-  padding: 0 9px;
+  min-height: 44px;
+  min-width: 36px;
+  padding: 0 8px;
   border: 0;
   border-radius: 999px;
   background: transparent;
@@ -306,13 +319,25 @@ body {
   justify-content: center;
   gap: 5px;
   cursor: pointer;
+  white-space: nowrap;
   transition: background-color 180ms ease, color 180ms ease, transform 150ms ease, padding 180ms ease;
 }
 
 .dock-item.active {
   background: var(--accent-orange);
   color: #ffffff;
-  padding: 0 13px;
+  padding: 0 12px;
+}
+
+@media (max-width: 375px) {
+  .dock-item {
+    min-width: 34px;
+    padding: 0 6px;
+    font-size: 11px;
+  }
+  .dock-item.active {
+    padding: 0 10px;
+  }
 }
 
 .dock-item:active {

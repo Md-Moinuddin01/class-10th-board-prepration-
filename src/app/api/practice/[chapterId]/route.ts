@@ -8,6 +8,7 @@ import {
   hydrateChapterPracticeFromBlob,
   PracticeSessionItemDetail,
   syncChapterPracticeToBlob,
+  syncStudyDaysToBlob,
 } from "@/lib/practice-store";
 
 function readChapterHistory(userId: string, chapterId: string) {
@@ -32,13 +33,44 @@ function readChapterHistory(userId: string, chapterId: string) {
 
   return rows.map((r) => ({
     id: r.id,
-    mode: r.mode === "retry" ? "retry" : "next10",
+    mode: r.mode === "retry" ? "retry" : r.mode === "set" ? "set" : "next10",
     total_questions: r.total_questions,
     correct_count: r.correct_count,
     wrong_count: r.wrong_count,
     items: JSON.parse(r.items_json) as PracticeSessionItemDetail[],
     completed_at: r.completed_at,
   }));
+}
+
+function readChapterSets(userId: string, chapterId: string) {
+  const db = getDb();
+  const allRows = db
+    .prepare(
+      `SELECT q.id, a.is_correct
+       FROM questions q
+       LEFT JOIN user_question_attempts a ON a.question_id = q.id AND a.user_id = ?
+       WHERE q.chapter_id = ? AND q.status = 'published'
+       ORDER BY q.id ASC`
+    )
+    .all(userId, chapterId) as Array<{ id: string; is_correct: number | null }>;
+
+  const sets: Array<{
+    setNumber: number;
+    total: number;
+    answered: number;
+    correct: number;
+  }> = [];
+
+  for (let i = 0; i < allRows.length; i += 10) {
+    const slice = allRows.slice(i, i + 10);
+    sets.push({
+      setNumber: Math.floor(i / 10) + 1,
+      total: slice.length,
+      answered: slice.filter((r) => r.is_correct !== null).length,
+      correct: slice.filter((r) => r.is_correct === 1).length,
+    });
+  }
+  return sets;
 }
 
 export async function GET(
@@ -52,10 +84,10 @@ export async function GET(
 
   const { chapterId } = await context.params;
   ensureQuestionsSeeded(chapterId);
-  await hydrateChapterPracticeFromBlob(user.id, chapterId).catch(() => {});
+  await hydrateChapterPracticeFromBlob(user.id, chapterId, { force: true }).catch(() => {});
 
   const url = new URL(req.url);
-  const mode = url.searchParams.get("mode") || "next10"; // next10 | retry | history
+  const mode = url.searchParams.get("mode") || "next10"; // next10 | retry | history | set
   const setParam = Number(url.searchParams.get("set") || "0");
 
   const db = getDb();
@@ -186,6 +218,7 @@ export async function GET(
   }));
 
   const history = readChapterHistory(user.id, chapterId);
+  const sets = totalPublished > 0 ? readChapterSets(user.id, chapterId) : [];
 
   return NextResponse.json({
     chapter,
@@ -199,6 +232,7 @@ export async function GET(
       all_completed: totalPublished > 0 && statsRow.answered_count >= totalPublished,
     },
     questions,
+    sets,
     history,
   });
 }
@@ -235,11 +269,9 @@ export async function POST(
         "INSERT INTO user_chapter_progress (user_id, chapter_id, is_completed, answered_count, correct_count, last_practiced_at) VALUES (?, ?, ?, 0, 0, ?)"
       ).run(user.id, chapterId, isCompleted, now);
     }
+    await syncChapterPracticeToBlob(user.id, chapterId).catch(() => {});
     after(async () => {
-      await Promise.all([
-        syncChapterPracticeToBlob(user.id, chapterId).catch(() => {}),
-        syncUserActivitySnapshot(user.id).catch(() => {}),
-      ]);
+      await syncUserActivitySnapshot(user.id).catch(() => {});
     });
     return NextResponse.json({ ok: true, is_completed: isCompleted === 1 });
   }
@@ -253,18 +285,17 @@ export async function POST(
       user.id,
       chapterId
     );
+    // Await blob reset BEFORE responding so immediate reload/next10 never reads stale attempts
+    await syncChapterPracticeToBlob(user.id, chapterId, { isReset: true }).catch(() => {});
     after(async () => {
-      await Promise.all([
-        syncChapterPracticeToBlob(user.id, chapterId, { isReset: true }).catch(() => {}),
-        syncUserActivitySnapshot(user.id).catch(() => {}),
-      ]);
+      await syncUserActivitySnapshot(user.id).catch(() => {});
     });
     return NextResponse.json({ ok: true });
   }
 
   if (body.action === "complete_session") {
     const sessionId = String(body.sessionId || crypto.randomUUID()).slice(0, 80);
-    const mode = body.mode === "retry" ? "retry" : "next10";
+    const mode = body.mode === "retry" ? "retry" : body.mode === "set" ? "set" : "next10";
     const rawItems = Array.isArray(body.items) ? (body.items as PracticeSessionItemDetail[]) : [];
     if (rawItems.length === 0) {
       return NextResponse.json({ error: "Session items required" }, { status: 400 });
@@ -301,11 +332,10 @@ export async function POST(
       now
     );
 
-    after(async () => {
-      await syncChapterPracticeToBlob(user.id, chapterId).catch(() => {});
-    });
+    await syncChapterPracticeToBlob(user.id, chapterId).catch(() => {});
     const history = readChapterHistory(user.id, chapterId);
-    return NextResponse.json({ ok: true, history });
+    const sets = readChapterSets(user.id, chapterId);
+    return NextResponse.json({ ok: true, history, sets });
   }
 
   const questionId = String(body.questionId ?? "");
@@ -388,6 +418,7 @@ export async function POST(
   after(async () => {
     await Promise.all([
       syncChapterPracticeToBlob(user.id, chapterId).catch(() => {}),
+      syncStudyDaysToBlob(user.id).catch(() => {}),
       syncUserActivitySnapshot(user.id, { alreadyRecordedLocally: true }).catch(() => {}),
     ]);
   });
